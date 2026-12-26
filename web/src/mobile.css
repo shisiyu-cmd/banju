@@ -1,0 +1,236 @@
+/* ============================================================
+   手机端补丁（最后加载，规则都在顶层，不嵌在别的 @media 里）
+   ------------------------------------------------------------
+   这里的每一条都对应真机上实际看到的问题，不是猜的：
+   · 左边缘一条 2px 白线 → 噪点层 body::after 的背景合成接缝
+   · 顶栏压到状态栏 → padding 简写覆盖了安全区
+   · 收起侧栏露出白条 → 轨道样式不该在手机上生效
+   ============================================================ */
+
+@media (max-width: 899px) {
+  /* 2. 顶栏只写左右内边距，上下留给安全区 */
+  .topbar {
+    padding-top: max(8px, var(--sat));
+    padding-bottom: 8px;
+    padding-left: 10px;
+    padding-right: 10px;
+    min-height: 48px;
+    height: auto;
+  }
+
+  /* 3. 抽屉关着就彻底不画，避免左边缘露线和误触 */
+  .sidebar:not(.open) {
+    /* 这里原本写的是 visibility: hidden —— 真机上它反而在屏幕左缘
+       留下一条 2px 亮缝（隐藏层的滚动条残留）。改成只关掉交互，
+       元素仍然被 transform 推出屏幕，本来就看不见。 */
+    pointer-events: none;
+  }
+
+  /* 4. 手机上不要自定义滚动条（Blink 会连不该滚的容器也画一条） */
+  * {
+    scrollbar-width: none;
+  }
+  *::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+    display: none;
+  }
+
+  /* 5. 底栏那排 chip 在 390px 下会超出输入框（实测右侧到 398 / 406）。
+        允许换行，把「清空」推到右边，别让它被裁掉。 */
+  .composer-bar {
+    flex-wrap: wrap;
+    column-gap: 6px;
+    row-gap: 8px;
+  }
+  .composer-bar .bar-spacer { display: none; }
+  .composer-bar .danger-ghost { margin-left: auto; margin-right: 6px; }
+  .composer-bar .hint.grow:empty { display: none; }
+  .composer-bar .src-chip { padding: 0 22px 0 10px; }
+  .composer-bar .src-chip::after { right: 9px; }
+
+  /* 7. 会话名胶囊在手机上别拉满整行，只包住文字 */
+  .topbar-title {
+    flex: 0 1 auto;
+    max-width: 62%;
+  }
+
+  /* 6. 手机上的输入框提示语三行太占地方，压到两行 */
+  .composer-box textarea::placeholder {
+    font-size: 13px;
+    line-height: 1.55;
+  }
+
+  /* 8. 空态副标题别把最后一个字甩到下一行 */
+  .empty-hint {
+    max-width: 30ch;
+    margin-left: auto;
+    margin-right: auto;
+    text-wrap: balance;
+  }
+
+
+
+
+}
+
+
+/* ============================================================
+   移动端 Apple HIG 精修层（iOS 磨砂、对称尺寸、弹出动效、安全区）
+   ============================================================ */
+@keyframes ios-pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes ios-sheet-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 899px) {
+  /* 顶栏：iOS 液态磨砂玻璃 + 按钮统一 36×36 视觉节律 */
+
+  .topbar .theme-toggle-btn {
+    width: 36px;
+    height: 36px;
+    min-height: 36px;
+    border-radius: 10px;
+    border: 1px solid var(--hair, var(--line));
+    background: color-mix(in srgb, var(--fg) 5%, transparent);
+  }
+  .topbar .more-btn,
+  .topbar .drawer-btn {
+    width: 36px;
+    height: 36px;
+    min-height: 36px;
+    border-radius: 10px;
+  }
+
+  /* iOS 风格「更多」实底弹出菜单（避免顶栏嵌套 backdrop-filter 导致透底） */
+  .more-menu {
+    min-width: 206px !important;
+    padding: 6px !important;
+    border-radius: 16px !important;
+    background: #ffffff !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    border: 1px solid var(--hair-strong, var(--line2)) !important;
+    box-shadow:
+      0 18px 46px rgba(0, 0, 0, 0.22),
+      0 2px 8px rgba(0, 0, 0, 0.08) !important;
+    transform-origin: top right;
+    animation: ios-pop-in 0.2s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  :root[data-theme="dark"] .more-menu,
+  html[data-theme="dark"] .more-menu {
+    background: #1e1e22 !important;
+    border-color: rgba(255, 255, 255, 0.14) !important;
+    box-shadow:
+      0 24px 58px rgba(0, 0, 0, 0.72),
+      inset 0 1px 0 rgba(255, 255, 255, 0.08) !important;
+  }
+  .more-menu button,
+  .more-menu a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    white-space: nowrap;
+    min-height: 42px;
+    padding: 9px 12px !important;
+    border-radius: 10px !important;
+    font-weight: 500;
+    transition: background-color 0.14s ease, transform 0.12s ease;
+  }
+  .more-menu button:active,
+  .more-menu a:active {
+    transform: scale(0.98);
+  }
+  .more-menu .menu-sub {
+    font-size: 12px;
+    color: var(--fg-3, var(--fg3));
+    flex-shrink: 0;
+  }
+
+  /* 解除「性格 暂定」关系条在手机端的 sticky 遮挡，释放 44px 阅读空间 */
+  .relation-strip {
+    position: static !important;
+    margin-bottom: 10px;
+    border-radius: 14px;
+    padding: 8px 12px;
+    gap: 10px 14px;
+    background: var(--surface, var(--panel));
+    border: 1px solid var(--hair, var(--line));
+  }
+
+  /* 空态卡片：Apple 实体渐变层级 + 触控弹簧反馈 */
+  .empty .example {
+    border-radius: 16px;
+    transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.16s ease, background-color 0.16s ease;
+    -webkit-tap-highlight-color: transparent;
+  }
+  :root[data-theme="dark"] .empty .example,
+  html[data-theme="dark"] .empty .example {
+    background: linear-gradient(180deg, #1f1f22 0%, #17171a 100%);
+    border-color: rgba(255, 255, 255, 0.08);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  }
+  .empty .example:active {
+    transform: scale(0.975);
+  }
+
+  /* 底部输入岛：iOS 悬浮液态圆角 + 防 Safari 自动放大 + 「此刻」快捷条易触控 */
+  .composer-dock {
+    padding-bottom: max(12px, calc(var(--sab) + 8px));
+  }
+  .composer-now-strip {
+    padding: 4px 16px 8px 4px;
+    gap: 7px;
+    mask-image: linear-gradient(90deg, #000 0%, #000 88%, transparent 100%);
+    -webkit-mask-image: linear-gradient(90deg, #000 0%, #000 88%, transparent 100%);
+  }
+  .now-strip-chip {
+    min-height: 30px;
+    padding: 0 12px;
+    font-size: 12px;
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    transition: transform 0.14s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.15s ease;
+  }
+  .now-strip-chip:active {
+    transform: scale(0.94);
+  }
+
+  /* 手机端所有 Sheet 弹窗（登录/会员/反馈/完善档案）：丝滑上浮进场 + 内部可滚不裁底 */
+  .sheet-dialog {
+    max-height: calc(100dvh - max(20px, var(--sat)) - max(16px, var(--sab)));
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    animation: ios-sheet-up 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .sheet {
+    border-radius: 22px;
+    padding-bottom: max(22px, var(--sab));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .more-menu,
+  .sheet-dialog {
+    animation: none !important;
+  }
+}

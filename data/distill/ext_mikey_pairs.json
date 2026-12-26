@@ -1,0 +1,559 @@
+{
+  "version": 1,
+  "source": "知识库扩展(83篇)",
+  "count": 69,
+  "items": [
+    {
+      "her": "怎么这么早就约我啊？",
+      "reply": "怕你周末档期太满，提前给你留个位",
+      "tactic": "重构提前约",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "我们还会再见吗？",
+      "reply": "看缘分吧，今天挺开心，我先走了",
+      "tactic": "撤回需求感",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我最近好忙，都没空回消息",
+      "reply": "线上聊太累，周末出来喝杯咖啡？",
+      "tactic": "垂直聊天转线下",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "累死了，上一天班",
+      "reply": "刚开瓶，这酒挺顺",
+      "tactic": "过滤情绪切聊我",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你怎么还没睡？",
+      "reply": "刚跑完步，有点虚",
+      "tactic": "展示自我状态",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你为什么不回我消息？是不是不在乎我？",
+      "reply": "刚才在忙，现在有空了。有什么事我们直接说，别猜",
+      "tactic": "如实感知与稳住节奏",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你这人怎么这么功利，是不是就图我钱？",
+      "reply": "哈哈，看来你防备心挺重，但我只图你开心",
+      "tactic": "不反应+幽默化解",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "刚才那话是不是有点过分了？",
+      "reply": "是有点，但我现在觉得挺有意思的",
+      "tactic": "坦诚+拉回状态",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "mikey"
+    },
+    {
+      "her": "这路怎么越走越偏了，你是不是迷路了？",
+      "reply": "对啊，故意带你去个秘密基地，怕你嫌远",
+      "tactic": "推拉+掌控节奏",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我今天有点事，晚点再聊吧",
+      "reply": "好的，等你空了再聊，我这边有个小惊喜等着你",
+      "tactic": "轻度推拉+明确后续",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "那家咖啡店我不太想去",
+      "reply": "没问题，换一家我知道的隐藏小店，氛围更好，你说呢？",
+      "tactic": "提供备选并让她决定",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我最近在减肥，怕吃太多",
+      "reply": "那我们去那家低卡轻食吧，顺便比比谁的卡路里更低，赢的人请客！",
+      "tactic": "幽默化解限制",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "今天好冷，想找个暖和的地方坐坐",
+      "reply": "那我们去那家有壁炉的咖啡馆吧，暖得刚好还能聊点有趣的事儿",
+      "tactic": "情境捕捉+即时约会窗口",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "周末我有事，可能去不了，下次吧",
+      "reply": "行，那你先忙，我正好去试试那家新开的店",
+      "tactic": "撤回邀约展示生活",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你送的花我室友说有点普通，我不太喜欢",
+      "reply": "哈哈，那下次不送了，省得你收着麻烦，我再去研究研究",
+      "tactic": "抽离不卑不亢",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "我觉得你人挺好的，就是感觉差点意思",
+      "reply": "差点意思？那我再努力找找那个意思，你先忙你的",
+      "tactic": "幽默化解不纠缠",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "累死了，今天加班到很晚",
+      "reply": "我也是熬到深夜，正好想找个人放松下，周末一起喝点小酒吧？",
+      "tactic": "抽离后引导约会",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我最近情绪有点低落",
+      "reply": "低落的日子适合尝点新口味的咖啡，你最近想尝试哪家？",
+      "tactic": "情绪转移",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你是单身吗？",
+      "reply": "怎么突然问这个？你猜？",
+      "tactic": "反问化解试探",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "你对我挺好的",
+      "reply": "那是因为我眼光好，你也挺有意思",
+      "tactic": "坦荡意图声明",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "今天太累了，不想出门，改天吧",
+      "reply": "巧了，我也正打算在家躺平，改天再说",
+      "tactic": "镜像回应+顺势后撤",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "其实我觉得你人挺好的，就是没感觉",
+      "reply": "哈哈，谢谢夸奖，那我先去忙了",
+      "tactic": "接受赞美+快速抽离",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "你怎么才回我消息？在干嘛？",
+      "reply": "刚处理完点事，你也挺闲的？",
+      "tactic": "轻描淡写+反向调侃",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我不想去太远的地方，路太麻烦",
+      "reply": "那我们就在附近的那家咖啡店吧，走过去也只要十分钟",
+      "tactic": "尊重距离并提供近处选项",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我眼神有点飘，怕你觉得我不认真",
+      "reply": "别担心，我也经常走神，笑一下就好",
+      "tactic": "用自嘲化解防备",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "其实我对约会还有点犹豫",
+      "reply": "没关系，想不想先聊聊别的，我这边还有点事，随时再约",
+      "tactic": "抽离给她选择空间",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "我不太好意思说这个",
+      "reply": "别怕，我的‘尴尬指数’已经满格，跟我一起掉下来吧",
+      "tactic": "化解尴尬",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你这个人好无趣",
+      "reply": "哈哈，那你得发掘一下",
+      "tactic": "推拉调侃反客为主",
+      "angle": "推拉调侃",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "你怎么变了，以前不是这样的",
+      "reply": "我一直这样，是你现在才看清",
+      "tactic": "一致性反杀",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你心里到底有没有我，说清楚",
+      "reply": "行动比语言诚实，你感受得到",
+      "tactic": "边界转移焦点",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "周末必须陪我，不许有别的安排",
+      "reply": "我有我的计划，你也有你的自由",
+      "tactic": "独立空间宣示",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我最近在减肥，怕吃太多",
+      "reply": "那我们点点轻食，顺便练练跑步？",
+      "tactic": "调侃转移",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "嗯，最近比较忙",
+      "reply": "忙到连回个消息都要挤时间？看来老板挺器重你",
+      "tactic": "调侃点破敷衍",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "打字太累了，不想说",
+      "reply": "那正好，我声音好听，要不直接语音？",
+      "tactic": "顺势升级媒介",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "我想养成每天跑步的习惯，但总是坚持不下来",
+      "reply": "新习惯跟老懒虫打架，先从每天五分钟开始，慢慢升级会更容易",
+      "tactic": "抽离挫败感+微目标",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你昨天到处转什么呢？",
+      "reply": "我随便逛逛，你呢？",
+      "tactic": "顺势合理化",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你要干嘛？",
+      "reply": "我打算周末喝酒，你呢？",
+      "tactic": "直球邀约",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我今天没洗头，可能要化妆很久",
+      "reply": "那明天吧，不用这么隆重",
+      "tactic": "场景降维",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我最近不太想出去",
+      "reply": "那我们找个轻松的地方，比如喝杯咖啡",
+      "tactic": "替代方案",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你上次说的那个地方我有点不想去",
+      "reply": "那我们可以尝试其他地方，比如去公园散步",
+      "tactic": "灵活调整",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我不太想去那家店，感觉有点尴尬",
+      "reply": "那我们直接去‘随便走走’，不限定地点也能玩得开心",
+      "tactic": "提供备选并保持轻松",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "刚回家，真的好累",
+      "reply": "好好补充能量，等你满血复活再聊，晚安",
+      "tactic": "收尾留悬念",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "mikey"
+    },
+    {
+      "her": "你刚才那个要求太过了吧，我不接受",
+      "reply": "哈哈，看来我的底线还是很有用的，你继续",
+      "tactic": "高框架松弛",
+      "angle": "高框架松弛",
+      "stage": "conflict",
+      "src": "mikey"
+    },
+    {
+      "her": "你总是这么冷静，有时候我觉得你有点冷漠",
+      "reply": "冷静是为了更好地处理问题，冷漠可不敢当，你多了解了解",
+      "tactic": "推拉调侃",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我觉得你最近有点不一样了，是不是有什么事",
+      "reply": "确实，最近经历了一些事，让我更清楚自己想要什么了",
+      "tactic": "高框架松弛",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我最近在减肥，想少吃点儿甜的",
+      "reply": "哇，真有毅力！我这边也在戒甜，咱们互相监督，甜点留给庆祝时",
+      "tactic": "共情+轻度抽离",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "我不想再继续下去了",
+      "reply": "我很难过听到这个，但我尊重你的决定",
+      "tactic": "高框架松弛",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "我觉得我们不太合适",
+      "reply": "我尊重你的感受，如果这是你的决定，我接受",
+      "tactic": "尊重决定",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你今天想吃什么？",
+      "reply": "我今天想吃火锅，或者去那家新开的餐厅，你选一个",
+      "tactic": "主动选项法则",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我觉得你今天的表现很棒",
+      "reply": "谢谢，我很高兴你这么认为",
+      "tactic": "抽离共情切聊我",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我觉得我们之间没有火花",
+      "reply": "火花有时候需要时间来培养，我们可以多相处一下，看看会发生什么",
+      "tactic": "积极乐观",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "我朋友说我太挑剔了",
+      "reply": "挑剔说明你有品味，我倒是挺欣赏有标准的人",
+      "tactic": "重构标签+肯定",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "你觉得我怎么样？",
+      "reply": "你笑起来挺有感染力的，就是有时候太较真了",
+      "tactic": "具体赞美+轻微推拉",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "今天太忙，没时间聊",
+      "reply": "忙到飞起啊，等你有空我们再来场‘深度对话’？",
+      "tactic": "调侃推拉",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "刚回家，太累不想出门",
+      "reply": "回到温暖的窝最舒服，想不想一起看部电影同步刷弹幕？",
+      "tactic": "顺势推进",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你最近怎么样？",
+      "reply": "还不错，你呢？最近有什么新鲜事吗？",
+      "tactic": "平等互动",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我有点紧张，我们慢慢来，不用急",
+      "reply": "没关系，我们慢慢来，聊得开心就好",
+      "tactic": "放松氛围",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你的鞋子真好看，是哪里买的？",
+      "reply": "谢谢，是在一家小众店里买的，你平时喜欢穿什么样的鞋子？",
+      "tactic": "细节观察",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "这件外套是在哪买的？",
+      "reply": "这件外套颜色超抢眼，是哪家店的？",
+      "tactic": "观察式调侃",
+      "angle": "推拉调侃",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "太远了，没兴趣",
+      "reply": "远距离确实有点麻烦，要不我们找个咖啡店中间点？",
+      "tactic": "化解距离阻碍",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我有点累了，不想聊天",
+      "reply": "没关系，我们可以慢慢走，不用着急",
+      "tactic": "保持轻松氛围",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我朋友在附近，我得去找他",
+      "reply": "好的，那我们先聊一会儿，等会儿再走",
+      "tactic": "顺势同行",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我不太喜欢拍照，你不会拍我吧？",
+      "reply": "不会的，我只是拍风景，不会打扰到你",
+      "tactic": "缓解顾虑",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "这里人太多了，拍出来肯定很乱",
+      "reply": "前面有个角落清静，还能晒太阳，带你去？",
+      "tactic": "环境借势建立引领感",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "你迟到了五分钟诶",
+      "reply": "我可没你那么小气，路上刚好看到只猫",
+      "tactic": "幽默自嘲化解时间尴尬",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我朋友一会儿过来找我",
+      "reply": "那正好，我刚好也有事，改天再聊",
+      "tactic": "顺势体面抽身保留精力",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "你为什么总是这么冷淡？",
+      "reply": "我不是冷淡，只是不想尬聊，咱们聊点有意思的",
+      "tactic": "去物化+重定义",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "我不太喜欢太正式的约会方式",
+      "reply": "正式太严肃，那我们改成‘偷跑咖啡店探险’如何？轻松点更好玩",
+      "tactic": "降级正式感+提供新选项",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "哈哈，你挺有意思的",
+      "reply": "那是，毕竟我是有趣的灵魂",
+      "tactic": "轻度幽默接住调侃",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    }
+  ]
+}

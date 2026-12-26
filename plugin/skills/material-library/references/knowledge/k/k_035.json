@@ -1,0 +1,495 @@
+[
+ {
+  "id": "K1722",
+  "text": "当互动涉及原则、时间成本、承诺或现实风险时，保持清醒判断与底线意识，不盲目妥协迁就。",
+  "stages": [
+   "offline",
+   "longterm"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1723",
+  "text": "当在早期户外约会中试图用肢体接触施压确认名分时，应克制急切心理，避免把平等交流变成等待对方审批。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1724",
+  "text": "当需要敲定多场见面时间而行程存在冲突风险时，量力而行地给出确定承诺，决不开出难以兑现的模糊空头支票。",
+  "stages": [
+   "offline",
+   "online"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1725",
+  "text": "当面对真正欣赏的人仍习惯性在脑中背台词并紧盯微表情时，应放下防备与分析习惯，回归真诚专注的当下交流。",
+  "stages": [
+   "offline",
+   "close"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1726",
+  "text": "当每次真实相处或约会结束后，结合自身临场反应复盘节奏与分寸，把抽象原则转化为具体行为改进。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1727",
+  "text": "当约会结束后，结合完整沟通中的情绪节奏、对方反馈与边界表现做复盘，弥补光看方法却缺乏真实反馈的认知脱节。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1728",
+  "text": "当行程中遇到交通延误等突发小插曲时，保持冷静呼吸并及时调整后续安排，不让焦虑带偏互动状态。",
+  "stages": [
+   "offline",
+   "recover"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1729",
+  "text": "当涉及陌生邀约、跨地出行或钱款往来时，优先评估人身与财产安全及合规风险，绝不轻信未核实承诺。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1730",
+  "text": "当线下初次约会总想通过频繁夹菜或不停倒水来表达体贴时，收起过度服务型动作，保持自然礼貌与平等同伴姿态。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1731",
+  "text": "当破冰或约会后未达预期时，逐一检视仪容状态、沟通分寸与场景适配度，提炼一两个具体点去微调。",
+  "stages": [
+   "offline",
+   "recover"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1732",
+  "text": "当选择日常穿搭与配饰细节时，须注重合身质感并保持审美分寸，避免全身堆砌夸张品牌标识或过度油腻地修饰。",
+  "stages": [
+   "offline",
+   "approach"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1733",
+  "text": "当在约会中误以为单靠买单或物质条件就能换来好感时，应转向营造轻松愉悦的相处氛围，减少功利性交换感。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1734",
+  "text": "当约会中发现自己全程围绕对方不停追问背景与喜好时，应及时停下查户口，转而主动分享自己的真实故事与见闻。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1735",
+  "text": "当准备赴约或日常社交却因穿衣与场合脱节显得突兀时，应根据当下具体场景选配得体服饰，以整洁真实替代生硬伪装。",
+  "stages": [
+   "offline",
+   "approach"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1736",
+  "text": "当想从根本上化解转场阻力时，应明白口头保证犹如推销毫无效力，唯有依靠前期吸引积累、提前埋线与尊重边界。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1737",
+  "text": "当结束重要约会或深度对话后感觉思绪混乱时，及时用文字记录互动细节与真实感受，将零散体验沉淀为判断力。",
+  "stages": [
+   "offline",
+   "recover"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1738",
+  "text": "当把单次约会或行程推进当作证明自己的考题时，主动放下得失执念，以自然分享取代紧绷施压。",
+  "stages": [
+   "offline",
+   "close"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1739",
+  "text": "当对方反复用门禁或时间不便作挡箭牌时，不要死盯着外部借口纠结，而应回过头检视当下的吸引与信任是否足够。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1740",
+  "text": "当线上印象与线下真人性格存在反差时，应放下先入为主的标签，依据现场真实反馈动态调整互动步伐。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1741",
+  "text": "当发现自己在面对面互动中仍然拘谨怯场时，不可沉溺纸上谈兵，应通过高频真实的线下交流积累实战掌控感。",
+  "stages": [
+   "offline",
+   "recover"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1742",
+  "text": "当面对潜在纠纷、敏感交涉或可能被误解的见面时，提前保留客观沟通记录，降低后续被动与诬告风险。",
+  "stages": [
+   "offline",
+   "conflict"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1743",
+  "text": "当复盘近期约会发现自己总是小心翼翼察言观色时，下一次见面刻意保持松弛坐姿与平视交流，稳住平等互动位势。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1744",
+  "text": "当处于社交能力重塑初期容易对单次得失过度敏感时，保持适度节奏参与线下见面并每次客观复盘，逐步积累松弛感。",
+  "stages": [
+   "offline",
+   "recover"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1745",
+  "text": "当因过度自我审查觉得表达生硬尴尬时，适度放下完美执念并坦诚当下的真实感受，反而能打破僵局恢复松弛。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1746",
+  "text": "当一味追求随性自然导致说话随意、失去情绪克制与规则感时，及时启动即时校准，守住应有的稳定度与边界。",
+  "stages": [
+   "offline",
+   "conflict"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1747",
+  "text": "当计划后期转场时，应在约会中段像闲聊般自然埋下日常事务或观影兴趣线索并轻轻带过，避免临场突兀提议。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1748",
+  "text": "当试图用见面前的临时紧绷装腔来掩饰平时懈怠时，改为调整日常作息与情绪习惯，让松弛感自然外显。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1749",
+  "text": "当关系从线上聊天迈入线下约会乃至私密独处时，保持始终如一的从容与分寸感，杜绝前后反差破坏安全感。",
+  "stages": [
+   "offline",
+   "close"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1750",
+  "text": "当面对平淡或不熟悉的话题感到硬撑时，不必压抑表达欲，主动把话题引向自己真正热爱且有真实体验的领域。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1751",
+  "text": "当身处陌生高阶社交场合而对繁琐规矩感到局促时，不必紧绷迎合他人审视，坦然请教并大方聊自己热爱的事物。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1752",
+  "text": "当见面交流寻找切入点时，可围绕共同所在城市的气候差异、饮食习惯、旅行见闻与饮品选择展开轻松调侃，保持松弛。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1753",
+  "text": "当约会紧张想靠硬装淡定来掩饰时，不如坦诚接纳当下真实状态，以平等自然取代刻意的装腔作势。",
+  "stages": [
+   "offline",
+   "approach"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1754",
+  "text": "当约会中遇到对方迟到或出现轻微失礼行为时，切忌为了不得罪而一味忍让，应大方礼貌地指出并立好相处的边界。",
+  "stages": [
+   "offline",
+   "conflict"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1755",
+  "text": "当评估对方真实态度时，既看主动联系与邀约配合等显性表现，也留心肢体姿态、语气与注意力的隐性流露。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1756",
+  "text": "当结束一场完整的约会或深度交流后，围绕对话节奏与自身松弛度做客观复盘，针对性微调下次表现。",
+  "stages": [
+   "offline",
+   "recover"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1757",
+  "text": "当约会或聚会总把决定权推给对方问吃什么看什么时，应停止依附型等待，改为给出明确偏好或两三个具体方案。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1758",
+  "text": "当线下约会突发物品打翻或路线偏差等小失误时，先稳住自身交谈节奏与情绪，再按序处理客观事务而不慌乱补救。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1759",
+  "text": "当与内向或首次见面的对象相处时，避免猛烈接触或高频施压，改用递饮品、温和调侃等轻柔细节避免触发其防备。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1760",
+  "text": "当即时交流中发现对方目光专注度不高或双方契合度一般时，应在话题告一段落后以朋友来找等体面理由收尾。",
+  "stages": [
+   "offline",
+   "close"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1761",
+  "text": "当面对内向慢热的约会对象时，仍应主动招呼并掌控场地安排，保持主人待客般的礼貌笃定，切忌卑微迎合。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1762",
+  "text": "当二次约会因对方需按时返校或加班等客观时间限制未能收尾时，务必保持大方理解与体谅，切忌急躁挫败或情绪施压。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1763",
+  "text": "当习惯在约会中只靠摆条件、讲道理却缺乏吸引感时，应转向优化穿搭体态、言谈节奏与当下轻松愉悦的氛围。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1764",
+  "text": "当需要外出赴约或参加社交活动时，提前规划路况并预留充足缓冲时间，避免临近出发仓促奔跑引发慌乱。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1765",
+  "text": "当约会现场出现牵手或拥抱等亲密反馈时，切忌将其等同于必然转场决定，避免对方守住边界时产生剧烈落差。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1766",
+  "text": "当内心勉强计较却为换取好感而违心花费精力或财物时，应立即停止讨好式投入，只在自愿且对等范围内分享。",
+  "stages": [
+   "offline",
+   "longterm"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1767",
+  "text": "当发现自己急躁只顾机械推进流程时，应立刻把注意力转回观察对方当下眼神、语气与微反应，稳住节奏。",
+  "stages": [
+   "offline",
+   "base"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1768",
+  "text": "当仅靠语言暗示维持的热度脱离特定约会语境就迅速降温时，应停止加码刺激，转而检验双方现实条件与性格契合度。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1769",
+  "text": "当安排第二次线下约会时，优先选择离自己住所较近且交通便捷的舒适餐厅加深默契，为后续自然衔接减少空间阻力。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1770",
+  "text": "当双方集体相处氛围融洽想进一步了解时，可顺势邀约咖啡、午间简餐或运动等低压力一对一共同活动。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1771",
+  "text": "当线下约会顺利且已建立较好吸引后，后续网聊应减少对对方行踪的过度追问，多分享自身日常并适度提出再约。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ }
+]

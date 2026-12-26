@@ -1,0 +1,19 @@
+﻿name: eval
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  scripts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      # 评分器自己先得靠得住
+      - run: node eval/check.mjs
+      # 用 baseline 里的真实话术重算，门槛 80%
+      - run: node eval/run.mjs --gate 0.8

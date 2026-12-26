@@ -1,0 +1,26 @@
+[Unit]
+Description=Banju (半句) API + model relay
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=banju
+Group=banju
+WorkingDirectory=/opt/banju
+EnvironmentFile=-/etc/banju.env
+ExecStart=/opt/banju/.venv/bin/python -X utf8 server/app.py --host 127.0.0.1 --port 8770
+Restart=always
+RestartSec=3
+# 日志进 journald：journalctl -u banju -f
+StandardOutput=journal
+StandardError=journal
+
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ReadWritePaths=/opt/banju/data
+
+[Install]
+WantedBy=multi-user.target

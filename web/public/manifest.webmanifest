@@ -1,0 +1,32 @@
+{
+ "name": "半句 · 她说半句，你接下半句",
+ "short_name": "半句",
+ "description": "贴她说的一句话，给出判断、回不回、怎么回、下一步。知识留在本机。",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#08090c",
+ "theme_color": "#08090c",
+ "lang": "zh-CN",
+ "orientation": "portrait-primary",
+ "icons": [
+  {
+   "src": "/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

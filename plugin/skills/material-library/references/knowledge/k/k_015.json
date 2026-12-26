@@ -1,0 +1,481 @@
+[
+ {
+  "id": "K0722",
+  "text": "在经历阶段性互动后做周期性复盘，每次只聚焦微调表达自然度、推进节奏或边界感中的一两个具体细节。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0723",
+  "text": "当察觉关系投入出现失衡却舍不得沉没成本时，停止用美好设想麻痹自己，对照现实条件做出客观止损判断。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0724",
+  "text": "当感到内心习惯性顺从或压抑真实需求而委屈时，可回溯早年听话规训的影响，允许自己堂堂正正表达真实意愿。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0725",
+  "text": "当遭遇不可控变化或阶段状态低谷时，停止盲目抗拒与执念硬抗，先接纳当下实况并适当降低过高预期。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0726",
+  "text": "当复盘冲突与情绪波动发现陷入无休止自责时，立刻核对清晰边界并转向具体可落地的解决行动。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0727",
+  "text": "当结束一次街头破冰未达到预期结果而情绪波动时，迅速切换状态回归自身生活节奏，把经验留给下次复盘。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0728",
+  "text": "当事后忍不住反复设想如果当初怎样就好了时，及时叫停无谓的懊悔内耗，把注意力转回当下最重要的事并向前看。",
+  "stages": [
+   "recover",
+   "longterm"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0729",
+  "text": "当发现长期拉扯且推进受阻时，先暂停继续投入物质或反复亮明条件的惯性，检视自身是否急于换取结果。",
+  "stages": [
+   "recover",
+   "connect"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0730",
+  "text": "当复盘关键沟通或冲突处理时，核查自己是否因急于证明清白而陷入冗长辩解，训练用简短清晰的态度定调回应。",
+  "stages": [
+   "recover",
+   "online"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0731",
+  "text": "当复盘发现近期互动总是计较得失且心情紧绷时，应检视是否丢掉了单纯链接世界的快乐，并主动创造轻松时刻。",
+  "stages": [
+   "recover",
+   "longterm"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0732",
+  "text": "当分析某次社交受挫或关系失衡原因时，不可仅作单一道德指责，应综合拆解自身状态、互动过程与环境阻力。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0733",
+  "text": "当长期独自吞下工作或社交压力感到疲惫时，寻找健康且尊重边界的倾诉渠道，避免消极退缩或集中爆发。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0734",
+  "text": "当因关系受挫而反复陷入焦虑内耗时，先辨别困扰自己的是真实利益冲突，还是受攀比与不甘心驱使的执念。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0735",
+  "text": "当感到自己精力疲惫却为了不冷场而硬撑社交状态时，坦然允许自己暂停调养，不靠透支情绪维持表面热度。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0736",
+  "text": "当注意力过度集中在单一对象身上而患得患失时，应迅速把精力拉回工作学习运动与日常社交以稳固重心。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0737",
+  "text": "当每次约会或沟通结束进行复盘时，须核查自己是否因害怕冷场或失去好感而放弃原则，及时修正单向配合习惯。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0738",
+  "text": "当复盘自身经历而感到失衡委屈时，客观审视问题源于互动方法与认知局限，避免滑向自卑否定或偏激对抗。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0739",
+  "text": "当因为短期成效有起伏而自我否定想要动摇时，应坚持定期对照实际表现客观复盘，每次聚焦一两个细节微调而不推倒重来。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0740",
+  "text": "当因担心失去当前关系或觉得别无去处而一再降低底线时，应立即拓展独立生活圈与自我价值，恢复平等选择底气。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0741",
+  "text": "当发现自己通过收集他人好感反应来填补内心自卑与失控感时，应停止向外索取验证，把重心拉回独立生活建设。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0742",
+  "text": "当风波逐渐平息后，客观复盘此次事件中可改进的边界把控与判断细节，而非继续在情绪里反复纠缠。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0743",
+  "text": "当复盘发现互动在某一环节反复失衡时，精准识别是心态急躁、话题僵硬还是方案单一，每次只校准一个动作。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0744",
+  "text": "当发现自己只看不做或只顾蛮干却不总结时，及时记录每次沟通得失并定期复盘，防止在相同卡点反复受挫。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0745",
+  "text": "当面临情感与事业双重打击出现情绪崩溃征兆时，应停止孤立逞强，第一时间向可信赖的亲友或专业机构求助。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0746",
+  "text": "当感觉各阶段能力混杂不知从何改善时，逐项排查破冰开口、线上推进、约会安排与心态定力卡点。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0747",
+  "text": "当复盘近期沟通出现思维固化或自大倾向时，主动对照他人真实反馈寻找盲区，避免把局部经验当作绝对真理。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0748",
+  "text": "当遭遇短期互动受挫产生自我怀疑时，将其视为调整沟通细节的客观参照，停止无谓内耗并在复盘优化后保持稳健行动。",
+  "stages": [
+   "recover",
+   "connect"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0749",
+  "text": "当复盘发现存在多个待改进的沟通问题而感到无从下手时，切勿贪多求全，应优先聚焦最易卡顿的一个习惯逐项校准。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0750",
+  "text": "当内心因害怕离开当前关系就再难遇到合适对象而妥协时，应破除稀缺恐惧，坚持不卑不亢的平等沟通姿态。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0751",
+  "text": "当习惯性压抑委屈导致内耗加剧时，在合理边界内适度向外表达诉求并采取行动，避免把所有压力向内归责。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0752",
+  "text": "当现实社交受挫而沉迷宏大叙事或碎片娱乐寻找安慰时，应停止情绪代偿，转向具体沟通改善与实际互动练习。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0753",
+  "text": "当感觉缺乏尊重或生活失控想补偿自己时，拒绝短暂刺激带来的假性掌控，转而投入能力与状态建设。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0754",
+  "text": "当互动中因紧张出现短暂失态或判断偏差时，不苛求自己绝对不犯错，而是把注意力放在迅速识别并拉回基准线上。",
+  "stages": [
+   "recover",
+   "offline"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0755",
+  "text": "当破冰或沟通遭遇婉拒而不知原因何在时，应从形象穿搭、开口松弛度与场合氛围逐一客观排查，切忌笼统归咎运气。",
+  "stages": [
+   "recover",
+   "approach"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0756",
+  "text": "当复盘互动阻力发现效果不佳时，不要只盯着某一句措辞反复懊悔，应整体审视自身情绪稳健度与临场吸引张力。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0757",
+  "text": "当焦虑或委屈迟迟不散时，承认不适感暂时存在而不硬扛驱赶，避免把立刻消除难受当成执念反而加重内耗。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0758",
+  "text": "当自身状态因短期关系起伏而陷入混乱时，把精力拉回日常工作、规律作息与自我成长，不在情绪波动中反复内耗。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0759",
+  "text": "当每次复盘完沟通得失准备下次实践时，明确写下唯一一个具体待改动作，避免贪多求全导致执行走样。",
+  "stages": [
+   "recover",
+   "offline"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0760",
+  "text": "当遭遇单次约会冷淡或听到外界片面评价时，不因此全盘否定自身价值，稳住内在定力并专注自身节奏。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0761",
+  "text": "当高频推进后对方因压力暂时抽离回归工作生活时，勿本能陷入急切挽回的被动惯性，应先稳住情绪留出呼吸空间。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0762",
+  "text": "当经历关系起伏或阶段性摩擦后，结合完整互动脉络进行冷静复盘，稳步优化自身状态而不陷入偏执或内耗。",
+  "stages": [
+   "recover",
+   "longterm"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0763",
+  "text": "当经历一次完整互动却不知自己究竟卡在何处时，应结合独立思考进行客观复盘，揪出具体的沟通细节或心态盲区。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0764",
+  "text": "当内心已产生强烈委屈愤怒却只顾死撑不发一言时，认清这是被刺激牵动的内部消耗，而非真正的从容不迫。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0765",
+  "text": "当察觉关系推进放缓而陷入自我怀疑时，允许互动有自然缓冲期，把注意力拉回自身工作与日常生活节奏。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0766",
+  "text": "当互动受挫想用外部标签归因时，停止抱怨群体偏见，转而客观复盘自身的表达与相处节奏。",
+  "stages": [
+   "recover",
+   "connect"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0767",
+  "text": "当遇到沟通摩擦或某个环节表现欠佳时，应实事求是地定位具体卡点所在，绝不因局部失误而全盘否定自身价值。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0768",
+  "text": "当一次约会或破冰结束后，不要笼统自责或放任习惯重复，聚焦一两个具体表达细节进行简短复盘，并在下次微调。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0769",
+  "text": "当外出一整天遭遇互动较少或未成行的情况时，保持平和节奏接纳现实波动，避免因单次结果透支自我信心。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0770",
+  "text": "当单次互动未能达到理想进展时，将其视为经验校准而非全盘失败，保持自身生活节奏不自我否定。",
+  "stages": [
+   "recover",
+   "offline"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0771",
+  "text": "当复盘发现需要改进的地方过多而感到无从下手时，每次只聚焦一两个具体沟通细节微调，稳步沉淀习惯。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ }
+]

@@ -1,0 +1,459 @@
+[
+ {
+  "id": "K0101",
+  "text": "在对方尚未了解自己时，适度投入可换取展示机会，但需衡量价值",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0102",
+  "text": "自己的行为确实冒犯到对方时应坦诚认错，而非用无所谓的态度掩饰。",
+  "stages": [
+   "conflict"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0103",
+  "text": "对方的情绪化言辞多是试探和震慑，不必因此退缩或陷入尴尬。",
+  "stages": [
+   "conflict"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0104",
+  "text": "面对试探性语言不要停下来思考或抵触，当作无关紧要的话带过即可。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0105",
+  "text": "对方试图占据高位引导你投入时，不要给其展示优越感的机会。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0106",
+  "text": "回应挑衅要把握分寸，过于尖锐可能激化冲突，适度委婉更利于推进。",
+  "stages": [
+   "conflict"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0107",
+  "text": "对方偶尔回应冷淡或延迟不等于失去兴趣，应结合整体反应判断。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0108",
+  "text": "因小事就放弃接触反映的是自身脆弱，不必把对方的正常波动当成否定。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0109",
+  "text": "表达情感和意图要靠言语和表情传递，隐藏真实感受会让对方感受不到。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0110",
+  "text": "对方释放情绪或试探时，不急于回应其表面内容，引导其暴露真实态度",
+  "stages": [
+   "online",
+   "conflict"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0111",
+  "text": "对方态度软化时及时安抚给台阶，硬碰硬只会加剧对立",
+  "stages": [
+   "conflict"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0112",
+  "text": "长期关系放弃短期索取，短期关系尽量消耗，两者策略不可混用",
+  "stages": [
+   "longterm",
+   "base"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0113",
+  "text": "面对不同层次的对象调整沟通方式，低位者多哄，高位者讲实话",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0114",
+  "text": "表达喜欢可以充分，但意图暴露要克制，未确定结果前不越界",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0115",
+  "text": "对方回应模糊或敷衍时，不追加投入，转向其他选择以保持主动",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0116",
+  "text": "引导对方分享脆弱面可拉近距离，但需自然诱导而非直接索取",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0117",
+  "text": "对方情绪激动时保持冷静不被带节奏，情绪主导理智时容易犯错",
+  "stages": [
+   "conflict"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0118",
+  "text": "话题陷入僵局时从具体点扩展到更宽泛的相关话题以延续对话",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0119",
+  "text": "越接近目标越要保持行为一致，提前流露得意或炫耀会让对方感到反差而失去信任。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "close"
+ },
+ {
+  "id": "K0120",
+  "text": "推进关系前先判断对方是否真正舒适，若对方可能强烈抗拒就应停止升级。",
+  "stages": [
+   "td",
+   "base"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0121",
+  "text": "收尾不等于发生关系，应根据对方意愿选择不同层级的收尾方式，不必局限单一目标。",
+  "stages": [
+   "close"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K0122",
+  "text": "现场互动中同步筛选对方意愿，并为通过筛选的对象做标记，便于后续区别投入精力。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0123",
+  "text": "对方接新话题是兴趣信号，但继续深入敏感话题会显得油腻，应适时收住。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0124",
+  "text": "亲密升级是不可逆的分界点，未确认对方状态达到相应程度前不要贸然跨越。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0125",
+  "text": "关系定位要坦诚直接表达，欺骗只会制造后续麻烦，尊重对方的选择。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "close"
+ },
+ {
+  "id": "K0126",
+  "text": "实战经验优先于理论推演，只有真正尝试才能知道结果，不要因预设而放弃行动。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "close"
+ },
+ {
+  "id": "K0127",
+  "text": "对方愿意停留互动本身就是信号，应主动推进关系而非等待对方明确许可",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0128",
+  "text": "关系推进要按阶段递进，根据当前所处阶段决定下一步行为，不可跳级",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "close"
+ },
+ {
+  "id": "K0129",
+  "text": "通过试探性举动观察对方反应来判断能否升级关系，而非一味等待",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0130",
+  "text": "优先投入回应积极的对象，把精力集中在成功概率高的互动上",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0131",
+  "text": "面对拒绝时反复说服和纠缠会降低自身价值，应停止解释性争取",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "close"
+ },
+ {
+  "id": "K0132",
+  "text": "氛围和状态到位时应果断推进，零散试探不如一次完整行动",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0133",
+  "text": "犹豫越久行动成本越高，尽早开口比想清楚更重要",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0134",
+  "text": "展示价值靠对方主动发现，自己说出来会变成炫耀",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "close"
+ },
+ {
+  "id": "K0135",
+  "text": "对方给出模糊回应时不要用逻辑强行说服，情感决定无法靠讲道理扭转",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "close"
+ },
+ {
+  "id": "K0136",
+  "text": "行动前反复揣测负面结果会阻碍行动，应尽早实践获取真实反馈",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "close"
+ },
+ {
+  "id": "K0137",
+  "text": "在头脑中推演出的结论不等于现实结果，需用实际反馈验证判断",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "close"
+ },
+ {
+  "id": "K0138",
+  "text": "持续停留在想象中会误以为已获得结果，实际进展只能来自真实行动",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "close"
+ },
+ {
+  "id": "K0139",
+  "text": "朋友圈是他人了解你的重要窗口，需用心经营以塑造可靠形象。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0140",
+  "text": "对方提及前任时直接忽略，不追问不比较，避免自寻烦恼。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0141",
+  "text": "展示个人生活状态比直接表白更有吸引力，让对方主动好奇。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0142",
+  "text": "对方在多个选择间犹豫时，加深其情绪投入比讲道理更有效。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0143",
+  "text": "断联后重新联系，先做基本信息交换，再借互动自然恢复关系。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0144",
+  "text": "拒绝对方不等于关系破裂，双方都有选择权，不必自我设限。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0145",
+  "text": "对方言语冷淡但肢体不排斥时，仍有机会，应继续传递好感。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0146",
+  "text": "若深入交流后对方仍无兴趣，可判断其偏好类型，再决定是否继续。",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0147",
+  "text": "判断兴趣要看整体信号，单一指标不足以定论，需综合观察。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0148",
+  "text": "判断对方心意应看行为而非言语，言语与行动不一致时以行动为准。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0149",
+  "text": "对方释放初步好感信号时保持冷静，等确认真实意愿后再回应。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0150",
+  "text": "对方拒绝时态度恶劣说明无意愿，态度认真并给出替代方案则仍可继续。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ }
+]

@@ -1,0 +1,6132 @@
+[
+  {
+    "id": "M001",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：刚健完身，感觉还能再跑五公里"
+    ],
+    "text": "哟，这么自律？是不是在朋友圈立人设给谁看呀",
+    "goal": "避开自证陷阱，用幽默曲解消解质疑，展示高价值而非求认可"
+  },
+  {
+    "id": "M002",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "看你聊天挺有一套的，以前没少拿这套哄小姑娘吧",
+    "goal": "拒绝陷入道德自辩，以自信姿态接纳调侃，反将一军掌握主动权"
+  },
+  {
+    "id": "M003",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：周末有空出来喝杯咖啡吗"
+    ],
+    "text": "这么直接？你该不会是对每个女生都这么发起邀约吧",
+    "goal": "不被废物测试带偏，保持框架稳定，用轻松态度化解诚意质疑"
+  },
+  {
+    "id": "M004",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "你这嘴这么甜，平时糖罐子是不是当饭吃啊",
+    "goal": "避免解释自己真诚，用夸张比喻接住梗，展现风趣与不卑不亢"
+  },
+  {
+    "id": "M005",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：这张照片拍得很有氛围感"
+    ],
+    "text": "夸得这么顺口，是不是复制粘贴发给好几个人的",
+    "goal": "跳出逻辑自证圈套，用独特性回应通用性质疑，强化专属感"
+  },
+  {
+    "id": "M006",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "感觉你是个很会提供情绪价值的高手呢，有点怕怕",
+    "goal": "不否认高情商，但需展示真实粗糙面，平衡完美形象以防显得虚假"
+  },
+  {
+    "id": "M007",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：刚才路过一家店，想起你提过喜欢"
+    ],
+    "text": "记性这么好？你这心思用得挺熟练嘛，老实交代",
+    "goal": "将“熟练”重构为“用心”，避免陷入花心指控，引导至正向互动"
+  },
+  {
+    "id": "M008",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "你这么会说话，现实里是不是反而没什么朋友啊",
+    "goal": "无视负面预设，用反差萌或社交证明侧面回击，保持自信松弛"
+  },
+  {
+    "id": "M009",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：今天天气不错，适合发呆"
+    ],
+    "text": "又是这种文艺范，你是不是背了什么文案库专门对付我",
+    "goal": "打破“套路”标签，用即兴生活细节回应，证明内容的真实即时性"
+  },
+  {
+    "id": "M010",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "我看你朋友圈挺精致的，本人应该也挺会装的吧",
+    "goal": "不愤怒不辩解，用自嘲或邀请线下验证来破局，展示真实一致性"
+  },
+  {
+    "id": "M011",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：这首歌很好听，推荐给你"
+    ],
+    "text": "品味不错嘛，不过这种分享是不是群发操作的一部分",
+    "goal": "肯定对方品味同时否定群发假设，用个性化备注证明针对性关注"
+  },
+  {
+    "id": "M012",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "你回复这么快，是不是一直守着手机等女生消息呀",
+    "goal": "避免暴露需求感，用“刚好在看”或“效率论”轻描淡写带过"
+  },
+  {
+    "id": "M013",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：这家的火锅底料确实正宗"
+    ],
+    "text": "听起来像美食博主的通稿，你是不是想骗我去探店",
+    "goal": "识破玩笑背后的防备，用具体感官描述替代广告式语言，增加可信度"
+  },
+  {
+    "id": "M014",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "你这么懂女生心思，是不是偷偷修过心理学学位",
+    "goal": "将能力归因于天赋或经验而非刻意学习，保持神秘感与吸引力"
+  },
+  {
+    "id": "M015",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：早点休息，熬夜对皮肤不好"
+    ],
+    "text": "哇，老干部式关心，你这语气跟我爸简直一模一样",
+    "goal": "跳出长辈框架，用年轻化或调情方式重构关心，避免沦为保姆角色"
+  },
+  {
+    "id": "M016",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "感觉你很会制造浪漫，但这会不会只是你的社交面具",
+    "goal": "承认社交礼仪的存在，但强调真实情感的流露，区分面具与真心"
+  },
+  {
+    "id": "M017",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：这个笑话好笑吗"
+    ],
+    "text": "硬凹幽默最尴尬了，你是不是经常这样冷场还不自知",
+    "goal": "不急于挽回面子，用大方自嘲或反向吐槽化解尴尬，展示抗压性"
+  },
+  {
+    "id": "M018",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "你这么会撩，是不是因为从来没被认真拒绝过",
+    "goal": "避免炫耀或卖惨，用成熟心态看待拒绝，展示情感经历的丰富与从容"
+  },
+  {
+    "id": "M019",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：下次带你去吃那家日料"
+    ],
+    "text": "画饼技术一流，这话你对上一位女生也说过吧",
+    "goal": "不承诺无法兑现之事，用具体计划或行动意向代替空泛承诺，建立信任"
+  },
+  {
+    "id": "M020",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "你看起来挺靠谱的，实际上是不是个海王本王",
+    "goal": "不直接否认标签，用行为一致性证明可靠性，让时间成为最佳证人"
+  },
+  {
+    "id": "M021",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：刚看完电影，结局有点意难平"
+    ],
+    "text": "这么感性？你是不是经常沉浸在自我感动的情绪里",
+    "goal": "接纳感性特质，同时展示理性一面，平衡情绪表达，避免显得矫情"
+  },
+  {
+    "id": "M022",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "你这头像和签名，一看就是精心计算过的吸引法则",
+    "goal": "解构“精心设计”为“个人喜好”，淡化目的性，回归自然本真状态"
+  },
+  {
+    "id": "M023",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：周末打算去爬山"
+    ],
+    "text": "这么健康阳光，是不是为了掩盖什么不可告人的宅男属性",
+    "goal": "接受反差设定，用幽默承认宅的一面，展示多维度的真实人格魅力"
+  },
+  {
+    "id": "M024",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "跟你聊天挺开心的，但我猜你转头就忘了我是谁",
+    "goal": "赋予对话独特性记忆点，用具体细节唤醒共同经历，证明重视程度"
+  },
+  {
+    "id": "M025",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：刚才那个展的配色确实很高级"
+    ],
+    "text": "少来，你这夸人的话术是批量复制的吧？",
+    "goal": "破局套路质疑，用具体细节反驳，拒绝自证清白"
+  },
+  {
+    "id": "M026",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "我看你朋友圈挺丰富的啊，平时很忙吧？",
+    "goal": "识别闲适陷阱，展示高价值但不解释行程，保持神秘"
+  },
+  {
+    "id": "M027",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：这家店氛围不错"
+    ],
+    "text": "你对每个女生都这么会找地方吗？",
+    "goal": "化解海王标签，强调当下独特性，不陷入道德辩论"
+  },
+  {
+    "id": "M028",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "感觉你很懂女孩子心思嘛，练过？",
+    "goal": "幽默曲解意图，将“懂”归因于观察力而非技巧，避坑讨好"
+  },
+  {
+    "id": "M029",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：周末有空一起喝咖啡？"
+    ],
+    "text": "这么主动，是不是对谁都这样撒网呀？",
+    "goal": "反客为主，用自信框架回应质疑，不急于证明专一"
+  },
+  {
+    "id": "M030",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "你说话好温柔哦，以前是不是渣男？",
+    "goal": "接住情绪梗，自嘲式化解攻击，展现真实反差萌"
+  },
+  {
+    "id": "M031",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：这张照片拍得很有感觉"
+    ],
+    "text": "嘴这么甜，是想骗我请你吃饭？",
+    "goal": "识破试探性索取，大方接招或反向调侃，不显吝啬"
+  },
+  {
+    "id": "M032",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "你是不是经常这样半夜找人聊天？",
+    "goal": "打破查岗框架，表达随性而非寂寞，保持高位姿态"
+  },
+  {
+    "id": "M033",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：刚健完身，状态不错"
+    ],
+    "text": "身材这么好，平时没少在健身房猎艳吧？",
+    "goal": "肯定自身价值，否认低俗动机，将话题引向自律"
+  },
+  {
+    "id": "M034",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "你怎么回消息这么快，不用工作的吗？",
+    "goal": "展示时间掌控力，暗示优先级而非无所事事，避坑卑微"
+  },
+  {
+    "id": "M035",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：这首歌很适合现在听"
+    ],
+    "text": "这种文艺范儿是你的人设还是本色？",
+    "goal": "模糊人设边界，用真诚感受回应，避免过度剖析自我"
+  },
+  {
+    "id": "M036",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "我看你给好多女生点赞，手不酸吗？",
+    "goal": "无视嫉妒情绪，轻描淡写带过，不解释社交礼仪"
+  },
+  {
+    "id": "M037",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：今天天气真好"
+    ],
+    "text": "又是这一套开场白，换个新鲜点的呗。",
+    "goal": "跳出常规互动，用意外回复打破预期，展示趣味性"
+  },
+  {
+    "id": "M038",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "你这么会哄人，女朋友肯定很多吧？",
+    "goal": "否定数量堆砌，强调质量与缘分，规避海王嫌疑"
+  },
+  {
+    "id": "M039",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：这个笑话好笑吗？"
+    ],
+    "text": "刻意逗我笑的样子，有点油腻哦。",
+    "goal": "接受负面反馈，从容转换话题，不纠缠于评价本身"
+  },
+  {
+    "id": "M040",
+    "battleground": "SHIT_TEST_PLAYER",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "你是不是觉得这样聊天很有成就感？",
+    "goal": "揭露心理博弈，坦诚交流乐趣，建立平等对话场"
+  },
+  {
+    "id": "M041",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：这周末有空出来喝杯咖啡吗？"
+    ],
+    "text": "其实我有男朋友啦，不太方便单独见面哈",
+    "goal": "不卑不亢接受边界，幽默化解尴尬，展现高价值社交直觉"
+  },
+  {
+    "id": "M042",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：看你朋友圈照片很有质感"
+    ],
+    "text": "谢谢～不过我性格很慢热，可能没法秒回你哦",
+    "goal": "尊重节奏不施压，建立舒适区，用轻松态度消解防备心"
+  },
+  {
+    "id": "M043",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：刚才那家店的甜品不错"
+    ],
+    "text": "是挺好吃的，但我闺蜜说这家太甜了，她踩雷了",
+    "goal": "借闺蜜话题延伸互动，不评判其闺蜜，展示包容与主见"
+  },
+  {
+    "id": "M044",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：最近工作忙吗？"
+    ],
+    "text": "刚分手半个月，现在只想一个人静静，不想谈恋爱",
+    "goal": "共情而非同情，提供低压陪伴感，避免急于推进关系"
+  },
+  {
+    "id": "M045",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：这张图是你拍的吗？构图很棒"
+    ],
+    "text": "嗯哼，不过我朋友说我拍照总是把人拍矮，哈哈",
+    "goal": "肯定审美并幽默自黑，引导分享更多生活趣事，拉近距离"
+  },
+  {
+    "id": "M046",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：听说你也喜欢村上春树？"
+    ],
+    "text": "看过几本，但最近太累了，脑子转不动，看不进书",
+    "goal": "接纳当下状态，转换轻松话题，避免好为人师或强行安利"
+  },
+  {
+    "id": "M047",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：今晚有个展要不要一起去看？"
+    ],
+    "text": "我得先问问我家那位同不同意，他管得有点严",
+    "goal": "识别潜在竞争或测试，保持风度不纠缠，优雅退场或观望"
+  },
+  {
+    "id": "M048",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：你平时喜欢运动吗？"
+    ],
+    "text": "喜欢是喜欢，但每次去健身房都是去洗澡的，懒",
+    "goal": "共鸣懒惰人性，制造轻松笑点，避免说教或展示优越感"
+  },
+  {
+    "id": "M049",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：这个表情包好可爱"
+    ],
+    "text": "是吧！我存了好多这种沙雕图，感觉能斗图到天亮",
+    "goal": "接住情绪价值，顺势发起轻量级互动，营造玩伴氛围"
+  },
+  {
+    "id": "M050",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：周末天气不错，适合出门"
+    ],
+    "text": "是啊，但我社恐发作，只想在家躺尸刷剧，谁也别找我",
+    "goal": "尊重独处需求，不强行邀约，留下未来可能性的伏笔"
+  },
+  {
+    "id": "M051",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：你声音听起来很温柔"
+    ],
+    "text": "哈哈，那是你没见我怼人的时候，其实我挺凶的",
+    "goal": "打破刻板印象，展示真实性格反差，增加人物立体感"
+  },
+  {
+    "id": "M052",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：推荐一家不错的日料店"
+    ],
+    "text": "我对生食有点心理障碍，还是熟食比较能给我安全感",
+    "goal": "尊重饮食偏好，不试图改变对方，寻找其他共同美食点"
+  },
+  {
+    "id": "M053",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：看你一直在加班，辛苦了"
+    ],
+    "text": "唉，老板画的大饼太硬，啃不动，想辞职去流浪",
+    "goal": "共情职场压力，幽默回应抱怨，提供情绪出口而非解决方案"
+  },
+  {
+    "id": "M054",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：这只狗好像你"
+    ],
+    "text": "哪里像了？它那么萌，我这么糙，你可别损我啊",
+    "goal": "playful 反击，维持平等互动框架，避免陷入自证陷阱"
+  },
+  {
+    "id": "M055",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：最近在学什么新技能吗？"
+    ],
+    "text": "在学怎么把天聊死，目前看来进展神速，你要试试吗",
+    "goal": "接住自嘲梗，反向调情，展示自信与幽默感，掌握主动权"
+  },
+  {
+    "id": "M056",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：你朋友圈背景图很有意境"
+    ],
+    "text": "随手拍的，其实当时是为了等外卖，无聊瞎按的",
+    "goal": "去魅化展示真实生活，降低距离感，营造随意松弛的氛围"
+  },
+  {
+    "id": "M057",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：你觉得什么样的男生比较有魅力？"
+    ],
+    "text": "不知道诶，感觉对了就行，条条框框太多反而累",
+    "goal": "不追问具体标准，关注感受层面，保持神秘感与探索欲"
+  },
+  {
+    "id": "M058",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：这首歌很好听，分享给你"
+    ],
+    "text": "听过啦，前奏一响我就知道是这首，品味不错嘛",
+    "goal": "肯定对方品味，建立共同语言，简短回应避免过度热情"
+  },
+  {
+    "id": "M059",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：明天降温，记得多穿点"
+    ],
+    "text": "收到，老妈子附体了吗？我自己会看天气预报的啦",
+    "goal": "化解过度关心带来的压迫感，幽默界定边界，保持独立形象"
+  },
+  {
+    "id": "M060",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：你看起来很有艺术气质"
+    ],
+    "text": "那是滤镜的功劳，现实中我就是个普通的打工人",
+    "goal": "谦虚回应赞美，回归真实自我，避免被捧杀或产生距离"
+  },
+  {
+    "id": "M061",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：要不要一起打游戏？"
+    ],
+    "text": "我是又菜又爱玩的那种，怕拖你后腿被你骂",
+    "goal": "降低预期，预设轻松基调，若对方不在意则顺势加入"
+  },
+  {
+    "id": "M062",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：你在哪座城市发展？"
+    ],
+    "text": "我在魔都搬砖，你呢？不会是在火星吧？",
+    "goal": "交换基本信息，用幽默打破查户口式的枯燥，开启新话题"
+  },
+  {
+    "id": "M063",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：今天遇到一件很无语的事"
+    ],
+    "text": "展开说说？我瓜子都准备好了，坐等吃瓜",
+    "goal": "提供倾听姿态，激发分享欲，成为情绪价值的接收者"
+  },
+  {
+    "id": "M064",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：你头像好特别"
+    ],
+    "text": "这是我家的逆子，每天气得我肝疼，但没办法亲生的",
+    "goal": "通过宠物话题建立情感连接，展示爱心与生活情趣"
+  },
+  {
+    "id": "M065",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：这周末天气不错，要不要出来透透气？"
+    ],
+    "text": "刚跟男朋友吵完架，现在只想一个人静静，别烦我。",
+    "goal": "接纳负面情绪但不做情绪垃圾桶，保持高价值不纠缠"
+  },
+  {
+    "id": "M066",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：看你朋友圈发的展挺有意思"
+    ],
+    "text": "那是前任带我去的，现在看到这些就心烦，删了。",
+    "goal": "无视前任阴影，幽默化解尴尬，展示自信与翻篇能力"
+  },
+  {
+    "id": "M067",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：晚上一起吃饭？"
+    ],
+    "text": "我妈说网上男生都不靠谱，让我先视频聊聊看人品。",
+    "goal": "拒绝卑微自证，用框架反制控制欲，引导线下真实接触"
+  },
+  {
+    "id": "M068",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：你平时喜欢什么类型的男生？"
+    ],
+    "text": "慢热型吧，太快开始的感情通常结束得也快，懂？",
+    "goal": "认同节奏但掌握主动权，用长期主义筛选而非被动等待"
+  },
+  {
+    "id": "M069",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：刚才那家咖啡不错"
+    ],
+    "text": "闺蜜在旁边一直使眼色，说我对你太热情了，晕。",
+    "goal": "调侃闺蜜干涉，建立二人私密空间感，弱化第三方影响"
+  },
+  {
+    "id": "M070",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：在忙吗？"
+    ],
+    "text": "忙着相亲呢，家里安排的，累觉不爱，勿cue。",
+    "goal": "不嫉妒不竞争，展示高姿态与幽默感，将压力转化为话题"
+  },
+  {
+    "id": "M071",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：这张照片拍得很有感觉"
+    ],
+    "text": "谢谢，不过我有对象了，这样夸不太合适吧？",
+    "goal": "大方承认欣赏，模糊边界测试，不被道德绑架而退缩"
+  },
+  {
+    "id": "M072",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：周末去爬山吗？"
+    ],
+    "text": "不去，我社恐，而且我对陌生人防备心很重，抱歉。",
+    "goal": "尊重边界但不后退，用轻松方式降低防备，逐步建立信任"
+  },
+  {
+    "id": "M073",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：听说你最近状态不好？"
+    ],
+    "text": "刚分手，不想谈新的，怕受伤，你别费劲了。",
+    "goal": "提供情绪价值但不做备胎，保持独立性，吸引而非追求"
+  },
+  {
+    "id": "M074",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：这个笑话好笑吗？"
+    ],
+    "text": "没笑，我闺蜜说你这种套路太老土了，真的。",
+    "goal": "无视负面评价，自信反转，展示独特个性而非迎合标准"
+  },
+  {
+    "id": "M075",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：今晚有空语音吗？"
+    ],
+    "text": "不方便，室友在，而且我觉得还没熟到那一步。",
+    "goal": "尊重进度条，不急于推进关系，用文字保持神秘与张力"
+  },
+  {
+    "id": "M076",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：送你个小礼物"
+    ],
+    "text": "无功不受禄，收了心里有负担，还是算了吧。",
+    "goal": "撤回物质投入，转为精神共鸣，避免陷入讨好者陷阱"
+  },
+  {
+    "id": "M077",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：你觉得我们合适吗？"
+    ],
+    "text": "不知道，我妈说要找门当户对的，你家条件咋样？",
+    "goal": "避开查户口式问答，用幽默或价值观回应，重塑平等对话"
+  },
+  {
+    "id": "M078",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：早安"
+    ],
+    "text": "早，刚醒，想起前男友的纠缠，心情有点糟。",
+    "goal": "共情但不卷入过去，快速转移焦点至当下积极事物"
+  },
+  {
+    "id": "M079",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：这家餐厅推荐给你"
+    ],
+    "text": "看起来不错，但我一个人不敢去，怕被搭讪。",
+    "goal": "识别求救信号但不做保镖，邀请其独立或群体社交"
+  },
+  {
+    "id": "M080",
+    "battleground": "PARTNER_DEFENSE",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：在干嘛？"
+    ],
+    "text": "在陪闺蜜挑婚纱，她下周订婚，羡慕又焦虑。",
+    "goal": "分享生活高光时刻，不随波逐流，展示对婚姻的理性看法"
+  },
+  {
+    "id": "M081",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：这家店排队两小时，值得吗？"
+    ],
+    "text": "也就那样吧，主要是为了拍那个落日窗景，味道真不如楼下大排档。",
+    "goal": "破除对网红店的盲目崇拜，展示独立审美与务实生活态度。"
+  },
+  {
+    "id": "M082",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "刚把前任送的限量包挂了二手，居然秒出，看来大家还是更爱经典款。",
+    "goal": "轻描淡写展示断舍离能力，暗示情感翻篇与高流通价值。"
+  },
+  {
+    "id": "M083",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：听说你最近升职了？"
+    ],
+    "text": "是啊，忙到飞起。不过好在奖金够付那套音响的尾款，痛并快乐着。",
+    "goal": "将职场成就转化为具体品味消费，避免枯燥汇报工作进度。"
+  },
+  {
+    "id": "M084",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "朋友非要拉我去那家人均两千的Omakase，我说还不如去吃顿好的火锅。",
+    "goal": "通过拒绝高价低质社交，展示自信与对真实体验的偏好。"
+  },
+  {
+    "id": "M085",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：这周末有什么安排？"
+    ],
+    "text": "在家修图呢。昨天去看了个展，光线太绝了，就是腿快断了。",
+    "goal": "展示艺术参与度与付出感，制造“可被邀请但需预约”的高价值感。"
+  },
+  {
+    "id": "M086",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "真的服了，那个追我的男生送了我一箱苹果，说是平安夜礼物，我是缺水果吗？",
+    "goal": "吐槽低情商追求者，侧面抬高自身择偶标准与情绪价值需求。"
+  },
+  {
+    "id": "M087",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：你平时喜欢喝什么酒？"
+    ],
+    "text": "看心情。微醺喜欢自然酒，想清醒点就喝金汤力，讨厌那种甜腻的鸡尾酒。",
+    "goal": "展示专业品酒知识边界，建立成熟且有主见的饮酒形象。"
+  },
+  {
+    "id": "M088",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "终于入手了那把中古椅，虽然贵得肉疼，但坐上去的那一刻觉得值回票价。",
+    "goal": "展示为设计买单的决心，体现对生活质感的极致追求与投资观。"
+  },
+  {
+    "id": "M089",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：看你朋友圈去了北海道？"
+    ],
+    "text": "嗯，雪是真厚，温泉是真舒服。就是机票涨得离谱，下次得提前半年蹲。",
+    "goal": "确认高端旅行经历，同时表现理财意识，避免显得挥霍无度。"
+  },
+  {
+    "id": "M090",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "今天被同事问香水链接，其实是我自己调的木质调，市面上买不到同款。",
+    "goal": "展示独特性与创造力，通过“非卖品”制造稀缺感与神秘魅力。"
+  },
+  {
+    "id": "M091",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：最近在看什么书？"
+    ],
+    "text": "在读一本关于极简主义的建筑画册，文字不多，但图片很有冲击力。",
+    "goal": "避开大众畅销书，展示小众高雅兴趣，营造安静有内涵的人设。"
+  },
+  {
+    "id": "M092",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "闺蜜送我的一张黑胶唱片，今晚打算配着红酒慢慢听，谁也别来打扰我。",
+    "goal": "构建高质量独处场景，暗示享受孤独且拥有丰富精神世界。"
+  },
+  {
+    "id": "M093",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：你觉得这件外套怎么样？"
+    ],
+    "text": "剪裁不错，但颜色有点挑人。如果是冷白皮穿会很高冷，暖皮慎入。",
+    "goal": "提供专业时尚建议，展示敏锐观察力与客观公正的审美判断。"
+  },
+  {
+    "id": "M094",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "刚才在健身房遇到个私教一直搭讪，我直接戴上耳机继续练，尴尬吗？",
+    "goal": "展示专注自我提升的态度，以及对无效社交的果断拒绝能力。"
+  },
+  {
+    "id": "M095",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：周末去爬山吗？"
+    ],
+    "text": "不了，这周只想在城市里漫步。发现了一家藏在巷子里的古董书店。",
+    "goal": "拒绝体力消耗型邀约，提出更具文化属性的替代方案，引导话题。"
+  },
+  {
+    "id": "M096",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "现在的餐厅越来越注重摆盘了，有时候觉得盘子比菜还贵，真是本末倒置。",
+    "goal": "批判形式主义消费，展示透过现象看本质的洞察力与务实性格。"
+  },
+  {
+    "id": "M097",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：你喜欢猫还是狗？"
+    ],
+    "text": "以前养过狗，现在更倾向猫。独立、安静，保持距离感反而更亲密。",
+    "goal": "借宠物偏好隐喻恋爱观，暗示需要空间与尊重，筛选同类人。"
+  },
+  {
+    "id": "M098",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "刚看完一部冷门纪录片，后劲太大。感觉自己的世界观又被刷新了一遍。",
+    "goal": "展示深度思考能力与求知欲，吸引同样有思想深度的交流对象。"
+  },
+  {
+    "id": "M099",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：今晚有空一起吃饭？"
+    ],
+    "text": "今晚约了瑜伽课。不过明晚可以，我知道一家新开的Bistro不错。",
+    "goal": "温和拒绝即时邀约，展示规律生活，同时抛出具体备选方案。"
+  },
+  {
+    "id": "M100",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "整理衣柜发现好多衣服只穿了一次，决定开始践行“少而精”的购物原则。",
+    "goal": "展示自我反思与成长型思维，传递理性消费与环保的生活理念。"
+  },
+  {
+    "id": "M101",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：你做饭好吃吗？"
+    ],
+    "text": "只会做几道拿手菜，比如慢炖牛膝。过程很治愈，结果通常不翻车。",
+    "goal": "低调展示厨艺技能，强调过程享受而非炫耀，降低对方防备心。"
+  },
+  {
+    "id": "M102",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "朋友推荐了一款小众沙龙香，前调是雪松，后调有点皮革味，很特别。",
+    "goal": "分享感官细节，展示对气味记忆的敏感度，引发好奇心与联想。"
+  },
+  {
+    "id": "M103",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：最近工作累吗？"
+    ],
+    "text": "累是常态，但看到项目落地那一刻的成就感，能抵消所有疲惫。",
+    "goal": "承认压力但聚焦正向反馈，展示职业韧性与积极的问题解决心态。"
+  },
+  {
+    "id": "M104",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "周末打算去郊外写生，虽然画技一般，但享受那种与自然对话的感觉。",
+    "goal": "展示艺术爱好与亲近自然的生活方式，营造松弛且有情趣的形象。"
+  },
+  {
+    "id": "M105",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "刚被前同事拉去相亲，对方一上来就问我有没有买房计划，我差点笑出声。",
+    "goal": "通过贬低低价值追求者来抬高自身框架，暗示自己不屑于物质匹配，筛选同频人。"
+  },
+  {
+    "id": "M106",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：周末有什么安排？"
+    ],
+    "text": "在画廊看展呢，这幅抽象派的色彩张力绝了，可惜旁边有人一直大声打电话。",
+    "goal": "植入高雅爱好场景，借抱怨路人展示对公共礼仪的高要求，确立文艺且挑剔的人设。"
+  },
+  {
+    "id": "M107",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：最近忙吗？"
+    ],
+    "text": "忙着给新公寓挑软装，纠结是要中古风的沉稳还是极简风的清冷，头大。",
+    "goal": "暗示独立居住且有经济实力，抛出审美选择题，邀请对方参与生活决策而非查岗。"
+  },
+  {
+    "id": "M108",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "之前那个追我的男生，今天又送来一束红玫瑰，说实话，这种自我感动挺下头的。",
+    "goal": "明确拒绝低情商示好，树立高情感标准，暗示需要的是懂我而非只会砸钱的人。"
+  },
+  {
+    "id": "M109",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：看你发的那家餐厅不错。"
+    ],
+    "text": "味道其实中规中矩，胜在私密性好。适合谈事或者约会，不适合纯粹干饭。",
+    "goal": "纠正对方的“吃货”视角，将场景定义为社交/浪漫属性，提升约会的仪式感预期。"
+  },
+  {
+    "id": "M110",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "翻到前任送的限量版乐高，积灰两年了。留着占地方，扔了又觉得浪费，咋整？",
+    "goal": "提及前任但态度冷漠，展示情感已翻篇，同时侧面印证过往伴侣的消费层级。"
+  },
+  {
+    "id": "M111",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：在干嘛？"
+    ],
+    "text": "在试香。柜姐拼命推那款大众烂街香，我偏要找那种清冷疏离的小众木质调。",
+    "goal": "强调独特品味与不从众性格，用嗅觉隐喻性格特质，吸引同样追求独特性的异性。"
+  },
+  {
+    "id": "M112",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "闺蜜男友送了她条项链，她非说款式老气。我心想，有的收就不错了呗。",
+    "goal": "借第三方故事表达对礼物的务实或挑剔态度，试探对方对“心意vs价值”的看法。"
+  },
+  {
+    "id": "M113",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "做了一下午手工银饰，虽然歪歪扭扭，但比商场里那些流水线货有温度多了。",
+    "goal": "展示动手能力和匠心，贬低工业化商品，塑造注重精神体验和独一无二的价值观。"
+  },
+  {
+    "id": "M114",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "有个学弟非要请我吃米其林三星，我说不用破费，他居然说这是他的诚意。无语。",
+    "goal": "展示对过度追求的排斥，强调平等舒适的相处模式，暗示不喜欢被物质绑架的关系。"
+  },
+  {
+    "id": "M115",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：这周末天气不错。"
+    ],
+    "text": "是呀，正打算去郊外那家私家庄园喝下午茶，据说那里的英式司康是一绝。",
+    "goal": "描绘精致的休闲画面，不直接邀请但释放可得性信号，等待对方主动请求加入。"
+  },
+  {
+    "id": "M116",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "整理衣柜，发现好多衣服只穿了一次。看来以后得克制冲动消费，断舍离好难。",
+    "goal": "看似自省实则晒衣橱丰富度，展示生活优渥，同时表现理性一面，平衡拜金印象。"
+  },
+  {
+    "id": "M117",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：你在哪旅游呢？"
+    ],
+    "text": "冰岛。极光没等到，但这里的孤独感很高级。适合一个人发呆，不适合热闹。",
+    "goal": "展示高端旅行经历和享受孤独的能力，营造神秘感和距离美，提升吸引力分值。"
+  },
+  {
+    "id": "M118",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "刚才打车，司机问我是不是搞艺术的，说我穿搭很有层次感。哈哈，这算夸我吗？",
+    "goal": "借第三人之口肯定自身时尚品味，以疑问句结尾寻求认同，自然开启外貌话题。"
+  },
+  {
+    "id": "M119",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：最近在看什么书？"
+    ],
+    "text": "重读《局外人》。以前看情节，现在看心境。有些疏离感，其实是种保护色。",
+    "goal": "展示深度思考能力，将文学阅读上升到哲学层面，吸引智力相当且敏感的异性。"
+  },
+  {
+    "id": "M120",
+    "battleground": "VALUE_FLEX_EX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "朋友安利的美容仪，用了半个月感觉智商税。还是早睡早起最养颜，虽做不到。",
+    "goal": "吐槽高价消费品展示真实感，自嘲懒惰增加亲和力，避免显得过于完美而难以接近。"
+  },
+  {
+    "id": "M121",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：我家新到了瓶不错的红酒，要不要来尝尝？"
+    ],
+    "text": "酒是不错，但我怕醉了你趁机占便宜咋办",
+    "goal": "化解性张力指控，用幽默反撩确立主导权"
+  },
+  {
+    "id": "M122",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "刚洗完澡敷上面膜，现在出门形象有点崩塌诶",
+    "goal": "接住生活化借口，提供情绪价值而非逻辑辩论"
+  },
+  {
+    "id": "M123",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：那部悬疑片评分很高，一起看？"
+    ],
+    "text": "我怕黑诶，你家不会连个夜灯都没有吧",
+    "goal": "将恐惧转化为调情契机，展示细心与掌控力"
+  },
+  {
+    "id": "M124",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "我妈刚发微信问我在哪，这节骨眼上不太敢动",
+    "goal": "尊重家庭边界，提出无需报备的低压替代方案"
+  },
+  {
+    "id": "M125",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：上来坐坐？外面风大。"
+    ],
+    "text": "上去倒是可以，但你得保证只聊天不动手",
+    "goal": "接受框架但设立底线，用玩笑消解严肃感"
+  },
+  {
+    "id": "M126",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "明天还要早起开会，熬夜的话我脸会肿成猪头",
+    "goal": "认可她的自律，用短期愉悦置换长期期待"
+  },
+  {
+    "id": "M127",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：我家猫最近学会了后空翻。"
+    ],
+    "text": "少来，我看你是想骗我上去吸猫吧哈哈",
+    "goal": "承认动机但转移焦点，将注意力引向互动本身"
+  },
+  {
+    "id": "M128",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "今天穿的是短裙，去你家还得换拖鞋好麻烦",
+    "goal": "解决微小阻碍，展现体贴或提供无需脱鞋的方案"
+  },
+  {
+    "id": "M129",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：我做了你爱吃的提拉米苏。"
+    ],
+    "text": "甜食虽好，但晚上吃怕胖，你在诱惑我犯罪",
+    "goal": "将食物诱惑转化为情感张力，强调共享时刻"
+  },
+  {
+    "id": "M130",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "我闺蜜说男生邀请回家都没安好心，我信谁？",
+    "goal": "不辩解不攻击闺蜜，用自信打破刻板印象"
+  },
+  {
+    "id": "M131",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：这雨一时半会儿停不了。"
+    ],
+    "text": "伞我有，就是不想淋湿鞋子，你家在一楼吗",
+    "goal": "解决物理障碍，展示对环境细节的关注与安排"
+  },
+  {
+    "id": "M132",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "刚卸完妆，现在素颜见你会不会被拉黑呀",
+    "goal": "给予高度安全感，赞美真实状态而非外表"
+  },
+  {
+    "id": "M133",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：我家音响效果很棒，适合听爵士。"
+    ],
+    "text": "听觉享受是不错，但我怕邻居投诉太吵",
+    "goal": "消除环境顾虑，承诺私密性与舒适度"
+  },
+  {
+    "id": "M134",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "手机快没电了，上去能不能先借个充电宝续命",
+    "goal": "顺势发出邀请，将技术需求转化为进门理由"
+  },
+  {
+    "id": "M135",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：我养了盆很难养的兰花，来看看？"
+    ],
+    "text": "我对植物过敏诶，打喷嚏打到你怀疑人生",
+    "goal": "灵活转换场景，避免健康风险，保持邀约热度"
+  },
+  {
+    "id": "M136",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "要是被同事看见我进你家门，八卦能传一年",
+    "goal": "保护隐私声誉，提出低调进入或改期策略"
+  },
+  {
+    "id": "M137",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：我刚健完身，身上味道可能有点重。"
+    ],
+    "text": "那你先去洗香香，我考虑一下要不要上去",
+    "goal": "接受建议并设定时限，制造轻微的等待张力"
+  },
+  {
+    "id": "M138",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "家里狗子认生，上次把客人裤腿都咬破了",
+    "goal": "评估安全风险，提出隔离宠物或安抚方案"
+  },
+  {
+    "id": "M139",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：我收藏了几张黑胶唱片，很经典。"
+    ],
+    "text": "我不懂音乐诶，上去会不会显得很没文化",
+    "goal": "消除能力焦虑，强调陪伴体验而非专业鉴赏"
+  },
+  {
+    "id": "M140",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "刚喝了杯冰美式，现在心跳快得不敢乱跑",
+    "goal": "关注身体状况，提议静态活动或休息片刻"
+  },
+  {
+    "id": "M141",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：我家阳台视野很好，能看到夜景。"
+    ],
+    "text": "风景是好，但孤男寡女在阳台吹风更暧昧",
+    "goal": "直面暧昧氛围，将其正常化并升级为浪漫"
+  },
+  {
+    "id": "M142",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "我隐形眼镜戴久了眼睛干，想早点回去滴眼药水",
+    "goal": "体现关怀，提供眼药水或缩短停留时间的选项"
+  },
+  {
+    "id": "M143",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：我最近在练瑜伽，动作还挺标准的。"
+    ],
+    "text": "哇，那我去看你表演？还是怕你害羞不敢做",
+    "goal": "激发好奇心与挑战欲，用激将法促成行动"
+  },
+  {
+    "id": "M144",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "虽然想去，但我还没想好怎么跟你爸妈介绍",
+    "goal": "幽默化解关系定义压力，强调当下轻松相处"
+  },
+  {
+    "id": "M145",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：我家新到了瓶不错的红酒，来尝尝？"
+    ],
+    "text": "酒是不错，但孤男寡女喝多了容易出事诶",
+    "goal": "化解道德审判，用幽默消解防备，保持邀约张力"
+  },
+  {
+    "id": "M146",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：刚看完那部悬疑片，结局太反转了"
+    ],
+    "text": "这种烧脑的适合两个人一起盘逻辑，一个人看怕怕",
+    "goal": "承接情绪价值，将恐惧转化为依赖，顺势推进转场"
+  },
+  {
+    "id": "M147",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：外面雨好像大了，要不避避雨？"
+    ],
+    "text": "去你家躲雨倒是方便，但我妈查岗很严的啦",
+    "goal": "处理外部阻力借口，提供安全感方案，不卑不亢"
+  },
+  {
+    "id": "M148",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：我养的那只布偶特别粘人"
+    ],
+    "text": "我是挺喜欢猫的，但更怕猫主人比猫还粘人哈哈",
+    "goal": "应对调侃式试探，反向推拉，确立平等互动框架"
+  },
+  {
+    "id": "M149",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：这附近有家很棒的精酿吧"
+    ],
+    "text": "喝酒可以，但要是你动手动脚我可立刻报警哦",
+    "goal": "严肃边界测试，需正面尊重回应，消除潜在威胁感"
+  },
+  {
+    "id": "M150",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：其实我有点累了，想找个安静地方坐坐"
+    ],
+    "text": "累就回家躺平呗，去别人家还得端着架子多累呀",
+    "goal": "破解舒适区借口，强调私密空间的放松属性"
+  },
+  {
+    "id": "M151",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：我做了些曲奇，要不要试试？"
+    ],
+    "text": "大晚上吃甜食会胖！除非...你负责帮我消耗掉",
+    "goal": "利用食物诱惑进行模糊邀约，需接住梗并转化"
+  },
+  {
+    "id": "M152",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：这首歌很有氛围感，适合深夜听"
+    ],
+    "text": "氛围感是有了，就是缺个能一起戴耳机的人",
+    "goal": "识别隐性邀请信号，直接行动升级，避免过度解读"
+  },
+  {
+    "id": "M153",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：刚才路过你家小区，环境挺好的"
+    ],
+    "text": "光看环境有什么用，关键是里面住的人靠不靠谱呀",
+    "goal": "从物到人转移焦点，展示自信，通过筛选测试"
+  },
+  {
+    "id": "M154",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：我有个很私人的收藏想给你看"
+    ],
+    "text": "这么神秘？不会是那种看了要收费的内容吧哈哈",
+    "goal": "化解低俗联想，保持好奇但设立心理防线"
+  },
+  {
+    "id": "M155",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：今天心情一般，想找人聊聊"
+    ],
+    "text": "聊天随时都可以，但去家里聊性质就变味了喔",
+    "goal": "区分社交与亲密边界，重新定义互动场景性质"
+  },
+  {
+    "id": "M156",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：我煮咖啡的技术是一绝"
+    ],
+    "text": "咖啡好喝是一回事，喝完失眠谁负责安慰我呀",
+    "goal": "将功能性邀约转化为情感需求，测试照顾意愿"
+  },
+  {
+    "id": "M157",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：外面风好大，吹得头疼"
+    ],
+    "text": "头疼就早点回去休息，别想着蹭我的暖宝宝啦",
+    "goal": "识破撒娇式索取，给予关怀但不轻易让渡空间"
+  },
+  {
+    "id": "M158",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：我最近在练吉他，弹给你听？"
+    ],
+    "text": "现场演奏确实诱人，但我怕听众只有我一个太尴尬",
+    "goal": "缓解一对一压力，营造轻松非正式的表演氛围"
+  },
+  {
+    "id": "M159",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：我这有套很绝的桌游"
+    ],
+    "text": "桌游是好，但万一玩输了要有惩罚怎么办？",
+    "goal": "预判游戏背后的暧昧意图，掌握规则制定权"
+  },
+  {
+    "id": "M160",
+    "battleground": "PRIVATE_ASD_DEEP",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：我想换个发型，你帮我参考下？"
+    ],
+    "text": "参考发型还要去家里？你是想让我当镜子吗哈哈",
+    "goal": "逻辑归谬法破解不合理邀约，保持清醒头脑"
+  },
+  {
+    "id": "M161",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：楼下那家精酿刚打烊，但我发现个新大陆。"
+    ],
+    "text": "这么晚还折腾？除非你说的‘新大陆’比酒还上头。",
+    "goal": "以好奇心置换安全感，避免直接答应或拒绝，保持高位筛选姿态。"
+  },
+  {
+    "id": "M162",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：看你朋友圈，你好像很懂黑胶？"
+    ],
+    "text": "懂是懂，但深夜听黑胶容易失眠，你负责哄睡吗？",
+    "goal": "将兴趣话题转化为情绪依赖测试，规避单纯知识交流，植入暧昧责任。"
+  },
+  {
+    "id": "M163",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：刚才路过你家小区，灯还亮着。"
+    ],
+    "text": "偷窥狂啊？不过既然都到楼下了，不上来喝杯温水？",
+    "goal": "反向调戏化解被视奸的不适，用‘温水’去性化邀请，降低防御门槛。"
+  },
+  {
+    "id": "M164",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：这雨下得真大，打车排队200人。"
+    ],
+    "text": "啧，惨。但我沙发只有一米二，挤得下两个落汤鸡吗？",
+    "goal": "用具体空间限制（一米二）制造肢体接触预期，而非直接邀请过夜。"
+  },
+  {
+    "id": "M165",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：刚看完那部悬疑片，后背发凉。"
+    ],
+    "text": "胆小鬼。要是怕就视频挂着睡，我批准你开免提。",
+    "goal": "提供情绪价值但不提供物理陪伴，建立‘守护者’框架而非‘备胎’。"
+  },
+  {
+    "id": "M166",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：你身上的香水味，好像是我上次送的那款。"
+    ],
+    "text": "鼻子挺灵。喷它是为了提醒自己，今晚别做糊涂事。",
+    "goal": "承认吸引力但设立道德边界，激发对方突破禁忌的征服欲。"
+  },
+  {
+    "id": "M167",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：饿了吗？我知道一家凌晨开门的粥铺。"
+    ],
+    "text": "粥太清淡了。除非……你煮的面能加个荷包蛋。",
+    "goal": "将外出约会转化为私密居家场景，用‘荷包蛋’测试生活化亲密感。"
+  },
+  {
+    "id": "M168",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：明天早起开会，现在却精神得要命。"
+    ],
+    "text": "典型的多巴胺戒断反应。要不要我帮你‘物理’助眠？",
+    "goal": "用伪科学术语包装性暗示，保持幽默感，避免露骨低俗。"
+  },
+  {
+    "id": "M169",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：你这人怎么总爱在临界点试探？"
+    ],
+    "text": "因为安全区太无聊了。你敢不敢陪我越界一次？",
+    "goal": "将对方的指责重构为对刺激的渴望，反客为主发起挑战。"
+  },
+  {
+    "id": "M170",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：刚洗完澡，头发还没干。"
+    ],
+    "text": "画面感太强，建议打码。或者……发语音让我听听水声？",
+    "goal": "回避视觉暴露风险，转向听觉暧昧，维持神秘感与想象力。"
+  },
+  {
+    "id": "M171",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：朋友都睡了，家里安静得有点可怕。"
+    ],
+    "text": "怕什么？我又不会顺着网线爬过去咬你。除非你开门。",
+    "goal": "用荒诞比喻消解恐惧，末尾半句反转，试探线下见面意愿。"
+  },
+  {
+    "id": "M172",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：你是不是对每个女生都这么会聊？"
+    ],
+    "text": "冤枉。我对不感兴趣的人，连表情包都懒得发。",
+    "goal": "否定普遍性，确立特殊性，强调当前互动的独家性与高价值。"
+  },
+  {
+    "id": "M173",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：这杯酒度数不高，但后劲有点足。"
+    ],
+    "text": "那是你心虚。敢不敢把定位发来，我帮你验证下后劲？",
+    "goal": "将生理反应归因于心理状态，激进邀约，测试对方底线。"
+  },
+  {
+    "id": "M174",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：我想养只猫，但怕照顾不好。"
+    ],
+    "text": "先拿我练手？我很好养，给口饭吃，再摸摸头就行。",
+    "goal": "自我物化为宠物角色，降低追求压力，植入肢体接触指令。"
+  },
+  {
+    "id": "M175",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：你刚才那个眼神，有点危险。"
+    ],
+    "text": "危险才迷人不是吗？比起平庸的安全，我更想要心跳。",
+    "goal": "肯定对方的直觉，将‘危险’重构为‘魅力’，强化张力。"
+  },
+  {
+    "id": "M176",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：睡不着，数羊数到狼了。"
+    ],
+    "text": "狼来了？那我得赶紧躲进被窝，你要不要一起来躲？",
+    "goal": "承接童话梗，自然过渡到‘被窝’这一私密空间意象，轻佻而不油腻。"
+  },
+  {
+    "id": "M177",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：明天要见客户，今天却想放纵一下。"
+    ],
+    "text": "放纵是有代价的。比如……明早起床时的腰酸背痛？",
+    "goal": "双关语暗示激烈互动，用后果预警反而激发逆反心理和期待。"
+  },
+  {
+    "id": "M178",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：你家猫好像很喜欢我。"
+    ],
+    "text": "它眼光随主人。不过它睡觉打呼噜，你介意分我一半枕头吗？",
+    "goal": "借猫喻人，用‘打呼噜’这种生活瑕疵测试包容度，顺势提出同床。"
+  },
+  {
+    "id": "M179",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：这歌单太emo了，换首欢快的？"
+    ],
+    "text": "欢快不了。除非你现在出现在我面前，给我讲个笑话。",
+    "goal": "将情绪问题转化为见面契机，强调‘在场’的重要性，拒绝云端安慰。"
+  },
+  {
+    "id": "M180",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：感觉我们像在玩火。"
+    ],
+    "text": "火苗挺暖和的。只要你不急着灭火，我能控好温。",
+    "goal": "承认风险但展示掌控力，给予对方‘可控’的安全感承诺。"
+  },
+  {
+    "id": "M181",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：你嘴这么甜，刚才吃的什么？"
+    ],
+    "text": "没吃东西。要不你凑近点，亲自尝尝确认下？",
+    "goal": "经典的接吻诱导，用‘亲自确认’将语言暧昧转化为行动指令。"
+  },
+  {
+    "id": "M182",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：周末计划排满了，没空想你。"
+    ],
+    "text": "嘴硬。身体诚实地刷了我三遍朋友圈，我都看见了。",
+    "goal": "戳穿对方的口是心非，展示关注度，建立心理上的被捕捉感。"
+  },
+  {
+    "id": "M183",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：外面风好大，吹得人心慌。"
+    ],
+    "text": "心慌是因为缺个挡风的人。我外套借你，人也顺便借？",
+    "goal": "提供保护者形象，将‘借外套’升级为‘借人’，层层递进。"
+  },
+  {
+    "id": "M184",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：再不睡明天要变熊猫眼了。"
+    ],
+    "text": "熊猫多可爱。而且……我不介意你素颜躺在我旁边。",
+    "goal": "接纳对方最松弛的状态，消除容貌焦虑，营造终极亲密氛围。"
+  },
+  {
+    "id": "M185",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：楼下那家清吧打烊了，换个地儿续摊？"
+    ],
+    "text": "但我明天早会诶…除非你能保证十一点前把我送回去。",
+    "goal": "接受邀约但设立时间边界，测试对方是否尊重规则而非单纯想占便宜。"
+  },
+  {
+    "id": "M186",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "刚洗完澡躺平，结果脑子突然开始跑马灯，根本停不下来。",
+    "goal": "展示私密放松状态并抛出情绪钩子，诱导对方主动提供陪伴价值。"
+  },
+  {
+    "id": "M187",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：你酒量好像没你说得那么差嘛"
+    ],
+    "text": "那是看在谁的面子上～换个人我早就装醉溜了。",
+    "goal": "通过区别对待赋予对方特殊感，用俏皮话化解酒精带来的暧昧张力。"
+  },
+  {
+    "id": "M188",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "窗外的风好大，感觉把心里的那点矫情都吹出来了。",
+    "goal": "营造脆弱感与氛围感，激发对方的保护欲和深夜倾诉欲望。"
+  },
+  {
+    "id": "M189",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：要不要来杯热牛奶助眠？"
+    ],
+    "text": "牛奶太乖了，我现在只想喝点带劲的，比如你的故事。",
+    "goal": "拒绝平庸关怀，将话题引向深层情感交流，保持高姿态的好奇心。"
+  },
+  {
+    "id": "M190",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "奇怪，明明很困，但一想到还没跟你说晚安就睡不着。",
+    "goal": "直球表达依赖感但不卑微，将“睡觉”这一行为与对方强关联。"
+  },
+  {
+    "id": "M191",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：这歌单品味不错，很适合现在听"
+    ],
+    "text": "是吧？这首歌的前奏一响，我就觉得周围空气都变粘稠了。",
+    "goal": "用通感修辞描述氛围，暗示当下环境的暧昧浓度，试探对方反应。"
+  },
+  {
+    "id": "M192",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "刚才路过便利店，看到两罐啤酒在打折，突然有点想碰杯。",
+    "goal": "以具体生活场景为借口发起模糊邀约，进可攻退可守的自然试探。"
+  },
+  {
+    "id": "M193",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：你到家了吗？"
+    ],
+    "text": "到了，但魂好像还留在那张沙发上没回来，咋办？",
+    "goal": "幽默化表达留恋之情，避免直接说“舍不得”，保持轻松有趣的调性。"
+  },
+  {
+    "id": "M194",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "失眠患者的深夜求助：除了数羊，还有什么快速入睡偏方？",
+    "goal": "以求助为名开启对话，给对方提供展示幽默或温柔一面的机会。"
+  },
+  {
+    "id": "M195",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：这张照片光影绝了"
+    ],
+    "text": "摄影师技术一般啦，主要是模特今晚心情好，自带滤镜。",
+    "goal": "谦虚中带着自信，暗示“好心情”源于当下的互动，不卑不亢。"
+  },
+  {
+    "id": "M196",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "要是现在有一碗热腾腾的馄饨，我愿意用半条命去换。",
+    "goal": "用夸张手法表达生理需求，测试对方是否愿意提供实际的照顾行动。"
+  },
+  {
+    "id": "M197",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：早点睡，熬夜对皮肤不好"
+    ],
+    "text": "知道啦啰嗦鬼，除非你负责哄睡，不然我偏要熬着。",
+    "goal": "反向撒娇，将对方的关心转化为互动的筹码，增加情趣而非服从。"
+  },
+  {
+    "id": "M198",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "耳机里在放爵士乐，手边有杯酒，就差个聊得来的听众。",
+    "goal": "构建高品质独处画面，精准筛选能接住这种文艺暧昧氛围的人。"
+  },
+  {
+    "id": "M199",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：下次带你去试那家新开的居酒屋"
+    ],
+    "text": "画饼充饥可不行，我得先看看你的诚意存折够不够厚。",
+    "goal": "调侃对方的未来承诺，要求即时的情绪价值或实际行动作为抵押。"
+  },
+  {
+    "id": "M200",
+    "battleground": "LATE_NIGHT_SPARK",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "突然觉得，这种不用说话也不尴尬的沉默，其实挺奢侈的。",
+    "goal": "升华双方关系的舒适度，肯定当下的连接质量，拉近心理距离。"
+  },
+  {
+    "id": "M201",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：刚在开会没看手机"
+    ],
+    "text": "哟，大忙人终于回魂了？我看你给那谁点赞的手速可挺快啊。",
+    "goal": "化解查岗敌意，用幽默转移焦点，避免严肃解释引发对立。"
+  },
+  {
+    "id": "M202",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "行吧，既然你这么忙，那我就不打扰你拯救世界了，呵呵。",
+    "goal": "识别反话中的委屈，提供情绪价值而非逻辑辩解，快速哄慰。"
+  },
+  {
+    "id": "M203",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：刚才在打游戏"
+    ],
+    "text": "难怪呢，游戏比女朋友重要多了，毕竟游戏不会半夜闹脾气。",
+    "goal": "承接小委屈，通过自嘲降低姿态，将指责转化为撒娇信号。"
+  },
+  {
+    "id": "M204",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚才那个合照里的姐姐挺好看的，你应该很喜欢这种类型吧？",
+    "goal": "应对试探性吃醋，肯定对方独特性，避免陷入外貌比较陷阱。"
+  },
+  {
+    "id": "M205",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：今晚加班"
+    ],
+    "text": "没事，你忙你的，我自己一个人吃火锅也挺热闹的，真的。",
+    "goal": "识破孤独感伪装，提出补偿方案或即时陪伴，拒绝冷处理。"
+  },
+  {
+    "id": "M206",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "我看你微信步数两万步，说是加班，是在陪谁逛街呢？",
+    "goal": "澄清误会需具体细节支撑，用透明化行动消除不安全感。"
+  },
+  {
+    "id": "M207",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：在洗澡"
+    ],
+    "text": "你是去洗澡还是去取经了？水都凉透了吧，是不是跟别人聊嗨了？",
+    "goal": "用夸张比喻消解质疑，保持轻松语调，避免防御性过强。"
+  },
+  {
+    "id": "M208",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚才聚餐你一直帮那个新来的女同事夹菜，挺绅士的啊。",
+    "goal": "区分礼貌与暧昧，强调对女生的专属关注，安抚占有欲。"
+  },
+  {
+    "id": "M209",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：刚看到消息"
+    ],
+    "text": "不用解释了，我都懂，毕竟我在你心里也没那么重要嘛。",
+    "goal": "打破自我贬低循环，直接表达重视，用行动证明而非空话。"
+  },
+  {
+    "id": "M210",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "你前任刚才给我点赞了，你们最近联系很频繁吗？",
+    "goal": "展现边界感与透明度，果断切断不必要关联，给予安全感。"
+  },
+  {
+    "id": "M211",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：在陪客户"
+    ],
+    "text": "客户是男的还是女的呀？要是女的，我可就要吃醋咯。",
+    "goal": "接纳醋意并转化为情趣，明确工作性质，强化伴侣优先权。"
+  },
+  {
+    "id": "M212",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "看你朋友圈发的歌，是分享给特定的人听的吧？",
+    "goal": "解读分享欲背后的猜疑，赋予歌曲专属意义，锁定唯一性。"
+  },
+  {
+    "id": "M213",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：睡着了"
+    ],
+    "text": "睡着了还能秒回别人？你这觉睡得挺有选择性啊。",
+    "goal": "承认疏忽但不撒谎，用诚恳态度弥补信任裂痕，避免狡辩。"
+  },
+  {
+    "id": "M214",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚才聚会你笑得那么开心，是不是觉得我特别扫兴？",
+    "goal": "否定负面归因，重构互动场景，强调在一起的快乐本质。"
+  },
+  {
+    "id": "M215",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：在忙项目"
+    ],
+    "text": "那你忙吧，反正我也习惯了被晾在一边，没什么好说的。",
+    "goal": "中断冷漠升级，主动破冰，用温情唤醒对方的沟通意愿。"
+  },
+  {
+    "id": "M216",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "你那个女同事头像换得挺勤啊，你们平时聊很多？",
+    "goal": "淡化第三方存在感，聚焦二人世界，用自信化解无端猜忌。"
+  },
+  {
+    "id": "M217",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：刚到家"
+    ],
+    "text": "这么晚才回家，身上怎么有香水味？别告诉我是电梯里的。",
+    "goal": "合理解释气味来源，用亲昵动作或语言覆盖不适感，翻篇。"
+  },
+  {
+    "id": "M218",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "我看你给那个网红留言挺积极的，怎么对我就这么冷淡？",
+    "goal": "平衡线上社交与线下亲密，强调现实互动的不可替代性。"
+  },
+  {
+    "id": "M219",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：在健身"
+    ],
+    "text": "健身房的镜子是不是特别好看？让你舍不得放下手机。",
+    "goal": "调侃式回应，邀请共同参与或视频查验，变怀疑为互动。"
+  },
+  {
+    "id": "M220",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "你刚才挂电话那么急，是不是旁边有人不方便说话？",
+    "goal": "还原真实场景消除疑虑，展示毫无保留的态度，重建信任。"
+  },
+  {
+    "id": "M221",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：在吃饭"
+    ],
+    "text": "和同事啊，不过你要是现在过来，我可以为了你提前离席。",
+    "goal": "给出优先级选择，用牺牲感表达爱意，满足被重视的需求。"
+  },
+  {
+    "id": "M222",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "行，你继续装傻，反正我也不是第一次被你糊弄了。",
+    "goal": "停止拉扯，直面核心情绪，用真诚道歉替代技巧性周旋。"
+  },
+  {
+    "id": "M223",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：在开车"
+    ],
+    "text": "开车还不忘回消息，看来副驾坐的是个能帮你打字的人吧？",
+    "goal": "澄清驾驶状态，排除第三者想象，用安全话题转移注意力。"
+  },
+  {
+    "id": "M224",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "你从来不发我照片，是不是怕朋友圈的某些人误会？",
+    "goal": "公开关系状态，消除隐藏嫌疑，用仪式感确认彼此身份。"
+  },
+  {
+    "id": "M225",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：刚在打游戏没看手机"
+    ],
+    "text": "那游戏比我重要多了呗，毕竟它能让你失联两小时。",
+    "goal": "化解被忽视的委屈，用幽默自贬转移焦点，严禁辩解游戏细节"
+  },
+  {
+    "id": "M226",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚才朋友圈那个给你点赞的男生，头像挺非主流啊，你品味变了？",
+    "goal": "以调侃第三方为掩护表达占有欲，避免直接质问引发防御机制"
+  },
+  {
+    "id": "M227",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：今晚加班晚点回"
+    ],
+    "text": "行吧，大忙人。记得把我也加进你的日程表里，哪怕是个备注。",
+    "goal": "将抱怨转化为撒娇式索取关注，避免陷入冷战或指责对方工作"
+  },
+  {
+    "id": "M228",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "看你跟别的女生聊得挺嗨，怎么到我这就只剩嗯啊哦了？",
+    "goal": "指出双标待遇但不失体面，引导对方解释而非激化矛盾"
+  },
+  {
+    "id": "M229",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：刚才在洗澡"
+    ],
+    "text": "洗这么久，是打算把皮都搓破来证明清白吗？",
+    "goal": "用夸张修辞消解不信任感，保持轻松氛围，严禁严肃自证"
+  },
+  {
+    "id": "M230",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "那个谁又给你发私信了？我看你嘴角上扬的样子挺熟练啊。",
+    "goal": "敏锐捕捉情绪变化并点破，用观察代替指控，测试对方反应"
+  },
+  {
+    "id": "M231",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：真的只是同事"
+    ],
+    "text": "同事会半夜两点问你在干嘛？这同事关系挺越界啊。",
+    "goal": "理性指出边界问题，语气冷静但坚定，避免情绪化宣泄"
+  },
+  {
+    "id": "M232",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "你要真这么忙，就把我删了吧，省得我总盯着对话框发呆。",
+    "goal": "以退为进表达失落，激发对方愧疚感，严禁真的威胁分手"
+  },
+  {
+    "id": "M233",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：我在开会"
+    ],
+    "text": "会开了三小时，你是顺便把魂也开丢了吗？",
+    "goal": "用荒诞比喻表达不满，既给了台阶又点了痛点，避免枯燥抱怨"
+  },
+  {
+    "id": "M234",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "我看你给前任点赞倒是手速挺快，对我就装瞎是吧？",
+    "goal": "直接对比揭示双重标准，要求公平对待，避免翻旧账式唠叨"
+  },
+  {
+    "id": "M235",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：刚才信号不好"
+    ],
+    "text": "现在的5G信号都这么有选择性？只屏蔽我的消息？",
+    "goal": "用科技梗反讽借口，保持俏皮感，让对方无法继续敷衍"
+  },
+  {
+    "id": "M236",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "你那个女同事笑起来声音挺甜啊，隔着屏幕我都听见了。",
+    "goal": "借听觉细节表达醋意，暗示自己在意，避免显得小气多疑"
+  },
+  {
+    "id": "M237",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：别多想"
+    ],
+    "text": "我没多想，我只是在心里给你扣了十分，现在剩负分了。",
+    "goal": "用计分游戏量化情绪，具象化不满，引导对方主动弥补"
+  },
+  {
+    "id": "M238",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "既然你这么喜欢跟别人聊，那我是不是该去申请个排队号？",
+    "goal": "用自嘲方式表达被冷落，讽刺对方时间分配不均，求重视"
+  },
+  {
+    "id": "M239",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：在陪客户吃饭"
+    ],
+    "text": "客户是男的还是女的？需不需要我帮你挡酒啊？",
+    "goal": "看似关心实则查岗，用幽默包裹试探，观察对方是否坦诚"
+  },
+  {
+    "id": "M240",
+    "battleground": "PLAYFUL_BLAME_JEALOUS",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "你回别人消息是秒回，回我是轮回，时差都没这么大吧。",
+    "goal": "用对比凸显落差，用夸张手法表达委屈，避免愤怒指责"
+  },
+  {
+    "id": "M241",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：刚才那家店的菜确实有点咸，下次换一家吧。"
+    ],
+    "text": "我就随口抱怨一句，你非要上纲上线分析半天，累不累啊？",
+    "goal": "停止逻辑辩论，接纳情绪而非解决问题，避免说教感。"
+  },
+  {
+    "id": "M242",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "算了，当我没说，反正你心里也没把我当回事。",
+    "goal": "识别被动攻击背后的求关注信号，给予肯定而非辩解。"
+  },
+  {
+    "id": "M243",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：你怎么不回消息？"
+    ],
+    "text": "刚在忙工作，一抬头看见你这语气，瞬间不想回了。",
+    "goal": "为压迫感道歉，提供情绪价值，重建轻松沟通氛围。"
+  },
+  {
+    "id": "M244",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "你能不能别总用那种‘我是为你好’的眼神看我？",
+    "goal": "放下高位姿态，表达平等尊重，消除对方的被审视感。"
+  },
+  {
+    "id": "M245",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：这电影评分很低，不值得看。"
+    ],
+    "text": "我就是想放松一下，非要跟我争个对错有意思吗？",
+    "goal": "放弃事实正确性，顺应对方娱乐需求，展现包容力。"
+  },
+  {
+    "id": "M246",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "行，你赢了你最厉害，满意了吧？我去洗澡了。",
+    "goal": "识破防御性撤退，用幽默或示弱拦截，避免冷战升级。"
+  },
+  {
+    "id": "M247",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：你那个朋友说话挺没礼貌的。"
+    ],
+    "text": "那是我很久的闺蜜，你这样评价让我很下不来台。",
+    "goal": "尊重其社交圈层，为冒犯道歉，维护她的面子与尊严。"
+  },
+  {
+    "id": "M248",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "每次吵架你都讲道理，可我要的是态度，懂吗？",
+    "goal": "从理性频道切换至感性频道，优先回应情绪诉求。"
+  },
+  {
+    "id": "M249",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：这衣服显胖，别穿了。"
+    ],
+    "text": "我穿什么还要经过你审批？你也管得太细碎了。",
+    "goal": "归还审美自主权，赞美其独立性，消除控制嫌疑。"
+  },
+  {
+    "id": "M250",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "跟你聊天真费劲，感觉像在跟AI对线，毫无温度。",
+    "goal": "打破机械回复模式，注入个人化情感与真实脆弱感。"
+  },
+  {
+    "id": "M251",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：你怎么又迟到？"
+    ],
+    "text": "路上堵死了我也很急，你一上来就质问，我更烦了。",
+    "goal": "共情其焦虑处境，将指责转化为共同面对外部困难。"
+  },
+  {
+    "id": "M252",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "呵，原来在你眼里我这么不可理喻啊，长见识了。",
+    "goal": "澄清误解，否定负面标签，表达对关系的珍视与重视。"
+  },
+  {
+    "id": "M253",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：这点小事至于生气吗？"
+    ],
+    "text": "对你来说是小事，对我来说就是态度问题，别双标。",
+    "goal": "承认感受差异的合理性，不贬低对方在意的事物。"
+  },
+  {
+    "id": "M254",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "我现在不想听解释，只想一个人静静，别烦我。",
+    "goal": "尊重边界但不完全消失，留下温和的等待信号。"
+  },
+  {
+    "id": "M255",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：你刚才那个表情是什么意思？"
+    ],
+    "text": "没什么意思，就是觉得跟你沟通成本太高，心累。",
+    "goal": "降低沟通门槛，自我反思表达方式，减轻对方负担。"
+  },
+  {
+    "id": "M256",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "你是不是觉得特别委屈？好像全世界都欠你的。",
+    "goal": "化解投射性指责，展示情绪稳定性，不被带节奏。"
+  },
+  {
+    "id": "M257",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：这方案我觉得不行。"
+    ],
+    "text": "你能不能先听完再否定？我花了两天时间做的。",
+    "goal": "肯定其付出与努力，暂缓评判，先倾听完整逻辑。"
+  },
+  {
+    "id": "M258",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "随便你吧，反正我说的话你从来都不往心里去。",
+    "goal": "具体化回忆其建议，证明被重视，打破习得性无助。"
+  },
+  {
+    "id": "M259",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：你怎么又不化妆？"
+    ],
+    "text": "在家舒服最重要，你一直盯着我看让我很不自在。",
+    "goal": "接纳其自然状态，转移注意力，消除外貌焦虑压力。"
+  },
+  {
+    "id": "M260",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "别在那自我感动了，你做的这些根本不是我要的。",
+    "goal": "停止无效付出，询问真实需求，调整爱的表达方式。"
+  },
+  {
+    "id": "M261",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：这游戏太坑了，卸载吧。"
+    ],
+    "text": "我就玩个游戏放松，你非要干涉我的解压方式？",
+    "goal": "尊重个人爱好边界，区分建议与控制，保持松弛感。"
+  },
+  {
+    "id": "M262",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "你看，你又开始了，永远都是这一套说辞。",
+    "goal": "打破惯性反应模式，提供新颖真诚的回应，制造意外感。"
+  },
+  {
+    "id": "M263",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：你妈刚才打电话来说……"
+    ],
+    "text": "打住，别传话，我不想卷入你们家的复杂关系里。",
+    "goal": "建立家庭边界，承诺独立处理，保护二人世界纯净度。"
+  },
+  {
+    "id": "M264",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "我觉得我们最近状态不对，是不是该冷静几天？",
+    "goal": "不恐慌不纠缠，同意适度空间，但设定回归时间点。"
+  },
+  {
+    "id": "M265",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：刚才那事是我语气重了，别气了"
+    ],
+    "text": "你每次道歉都这么快，根本没过脑子吧",
+    "goal": "识别敷衍指控，用具体行动替代口头认错，避坑空泛承诺"
+  },
+  {
+    "id": "M266",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "不想说话，看见你头像就烦，先互删冷静下",
+    "goal": "应对情绪性切断联系，保持镇定不纠缠，给空间但不真删"
+  },
+  {
+    "id": "M267",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：周末去那家新开的日料？"
+    ],
+    "text": "你能不能别总提吃的，我现在没心情",
+    "goal": "避开雷区话题，共情当下低落情绪，转换至陪伴或静默模式"
+  },
+  {
+    "id": "M268",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "呵呵，你继续演，我看你能装到什么时候",
+    "goal": "化解讽刺攻击，不接招不自证，用幽默或坦诚打破对立姿态"
+  },
+  {
+    "id": "M269",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：刚才是不是误会你了？"
+    ],
+    "text": "现在知道是误会了？刚才怼我的劲头呢",
+    "goal": "接纳对方委屈，承认之前态度问题，避免逻辑辩论对错"
+  },
+  {
+    "id": "M270",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "别解释了，越解释越觉得你心虚",
+    "goal": "停止过度辩解，转而关注对方安全感缺失，用行动证明清白"
+  },
+  {
+    "id": "M271",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：早点睡吧，明天还要上班"
+    ],
+    "text": "你倒是睡得着，气得我胃都疼了",
+    "goal": "关注身体不适表达关心，而非讲道理，展现体贴而非冷漠"
+  },
+  {
+    "id": "M272",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "随便你，反正你从来都觉得是你对我好",
+    "goal": "破解“为你好”的道德绑架感，询问真实需求，放下预设"
+  },
+  {
+    "id": "M273",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：那个朋友只是普通同事"
+    ],
+    "text": "普通同事需要聊到半夜两点？你当我是傻子",
+    "goal": "正视边界感质疑，不否认事实，解释动机并重申伴侣优先级"
+  },
+  {
+    "id": "M274",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "累了，真的累了，不想再重复这种争吵",
+    "goal": "识别倦怠信号，不强行沟通，给予高质量休息空间与后续关怀"
+  },
+  {
+    "id": "M275",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：我把游戏退了陪你聊天"
+    ],
+    "text": "不用你牺牲，搞得好像我多不懂事一样",
+    "goal": "消除对方的负罪感，强调自愿陪伴而非被迫牺牲，轻松化氛围"
+  },
+  {
+    "id": "M276",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "你那张嘴要是能分一半给脑子就好了",
+    "goal": "幽默化解人身攻击，自嘲式回应，转移焦点至解决问题本身"
+  },
+  {
+    "id": "M277",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：要不我们见面谈谈？"
+    ],
+    "text": "见面又能怎样，最后还不是你赢",
+    "goal": "打破权力斗争预设，强调双赢与合作，邀请平等对话而非谈判"
+  },
+  {
+    "id": "M278",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "别发那些大段文字，看着头疼，不想看",
+    "goal": "尊重接收偏好，精简信息，转为语音或简短核心观点，减负"
+  },
+  {
+    "id": "M279",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：我知道错了，下次改"
+    ],
+    "text": "上次也是这么说的，狼来了的故事听腻了",
+    "goal": "面对信任危机，不空洞保证，提出具体可监督的改进小步骤"
+  },
+  {
+    "id": "M280",
+    "battleground": "CONFLICT_DEESCALATE",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "你现在说什么都像是在甩锅，真恶心",
+    "goal": "承受情绪投射，不反击“恶心”标签，聚焦事实澄清与态度软化"
+  },
+  {
+    "id": "M281",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [
+      "我：上周说的那家日料去吃了？"
+    ],
+    "text": "太忙了，忘了。",
+    "goal": "接纳遗忘不追责，用新话题轻快重启，避免查户口式追问"
+  },
+  {
+    "id": "M282",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "笑死，刚在地铁被人踩了一脚。",
+    "goal": "共情倒霉瞬间并幽默化解，切忌理性分析或过度关心"
+  },
+  {
+    "id": "M283",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [
+      "我：这周末有空出来坐坐吗"
+    ],
+    "text": "看情况吧，最近好累。",
+    "goal": "提供低压力的模糊邀约，展示体贴而非迫切，保留撤退空间"
+  },
+  {
+    "id": "M284",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "救命，我的猫把洗面奶挤爆了。",
+    "goal": "针对宠物闯祸提供情绪价值，调侃铲屎官身份，引发共鸣"
+  },
+  {
+    "id": "M285",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "这家店的拿铁好像换豆子了？",
+    "goal": "接住生活细节话题，展现品味或好奇心，避免枯燥的肯定句"
+  },
+  {
+    "id": "M286",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "突然好想喝冰美式，大冬天的。",
+    "goal": "捕捉反常行为背后的情绪，制造轻松互动，避免逻辑反驳"
+  },
+  {
+    "id": "M287",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚才看到一只长得好像你的狗。",
+    "goal": "幽默自黑或反向调侃，建立私密玩笑链接，切忌严肃澄清"
+  },
+  {
+    "id": "M288",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "我也没想到会下雨，没带伞。",
+    "goal": "提供解决方案或陪伴感，避免马后炮式的指责或无关建议"
+  },
+  {
+    "id": "M289",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "这周的班上的我想报警。",
+    "goal": "同仇敌忾宣泄情绪，使用夸张修辞共鸣，避免理性职场建议"
+  },
+  {
+    "id": "M290",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [
+      "我：发个照片看看"
+    ],
+    "text": "没化妆。",
+    "goal": "赞美素颜自信或转移焦点至氛围，严禁施压或虚假客套"
+  },
+  {
+    "id": "M291",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "这首歌的前奏一响我就哭了。",
+    "goal": "探索情感触发点，分享类似音乐记忆，建立深层情感连接"
+  },
+  {
+    "id": "M292",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "为什么现在的奶茶都这么甜啊。",
+    "goal": "分享个人口味偏好或探店经历，营造轻松的生活交流感"
+  },
+  {
+    "id": "M293",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [
+      "我：周末去哪玩了"
+    ],
+    "text": "在家躺尸。",
+    "goal": "肯定休息的价值，分享宅家乐趣，避免评判生活方式"
+  },
+  {
+    "id": "M294",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "我刚发现我右眼皮一直跳。",
+    "goal": "迷信梗幽默互动，关联好运或趣事，避免医学建议或无视"
+  },
+  {
+    "id": "M295",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [
+      "我：这道题怎么做"
+    ],
+    "text": "我也忘了。",
+    "goal": "共同面对难题或自嘲学渣属性，拉近心理距离，避免说教"
+  },
+  {
+    "id": "M296",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "外面的风大到要把我吹跑了。",
+    "goal": "画面感互动，关心安危或调侃体重，营造生动的聊天场景"
+  },
+  {
+    "id": "M297",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "这个配色真的绝了，想买。",
+    "goal": "认同审美眼光，讨论购买决策或替代品，避免直接否定"
+  },
+  {
+    "id": "M298",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚醒，头好痛",
+    "goal": "拒绝廉价关心如多喝热水，提供情绪价值或轻松转移注意力。"
+  },
+  {
+    "id": "M299",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "最近好累啊",
+    "goal": "不当情绪垃圾桶，也不盲目打鸡血，用共情+轻微推拉建立连接。"
+  },
+  {
+    "id": "M300",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "我要去洗澡了",
+    "goal": "识别潜在撤退信号，不卑微挽留，大方结束并埋下次日伏笔。"
+  },
+  {
+    "id": "M301",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "我在排队",
+    "goal": "利用碎片时间，不施加回复压力，分享有趣见闻吸引她主动参与。"
+  },
+  {
+    "id": "M302",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "今天下雨了",
+    "goal": "借景抒情而非报天气，关联情绪或具体场景，营造浪漫氛围。"
+  },
+  {
+    "id": "M303",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "手机没电了",
+    "goal": "常见借口，不拆穿不纠缠，轻松回应并预留后续联系接口。"
+  },
+  {
+    "id": "M304",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [
+      "我：你养的猫好可爱"
+    ],
+    "text": "是挺可爱的",
+    "goal": "自我中心式回复，避免过度夸赞宠物，转而关注主人互动细节。"
+  },
+  {
+    "id": "M305",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [
+      "我：这家咖啡不错"
+    ],
+    "text": "我不喝咖啡",
+    "goal": "直接拒绝，避免尴尬，迅速切换至茶、果汁或其他共同兴趣。"
+  },
+  {
+    "id": "M306",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "有点无聊",
+    "goal": "窗口期信号，不提供消遣方案，而是发起互动游戏或趣味挑战。"
+  },
+  {
+    "id": "M307",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [
+      "我：你也喜欢这个乐队？"
+    ],
+    "text": "以前听过",
+    "goal": "怀旧式冷淡，不深挖过去，聚焦当下感受或最新演出动态。"
+  },
+  {
+    "id": "M308",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [
+      "我：（分享了一首小众爵士乐链接）"
+    ],
+    "text": "刚在加班，这歌有点催眠哈哈",
+    "goal": "识别疲惫信号，提供情绪价值而非强行延续话题"
+  },
+  {
+    "id": "M309",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "救命，我家猫把刚拆的快递全撕了",
+    "goal": "接住吐槽情绪，幽默共情，避免说教或过度追问细节"
+  },
+  {
+    "id": "M310",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [
+      "我：周末打算去那家新开的brunch"
+    ],
+    "text": "那家排队太劝退了，我上次等了一小时",
+    "goal": "认可她的负面体验，顺势切换轻松备选方案，不辩解"
+  },
+  {
+    "id": "M311",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "突然好想吃那种路边摊的烤冷面",
+    "goal": "共鸣烟火气需求，营造画面感，避免评价健康或卫生"
+  },
+  {
+    "id": "M312",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [
+      "我：看你朋友圈去了迪士尼？"
+    ],
+    "text": "是啊，腿已断，但烟花确实值回票价",
+    "goal": "肯定她的付出与收获，关注感受而非具体行程流水账"
+  },
+  {
+    "id": "M313",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "这周被老板折磨得只想躺平...",
+    "goal": "提供低压力的陪伴感，允许她发泄，不急于给解决方案"
+  },
+  {
+    "id": "M314",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [
+      "我：最近那个悬疑剧看了吗？"
+    ],
+    "text": "看到第三集就弃了，逻辑硬伤太多",
+    "goal": "尊重她的审美判断，转向询问她喜欢的类型，不争论剧情"
+  },
+  {
+    "id": "M315",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "有没有那种不用动脑子的综艺推荐？",
+    "goal": "精准提供轻量级娱乐建议，展现品味但不显得好为人师"
+  },
+  {
+    "id": "M316",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [
+      "我：今天天气不错"
+    ],
+    "text": "适合晒被子，但我还在被窝里挣扎",
+    "goal": "调侃她的慵懒状态，建立轻松私密的互动氛围，不催促"
+  },
+  {
+    "id": "M317",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚健完身，感觉整个人都虚脱了",
+    "goal": "肯定她的自律，关心身体感受，避免油腻夸赞身材"
+  },
+  {
+    "id": "M318",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [
+      "我：（发了一张夕阳照片）"
+    ],
+    "text": "好看！不过我这边还在开冗长的会",
+    "goal": "对比她的忙碌与你的闲适，提供短暂的情绪抽离出口"
+  },
+  {
+    "id": "M319",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "纠结晚上吃沙拉还是火锅，在线等",
+    "goal": "参与决策游戏，用幽默方式打破选择困难，不替她做主"
+  },
+  {
+    "id": "M320",
+    "battleground": "COLD_RECOVER_REVIVE",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [
+      "我：好久不见，最近忙啥呢？"
+    ],
+    "text": "瞎忙，感觉时间都被碎片化了",
+    "goal": "理解现代人的忙碌常态，不施加回复压力，保持低姿态"
+  },
+  {
+    "id": "M321",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：周末那家新开的日料店，要不要一起去试试？"
+    ],
+    "text": "啊那个我看过！但我最近胃不太舒服，医生让吃清淡点，要不等我养好了再约？",
+    "goal": "识别健康借口背后的拖延，不纠缠病况，转推低负担的线上互动或模糊邀约"
+  },
+  {
+    "id": "M322",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚被老板抓去开紧急会，估计要搞到半夜，今晚肯定不行了，你也早点休息哈。",
+    "goal": "应对突发工作变故，展现共情而非失望，埋下‘等你忙完’的伏笔而非立即改期"
+  },
+  {
+    "id": "M323",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：听说这周有流星雨，山顶视野不错。"
+    ],
+    "text": "哇听起来好浪漫！但我超级怕冷又招蚊子，这种户外局对我来说太硬核了😂",
+    "goal": "化解对活动形式的抗拒，将焦点从‘去不去’转移到‘适合她的舒适区’提案"
+  },
+  {
+    "id": "M324",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [],
+    "text": "我妈突然说要来这边看我，我得陪她逛逛街吃吃饭，这几天都身不由己啦。",
+    "goal": "尊重家庭优先权，避免竞争心态，以孝顺为切入点建立好感，暂缓推进"
+  },
+  {
+    "id": "M325",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：明晚七点，老地方见？"
+    ],
+    "text": "哎呀坏了，我刚想起来那天约了牙医复诊，时间撞上了，真是不好意思！",
+    "goal": "处理具体事务冲突，不质疑真实性，顺势展示体贴并引导对方提出新时间"
+  },
+  {
+    "id": "M326",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [],
+    "text": "最近追剧追得昏天黑地，整个人都懒洋洋的，只想在家当咸鱼，不想动脑社交🙈",
+    "goal": "应对情绪性宅家，不强行拉出，用幽默共鸣降低压力，保持轻量级联系"
+  },
+  {
+    "id": "M327",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：这家Livehouse票很难抢，我弄到了两张。"
+    ],
+    "text": "天哪你也太厉害了！不过那附近晚上有点乱，我一个人不太敢去那么晚...",
+    "goal": "解决安全感顾虑，提供接送方案或更换更公开安全的场所，消除防御机制"
+  },
+  {
+    "id": "M328",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [],
+    "text": "这周要在公司赶一个项目上线，全员待命，我连轴转了好几天，真的累瘫了。",
+    "goal": "认可她的努力与疲惫，提供情绪价值而非解决方案，避免此时施加约会压力"
+  },
+  {
+    "id": "M329",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：下周一起去爬山吧？呼吸新鲜空气。"
+    ],
+    "text": "爬山就算啦，我膝盖不太好，而且平时缺乏运动，爬两步就得喘半天😅",
+    "goal": "避开体力短板，转换赛道为轻松休闲活动，展示对她身体状况的细致关怀"
+  },
+  {
+    "id": "M330",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚收到通知，周末要参加一个行业培训，全天封闭式的，手机都可能收掉。",
+    "goal": "面对不可抗力，表达理解与支持，约定培训结束后的放松奖励，维持期待感"
+  },
+  {
+    "id": "M331",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：今晚出来喝一杯？"
+    ],
+    "text": "今天状态不太好，脸有点过敏泛红，不想见人，想在家敷个面膜静一静。",
+    "goal": "尊重形象焦虑，不嘲笑或过度关心病情，给予空间，稍后分享轻松话题"
+  },
+  {
+    "id": "M332",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [],
+    "text": "室友失恋了哭得稀里哗啦，我得陪着安慰她，今晚实在走不开，抱歉啦。",
+    "goal": "肯定她的仗义与善良，不嫉妒室友，适当提供远程安慰建议，展现成熟度"
+  },
+  {
+    "id": "M333",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：我知道一家很棒的泰餐，酸辣开胃。"
+    ],
+    "text": "泰餐啊...我最近上火长痘，不敢吃辣的，正在喝中药调理，忌口好多。",
+    "goal": "绕过饮食限制，提议养生或非餐饮类活动，体现灵活性与对她健康的关注"
+  },
+  {
+    "id": "M334",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [],
+    "text": "这周要帮亲戚带小孩，熊孩子太闹腾了，我估计没精力再出门约会了😩",
+    "goal": "共情带娃辛苦，幽默化解烦躁，避免在此时增加她的社交负担，保持低压"
+  },
+  {
+    "id": "M335",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：周末天气不错，去公园野餐？"
+    ],
+    "text": "我对花粉有点过敏，一到春天就打喷嚏流眼泪，还是室内活动比较适合我。",
+    "goal": "接受生理限制，迅速切换至室内备选方案，如展览或手工坊，展现准备充分"
+  },
+  {
+    "id": "M336",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚做完美甲，指甲还没干透，而且我想试试新买的护肤品，今晚想宅家。",
+    "goal": "理解女生对变美的重视，不视其为敷衍，赞美其精致生活，延后邀约"
+  },
+  {
+    "id": "M337",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：周五晚上有空吗？一起去看展。"
+    ],
+    "text": "周五是我固定的瑜伽课时间，雷打不动，而且练完浑身汗也不想动啦。",
+    "goal": "尊重她的自律习惯，不试图打断，可提议瑜伽后的简餐或改期，顺应节奏"
+  },
+  {
+    "id": "M338",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [],
+    "text": "最近钱包有点吃紧，在实行消费降级，外面吃饭太贵了，先缓缓哈。",
+    "goal": "消除经济压力顾虑，提议免费或低成本活动，如散步或自带食物野餐，显真诚"
+  },
+  {
+    "id": "M339",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：听说你很喜欢猫，要去猫咖坐坐吗？"
+    ],
+    "text": "其实我有点轻微洁癖，怕猫毛沾身上洗不掉，虽然喜欢但不敢近距离接触。",
+    "goal": "接纳洁癖特质，不强迫接触，转而分享云吸猫内容或寻找无毛宠物相关话题"
+  },
+  {
+    "id": "M340",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [],
+    "text": "明天要早起赶飞机出差，今晚得收拾行李早点睡，不然明天起不来。",
+    "goal": "体贴差旅辛劳，祝一路顺风，约定归来接风，将等待转化为重逢的期待"
+  },
+  {
+    "id": "M341",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：这周末有个音乐节，票我有多的。"
+    ],
+    "text": "音乐节人太多了，我社恐发作，在那种环境里我会尴尬到想找个地缝钻进去。",
+    "goal": "尊重内向性格，不贴标签，提议小众安静的聚会方式，营造安全舒适的氛围"
+  },
+  {
+    "id": "M342",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [],
+    "text": "家里网断了，师傅明天才来修，我得在家守着等电话，哪儿也去不了。",
+    "goal": "利用居家空窗期，转为线上聊天或游戏互动，保持存在感而不强求见面"
+  },
+  {
+    "id": "M343",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：晚上一起打游戏吗？"
+    ],
+    "text": "今天手气不好，连输好几把，心态崩了，想戒游一天冷静一下，勿扰模式。",
+    "goal": "尊重情绪调节需求，不强行组队，分享搞笑游戏集锦或换个轻松话题安抚"
+  },
+  {
+    "id": "M344",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [],
+    "text": "最近在备考一个证书，每天复习到头秃，周末打算闭关刷题，不见外人啦。",
+    "goal": "支持她的上进心，不打扰学习节奏，提供加油打气或资料分享，做后盾角色"
+  },
+  {
+    "id": "M345",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：那这周六下午两点，老地方见？"
+    ],
+    "text": "啊这周不行诶，家里猫主子突然软便，我得在家观察它😭",
+    "goal": "用宠物突发状况自然阻断邀约，展现爱心且不留谈判余地"
+  },
+  {
+    "id": "M346",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚被老板抓去开复盘会，估计要搞到半夜，今天先撤啦👋",
+    "goal": "以职场不可抗力为由拒绝，强调被动性以降低对方被拒感"
+  },
+  {
+    "id": "M347",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：听说新开了家日料不错，去试试？"
+    ],
+    "text": "最近胃不太舒服，医生让喝粥养胃，生冷海鲜先戒了🍵",
+    "goal": "借用健康医嘱作为硬性挡箭牌，礼貌拒绝餐饮类邀约"
+  },
+  {
+    "id": "M348",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [],
+    "text": "我妈突然杀过来检查卫生，我得赶紧收拾屋子，改天聊！",
+    "goal": "引入长辈介入的紧急场景，制造无法脱身的家庭压力感"
+  },
+  {
+    "id": "M349",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：晚上一起去看那个脱口秀吗？"
+    ],
+    "text": "票是买好了，但同事临时塞给我一堆数据要跑，哭死😩",
+    "goal": "表达遗憾并归咎于工作突发，维持想去的意愿但行动受阻"
+  },
+  {
+    "id": "M350",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [],
+    "text": "这两天过敏脸肿得像猪头，实在没勇气见人，等我消肿哈",
+    "goal": "用外貌焦虑作为理由，既真实又让对方无法强求见面"
+  },
+  {
+    "id": "M351",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：那周日去爬山呼吸新鲜空气？"
+    ],
+    "text": "膝盖前两天跑步有点积液，医生建议静养，剧烈运动达咩🙅‍♀️",
+    "goal": "以身体微小伤痛为由拒绝体力活动，体现对自己负责的态度"
+  },
+  {
+    "id": "M352",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚收到快递通知，有个大件要本人签收，得在家蹲守📦",
+    "goal": "利用生活琐事的时间冲突，制造客观上的时间窗口封闭"
+  },
+  {
+    "id": "M353",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：出来喝一杯？放松一下。"
+    ],
+    "text": "最近在吃头孢消炎呢，滴酒不沾，去了只能看你喝😂",
+    "goal": "用药物禁忌彻底封死饮酒社交可能，幽默化解尴尬气氛"
+  },
+  {
+    "id": "M354",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [],
+    "text": "报的瑜伽课临时换老师，这节课挺难抢的，不想浪费名额🧘‍♀️",
+    "goal": "强调沉没成本（难得的课程），优先自我提升而非社交"
+  },
+  {
+    "id": "M355",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：今晚有空视频聊聊吗？"
+    ],
+    "text": "室友带了男朋友回来，客厅全是粉红泡泡，我躲房间了🤐",
+    "goal": "借用第三方隐私空间受限，委婉拒绝需要安静环境的互动"
+  },
+  {
+    "id": "M356",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [],
+    "text": "脑子转不动了，今天只想躺平发呆，谁的消息都不想回💤",
+    "goal": "直接表达情绪耗竭，设立边界感，避免过度解释引发纠缠"
+  },
+  {
+    "id": "M357",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：那下周二晚上呢？"
+    ],
+    "text": "下周二约了牙医复诊，那个号排了一个月才约上，改不了🦷",
+    "goal": "利用稀缺医疗资源作为理由，增加改期的不可协商性"
+  },
+  {
+    "id": "M358",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [],
+    "text": "外面暴雨如注，我刚洗完头，不想再折腾出门洗头了🌧️",
+    "goal": "结合天气与个人护理痛点，用极小的生活细节劝退邀约"
+  },
+  {
+    "id": "M359",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：一起去逛那个艺术展？"
+    ],
+    "text": "最近审美疲劳期，看啥都无感，怕去了扫你兴致🎨",
+    "goal": "将原因内化为自身状态不佳，体贴地表示不想影响对方体验"
+  },
+  {
+    "id": "M360",
+    "battleground": "SOFT_EXCUSE_PIVOT",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [],
+    "text": "驾校教练突然通知明天补考模拟，我得通宵背题库了🚗",
+    "goal": "引入考证压力场景，展示上进心同时占据所有空闲时间"
+  },
+  {
+    "id": "M361",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：这周末有空吗？带你去个新开的地方。"
+    ],
+    "text": "刚刷到那家展要排队两小时，社恐犯了😂",
+    "goal": "化解对拥挤的抗拒，提供免排队方案或转场私密空间"
+  },
+  {
+    "id": "M362",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：周五晚上一起吃饭？"
+    ],
+    "text": "周五想彻底躺平，连脑子都不想动的那种",
+    "goal": "将约会定义为低能耗放松局，消除社交压力感"
+  },
+  {
+    "id": "M363",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：我知道一家很棒的Bistro。"
+    ],
+    "text": "最近胃不太舒服，只能喝点热乎的粥或者汤",
+    "goal": "顺势切换为养生暖胃局，展现体贴而非强行推销餐厅"
+  },
+  {
+    "id": "M364",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：周六下午出来喝咖啡？"
+    ],
+    "text": "周六上午要去宠物医院打疫苗，怕回来太晚",
+    "goal": "确认具体结束时间，灵活调整约会时段或改为周日"
+  },
+  {
+    "id": "M365",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：想见你了，明天有空吗？"
+    ],
+    "text": "明天得在家等大修师傅上门修空调🥵",
+    "goal": "不在此刻纠缠，预约师傅离开后的短暂见面或改期"
+  },
+  {
+    "id": "M366",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：这家日料评价很高，去试试？"
+    ],
+    "text": "生食有点怕怕，最近肠胃比较娇气诶",
+    "goal": "避开生冷食物，推荐熟制精致料理，保持约会格调"
+  },
+  {
+    "id": "M367",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：晚上一起去看电影吧。"
+    ],
+    "text": "不想去电影院吸二手烟，有没有安静点的局？",
+    "goal": "转战私人影院、清吧或户外散步，迎合其对环境的挑剔"
+  },
+  {
+    "id": "M368",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：周日下午有空吗？"
+    ],
+    "text": "周日要在家里赶一个线上的deadline💻",
+    "goal": "提出陪伴式办公或结束后宵夜，将障碍转化为陪伴机会"
+  },
+  {
+    "id": "M369",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：听说你很喜欢爵士乐？"
+    ],
+    "text": "喜欢是喜欢，但那种场合穿得太正式好累",
+    "goal": "建议Casual Dress Code的轻松小酒馆，降低着装门槛"
+  },
+  {
+    "id": "M370",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：这周哪天方便见面？"
+    ],
+    "text": "这周都在断舍离，家里乱得像战场一样",
+    "goal": "幽默化解尴尬，提议外出见面避免参观私域，或帮其整理"
+  },
+  {
+    "id": "M371",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：想去海边吹吹风吗？"
+    ],
+    "text": "海边风大容易头痛，而且卸妆好麻烦啊",
+    "goal": "转为室内恒温舒适场景，或短途车程内的封闭空间活动"
+  },
+  {
+    "id": "M372",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：今晚出来喝一杯？"
+    ],
+    "text": "明早八点半有晨会，今晚得早睡保命",
+    "goal": "尊重作息，改为清晨咖啡邀约或承诺短时高效见面"
+  },
+  {
+    "id": "M373",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：带你去吃那家网红火锅。"
+    ],
+    "text": "吃完一身味儿，第二天还要见重要客户呢",
+    "goal": "更换无异味的高端餐饮，展现对其职业形象的尊重"
+  },
+  {
+    "id": "M374",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：周末去爬山呼吸新鲜空气？"
+    ],
+    "text": "高跟鞋穿惯了，爬山真的会废掉我的腿😭",
+    "goal": "改为平缓的城市漫步（Citywalk）或缆车观光，照顾体力"
+  },
+  {
+    "id": "M375",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：有个不错的脱口秀专场。"
+    ],
+    "text": "笑点太高怕冷场，还是喜欢自己挑剧看",
+    "goal": "转为私人观影或剧本杀等互动性强且可控的娱乐项目"
+  },
+  {
+    "id": "M376",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：周三晚上一起吃饭？"
+    ],
+    "text": "周三瑜伽课约好了，不去教练会杀了我",
+    "goal": "调整至课后时间，或提议健康轻食，契合其自律人设"
+  },
+  {
+    "id": "M377",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：去游乐园坐过山车怎么样？"
+    ],
+    "text": "心脏受不了那个刺激，只想安安静静发呆",
+    "goal": "切换至书店、画廊或湖畔茶室等静态治愈系场景"
+  },
+  {
+    "id": "M378",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：这周末天气不错，出去转转？"
+    ],
+    "text": "刚做了指甲，不想提重物也不想挤地铁",
+    "goal": "提供专车接送服务，安排无需动手的休闲体验"
+  },
+  {
+    "id": "M379",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：要不要一起打游戏？"
+    ],
+    "text": "手残党怕坑你，还是看我直播云玩吧哈哈",
+    "goal": "转为线下观赛或双人合作简单游戏，重在互动而非输赢"
+  },
+  {
+    "id": "M380",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：去试试新开的泰餐？"
+    ],
+    "text": "吃不了太辣的，一辣就爆痘，愁死我了",
+    "goal": "精准筛选微辣或甜口菜品，展现细致的做功课能力"
+  },
+  {
+    "id": "M381",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：晚上有空聊聊吗？"
+    ],
+    "text": "现在情绪有点down，怕传染给你负能量",
+    "goal": "提供倾听价值，不强求快乐氛围，以陪伴和安抚为主"
+  },
+  {
+    "id": "M382",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：周六去郊区露营？"
+    ],
+    "text": "怕蚊子咬，而且野外上厕所真的很绝望",
+    "goal": "升级为设施完善的Glamping（精致露营），解决卫生痛点"
+  },
+  {
+    "id": "M383",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：一起去逛宜家？"
+    ],
+    "text": "每次逛完都忍不住买一堆没用的，攒钱要紧",
+    "goal": "设定“只看不买”挑战或转为蹭饭体验区，增加趣味性"
+  },
+  {
+    "id": "M384",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：周日中午一起 brunch？"
+    ],
+    "text": "周日早上起不来，直接约下午茶会不会更好？",
+    "goal": "顺水推舟调整时间，锁定下午时段，避免早起冲突"
+  },
+  {
+    "id": "M385",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：那家新开的Bistro听说主厨很厉害"
+    ],
+    "text": "是不错，但我刚做了美甲，不想拿刀叉弄脏手诶",
+    "goal": "化解娇气借口，提供免动手美食或转换轻松场景"
+  },
+  {
+    "id": "M386",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：周六下午有空出来喝杯咖啡吗"
+    ],
+    "text": "下午要在家等快递，大件家具没人签收不行",
+    "goal": "识别真实阻碍，提议改期或协助解决以展示价值"
+  },
+  {
+    "id": "M387",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：这周末天气超好，适合去江边吹风"
+    ],
+    "text": "风大？那我发型岂不是一秒变梅超风，达咩",
+    "goal": "幽默化解外貌焦虑，推荐室内或避风精致场所"
+  },
+  {
+    "id": "M388",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：我知道一家很安静的书店咖啡"
+    ],
+    "text": "最近社恐发作，不太想跟陌生人坐太近说话",
+    "goal": "尊重社交能量低谷，提议短时无压见面或线上互动"
+  },
+  {
+    "id": "M389",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：今晚七点老地方见？"
+    ],
+    "text": "七点还在公司吃外卖呢，吃完得缓半小时消化",
+    "goal": "接受时间顺延，展现耐心并确认具体出发节点"
+  },
+  {
+    "id": "M390",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：要不要一起去看那个沉浸式展"
+    ],
+    "text": "那种要一直站着的展吗？我穿高跟鞋会死",
+    "goal": "体贴身体感受，更换舒适行程或提供休息方案"
+  },
+  {
+    "id": "M391",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：周五晚上一起吃饭庆祝一下"
+    ],
+    "text": "周五晚上只想瘫在沙发上刷剧，谁也别找我",
+    "goal": "尊重独处需求，不强行邀约，铺垫下周轻松局"
+  },
+  {
+    "id": "M392",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：带你去吃那家必吃榜火锅"
+    ],
+    "text": "上周刚吃过，现在闻到牛油味都有点反胃",
+    "goal": "避免重复体验，快速切换清淡或异国料理选项"
+  },
+  {
+    "id": "M393",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：明天下午两点，可以吗？"
+    ],
+    "text": "两点刚睡醒午觉，脑子还是浆糊，四点后吧",
+    "goal": "顺应生理节奏，锁定确切晚些时段并敲定地点"
+  },
+  {
+    "id": "M394",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：这周有个爵士乐现场很棒"
+    ],
+    "text": "我对爵士无感诶，怕听着听着就睡着了尴尬",
+    "goal": "避开兴趣盲区，询问偏好类型或直接主导大众娱乐"
+  },
+  {
+    "id": "M395",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：要不要来我家尝尝我做的蛋糕"
+    ],
+    "text": "去你家？孤男寡女的，我爸妈知道会打断腿",
+    "goal": "消除安全顾虑，主动提议公共场合或白天明亮时段"
+  },
+  {
+    "id": "M396",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：周末去爬山呼吸新鲜空气？"
+    ],
+    "text": "爬山？你是想累死我好继承我的蚂蚁花呗吗",
+    "goal": "幽默接梗，放弃高强度运动，转为休闲漫步或探店"
+  },
+  {
+    "id": "M397",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：明晚一起看新上映的那部悬疑片"
+    ],
+    "text": "我不敢看恐怖片，上次看完做了一周噩梦",
+    "goal": "照顾胆量底线，更换喜剧/爱情片或非电影类活动"
+  },
+  {
+    "id": "M398",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：下班顺路去喝一杯？"
+    ],
+    "text": "今天穿了新买的白裤子，不敢坐酒吧脏凳子",
+    "goal": "理解衣物顾虑，提议站立式清吧或更换干净餐厅"
+  },
+  {
+    "id": "M399",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：周六上午去逛早市吃早餐？"
+    ],
+    "text": "上午我要补美容觉，早起比杀了我还难受",
+    "goal": "放弃早起邀约，将见面时间调整至午后或傍晚"
+  },
+  {
+    "id": "M400",
+    "battleground": "DATE_CLOSE_LOCK",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：我知道一个很棒的屋顶露台"
+    ],
+    "text": "有蚊子吗？我招蚊体质，咬一口肿三天",
+    "goal": "解决环境痛点，确认防蚊措施或转战室内空调房"
+  },
+  {
+    "id": "M401",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [],
+    "text": "感觉最近咱俩像合租室友，连吵架都懒得吵了。",
+    "goal": "正视关系倦怠期，引导深层情感交流，忌敷衍否认或讲大道理说教。"
+  },
+  {
+    "id": "M402",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [
+      "我：周末带你去吃那家新开的日料？"
+    ],
+    "text": "随便吧，反正最后也是我在挑刺。",
+    "goal": "化解消极预期，展现主导力与自信，忌过度讨好或陷入自证陷阱。"
+  },
+  {
+    "id": "M403",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [],
+    "text": "你昨天朋友圈那张照片，怎么没把我拍进去？",
+    "goal": "处理安全感缺失的小作闹，给予情绪确认，忌理性辩解摄影技术。"
+  },
+  {
+    "id": "M404",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [
+      "我：今晚加班，晚点回消息。"
+    ],
+    "text": "行，那你忙你的，不用管我死活。",
+    "goal": "识别反话背后的求关注，提供情绪价值安抚，忌真的不管或激烈争吵。"
+  },
+  {
+    "id": "M405",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [],
+    "text": "我看你给那个谁点赞挺勤快啊，对我就已读不回。",
+    "goal": "化解吃醋情绪，转移焦点至专属宠爱，忌指责对方小心眼或比较。"
+  },
+  {
+    "id": "M406",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [
+      "我：这周末有什么安排吗？"
+    ],
+    "text": "没安排，在家发霉，毕竟某人也不约我。",
+    "goal": "接住抱怨并顺势发起高质量邀约，忌只口头关心而无实际行动。"
+  },
+  {
+    "id": "M407",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [],
+    "text": "你是不是觉得追到手就不用花心思了？",
+    "goal": "肯定对方价值，重塑浪漫仪式感，忌防御性反驳或沉默回避问题。"
+  },
+  {
+    "id": "M408",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [
+      "我：到家了吗？"
+    ],
+    "text": "到了。你呢？还在陪客户喝酒？",
+    "goal": "平衡事业与陪伴，展示上进心同时给予安全感，忌隐瞒或过度汇报。"
+  },
+  {
+    "id": "M409",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚才路过我们第一次约会的地方，突然有点想哭。",
+    "goal": "共情怀旧情绪，强化共同记忆纽带，忌理性分析哭泣原因或无视。"
+  },
+  {
+    "id": "M410",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [
+      "我：这件衬衫怎么样？"
+    ],
+    "text": "还行吧，就是感觉你最近胖了点，撑起来了。",
+    "goal": "幽默化解身材焦虑调侃，展现自信与亲密感，忌生气或严肃讨论体重。"
+  },
+  {
+    "id": "M411",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [],
+    "text": "我想养只猫，但怕你嫌弃掉毛，纠结。",
+    "goal": "支持个人爱好，展现包容与共同生活愿景，忌直接拒绝或推卸责任。"
+  },
+  {
+    "id": "M412",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [
+      "我：早安。"
+    ],
+    "text": "早。今天天气不错，适合分手（开玩笑的）。",
+    "goal": "识别黑色幽默下的试探，以轻松调情回应，忌惊慌失措或严肃质问。"
+  },
+  {
+    "id": "M413",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [],
+    "text": "你最近说话好官方，跟我妈发的语音似的。",
+    "goal": "打破沟通僵局，恢复私密亲昵语境，忌继续端架子或询问哪里不对。"
+  },
+  {
+    "id": "M414",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [
+      "我：这周太忙了，都没怎么陪你。"
+    ],
+    "text": "没事，我习惯了一个人吃饭一个人逛街。",
+    "goal": "识破独立伪装下的失落，提供补偿性承诺，忌信以为真而忽略。"
+  },
+  {
+    "id": "M415",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [],
+    "text": "如果有一天我不作不闹特别懂事，你会慌吗？",
+    "goal": "洞察对关系疏远的恐惧，给予坚定承诺，忌轻率回答是或否。"
+  },
+  {
+    "id": "M416",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [
+      "我：你看这个视频好笑吗？"
+    ],
+    "text": "不好笑。你能不能分享点有营养的？",
+    "goal": "应对挑剔，展示多元兴趣或引导新话题，忌争辩幽默感或冷战。"
+  },
+  {
+    "id": "M417",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [],
+    "text": "我闺蜜男朋友又送花了，唉，羡慕两个字我说累了。",
+    "goal": "理解攀比心理，制造小惊喜或语言浪漫，忌贬低闺蜜男友或讲理。"
+  },
+  {
+    "id": "M418",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [
+      "我：晚上吃啥？"
+    ],
+    "text": "不知道，反正别又是外卖，吃吐了。",
+    "goal": "解决决策疲劳，提出具体且优质的解决方案，忌反问你想吃什么。"
+  },
+  {
+    "id": "M419",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [],
+    "text": "你刚才打游戏那声吼，吓到我家狗了。",
+    "goal": "生活化调侃中融入歉意与关怀，忌忽视细节或指责对方矫情。"
+  },
+  {
+    "id": "M420",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [
+      "我：下周我要去出差三天。"
+    ],
+    "text": "哦，那正好我也清净清净，省得看你脸。",
+    "goal": "解读口是心非，表达不舍与期待重逢，忌顺水推舟说那挺好。"
+  },
+  {
+    "id": "M421",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [],
+    "text": "我觉得我们之间好像少了点什么，说是激情吧也不全是。",
+    "goal": "引导探索关系新维度，提议共同尝试新事物，忌恐慌或空洞安慰。"
+  },
+  {
+    "id": "M422",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [
+      "我：睡了吗？"
+    ],
+    "text": "没，在反思为什么当初瞎了眼选了你。",
+    "goal": "接住打情骂俏，反向调情升温，忌认真检讨错误或无视玩笑。"
+  },
+  {
+    "id": "M423",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [],
+    "text": "要是以后我们结婚了，你还愿意每周陪我逛超市吗？",
+    "goal": "描绘未来生活图景，确认长期陪伴意愿，忌回避婚姻话题或画饼。"
+  },
+  {
+    "id": "M424",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [
+      "我：刚开完会，累瘫"
+    ],
+    "text": "哦。那你忙吧，我自己去看了那部新上的悬疑片。",
+    "goal": "识别被动攻击信号，用情绪共鸣替代逻辑解释，重建连接感"
+  },
+  {
+    "id": "M425",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚才路过以前那家奶茶店，发现居然倒闭了，有点唏嘘。",
+    "goal": "借物抒情测试共情力，需分享共同记忆而非理性分析商业逻辑"
+  },
+  {
+    "id": "M426",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [
+      "我：周末去爬山？"
+    ],
+    "text": "不想动，就想在家躺着刷剧，你要是想去就自己去呗。",
+    "goal": "处理低能量拒绝，提供无压力的陪伴选项或独立空间，避免施压"
+  },
+  {
+    "id": "M427",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [],
+    "text": "你看这只猫的眼神，是不是像极了你上次敷衍我的样子？",
+    "goal": "幽默化解翻旧账，用自嘲或夸张接梗，严禁严肃辩解或反击"
+  },
+  {
+    "id": "M428",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [
+      "我：今晚吃啥？"
+    ],
+    "text": "随便，反正只要不是你上周做糊的那道鸡翅就行。",
+    "goal": "面对具体抱怨，轻松承认失误并提议新方案，展现改进态度"
+  },
+  {
+    "id": "M429",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [],
+    "text": "最近感觉我们好像除了吃饭睡觉，都没什么话聊了。",
+    "goal": "直面关系倦怠期，引导深度话题或策划新奇体验，打破机械日常"
+  },
+  {
+    "id": "M430",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [
+      "我：在干嘛"
+    ],
+    "text": "在思考为什么现在的男朋友不如刚认识时有趣了。",
+    "goal": "高框架挑战，不卑不亢展示自我价值，邀请对方参与创造乐趣"
+  },
+  {
+    "id": "M431",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [],
+    "text": "把你朋友圈背景换了吧，那张照片显得你好老气。",
+    "goal": "接受审美建议并反向调情，展现自信与对伴侣意见的重视"
+  },
+  {
+    "id": "M432",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [
+      "我：早安"
+    ],
+    "text": "早。今天天气不错，适合想念，也适合被想念。",
+    "goal": "接住诗意暗示，给予同等浪漫回馈，强化情感流动的仪式感"
+  },
+  {
+    "id": "M433",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [],
+    "text": "我闺蜜男友给她买了那个限量包，哎，羡慕两个字说累了。",
+    "goal": "识别物质比较陷阱，聚焦情感独特性，避免陷入价格攀比或承诺"
+  },
+  {
+    "id": "M434",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [
+      "我：这电影挺好看的"
+    ],
+    "text": "是挺好看，但你全程都在看手机，根本没跟我讨论剧情。",
+    "goal": "确认被忽视的感受，道歉并提议专注的二人时光，修复当下体验"
+  },
+  {
+    "id": "M435",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [],
+    "text": "要是以后我们吵架了，你能不能先低头哄哄我？",
+    "goal": "预设安全感机制，给予肯定承诺同时设立合理边界，平衡宠溺"
+  },
+  {
+    "id": "M436",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [
+      "我：加班中"
+    ],
+    "text": "行吧，打工人。记得按时吃饭，别让我担心你的胃。",
+    "goal": "回应关怀指令，表达感激并展示自我管理，让对方感到安心"
+  },
+  {
+    "id": "M437",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [],
+    "text": "突然想去海边吹风，但不是现在，是那种说走就走的冲动。",
+    "goal": "捕捉浪漫幻想，共创未来愿景或小型冒险计划，注入新鲜感"
+  },
+  {
+    "id": "M438",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [
+      "我：睡了吗"
+    ],
+    "text": "没，在复盘今天你是不是又忘了什么重要的日子。",
+    "goal": "警觉潜在遗忘危机，快速检索纪念日并机智补救，化险为夷"
+  },
+  {
+    "id": "M439",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [],
+    "text": "我觉得你最近对我太客气了，客气得让我觉得生分。",
+    "goal": "解读“客气”背后的疏离感，增加肢体接触或私密玩笑，拉近距离"
+  },
+  {
+    "id": "M440",
+    "battleground": "LONGTERM_SPARK",
+    "stage": "longterm",
+    "tone": "default",
+    "ctx": [
+      "我：发了个搞笑视频"
+    ],
+    "text": "哈哈。不过说实话，我更想听你讲讲你今天遇到的蠢事。",
+    "goal": "从浅层娱乐转向深层分享，引导对方暴露脆弱或趣事，加深了解"
+  },
+  {
+    "id": "M441",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：刚忙完，准备睡了"
+    ],
+    "text": "其实也不是困，就是觉得今天过得好没意义，白瞎了。",
+    "goal": "接纳无意义感，禁止讲大道理，提供静默陪伴的安心感"
+  },
+  {
+    "id": "M442",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "胃里像有只手在拧，热水袋也压不住，想哭但哭不出来。",
+    "goal": "共情生理痛苦，避免轻飘飘的“多喝热水”，给予情绪托底"
+  },
+  {
+    "id": "M443",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：面试结果出来了吗？"
+    ],
+    "text": "挂了。明明准备得那么久，还是觉得自己像个笑话。",
+    "goal": "肯定努力过程，剥离自我价值与结果绑定，严禁马后炮分析"
+  },
+  {
+    "id": "M444",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "凌晨三点还在改PPT，突然好想辞职去卖烤红薯啊。",
+    "goal": "接住荒诞幻想，幽默化解疲惫，不评判职业选择，只给松弛感"
+  },
+  {
+    "id": "M445",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "痛经痛到怀疑人生，感觉子宫在搞装修，电钻那种。",
+    "goal": "用具象比喻回应痛苦，表达心疼，避免理性建议，侧重情感抚慰"
+  },
+  {
+    "id": "M446",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：最近工作怎么样？"
+    ],
+    "text": "就那样吧，每天都在扮演一个情绪稳定的成年人，好累。",
+    "goal": "看穿伪装，允许对方卸下防备，确认“不稳定”是被允许的"
+  },
+  {
+    "id": "M447",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚才在地铁上被人踩了一脚，连道歉都没有，委屈死了。",
+    "goal": "同仇敌忾站队，放大微小委屈的合理性，提供即时情绪出口"
+  },
+  {
+    "id": "M448",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "是不是我很差劲？为什么总是处理不好人际关系呢。",
+    "goal": "坚决否定自我攻击，重构归因，提供无条件的接纳与肯定"
+  },
+  {
+    "id": "M449",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：早点休息"
+    ],
+    "text": "睡不着，脑子里全是白天说错的那句话，反复回放。",
+    "goal": "打断反刍思维，转移注意力至当下感官，不进行逻辑辩驳"
+  },
+  {
+    "id": "M450",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "发烧38度5，浑身发冷，突然特别想吃你煮的粥。",
+    "goal": "回应依赖需求，表达遗憾或远程关怀，避免冷漠的医疗建议"
+  },
+  {
+    "id": "M451",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "考砸了，不敢告诉爸妈，感觉自己让他们失望透顶。",
+    "goal": "减轻愧疚感，将“父母期待”与“个人价值”解绑，提供安全感"
+  },
+  {
+    "id": "M452",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：周末去哪玩？"
+    ],
+    "text": "哪也不想去，就想烂在床上，谁也别来烦我。",
+    "goal": "尊重低能量状态，不强行邀约或打气，许可“摆烂”的权利"
+  },
+  {
+    "id": "M453",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "今天被领导当众阴阳怪气，我还要笑着点头，真想掀桌子。",
+    "goal": "认可愤怒的正当性，提供宣泄空间，不劝人大度，只给理解"
+  },
+  {
+    "id": "M454",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "看着窗外的雨，突然觉得这座城市好大，我好小好孤独。",
+    "goal": "共鸣存在主义孤独，不急于填补空白，营造温暖的在场感"
+  },
+  {
+    "id": "M455",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：吃晚饭了吗？"
+    ],
+    "text": "没胃口，心里堵得慌，感觉吃什么都像在完成任务。",
+    "goal": "关注情绪而非食物，接纳食欲不振，提供低压力的陪伴选项"
+  },
+  {
+    "id": "M456",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "好不容易鼓起勇气发的方案又被毙了，我真的好挫败。",
+    "goal": "看见勇气本身，分离方案与被否定的自我，给予具体肯定"
+  },
+  {
+    "id": "M457",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "姨妈来了心情巨差，看谁都不顺眼，包括我自己。",
+    "goal": "正常化激素波动情绪，不要求理智，允许无理取闹式的倾诉"
+  },
+  {
+    "id": "M458",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：在干嘛？"
+    ],
+    "text": "在发呆，感觉身体被掏空，灵魂已经离家出走了。",
+    "goal": "配合幽默隐喻，不追问具体事务，享受无目的的闲聊时光"
+  },
+  {
+    "id": "M459",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚才刷到前同事升职的朋友圈，心里酸溜溜的，我是不是很狭隘？",
+    "goal": "去道德评判，正常化嫉妒心理，引导关注自身节奏而非比较"
+  },
+  {
+    "id": "M460",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "头疼欲裂，可能是压力太大了，感觉脑子要炸开了。",
+    "goal": "表达关切，建议暂停而非解决，提供轻柔的情绪按摩"
+  },
+  {
+    "id": "M461",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：加油，你可以的"
+    ],
+    "text": "别给我灌鸡汤了，我现在只想听你说句“辛苦了”。",
+    "goal": "立即停止鼓励，切换为看见付出的艰辛，精准满足情感需求"
+  },
+  {
+    "id": "M462",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "养的多肉又死了一盆，我是不是连植物都照顾不好？",
+    "goal": "从小事切入安抚自我怀疑，用轻松语气化解灾难化思维"
+  },
+  {
+    "id": "M463",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "外面打雷好吓人，家里就我一个人，有点怕怕的。",
+    "goal": "提供虚拟保护感，保持在线连接，用声音或文字营造安全感"
+  },
+  {
+    "id": "M464",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：明天见"
+    ],
+    "text": "想到明天要早起面对那一堆烂事，今晚就更不想睡了。",
+    "goal": "共情对未来的抗拒，不催促睡眠，陪伴度过睡前的焦虑时刻"
+  },
+  {
+    "id": "M465",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：刚把方案改完，准备睡了"
+    ],
+    "text": "突然好想吃楼下那家关东煮的萝卜，可惜店早就关了。",
+    "goal": "共情深夜食欲与孤独感，提供情绪抚慰而非解决吃的问题"
+  },
+  {
+    "id": "M466",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "肚子疼得我在床上滚来滚去，热水袋好像也没啥用🥺",
+    "goal": "接纳生理痛苦，避免无效建议如多喝热水，侧重陪伴感"
+  },
+  {
+    "id": "M467",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：明天面试加油"
+    ],
+    "text": "刚才对着镜子练自我介绍，突然觉得自己好假，想哭。",
+    "goal": "肯定真实情绪，化解自我怀疑，给予无条件的接纳与支持"
+  },
+  {
+    "id": "M468",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "被领导当群里的典型批评了，其实那个数据不是我负责的。",
+    "goal": "站队同仇敌忾，确认她的委屈合理性，严禁理性分析对错"
+  },
+  {
+    "id": "M469",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：周末去哪玩？"
+    ],
+    "text": "哪都不想去，就想在家里烂着，感觉身体被掏空了。",
+    "goal": "尊重低能量状态，允许“摆烂”，不强行提振精神或安排活动"
+  },
+  {
+    "id": "M470",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "考研分数出来了，离线差三分，这三年的努力像个笑话。",
+    "goal": "承接巨大失落感，避免空洞安慰，承认付出的价值与遗憾"
+  },
+  {
+    "id": "M471",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：早点休息"
+    ],
+    "text": "睡不着，脑子里一直在回放今天说错的那句话，好尴尬。",
+    "goal": "缓解反刍思维，通过幽默或温柔视角稀释尴尬，助其放松"
+  },
+  {
+    "id": "M472",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "胃疼到只想蜷成一只虾米，连点外卖的力气都没有了。",
+    "goal": "表达心疼与关切，提供低压力的陪伴选项，避免说教"
+  },
+  {
+    "id": "M473",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：项目顺利吗？"
+    ],
+    "text": "别提了，甲方爸爸又在半夜提修改意见，我真的会谢。",
+    "goal": "同步吐槽节奏，宣泄职场无奈，建立“我们vs世界”的同盟感"
+  },
+  {
+    "id": "M474",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：生日快乐！"
+    ],
+    "text": "谢谢，但今年一个人过，吹蜡烛的时候差点没忍住泪。",
+    "goal": "温柔接住脆弱时刻，赋予独处仪式感，传递远程的温暖拥抱"
+  },
+  {
+    "id": "M475",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "智齿发炎脸肿得像仓鼠，说话都漏风，太丑了不想见人。",
+    "goal": "用轻松意象化解外貌焦虑，表达不在乎外表的亲近与关心"
+  },
+  {
+    "id": "M476",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：最近怎么样？"
+    ],
+    "text": "就那样吧，每天像上了发条的玩偶，不知道为了什么在转。",
+    "goal": "看见倦怠背后的迷茫，不急于给人生建议，只做倾听容器"
+  },
+  {
+    "id": "M477",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "不小心把咖啡洒在白衬衫上了，今天真是倒霉透顶的一天。",
+    "goal": "共情连环挫折感，将小事正常化，避免过度放大负面情绪"
+  },
+  {
+    "id": "M478",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：那个展好看吗？"
+    ],
+    "text": "人太多了，挤得我想吐，最后还是只拍了张票根就走了。",
+    "goal": "理解期待落空的失落，肯定离开的决定，不评判扫兴行为"
+  },
+  {
+    "id": "M479",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "妈妈刚才打电话来催婚，语气好重，我直接把电话挂了。",
+    "goal": "支持边界设立，安抚愧疚感，强调她的情绪优先于家庭压力"
+  },
+  {
+    "id": "M480",
+    "battleground": "VULNERABLE_WARM",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：晚安"
+    ],
+    "text": "等下，突然想起以前的事，心里堵得慌，能陪我聊五毛钱的吗？",
+    "goal": "珍惜深夜求助信号，耐心倾听碎片回忆，不提供解决方案"
+  },
+  {
+    "id": "M481",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：刚才在书店看到你翻那本《悉达多》"
+    ],
+    "text": "哈哈你也看赫尔曼黑塞？刚想发朋友圈吐槽这版翻译太生硬",
+    "goal": "承接文学话题，展示品味但不说教，顺势邀约线下共读"
+  },
+  {
+    "id": "M482",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：你好，我是刚才在健身房那个穿灰T的"
+    ],
+    "text": "噢！我想起来了，你深蹲姿势确实挺标准的👍",
+    "goal": "幽默接纳夸奖，避免查户口式提问，建立轻松运动伙伴人设"
+  },
+  {
+    "id": "M483",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：（朋友圈评论后私聊）你家猫好可爱"
+    ],
+    "text": "是吧！它现在正踩在我键盘上不肯走，救命😂",
+    "goal": "利用宠物制造画面感，激发保护欲或共鸣，避免枯燥问答"
+  },
+  {
+    "id": "M484",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：刚才活动上没来得及加你微信"
+    ],
+    "text": "没事呀，今天现场人太多了，我都晕头转向的",
+    "goal": "化解尴尬，展现大方性格，快速切入活动共同体验话题"
+  },
+  {
+    "id": "M485",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：看你朋友圈去了大理？"
+    ],
+    "text": "对呀，去逃避一下KPI，那边的云真的像棉花糖",
+    "goal": "共鸣职场压力，赞美其生活态度，避免像导游般询问行程"
+  },
+  {
+    "id": "M486",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：嗨，我是之前面试遇到的那个..."
+    ],
+    "text": "哇这么巧！那天你领带颜色很显眼，我还有印象",
+    "goal": "保持职业得体，用细节记忆拉近距离，避免过度套近乎"
+  },
+  {
+    "id": "M487",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：（搭讪后回家发消息）到家了吗？"
+    ],
+    "text": "刚到，还在回味刚才那家店的特调咖啡☕️",
+    "goal": "延续线下愉悦情绪，以食物为锚点，避免查岗式压迫感"
+  },
+  {
+    "id": "M488",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：听说你也喜欢打羽毛球？"
+    ],
+    "text": "业余选手罢了，主要是为了周末能名正言顺出汗",
+    "goal": "自嘲降低防御，展示健康生活方式，试探约球可能性"
+  },
+  {
+    "id": "M489",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：刚才在地铁上看到你在听周杰伦"
+    ],
+    "text": "哈哈被发现了！老歌单永远的神，你是哪年的杰迷？",
+    "goal": "确认共同兴趣，用年代梗互动，避免评价音乐品味高低"
+  },
+  {
+    "id": "M490",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：你好，我是房东介绍的室友候选人"
+    ],
+    "text": "你好呀，我看你照片感觉挺爱干净的，这点很加分",
+    "goal": "保持礼貌边界，肯定对方优点，快速确认生活习惯匹配度"
+  },
+  {
+    "id": "M491",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：（聚会后）今天玩得很开心"
+    ],
+    "text": "我也是！特别是你讲的那个冷笑话，全场都冻住了🥶",
+    "goal": "幽默回应，强化独特记忆点，避免客套虚伪的感谢语"
+  },
+  {
+    "id": "M492",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：看你头像好像是川西？"
+    ],
+    "text": "眼神真好！去年自驾去的，路况差点把我颠散架",
+    "goal": "赞美观察力，分享旅行囧事增加真实感，避免炫耀式叙述"
+  },
+  {
+    "id": "M493",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：刚才在便利店看到你买关东煮"
+    ],
+    "text": "饿死我了，加班到现在的唯一慰藉就是萝卜和魔芋丝",
+    "goal": "引发打工人的共鸣，展示真实生活状态，避免显得像跟踪狂"
+  },
+  {
+    "id": "M494",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：你好，我是校友会的小王"
+    ],
+    "text": "哈喽校友！你是哪一届的？我好像在学校食堂见过你",
+    "goal": "建立信任背书，用校园回忆破冰，避免过于正式的商务腔"
+  },
+  {
+    "id": "M495",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：（遛狗时认识）你家狗狗好乖"
+    ],
+    "text": "它这是装乖，其实是个拆家小能手，你别被表象骗了",
+    "goal": "反差萌互动，降低对方戒备，为后续交流养宠心得铺路"
+  },
+  {
+    "id": "M496",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：刚才在画展看到你在那幅画前站很久"
+    ],
+    "text": "因为我也没看懂，但觉得色调很治愈，就发呆了一会儿",
+    "goal": "诚实表达感受，展现感性一面，避免装作懂艺术的附庸风雅"
+  },
+  {
+    "id": "M497",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：嗨，我是昨天拼车的那个女生"
+    ],
+    "text": "记得记得，谢谢你当时帮我提箱子，力气真大💪",
+    "goal": "具体化感谢，赋予对方价值感，避免泛泛而谈的客套"
+  },
+  {
+    "id": "M498",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：看你朋友圈发了自制蛋糕"
+    ],
+    "text": "翻车现场！本来想做慕斯，结果做成了砖头🧱",
+    "goal": "自曝短处拉近距离，邀请对方调侃，避免完美主义的高冷"
+  },
+  {
+    "id": "M499",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：刚才在咖啡店看到你用的电脑贴纸"
+    ],
+    "text": "哈哈，这是我最爱的独立乐队周边，你居然也认识？",
+    "goal": "惊喜于小众共鸣，强化同类人设，避免浅尝辄止的寒暄"
+  },
+  {
+    "id": "M500",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：（活动群加好友）你好，我是刚才提问的"
+    ],
+    "text": "你好！你问的角度很犀利，讲师后来还专门找我讨论",
+    "goal": "肯定对方专业能力，建立智力吸引，避免卑微的仰视姿态"
+  },
+  {
+    "id": "M501",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：刚才在公园看到你喂鸽子"
+    ],
+    "text": "它们太贪吃了，我包里的面包屑都被抢光了😂",
+    "goal": "描绘生动场景，展现爱心与童趣，避免评判行为的对错"
+  },
+  {
+    "id": "M502",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：嗨，我是隔壁公司经常一起等电梯的"
+    ],
+    "text": "原来是你！我说怎么每次电梯里都有股淡淡的香水味",
+    "goal": "巧妙赞美感官细节，打破陌生人壁垒，避免直接查问姓名"
+  },
+  {
+    "id": "M503",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：看你朋友圈在学吉他？"
+    ],
+    "text": "是的，目前只会弹《小星星》，手指都快磨破了",
+    "goal": "示弱求鼓励，展示坚持的品质，避免好为人师的指导冲动"
+  },
+  {
+    "id": "M504",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：刚才在书店看到你拿的那本小说"
+    ],
+    "text": "东野圭吾的新作！我刚看完结局，简直头皮发麻",
+    "goal": "情绪化表达引发好奇，制造悬念，避免剧透式的平铺直叙"
+  },
+  {
+    "id": "M505",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：刚才那个展的灯光设计确实有点意思"
+    ],
+    "text": "哈哈是吧！但我全程都在看地板，怕踩到电线😂",
+    "goal": "接住自嘲梗并延伸话题，避免只回表情包导致冷场"
+  },
+  {
+    "id": "M506",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚路过一家面包店，香味太罪恶了，我要进去买罪受了🥐",
+    "goal": "用美食诱惑建立轻松连接，切忌说教减肥或查户口"
+  },
+  {
+    "id": "M507",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：你朋友圈那只猫好可爱"
+    ],
+    "text": "它现在正趴在我键盘上睡觉，我一个字都打不了🙃",
+    "goal": "利用宠物场景制造画面感，引导分享生活细节而非夸猫"
+  },
+  {
+    "id": "M508",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [],
+    "text": "救命，这周的雨是不是要把城市淹了？鞋全湿了💦",
+    "goal": "共情天气抱怨，提供情绪价值或实用建议，别只回嗯嗯"
+  },
+  {
+    "id": "M509",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：你也喜欢听这种独立音乐？"
+    ],
+    "text": "对呀，特别是晚上开车的时候，感觉整个世界都慢了🚗",
+    "goal": "捕捉氛围关键词“晚上/开车”，营造私密聊天空间感"
+  },
+  {
+    "id": "M510",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚刚在便利店看到一种奇怪的薯片口味，你敢试吗🤔",
+    "goal": "发起低门槛互动挑战，激发好奇心，避免平淡问答"
+  },
+  {
+    "id": "M511",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：听说那家新开的咖啡店不错"
+    ],
+    "text": "我去过了！排队排到怀疑人生，但拿铁确实很绝☕️",
+    "goal": "肯定对方信息并补充独家体验，展现生活品味与真实感"
+  },
+  {
+    "id": "M512",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [],
+    "text": "今天被老板画的大饼噎住了，急需一杯奶茶续命🧋",
+    "goal": "适度暴露职场小情绪，寻求共鸣，避免过度负能量宣泄"
+  },
+  {
+    "id": "M513",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：看你照片是在海边？"
+    ],
+    "text": "嗯哼，风大到发型全乱，但海浪声真的超治愈🌊",
+    "goal": "描述感官体验而非单纯确认地点，引导分享旅行感受"
+  },
+  {
+    "id": "M514",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：你也养多肉？"
+    ],
+    "text": "曾经是，现在它们都变成了标本...我是植物杀手🥀",
+    "goal": "幽默化解尴尬经历，拉近距离，切忌炫耀自己养得好"
+  },
+  {
+    "id": "M515",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚健完身，感觉腿已经不是我的了，求夸奖💪",
+    "goal": "给予正向情绪反馈，调侃式鼓励，避免直男式健身指导"
+  },
+  {
+    "id": "M516",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：周末打算去哪玩？"
+    ],
+    "text": "在家躺平，和我的床进行一场深度灵魂交流🛌",
+    "goal": "接住宅家梗，寻找共同休闲方式，不要强行邀约外出"
+  },
+  {
+    "id": "M517",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [],
+    "text": "突然发现我们好像有共同好友？世界真小诶🌍",
+    "goal": "利用社交重叠建立信任，自然过渡到共同圈子话题"
+  },
+  {
+    "id": "M518",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：你头像这只狗好萌"
+    ],
+    "text": "哈哈，其实它是捡来的流浪狗，现在胖得像个球🐶",
+    "goal": "讲述背后小故事，展现爱心与幽默，避免只回谢谢"
+  },
+  {
+    "id": "M519",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [],
+    "text": "正在纠结晚饭吃沙拉还是火锅，内心两个小人在打架🥗🍲",
+    "goal": "参与决策过程，提供趣味建议，避免理性分析卡路里"
+  },
+  {
+    "id": "M520",
+    "battleground": "FIRST_OPEN_HOOK",
+    "stage": "approach",
+    "tone": "default",
+    "ctx": [
+      "我：你也喜欢看书？"
+    ],
+    "text": "最近在看悬疑小说，吓得我晚上不敢关灯睡觉📖",
+    "goal": "分享阅读情绪反应，制造轻微悬念，避免讨论文学理论"
+  },
+  {
+    "id": "M521",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：你平时周末都怎么安排？"
+    ],
+    "text": "别老查户口啦，你自己呢？周末是宅家派还是户外派？",
+    "goal": "化解被审问感，反向引导对方自我披露，建立平等交换氛围"
+  },
+  {
+    "id": "M522",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚健完身累瘫，感觉灵魂出窍。你最近有在运动吗？",
+    "goal": "展示自律高价值，用疲惫感拉近距离，自然切入健康话题"
+  },
+  {
+    "id": "M523",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：看你照片挺文艺的"
+    ],
+    "text": "哈哈那是照骗。其实我私底下是个重度社恐，只敢网上嗨。",
+    "goal": "适度自贬打破完美形象，制造反差萌，降低对方防御心理"
+  },
+  {
+    "id": "M524",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "救命，今天被老板画饼噎住了。求推荐一家治愈系甜品店！",
+    "goal": "暴露脆弱面寻求共鸣，通过求助建立互动，测试对方体贴度"
+  },
+  {
+    "id": "M525",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：你喜欢听什么歌？"
+    ],
+    "text": "看心情诶。下雨天喜欢爵士，加班时只听重金属解压。你呢？",
+    "goal": "展示多面性格与情绪调节能力，避免单一标签，引导共同喜好"
+  },
+  {
+    "id": "M526",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚看完《奥本海默》，后劲太大睡不着。你最近有看啥好片吗？",
+    "goal": "展示审美品味与思考深度，通过文化话题筛选同频灵魂"
+  },
+  {
+    "id": "M527",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：你会做饭吗？"
+    ],
+    "text": "只会煮泡面加蛋那种水平😂。不过我挑餐厅的眼光可是顶级的。",
+    "goal": "诚实承认短板但转移优势领域，展现生活情趣而非技能考核"
+  },
+  {
+    "id": "M528",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "路过花店没忍住买了一束洋甘菊。生活需要这点仪式感对吧？",
+    "goal": "展示热爱生活细节，传递积极情绪价值，观察对方对浪漫的态度"
+  },
+  {
+    "id": "M529",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：你性格怎么样？"
+    ],
+    "text": "熟人面前疯批，生人面前高冷。你觉得我像哪种？猜猜看~",
+    "goal": "拒绝枯燥定义，用游戏化互动增加趣味，引导对方投入精力猜测"
+  },
+  {
+    "id": "M530",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "正在纠结周末去爬山还是去看展。如果是你，你会选哪个？",
+    "goal": "抛出具体二选一难题，测试生活方式契合度，同时获取对方偏好"
+  },
+  {
+    "id": "M531",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：发了一张咖啡图"
+    ],
+    "text": "这拉花不错！不过我更爱手冲的果酸味。你是甜党还是苦党？",
+    "goal": "从细节切入展示专业度或偏好，通过口味差异开启轻松辩论"
+  },
+  {
+    "id": "M532",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚才在地铁上看到一只超可爱的柯基，心都化了。你喜欢狗吗？",
+    "goal": "分享瞬间心动时刻，展示爱心与观察力，宠物话题极易破冰"
+  },
+  {
+    "id": "M533",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：你平时爱看书吗？"
+    ],
+    "text": "买书如山倒，读书如抽丝🙈。最近在读《悉达多》，有点晦涩。",
+    "goal": "幽默自嘲阅读习惯，提及具体书名展示内涵，不装深沉"
+  },
+  {
+    "id": "M534",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "突然想去海边吹风了。你记忆里最舒服的一次旅行是哪？",
+    "goal": "营造画面感与向往感，引导对方分享美好回忆，建立情感连接"
+  },
+  {
+    "id": "M535",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：你怎么总不说话？"
+    ],
+    "text": "我在观察你的朋友圈呀，发现你是个隐藏的美食博主？",
+    "goal": "解释沉默原因并转化为关注，赞美对方隐性特质，化解尴尬"
+  },
+  {
+    "id": "M536",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "今晚月色真美，适合微醺。你喝酒的话，喜欢什么口感？",
+    "goal": "借用文学梗营造暧昧氛围，试探酒精接受度，铺垫线下邀约"
+  },
+  {
+    "id": "M537",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：你有什么特长？"
+    ],
+    "text": "特长是腿长……开玩笑的。其实我特别会整理收纳，强迫症晚期。",
+    "goal": "先用谐音梗活跃气氛，再展示生活技能，体现井井有条的特质"
+  },
+  {
+    "id": "M538",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "被同事安利了一家日料，说鳗鱼饭一绝。你是日料控吗？",
+    "goal": "分享具体美食体验，测试饮食兼容性，为未来约会埋下伏笔"
+  },
+  {
+    "id": "M539",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：你讨厌什么样的人？"
+    ],
+    "text": "虚伪和没边界感的吧。你呢？有没有什么绝对不能忍的雷点？",
+    "goal": "展示原则性与价值观，通过交换底线加深了解，避免踩雷"
+  },
+  {
+    "id": "M540",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚练完瑜伽，全身舒展。这种掌控身体的感觉真的很上瘾。",
+    "goal": "展示身心平衡状态，传递正能量，吸引同样注重生活质量的人"
+  },
+  {
+    "id": "M541",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：你单身多久了？"
+    ],
+    "text": "这个问题好直接😳。大概……享受独处有一阵子了。你呢？",
+    "goal": "优雅回避敏感数字，强调享受当下的状态，保持神秘与自尊"
+  },
+  {
+    "id": "M542",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "家里猫主子又把水杯推倒了，气得我想笑。你养宠物吗？",
+    "goal": "分享生活趣事，展示包容与幽默感，宠物是极佳的聊天介质"
+  },
+  {
+    "id": "M543",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：你理想型是什么样的？"
+    ],
+    "text": "以前看脸，现在看聊不聊得来。能接住我梗的人最加分。",
+    "goal": "更新择偶标准，强调精神共鸣，暗示对方需要展现幽默与机智"
+  },
+  {
+    "id": "M544",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "下班路上闻到桂花香，秋天真的来了。你最喜欢哪个季节？",
+    "goal": "调动感官体验，营造诗意氛围，通过季节偏好了解性格底色"
+  },
+  {
+    "id": "M545",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：你工作压力大吗？"
+    ],
+    "text": "还好，我是那种工作生活分得很开的人。下班就失联哈哈。",
+    "goal": "展示健康的边界感与生活态度，暗示自己懂得放松与享受"
+  },
+  {
+    "id": "M546",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "想学滑板，觉得酷酷的。但怕摔成狗。你有尝试过什么新爱好吗？",
+    "goal": "展示勇于尝试的一面，适当示弱增加真实感，鼓励对方分享经历"
+  },
+  {
+    "id": "M547",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：你平时几点睡？"
+    ],
+    "text": "熬夜冠军选手🏆。但在努力调整中。你是早睡早起养生派？",
+    "goal": "坦诚不良习惯但表达改进意愿，对比双方作息，寻找共同节奏"
+  },
+  {
+    "id": "M548",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚刷到一个很棒的独立摄影师作品，审美在线。你关注艺术吗？",
+    "goal": "展示高阶审美趣味，筛选精神层面契合度，提升对话格调"
+  },
+  {
+    "id": "M549",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：你为什么回这么慢？"
+    ],
+    "text": "因为在认真思考怎么回你呀，不想敷衍。是不是太隆重了？",
+    "goal": "将延迟转化为重视，提供情绪价值，巧妙化解潜在的不满"
+  },
+  {
+    "id": "M550",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "朋友送了一盒手工巧克力，太甜了吃不完。拯救一下？",
+    "goal": "制造轻微的物质互动机会，测试对方接受好意的态度，拉近关系"
+  },
+  {
+    "id": "M551",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：你觉得自己成熟吗？"
+    ],
+    "text": "心理上可能还住着个小孩，但办事还算靠谱吧。你觉得呢？",
+    "goal": "平衡童心与责任感，不盲目标榜成熟，保留一份天真与可靠"
+  },
+  {
+    "id": "M552",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "突然很想吃火锅，那种辣到流汗的痛快。你能吃辣吗？",
+    "goal": "表达强烈食欲与感官追求，测试口味匹配度，极具画面感"
+  },
+  {
+    "id": "M553",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：你最大的缺点是什么？"
+    ],
+    "text": "选择困难症晚期，点菜能纠结半小时。你有这个毛病吗？",
+    "goal": "选择无伤大雅的缺点自嘲，引发共鸣，避免沉重的人格剖析"
+  },
+  {
+    "id": "M554",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "在书店偶遇一本绝版书，运气爆棚。你相信缘分这东西吗？",
+    "goal": "分享幸运时刻，引入玄学或哲学话题，测试对方的世界观"
+  },
+  {
+    "id": "M555",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：你平时用什么社交软件多？"
+    ],
+    "text": "微信最多，毕竟要搬砖。小红书用来种草，抖音用来杀时间。",
+    "goal": "真实描绘数字生活轨迹，展示信息获取渠道，显得接地气"
+  },
+  {
+    "id": "M556",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "今天被路边的流浪猫碰瓷了，非要蹭我裤腿。它好像很喜欢我。",
+    "goal": "侧面展示亲和力与动物缘，通过第三方视角肯定自身魅力"
+  },
+  {
+    "id": "M557",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：你对未来有什么规划？"
+    ],
+    "text": "太宏大了吧😂。短期只想把英语捡起来，去趟冰岛看极光。",
+    "goal": "将宏大问题具体化为可执行的小目标，展示梦想与行动力"
+  },
+  {
+    "id": "M558",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚做完大扫除，看着窗明几净的房间，成就感满满。你爱收拾吗？",
+    "goal": "展示居家能力与秩序感，传递清爽利落的生活状态，加分项"
+  },
+  {
+    "id": "M559",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：你生气的时候什么样？"
+    ],
+    "text": "一般不说话，自己消化。除非触碰底线，那我会很冷静地离开。",
+    "goal": "展示情绪管理能力与原则性，不歇斯底里，体现成熟处理方式"
+  },
+  {
+    "id": "M560",
+    "battleground": "SELF_DISCLOSE_SWITCH",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "听到一首老歌，瞬间回到高中时代。你有哪首歌是你的青春？",
+    "goal": "触发怀旧情绪，通过音乐连接过去，深化情感层面的交流"
+  },
+  {
+    "id": "M561",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：刚下班，饿晕了"
+    ],
+    "text": "救命，这家轻食沙拉里居然只有三片菜叶，我是来吃草的吗？",
+    "goal": "共情吐槽外卖坑点，顺势邀约去吃顿好的补偿"
+  },
+  {
+    "id": "M562",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚才地铁上有个大哥的伞一直滴水，全滴我新鞋上了，心碎。",
+    "goal": "提供情绪价值安抚倒霉时刻，展示细心与关怀"
+  },
+  {
+    "id": "M563",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：在干嘛"
+    ],
+    "text": "在给主子剪指甲，它看我的眼神仿佛我在谋害亲夫。",
+    "goal": "借宠物趣事开启轻松话题，避免查户口式提问"
+  },
+  {
+    "id": "M564",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "Tony老师是不是对我有误解？我说修一点点，他给我修没了。",
+    "goal": "幽默化解尴尬造型，夸赞其依然好看或提供补救建议"
+  },
+  {
+    "id": "M565",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：周末天气不错"
+    ],
+    "text": "是不错，但我被床封印了，除非有奶茶解封咒。",
+    "goal": "接住懒惰梗，用奶茶或美食作为线下见面诱饵"
+  },
+  {
+    "id": "M566",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "这剧编剧脑子进水了吧，男主最后居然选了女二号？气死！",
+    "goal": "同步追剧情绪，展现共同价值观，延伸剧情讨论"
+  },
+  {
+    "id": "M567",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：今天好累"
+    ],
+    "text": "我也累瘫，感觉身体被掏空，只想躺平当咸鱼。",
+    "goal": "建立疲惫共鸣，避免说教，提供放松建议或陪伴感"
+  },
+  {
+    "id": "M568",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "公司楼下的咖啡机又坏了，今天的命是冰美式给的。",
+    "goal": "分享职场小确丧，展示生活细节，寻找共同喜好"
+  },
+  {
+    "id": "M569",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：你看这张图"
+    ],
+    "text": "哈哈这只柯基屁股好圆，好像刚出炉的面包啊。",
+    "goal": "保持童趣视角，延续可爱话题，拉近心理距离"
+  },
+  {
+    "id": "M570",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚试了新口红，显白是显白，就是喝水容易沾杯，尴尬。",
+    "goal": "关注女生妆容细节，给予肯定，避免直男式评判"
+  },
+  {
+    "id": "M571",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：在加班"
+    ],
+    "text": "惨，我还在改PPT，老板说要有“五彩斑斓的黑”。",
+    "goal": "调侃荒谬需求，站队同一阵营，提供情绪支持"
+  },
+  {
+    "id": "M572",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "下雨天没带伞，站在屋檐下怀疑人生，求安慰。",
+    "goal": "激发保护欲，提供即时关心或幽默化解窘境"
+  },
+  {
+    "id": "M573",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：推荐家餐厅"
+    ],
+    "text": "那家火锅排队太恐怖了，上次等了俩小时腿都麻了。",
+    "goal": "认可其顾虑，提出免排队方案或替换其他美味选项"
+  },
+  {
+    "id": "M574",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "家里蟑螂会飞！谁能告诉我为什么它会飞？！尖叫！",
+    "goal": "回应惊恐情绪，提供安全感或幽默转移注意力"
+  },
+  {
+    "id": "M575",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：早安"
+    ],
+    "text": "早什么早，闹钟响了三次才爬起来，困成狗。",
+    "goal": "理解起床困难症，用轻松语气开启一天互动"
+  },
+  {
+    "id": "M576",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚买的盲盒又是隐藏款以外的普通款，手气太差了。",
+    "goal": "安慰运气问题，分享自己的非酋经历或提议互换"
+  },
+  {
+    "id": "M577",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：在健身"
+    ],
+    "text": "厉害，我刚吃完炸鸡，罪恶感满满，明天一定减。",
+    "goal": "不制造身材焦虑，幽默接纳美食，保持轻松氛围"
+  },
+  {
+    "id": "M578",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "邻居装修电钻声震天响，我感觉脑浆都要被摇匀了。",
+    "goal": "共情噪音痛苦，提供降噪建议或转移话题分散注意"
+  },
+  {
+    "id": "M579",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：发张天空照"
+    ],
+    "text": "哇，这云好像棉花糖，看着就想咬一口，好治愈。",
+    "goal": "赞美审美与童心，营造浪漫或温馨的氛围感"
+  },
+  {
+    "id": "M580",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "手机掉马桶里了……虽然捞起来了，但心里有阴影。",
+    "goal": "处理突发囧事，用幽默化解尴尬，关心手机状况"
+  },
+  {
+    "id": "M581",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：周末去哪玩"
+    ],
+    "text": "不想去人挤人的地方，只想找个安静角落发呆。",
+    "goal": "尊重内向需求，推荐小众静谧地点，体现体贴"
+  },
+  {
+    "id": "M582",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "今天穿高跟鞋走了一天，脚已经不是我的了，求揉。",
+    "goal": "适度暧昧关心，提供实际缓解建议，避免过度轻浮"
+  },
+  {
+    "id": "M583",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：在看书"
+    ],
+    "text": "装什么文化人，我看你是在拍书皮发朋友圈吧？",
+    "goal": "识破小伎俩但不拆穿，幽默反击，增加互动趣味"
+  },
+  {
+    "id": "M584",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "超市买酸奶买一送一，结果两瓶都是明天过期，服气。",
+    "goal": "吐槽商家套路，展现生活智慧，引发共鸣笑声"
+  },
+  {
+    "id": "M585",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：在打游戏"
+    ],
+    "text": "别吵，我这局晋级赛，输了唯你是问！",
+    "goal": "配合紧张氛围，保持安静或加油，事后给予奖励"
+  },
+  {
+    "id": "M586",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚做的美甲刮头发，现在我是个静电球，烦死了。",
+    "goal": "关注生活小烦恼，提供实用小技巧或幽默安慰"
+  },
+  {
+    "id": "M587",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：想吃宵夜"
+    ],
+    "text": "这个点吃宵夜是魔鬼行为，但我灵魂已经同意了。",
+    "goal": "加入堕落联盟，推荐低负担美食或共同云进食"
+  },
+  {
+    "id": "M588",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "快递小哥把我包裹放菜鸟驿站最里面，找得我腰疼。",
+    "goal": "同情体力劳动，分享类似经历，拉近生活距离"
+  },
+  {
+    "id": "M589",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：在开会"
+    ],
+    "text": "摸鱼愉快，我在下面偷偷刷淘宝，老板在上面念经。",
+    "goal": "共享秘密快乐，保持低调互动，避免暴露风险"
+  },
+  {
+    "id": "M590",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "洗脸发现长痘了，是不是最近熬夜太多？在线等急。",
+    "goal": "提供护肤建议或安慰，避免指责生活习惯，表关心"
+  },
+  {
+    "id": "M591",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：发首歌"
+    ],
+    "text": "这歌前奏一响我就哭了，想起以前的事，哎。",
+    "goal": "敏锐捕捉情绪变化，温柔倾听，不急于追问细节"
+  },
+  {
+    "id": "M592",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "公交车坐过站了，还要走回去，今天水逆实锤。",
+    "goal": "安慰迷路窘境，提供陪伴感或幽默化解负面情绪"
+  },
+  {
+    "id": "M593",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：在做饭"
+    ],
+    "text": "黑暗料理界新星诞生，这菜颜色怎么有点不对劲？",
+    "goal": "鼓励尝试精神，幽默评价菜品，避免打击自信心"
+  },
+  {
+    "id": "M594",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "商场空调开太足，冻得瑟瑟发抖，求温暖抱抱。",
+    "goal": "回应求暖信号，提供虚拟拥抱或建议添衣，显体贴"
+  },
+  {
+    "id": "M595",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：在拍照"
+    ],
+    "text": "这张显得脸好大，能不能帮我P瘦点，急！",
+    "goal": "爽快答应修图请求，夸赞原图也美，提供情绪价值"
+  },
+  {
+    "id": "M596",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "捡到一只流浪猫，脏兮兮的但眼睛好亮，怎么办？",
+    "goal": "激发爱心，提供救助建议，展现责任感与善良"
+  },
+  {
+    "id": "M597",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：在出差"
+    ],
+    "text": "酒店枕头太高，脖子要断了，想家里的床。",
+    "goal": "共情不适感，分享助眠技巧，表达想念与关怀"
+  },
+  {
+    "id": "M598",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "健身房教练一直推销课，我尴尬得想原地消失。",
+    "goal": "站队反感推销，提供拒绝话术，减轻社交压力"
+  },
+  {
+    "id": "M599",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：在逛街"
+    ],
+    "text": "这件衣服好看是好看，就是价格让我清醒了。",
+    "goal": "认同性价比考量，幽默调侃贫穷，或寻找平替"
+  },
+  {
+    "id": "M600",
+    "battleground": "DAILY_BANTER_HOOK",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "耳机线缠在一起解不开，强迫症要犯了，救命。",
+    "goal": "提供解压方法，或调侃这是生活的结，轻松互动"
+  }
+]

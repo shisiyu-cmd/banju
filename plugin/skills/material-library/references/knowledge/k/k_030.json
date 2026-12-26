@@ -1,0 +1,493 @@
+[
+ {
+  "id": "K1472",
+  "text": "当与对方尚无基本熟悉感与信任基础时，切忌急于逼近或提出高压力要求，应先营造轻松氛围再寻机推进。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1473",
+  "text": "当双方尚未建立稳固信任连接时，避免急切讨好或把话说得过满，维持从容节奏等待自然靠近。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1474",
+  "text": "当某类网络表达短时走红又迅速受限时，先审视传播机制与既有诉求，切忌将其孤立视为偶然词汇现象。",
+  "stages": [
+   "online",
+   "conflict"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1475",
+  "text": "当反复出现相似的舆论冲突循环时，不只盯住表层涉事个体，更要审视算法分发与剪辑放大的外部环境推力。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1476",
+  "text": "当内容出现可见度变化或限流提示时，客观区分常规合规底线与语境敏感差异，理性评估讨论走向的实际成因。",
+  "stages": [
+   "online",
+   "conflict"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1477",
+  "text": "当舆论风向随新信息披露剧烈反转时，复盘整个传播与认知机制，防止只是把宣泄对象从一方换到另一方。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1478",
+  "text": "当网络话题热度在短时间内剧烈起伏时，还原自然记录与后续处置的完整时间线，不做脱离背景的线性推论。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1479",
+  "text": "当进行阶段性线上复盘容易陷入细节纠结时，采取抓大放小原则，优先排查急切追问、长篇自证或盲目投入问题。",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1480",
+  "text": "当在社交平台发表言论或线下参与公开活动时，应具备基本的声誉留痕意识，既尊重他人也妥善维护彼此的体面边界。",
+  "stages": [
+   "online",
+   "longterm"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1481",
+  "text": "当沉迷死记硬背现成段子时易显得生硬做作，只要大方向踩准轮流关心、自述与交集的节奏，内容完全可即兴发挥。",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1482",
+  "text": "当面对难以掌控的邀约或关系走向感到焦虑时，坚持尽人事而顺其自然的态度，避免过度控制引发情绪内耗。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1483",
+  "text": "当研习他人聊天示范总只记住孤立金句时，把注意力放回对方反应与前后语境衔接，理解为何这样接。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1484",
+  "text": "当线上互动进入熟悉阶段时，须严守不流露急切企图、热情不过度压过对方、不刻意吹嘘炫耀的三条社交底线。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1485",
+  "text": "当刷到碎片化截图或情绪化剪辑时，先还原完整前后语境与事实脉络，切忌先预设立场再去片面拼凑论据。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1486",
+  "text": "当轻松的圈层互动因外部限制转向严肃讨论时，区分原本调侃语境与规则边界，避免把话题无限拔高为群体对立。",
+  "stages": [
+   "online",
+   "conflict"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1487",
+  "text": "当准备推进线下见面或深入交往时，审慎核对对方的年龄、身份与行程说明，警惕信息不对称带来的隐患。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1488",
+  "text": "当双方已建立较强情绪连接却面临异地或时间限制时，务实拆解出行与时间顾虑，区分情绪抗拒与客观困难。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1489",
+  "text": "当发现自己生硬模仿夸张话术导致聊天紧绷变形时，回归贴合自身真实能量与性格的表达，追求长期自然松弛。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1490",
+  "text": "当开启新网聊不知如何落笔时，按简单问候激活、问句近况再发个人生活切片三步推进，切忌硬编段子或翻旧动态。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1491",
+  "text": "当仅见一句截取言论或局部画面时，耐心核查时间线与多方陈述，不把缺乏完整语境的个人推测当成既定事实。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1492",
+  "text": "当在社交软件或初识聊天想拉近距离时，应避免暴露住址、敏感隐私或财物细节，守住个人安全底线。",
+  "stages": [
+   "online",
+   "approach"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1493",
+  "text": "当刚聊得投机就急着把所有底牌与执念一次性摊开时，应克制倾诉欲并保留留白，避免过早耗尽新鲜感。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1494",
+  "text": "当持续询问对方生活细节超过两句时，极易带来被盘问的边界压力，应及时停下提问并切回分享自身日常或共同交集。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1495",
+  "text": "当习惯以对方回复快慢或世俗条件来衡量自我价值时，应转向以自身感受、原则坚守与日常成长作为核心标尺。",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1496",
+  "text": "当遇到高举绝对正义旗号放大矛盾的内容时，冷静审视输出者的流量与情绪引导动机，不被群体愤怒牵着走。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1497",
+  "text": "当对方长期回避实质见面却反复以考验诚意为由索要钱物时，须警惕沉没成本绑架并及时设限止损。",
+  "stages": [
+   "online",
+   "conflict"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1498",
+  "text": "布置线上社交主页和日常表达时，保持真实干净有质感，避免虚假修饰并在涉及隐私与生活空间时守住安全边界。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1499",
+  "text": "当温和的日常表达因触及既有习惯引发关注升级时，应追溯符号建立与外部干预的演进脉络，保持冷静观察。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1500",
+  "text": "当线上初识容易刚开场就被冷处理时，先打磨自然干净且有生活质感的日常呈现，不靠生硬摆拍掩饰短板。",
+  "stages": [
+   "online",
+   "approach"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1501",
+  "text": "当处于纯线上学习与沟通准备阶段时，重点放在建立整体认知与基础表达能力上，不急于求成去抠过于琐碎的技巧。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1502",
+  "text": "当不同主体发出相似日常调侃却遭遇截然不同反馈时，应客观分析话语预设与敏感阈值差异，避免情绪盲从。",
+  "stages": [
+   "online",
+   "conflict"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1503",
+  "text": "当日常打理个人网络形象与生活记录时，贵在自然干净且富有真实质感，切忌为博关注而刻意虚假包装。",
+  "stages": [
+   "online",
+   "approach"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1504",
+  "text": "当建设个人形象与线上动态时，切忌靠虚假人设或违心吹嘘换取见面机会，以免线下相处时言行割裂导致好感骤降。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1505",
+  "text": "当情绪容易随单一对象的回复剧烈波动时，把安全感锚定在独立生活、个人兴趣与多元社交支持上。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1506",
+  "text": "当对刚认识的人产生强烈好感与期待时，注意克制过度脑补与幻想，以现实相处反馈为准避免落差出现时情绪大幅波动。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1507",
+  "text": "当网聊中急于推进关系而想开擦边玩笑或过度吹捧时，立刻克制急切心态与过度热情，避免显得不够真诚。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1508",
+  "text": "当通过街头或陌生场景结识防备心较强对象时，线上切忌开低俗玩笑或强行调情升级，以免触发戒备被直接疏远。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1509",
+  "text": "当线上开场频频遇冷且缺乏延续话题时，应先优化个人主页的真实生活动态呈现，用自然质感降低对方的沟通防备。",
+  "stages": [
+   "online",
+   "approach"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1510",
+  "text": "当条件允许且对方摇摆难定行程时，可用简短语音通话替代纯文字交流，传递真实感并降低爽约概率。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1511",
+  "text": "当敲定见面时间后立下守时约定遭对方调侃时，切忌慌乱示弱，应不卑不亢说明守时是对彼此时间的基本尊重。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1512",
+  "text": "当打理线上个人主页与日常形象呈现时，追求自然随性与得体审美质感，不靠浮夸堆砌或脱离现实的虚构人设吸引人。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1513",
+  "text": "当被误解或试探时感到急于辩白，克制连珠炮式解释来龙去脉的冲动，用简短平淡的表态避免显得心虚防御。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1514",
+  "text": "当临近正式约会前需要确认双方行程时，可用轻松调侃的方式提醒对方别放鸽子，以温和契约强化彼此履约共识。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1515",
+  "text": "当高防备对象在初期输出择偶标准或释放试探时，保持真诚稳重并适当留白，重点展示干净生活状态以建立安全感。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1516",
+  "text": "当线上或线下交流刚刚展开时，刻意控制需求感与热情投放，留出适度空白与各自独立空间。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1517",
+  "text": "线上呈现个人状态时保持干净自然、拒绝虚假美化，同时在涉及个人真实身份、住址或财务隐私时注意分寸与保护。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1518",
+  "text": "当模仿强势语气却在对方延迟回复时内心焦虑，应警觉自己只学了话术外壳，需回头修炼内在真正的松弛定力。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1519",
+  "text": "当对方发布带模糊对比意味的社交动态时，切忌吃醋质问是否与别人同行或冷嘲热讽，避免暴露极高需求感与小气。",
+  "stages": [
+   "online",
+   "conflict"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1520",
+  "text": "当线上纯文字沟通容易因缺乏语气线索而显得被动或误解时，改用简洁文字或简短语音传递当下的平稳态度。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1521",
+  "text": "当聊天前脑中不断冒出担心说错话的自我限制念头时，放下繁琐教条并回归自然礼貌的表达，避免过度紧绷导致动作变形。",
+  "stages": [
+   "online",
+   "approach"
+  ],
+  "primary": "online",
+  "scene": "online"
+ }
+]

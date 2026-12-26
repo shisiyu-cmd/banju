@@ -1,0 +1,66 @@
+# 依赖与构建产物
+node_modules/
+dist/
+dist-pages/
+dist-internal/
+.tmp-worker-build/
+*.tsbuildinfo
+
+# 临时工作区（每次跑测试都会生成一堆）
+.tmp/
+tmp[0-9a-z_]*/
+mrw-test-*/
+banju-repro-*/
+__pycache__/
+*.pyc
+
+# 本机工具与缓存
+.tools/
+.npm-cache/
+.npmcache/
+.wrangler/
+.wrangler-cache/
+.wrangler-cfg/
+.wrangler-data/
+
+# 本地密钥与运行时数据（绝不进仓库）
+_oc.cfg
+_oc_out.txt
+_metrics.json
+_cdp2.js
+_fx1.py
+data/runtime/
+data/*.log
+*.log
+deploy/worker/.admin-key
+deploy/SECRETS.local.md
+
+# 本地测试临时目录
+tests/mrw-test-*/
+
+# 本地密钥（2026-11-25 审查：这些曾被误跟踪，已 git rm --cached）
+config.local.json
+deploy/worker/.brevo-key
+deploy/worker/.turnstile-secret
+data/tls/key.pem
+data/tls/cert.pem
+web/.checks/
+
+# 评测产物（baseline 要的 runs 是临时的）
+eval/runs/
+web/.parity/
+
+docs/HANDOFF-SECRETS.md
+
+docs/transcripts/**/*.json
+
+# 桌面客户端构建产物
+desktop/node_modules/
+desktop/web-dist/
+desktop/dist/
+
+# 微调私有数据与权重产物（仅保留脚本与笔记本）
+finetune/data/
+finetune/data_v2/
+finetune/outputs/
+finetune/*.zip

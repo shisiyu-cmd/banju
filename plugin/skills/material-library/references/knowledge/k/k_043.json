@@ -1,0 +1,498 @@
+[
+ {
+  "id": "K2122",
+  "text": "当对方在社交动态晒出画作时，不必被专业表象吓退，只需掌握基础画种常识即可轻松接话。",
+  "stages": [
+   "online",
+   "approach"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K2123",
+  "text": "当确定男士底妆色号拿捏不准时，优先选用比最白色略暗一度的次白色号，为后续轮廓阴影留出余量。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2124",
+  "text": "当任何一方存在口腔溃疡、牙龈出血或皮肤破损时，坚决避开高风险体液接触，守住健康底线。",
+  "stages": [
+   "close",
+   "base"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K2125",
+  "text": "当邀约对方到家中玩游戏被婉拒没天赋时，顺势表示自己也刚上手并提前递出赢了算巾帼不让须眉的台阶。",
+  "stages": [
+   "td",
+   "offline"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K2126",
+  "text": "当因私下越界找小鲜肉导致高投入对象删联断交时，先评估核心利益与筹码，别盲目低姿态急着挽回。",
+  "stages": [
+   "conflict",
+   "recover"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2127",
+  "text": "当暧昧升温后对方突然单方面删除好友却未拉黑时，判断其多为顾忌形象而非彻底厌恶，不必慌张自贬。",
+  "stages": [
+   "recover",
+   "online"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K2128",
+  "text": "当对伴侣进行物质赠予或发红包时，应将其作为亲密确立后分享爱意的表达，切忌把金钱投入当交易筹码。",
+  "stages": [
+   "longterm",
+   "close"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2129",
+  "text": "当评估对方风格是否开放时，应把普通耳钉视为日常装饰，重点留意唇钉、鼻环或舌钉等个性穿孔。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K2130",
+  "text": "当多数人按套路盘问星座年龄时，刻意跳过常规问答反而能勾起好奇，借无厘头调侃制造乐趣。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K2131",
+  "text": "当聊到生日星座或对视眼神时，顺势把眼神与睫毛夸出妩媚魅力，并将好色重新定义为单纯欣赏美好。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K2132",
+  "text": "当聊到云南等文艺旅行地时，结合苍山洱海与客栈奇遇讲画面感故事，营造浪漫向往的情绪共鸣。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K2133",
+  "text": "当在健身房或高尔夫球场取景拍摄时，严禁穿无关便装硬拍，应直接换上对应运动装备凸显真实感。",
+  "stages": [
+   "base",
+   "online"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2134",
+  "text": "当自身口腔条件偏宽厚或偏纤细时，分别采用卷起轻扫与中缝轻撩方式且勿过度伸展舌根。",
+  "stages": [
+   "close",
+   "longterm"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K2135",
+  "text": "当在私密住处摆放具有暧昧联想的物件时，应明确道具只是助兴与台阶，核心仍在自身个性与松弛状态。",
+  "stages": [
+   "td",
+   "base"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K2136",
+  "text": "当怀疑对方同时和多人暧昧试图查手机时，明白管控无法留住人心，及时止损比盯梢更有效。",
+  "stages": [
+   "conflict",
+   "longterm"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2137",
+  "text": "当曾亲密又吵架断联的对象在动态晒出你的侧脸时，可视作重启窗口的明确信号，直接联系并邀约见面。",
+  "stages": [
+   "recover",
+   "online"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K2138",
+  "text": "当消费观念与当下生活阶段产生剧烈冲突时，分清日常节俭与场合体面的界限，减少琐碎消耗。",
+  "stages": [
+   "longterm",
+   "offline"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2139",
+  "text": "当在日常居住周边活动时，应把超市或楼下等生活场景作为自然认识契机，避开竞争激烈的红海场所。",
+  "stages": [
+   "approach",
+   "base"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K2140",
+  "text": "当发现女生的社交好友数量精简克制时，理解她注重筛选高质量关系并相应提升自身聊天质感。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K2141",
+  "text": "当两名女生在双人约会中途结伴去洗手间时，预判她们正在私下商讨对比谁占主导，现场稳住自身从容气场。",
+  "stages": [
+   "offline",
+   "close"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K2142",
+  "text": "当对方反问你究竟是没车还是不愿接时，两头不沾地说明车在外地且自己有接人标准，既保体面又立规矩。",
+  "stages": [
+   "online",
+   "conflict"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K2143",
+  "text": "当单眼皮或内双准备出镜拍摄时，借助双眼皮贴放大眼眶并提亮眼神，避免半睁眼或无神状态出片。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2144",
+  "text": "当排查亲密健康风险发现疑似硬下疳或粉红水泡等异常时，清醒识别潜在传染隐患并拒绝接触。",
+  "stages": [
+   "close",
+   "base"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K2145",
+  "text": "当需要运用画面植入与张力技巧时，务必集中放在对方已释放窗口的诱惑推进期，把力气放在关键处。",
+  "stages": [
+   "td",
+   "online"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K2146",
+  "text": "当被追问还喜欢多少其他异性时，坦然承认欣赏多元的同时划分专属等级，既显得诚实又突显其唯一。",
+  "stages": [
+   "conflict",
+   "connect"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2147",
+  "text": "当间隔很久重新开口怕显得目的太强时，优先选择本地新闻、热门电影等第三方话题自然开场。",
+  "stages": [
+   "recover",
+   "online"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K2148",
+  "text": "当面对社会阅历丰富的女性时，须借由父母亲友的日常口碑为你做靠谱背书而非单靠嘴说。",
+  "stages": [
+   "longterm",
+   "base"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2149",
+  "text": "当在人流密集且有旁人注视的封闭空间想退缩时，鼓起勇气完成首次开口，这种抗压执行力能直接迁移到日常。",
+  "stages": [
+   "approach",
+   "base"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K2150",
+  "text": "当了解对方家庭成长背景时，可通过其父母收入与家务分工判断其伴侣分工观，避免陷入单向期望错配。",
+  "stages": [
+   "connect",
+   "longterm"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K2151",
+  "text": "当谈及物质追求与奋斗意义时，把赚钱诠释为买回时间与体验自由，显露独立格局。",
+  "stages": [
+   "offline",
+   "base"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K2152",
+  "text": "当对方吐槽热门去处拥堵排队时，顺势将其归因于人气旺保持正向氛围。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K2153",
+  "text": "当挑选粉底液准备兼顾修容时，别盲目选贴近原肤色的自然款，以免两边打暗影后整体反而发黑显土。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2154",
+  "text": "当双方已经走到居家独处阶段时，不必刻意铺张昂贵酒水，用简单啤酒外卖与影视氛围即可自然推进亲密。",
+  "stages": [
+   "close",
+   "offline"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K2155",
+  "text": "当对方在独处时用直白炙热、充满占有欲的目光紧盯你时，说明她已被明显吸引，可大胆推进氛围。",
+  "stages": [
+   "td",
+   "close"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K2156",
+  "text": "当与朋友发生借贷或琐事争执产生矛盾时，切忌将争吵截图公之于众，否则极易令好感对象瞬间疏远。",
+  "stages": [
+   "conflict",
+   "online"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2157",
+  "text": "当久未联系的好友发了亮眼动态时，不要只点赞留评充当看客，直接私聊切入互动建立实质连接。",
+  "stages": [
+   "recover",
+   "online"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K2158",
+  "text": "当打算与高颜值对象发展稳定长久的关系时，务必具备稳定的职业与经济实力，作为维系关系的安全底气。",
+  "stages": [
+   "longterm",
+   "base"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2159",
+  "text": "当对方在手腕、指节或背部带有明显或隐蔽纹身时，往往代表其性格偏外放，但仍需结合当下互动判断。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K2160",
+  "text": "当对方频繁痛斥前任骗钱或抱怨过往情伤时，说明其戒备心极强，切忌轻信空口承诺并过早妥协边界。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K2161",
+  "text": "当在约会中表达心意或描绘日常照顾画面时，舍弃烛光晚餐等俗套桥段，改用鲜花配冰美式等反差细节制造记忆点。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K2162",
+  "text": "当女生以更喜欢影院氛围来婉拒去家中时，先拍一张整洁有格调的居家照打消安全与环境顾虑，而非硬劝。",
+  "stages": [
+   "online",
+   "close"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K2163",
+  "text": "当发现贴头皮发型显得脸大又显老时，洗吹夹蓬颅顶制造头包脸视觉，立刻显脸小且减龄。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2164",
+  "text": "当聚会互动只顾着机械肢体接触时，往往难促成关系质变，核心仍在提升自身吸引力。",
+  "stages": [
+   "close",
+   "offline"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K2165",
+  "text": "当自身居住空间较小或距离市区偏远时，切勿主动贬低环境或抱怨路途，保持坦然自信才不破坏氛围。",
+  "stages": [
+   "td",
+   "offline"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K2166",
+  "text": "当对方拿别人男友送昂贵礼物来试探你的诚意时，跳出金额高低对比，从拥有多少与愿给多少的心意维度破局。",
+  "stages": [
+   "conflict",
+   "longterm"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2167",
+  "text": "当现有联系人邀约全被拒绝时，不要在一棵树上硬耗，应立即回到前端优化形象照并拓展新渠道。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K2168",
+  "text": "当面对传统责任分工变化的新环境时，不再把单方面兜底当作吸引筹码，转而建立基于个人魅力的平等关系。",
+  "stages": [
+   "longterm",
+   "base"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2169",
+  "text": "当在夜场面对被众人追捧的高人气女生时，以松弛自足的高能量气场切入，才能从众多竞争者中脱颖而出。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K2170",
+  "text": "当深夜深聊触及过往困境时，坦然分享独自扛过低谷的经历，展现韧性而非卖惨求怜。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K2171",
+  "text": "当女生穿着高跟鞋准备结束外场活动时，无论距离多近都直接打车接送，避免步行劳累消磨她的情绪与体力。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ }
+]

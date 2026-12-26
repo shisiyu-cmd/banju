@@ -1,0 +1,26 @@
+# 构建上下文里不需要的东西。
+#
+# 这些加起来比代码本身大得多：node_modules 几百 MB、data 里是真实用户数据、
+# .git 是历史。全塞进构建上下文会慢，而且**会把用户数据打进镜像层** ——
+# 那个层是推得出去的。
+.git
+.gitignore
+data/
+node_modules/
+web/node_modules/
+web/.npm-cache/
+.tools/
+__pycache__/
+*.pyc
+*.log
+# 只排除根目录的 dist/（历史发布包）。
+# **不要**写成 `dist` 之外的通配（比如 `**/dist`）—— web/dist 是前端构建产物，
+# 镜像必须要它，`COPY web/dist/` 拿不到就直接构建失败。
+/dist/
+!web/dist/
+config.local.json
+experiments/
+research/
+tests/
+启动.bat
+build-web.bat

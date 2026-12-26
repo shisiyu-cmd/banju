@@ -1,0 +1,502 @@
+[
+ {
+  "id": "K1022",
+  "text": "当把每一次沟通当成单方面面试考核而紧绷时，应切换为双向探索与彼此筛选的视角，不因对方随口一句否定自己。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1023",
+  "text": "当自身背负离异或家庭重组等敏感过往时，切忌在毫无感情基础的初识阶段生硬摊牌，以免直接吓退对方。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1024",
+  "text": "当只顾堆砌外在条件却忽略相处感受时，意识到条件只是起点而非全部，真正决定位势的是日常分寸。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1025",
+  "text": "当面临用虚假人设包装或隐蔽话术诱导对方让步的冲动时，须守住不欺骗不贬低的伦理底线，避免透支自身信誉。",
+  "stages": [
+   "connect",
+   "close"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1026",
+  "text": "当他人记录日常疲惫或倾诉辛苦时，保持与自身一致的包容尺度，不预先带着猜疑与挑剔去审视正常表达。",
+  "stages": [
+   "connect",
+   "longterm"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1027",
+  "text": "当在推进互动过程中想要走捷径换取即时认可时，应放弃急于求成的心态，在平稳沟通中建立彼此真实的信任基础。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1028",
+  "text": "当遇到特别心动的对象时，别因在乎就推翻原有原则或过度特殊化迎合，应维持平时自然稳定的步调。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1029",
+  "text": "当察觉精力分配向某段关系严重倾斜时，及时回归日常工作与个人生活主线，防止内在定力被单次沟通左右。",
+  "stages": [
+   "connect",
+   "recover"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1030",
+  "text": "当发现自己总想借小动作或指令试探对方是否配合时，应警惕背后的寻求认可心态，切忌紧盯脸色随波逐流。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1031",
+  "text": "当因仰慕对方条件而产生不能失去的紧迫感时，应警惕迎合与自我贬低惯性，守住自身独立分量与时间安排。",
+  "stages": [
+   "connect",
+   "base"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1032",
+  "text": "当互动没有按预设脚本发展而产生挫败或焦虑时，应主动接纳人际交往中的自然不确定性，放弃强求对方按剧本回应。",
+  "stages": [
+   "connect",
+   "base"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1033",
+  "text": "当实战互动中出现局部冷场或局部不顺时，不要将其夸大为彻底失败而自我否定，保持松弛度观察反馈并在后续稳步微调。",
+  "stages": [
+   "connect",
+   "recover"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1034",
+  "text": "当交流中被问及所在学校或常驻身份时，如实说明自身旅游或出差情况，不用虚假身份去迎合套近乎。",
+  "stages": [
+   "connect",
+   "approach"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1035",
+  "text": "当察觉自己因害怕对方生气或怕失去机会而想用物质顺从换取关系时，立刻警觉并重申自身原则，不做无底线退让。",
+  "stages": [
+   "connect",
+   "conflict"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1036",
+  "text": "当互动中分享欲过盛想要倒出全部过往经历时，有意识地适度留白与点到为止，不为博取关注而过度倾诉隐私。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1037",
+  "text": "当尚未建立深层信任而想靠倾诉隐私换理解时，应停止过度剖析过往，避免把敏感话题摆上台面陷入被动评判。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1038",
+  "text": "当想降低亲密关系中的单向物质消耗时，应跳出纯粹的财物交换逻辑，以独立人格与松弛状态建立真实连接。",
+  "stages": [
+   "connect",
+   "base"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1039",
+  "text": "当发现自己在互动中不断揣测对方脸色并小心解释时，应立刻停下内心戏，把注意力拉回当下对话内容与自身感受。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1040",
+  "text": "当推进一段关系或考虑深入绑定时，不可轻信口头承诺，应重点观察对方长期行为与过往承诺是否保持真实一致。",
+  "stages": [
+   "connect",
+   "td"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1041",
+  "text": "当困惑为何自己付出真心却换不来情绪价值时，应先反观是否已建立基础好感，因正向滤镜只在吸引之后生效。",
+  "stages": [
+   "connect",
+   "base"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1042",
+  "text": "当仅靠请客送礼维持关系热度时，吸引到的只是对方的利益权衡，一旦停止投入或遇条件更优者便极易疏远。",
+  "stages": [
+   "connect",
+   "longterm"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1043",
+  "text": "当刻意摆出强势姿态换取对方认可时，停止表演型应对，避免结果落空后陷入更深的自我怀疑。",
+  "stages": [
+   "connect",
+   "approach"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1044",
+  "text": "当在街头意外遇到曾认识或有过联系的交集对象时，以轻松不拧巴的态度自然寒暄，顺其自然推进或留白。",
+  "stages": [
+   "connect",
+   "recover"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1045",
+  "text": "当套用过往沟通或情绪调节经验时，先结合当下的关系阶段、对方心理承受力与公序良俗灵活调整，不生搬硬套。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1046",
+  "text": "当对方主动询问对她的印象如何时，应真诚肯定其性格与气质闪光点，同时保持三分留白避免过度吹捧交出全部底牌。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1047",
+  "text": "当客观经济条件较好却在互动中眼神闪躲、过度讨好时，仍会传递缺乏底气的信号，务必先稳住内在从容姿态。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1048",
+  "text": "当表达自身生活状态与劳动感受时，用平和具体的日常陈述替代相互指责的情绪宣泄，守住理性沟通基调。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1049",
+  "text": "当对方公开表达迎合主流期待时，多观察其实际互动中的行为动机，不轻信单一表面标签或人设。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1050",
+  "text": "当过度担忧对方是否开心或喜欢自己时，应运用课题分离划清界限，对方情绪归对方负责而自己只守好尊重底线。",
+  "stages": [
+   "connect",
+   "base"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1051",
+  "text": "当试图靠一味顺从或提供廉价安全感来换取推进时，改为守住自身独立节奏与从容姿态以维持吸引张力。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1052",
+  "text": "当推进关系发现自己在持续单向投入精力时，主动收束步调并回归个人生活重心，通过保持独立性恢复健康的互动张力。",
+  "stages": [
+   "connect",
+   "recover"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1053",
+  "text": "当交流中出现方言口音差异或词汇听不懂时，保持幽默大方与冷静坦然化解尴尬，切忌慌乱冷场或急躁。",
+  "stages": [
+   "connect",
+   "approach"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1054",
+  "text": "当尚未建立扎实信任而对方要求先付款或代付费用时，应坚守钱财与原则底线，不因怕麻烦而妥协退让。",
+  "stages": [
+   "connect",
+   "conflict"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1055",
+  "text": "当发觉自己在群体中总靠刻意扮丑逗乐换取关注时，应停止这种自我矮化，以独立坦荡的态度赢得真正平视的尊重。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1056",
+  "text": "当展现果断主见后发现氛围偏硬时，应及时切换共情与照顾情绪的柔和一面，在进退间保持刚柔平衡。",
+  "stages": [
+   "connect",
+   "close"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1057",
+  "text": "当打开话匣子准备延续线下破冰对话时，围绕城市印象、出行体验或现场见闻自然切入，忌生硬背诵套话。",
+  "stages": [
+   "connect",
+   "approach"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1058",
+  "text": "当误以为具备物质或外形条件就能自动占优时，应转而在相处中展现从容底气与清晰底线，避免因过度迁就陷入被动。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1059",
+  "text": "当关系从指导或工作配合转向亲密相处时，切勿因熟悉而放弃原有节奏，仍需保持清晰原则与独立主见。",
+  "stages": [
+   "connect",
+   "close"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1060",
+  "text": "当内心强烈喜欢某位条件出众的对象时，保持欣赏之余的从容与自信，不把喜欢等同于自我矮化或丢掉原有原则。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1061",
+  "text": "当在关系中要么把全部精力押在对方身上要么彻底封闭失联时，应调整相处节奏，在保持合理沟通的同时留出独立空间。",
+  "stages": [
+   "connect",
+   "longterm"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1062",
+  "text": "当需要进一步拉近彼此心理距离却不知如何延展话题时，结合城市饮食特色与跨城旅行趣闻展开轻松调侃。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1063",
+  "text": "当凭借情绪共鸣迅速制造出热烈心动感时，应清醒认识到这只是关系切入点，仍需用真实性格与担当承接后续相处。",
+  "stages": [
+   "connect",
+   "td"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1064",
+  "text": "当发现对话变成单向打听对方年龄或学校时，立刻停止审讯式盘问，穿插分享自己的真实工作或生活经历。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1065",
+  "text": "当面对很有好感的对象而下意识想委曲求全迁就对方时，守住不卑不亢的底线，不靠丢弃原则与自尊换取关注。",
+  "stages": [
+   "connect",
+   "longterm"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1066",
+  "text": "当对方刻意提及他人追求或制造外部对比以试探反应时，切忌嫉妒急躁或急于争辩，应保持情绪平稳不被带偏节奏。",
+  "stages": [
+   "connect",
+   "conflict"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1067",
+  "text": "当掌握技巧后容易兴奋示好又突然生硬冷落时，停止情绪摇摆，用平和自然的距离微调维持状态连贯。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1068",
+  "text": "当发现自己把全部注意力与情绪都绑在单一互动上时，主动保留个人时间与生活安排，维持应有的分量与边界。",
+  "stages": [
+   "connect",
+   "longterm"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1069",
+  "text": "当发现自己外在条件不差却仍被对方理性观望评估时，应放下条件堆砌思维，转而营造轻松的情绪共鸣与张力。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1070",
+  "text": "当习惯用无条件退让或顺从去换取对方接纳时，立刻校准沟通姿态，用清晰的个人边界重建平等位势。",
+  "stages": [
+   "connect",
+   "longterm"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1071",
+  "text": "当因为急于推进关系而想牺牲个人作息硬撑迎合时，守住时间边界与生活秩序，不靠透支自己换取短期顺畅。",
+  "stages": [
+   "connect",
+   "base"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ }
+]

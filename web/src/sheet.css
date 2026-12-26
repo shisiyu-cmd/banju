@@ -1,0 +1,118 @@
+/* ============================================================
+   弹层（Radix Dialog）· 外观仍然交给 .sheet 自己
+   ------------------------------------------------------------
+   原生 <dialog> 的 margin:auto 让内容居中；换成 Radix 的 div 之后
+   要自己定位。这里只做「挡板 + 居中 + 进出场」三件事，
+   卡片本身（.sheet）一行 CSS 都没动。
+   ============================================================ */
+
+.sheet-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  background: var(--scrim);
+  backdrop-filter: blur(8px) saturate(1.05);
+  -webkit-backdrop-filter: blur(8px) saturate(1.05);
+  animation: sheet-fade-in var(--transition-ui);
+  will-change: opacity;
+}
+.sheet-overlay[data-state="closed"] {
+  animation: sheet-fade-out 0.16s ease-in forwards;
+}
+
+.sheet-dialog {
+  position: fixed;
+  z-index: 91;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 400px;
+  max-width: min(92vw, 400px);
+  max-height: 88dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--fg);
+  outline: none;
+  box-shadow: var(--elevation-2);
+  /* iOS 上输入框获得焦点时别被软键盘顶飞 */
+  scrollbar-width: none;
+}
+
+/* 外层负责裁切与投影，内层只保留高光，避免阴影在直角滚动边界被切断。 */
+.sheet-dialog .sheet {
+  box-shadow: 0 1px 0 color-mix(in srgb, #fff 10%, transparent) inset;
+}
+
+.sheet-dialog::-webkit-scrollbar {
+  display: none;
+}
+
+.sheet-dialog[data-state="open"] {
+  animation: sheet-pop-in 0.34s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sheet-dialog[data-state="closed"] {
+  animation: sheet-pop-out 0.16s cubic-bezier(0.4, 0, 1, 1) forwards;
+}
+
+@keyframes sheet-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes sheet-fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes sheet-pop-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -46%) scale(0.965);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+@keyframes sheet-pop-out {
+  from {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translate(-50%, -48%) scale(0.98);
+  }
+}
+
+@media (max-width: 560px) {
+  .sheet-dialog {
+    width: calc(100vw - 28px);
+    max-width: calc(100vw - 28px);
+    border-radius: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sheet-overlay,
+  .sheet-dialog,
+  .sheet-overlay[data-state="closed"],
+  .sheet-dialog[data-state="open"],
+  .sheet-dialog[data-state="closed"] {
+    animation: none;
+  }
+}

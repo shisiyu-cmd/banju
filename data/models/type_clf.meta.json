@@ -1,0 +1,8 @@
+{
+ "mode": "hardfirst",
+ "threshold": 0.5,
+ "cv_merged_acc": 84.78,
+ "cv_model_acc": 83.53,
+ "cv_rule_acc": 41.64,
+ "n": 1196
+}

@@ -1,0 +1,466 @@
+[
+ {
+  "id": "K0256",
+  "text": "当对方层次较高时，直接给出有理有据的实话，而非一味夸赞迎合。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0257",
+  "text": "当被对方惹怒想表达不满时，直接说出脆弱感受，不用反话逞强。",
+  "stages": [
+   "conflict"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0258",
+  "text": "当对方对关系定义含糊其辞时，用具体问题追问其界定标准并观察回应。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0259",
+  "text": "当对方表示凭感觉行事时，先见面相处再判断是否推进关系。",
+  "stages": [
+   "offline",
+   "base"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0260",
+  "text": "当对方指出你本能回避亲密话题时，承认感受并顺势坦诚沟通。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0261",
+  "text": "当想推进亲密话题时，用带画面的描述让对方自行想象而非直白陈述。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0262",
+  "text": "当对方处于分手空窗期时，借其不适应感自然过渡到亲密话题。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0263",
+  "text": "当聊天对象过多应付不过来时，先筛出对你感兴趣的再集中投入。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0264",
+  "text": "当自己主动推进关系时，将低姿态明确视为策略中的一步，而非无计可施的讨好。",
+  "stages": [
+   "base",
+   "td"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0265",
+  "text": "当对方尚未获得足够情感体验时，不提出大的付出要求，先让对方沉浸在关系中。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0266",
+  "text": "当与对方确定关系前，反复强调自己成长环境中接触的都是善良正派的人。",
+  "stages": [
+   "connect",
+   "base"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0267",
+  "text": "当对方谈及男性阴暗面时，表现出真诚的惊讶与难以置信，而非淡定附和。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0268",
+  "text": "当对方处于人生转折或事务繁忙阶段时，不急于推进男女关系，先判断其是否有恋爱需求。",
+  "stages": [
+   "base",
+   "longterm"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0269",
+  "text": "当对方朋友主动撮合介绍时，若对对方有意，就积极赴约推进见面。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0270",
+  "text": "当想获得对方长期平等对待时，先建立可被认可的个人光环与独特价值。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0271",
+  "text": "当与对方相处时，主动表达喜怒哀乐与情绪波动，不做无脾气的工具人。",
+  "stages": [
+   "base",
+   "offline"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0272",
+  "text": "当关系氛围与感觉到位时，直接推进关系确定，不把亲密设为交易卡点。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0273",
+  "text": "当担心对方得到后投入减少时，先提升自身体验感与情绪价值再推进亲密。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0274",
+  "text": "当对自身吸引力足够自信时，不刻意克制亲密推进，让关系自然发生。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0275",
+  "text": "当想避免被拿捏时，不向对方暴露自己缺爱的弱点，表现出情感自足。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0276",
+  "text": "当双方社交圈几乎没有交集时，主动融入彼此生活圈以增强对方信任感。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0277",
+  "text": "当发现对方有缺点时，嘴上不指出不批评，改为夸赞或转移话题。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0278",
+  "text": "当亲密结束后，主动夸赞对方表现并表达自己的良好体验，哪怕发挥一般。",
+  "stages": [
+   "close",
+   "td"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K0279",
+  "text": "当亲密发生后，主动聊父母相处与自身婚姻观念，为长期关系做铺垫。",
+  "stages": [
+   "longterm",
+   "td"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0280",
+  "text": "当对方情绪舒适且愿意给予时，把握时机直接引导其为你付出想要的东西。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0281",
+  "text": "当判断对方对关系定义模糊时，先确认其归类为恋爱还是短期，再决定投入方式。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0282",
+  "text": "当尚未确定当天能推进到底时，不提前暴露亲密意图，避免关系进入不可逆节点。",
+  "stages": [
+   "offline",
+   "base"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0283",
+  "text": "当已暴露亲密意图时，当天一气呵成完成推进，不拖到下次再争取。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0284",
+  "text": "当对方流露脆弱或伤痛时，先共情回应，再顺势拉近彼此距离。",
+  "stages": [
+   "base",
+   "td"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0285",
+  "text": "当对方以撒娇方式索要好处时，用模糊承诺接住，不立即兑现。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0286",
+  "text": "当对方主动安排见面并持续付出时，顺势推进而非反复试探犹豫。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0287",
+  "text": "当对方已明显愿意却缺少感觉时，先营造氛围再推进身体接触。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0288",
+  "text": "当尚未深入了解对方时，先不急于确定关系，保留观察空间。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0289",
+  "text": "当关系未挑明时，对方不会以伴侣身份要求你，保持暧昧更省力。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0290",
+  "text": "当自己出现一次欺骗被发现时，坦诚承认，避免反复解释越描越黑。",
+  "stages": [
+   "base",
+   "longterm"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0291",
+  "text": "当选择关系类型时，先评估自己愿投入时间还是金钱，再决定维护方式。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0292",
+  "text": "当接触新对象时，前期先判断对方类型，再决定投入方式与节奏。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0293",
+  "text": "当决定长期相处时，先维持可靠人设较长时间，再引导对方大额付出。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0294",
+  "text": "当只想短期获取时，前期不接受对方付出，快速推进后及时抽身。",
+  "stages": [
+   "close"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K0295",
+  "text": "当对方曾让你失望后，重新投入前先观察其行为，再决定是否付出。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0296",
+  "text": "当对方说出带有好感意味的话时，直接提出明确的同行邀约，不再继续试探聊天。",
+  "stages": [
+   "offline",
+   "close"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0297",
+  "text": "当对方在分别前提及距离或异地话题时，先简短回应，不急于展开长谈。",
+  "stages": [
+   "close"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K0298",
+  "text": "当以吃饭或喝酒为由带对方外出时，途中逐步走向事先安排好的地点。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0299",
+  "text": "当对方到门口仍不愿进入时，改口请对方送你回家，再逐步推进到楼下。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0300",
+  "text": "当对方提出特定物品或条件才肯继续时，先判断该条件是否可满足再决定。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "close"
+ },
+ {
+  "id": "K0301",
+  "text": "当关系随时间发生变化时，定期检视当前关系状态，及时调整应对方式。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0302",
+  "text": "当准备对对方隐瞒某件事时，先假设谎言终会被识破，选择坦诚相告。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0303",
+  "text": "当对方在关键时刻临时提出附加条件时，先停下推进，判断其真实意图。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0304",
+  "text": "当对方追问你是否单身时，用半开玩笑的方式承认当下正在暧昧，不把话说破。",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0305",
+  "text": "当对方在最后一步提出要先得到好处才继续时，不立即答应也不翻脸，先稳住节奏。",
+  "stages": [
+   "close"
+  ],
+  "primary": "close",
+  "scene": "close"
+ }
+]

@@ -1,0 +1,466 @@
+[
+ {
+  "id": "K0357",
+  "text": "当对方进入你的住所时，用有质感的物件布置环境以体现生活品质。",
+  "stages": [
+   "offline",
+   "base"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0358",
+  "text": "当整理个人物品时，把衣物鞋子按类别归置整齐，避免随处乱丢。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0359",
+  "text": "当布置居住空间时，在客厅卧室和卫生间分别放置香薰改善气味。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "close"
+ },
+ {
+  "id": "K0360",
+  "text": "当对方表示需要时间准备时，回应不着急并给出宽裕的时间让对方从容准备。",
+  "stages": [
+   "base",
+   "offline"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0361",
+  "text": "当邀约临近出发时，不催促对方，保持耐心等待对方主动告知进度。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0362",
+  "text": "当对方在深夜愿意单独赴约喝酒时，判断其意愿较高并果断推进互动。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0363",
+  "text": "当进入私密空间前，先做简单拉伸让自己进入高能量状态再开始互动。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0364",
+  "text": "当对方在当下场合玩得开放却未表现出进一步意愿时，换到新场所继续互动升温。",
+  "stages": [
+   "td",
+   "base"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0365",
+  "text": "当双方已有身体接触但对方可能拒绝口头邀约时，用行动引导而非开口提议。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0366",
+  "text": "当身体出现不适或异味时，尽快使用消炎护理并视情况就医处理。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0367",
+  "text": "当面对生育方式选择时，优先评估剖腹产对身体的长期影响再决定。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0368",
+  "text": "当有亲密需求时，保持规律节奏并固定伴侣，避免频繁更换。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0369",
+  "text": "当想了解对方的偏好与敏感点时，用间接委婉的提问方式引导对方表达。",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0370",
+  "text": "当对方以卸妆洗澡等行为暗示留下时，直接推进亲密接触而非继续试探。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0371",
+  "text": "当对方认可你的内在却回避肢体接触时，停止推进亲密并判断是否继续投入。",
+  "stages": [
+   "td",
+   "base"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0372",
+  "text": "当对方在私密空间反复躲避肢体接触时，停止靠近并重新评估关系走向。",
+  "stages": [
+   "td",
+   "recover"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0373",
+  "text": "当对方抵抗亲密接触时，先表达喜欢与长期意愿，再要求对方态度热情些。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0374",
+  "text": "当对方找借口急着离开时，直接提出换个安静地方继续相处。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0375",
+  "text": "当对方主动亲吻后，立即搂住对方加深互动，不让节奏中断。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0376",
+  "text": "当面前有多个推进选项时，选成功率高且保留后续机会的那个。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "close"
+ },
+ {
+  "id": "K0377",
+  "text": "当想促成结果时，同时满足对方在意的多个维度，而非只靠单一优势。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0378",
+  "text": "当对方择偶标准明显高于自身条件时，先判断自己是否具备匹配的资本再决定是否投入。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0379",
+  "text": "当对方在对话中回避某类话题时，停止追问，转而跟随其自然流露的兴趣方向聊。",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0380",
+  "text": "当想了解对方偏好时，用几个选项让对方取舍，再根据其排序调整互动方式。",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0381",
+  "text": "当对方需要处理私密事务时，主动离开现场去别处等待，给对方留出独处空间。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0382",
+  "text": "当话题涉及敏感内容时，用幽默段子顺带一提，说完立刻切回正常话题。",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0383",
+  "text": "当对话氛围变得单一正经时，插入一句轻松话题再切回，保持节奏切换。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0384",
+  "text": "当双方刚确定关系时，不立即推进亲密接触，先安排几次相处再判断。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0385",
+  "text": "当对方态度较之前变冷时，接受这是状态变化，不反复对比过去追问原因。",
+  "stages": [
+   "base",
+   "longterm"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0386",
+  "text": "当自己付出明显多于对方时，主动收回部分投入，重新平衡双方需求。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0387",
+  "text": "当对方指出自己的缺点时，逐条记下并在下次相处中实际改正。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0388",
+  "text": "当每次见面时，更换穿搭与聊天话题，避免重复同一套表现方式。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0389",
+  "text": "当关系确定后，仍保持此前的温柔与形象管理，不因名分而松懈。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0390",
+  "text": "当对方情绪低落时，先给予安慰陪伴，再谈其他话题。",
+  "stages": [
+   "base",
+   "offline"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0391",
+  "text": "当对方条件优越且选择多时，持续提升自身价值，让对方保持关注。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0392",
+  "text": "当尚未确认对方兴趣时，先制造一次见面机会，再判断是否推进。",
+  "stages": [
+   "offline",
+   "base"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0393",
+  "text": "当想与对方深入聊天时，用电影情节引出关于情感选择的话题让对方表达看法。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0394",
+  "text": "当对方已答应私密相处时，提前备好毛巾饮水纸巾等物品放在触手可及处。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0395",
+  "text": "当进入亲密接触时，先搂抱对方说情话让其放松，再逐步亲吻敏感部位。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0396",
+  "text": "当对方不愿进入亲密关系时，判断其认为无收益，转而从让其愉悦的角度切入。",
+  "stages": [
+   "base",
+   "close"
+  ],
+  "primary": "base",
+  "scene": "close"
+ },
+ {
+  "id": "K0397",
+  "text": "当判断对方是否易推进时，先观察其生活状态与对自身要求的松散程度。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0398",
+  "text": "当对方已明确愿意跟你走时，直接推进后续安排，不再反复确认或试探。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0399",
+  "text": "当双方语言层面已互表好感时，直接进入肢体接触，不必纠结该不该亲。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0400",
+  "text": "当想提升外在吸引力时，优先把胸肌和肩宽练出来，而非纠结脸型细节。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0401",
+  "text": "当在外人面前时，始终站在伴侣一边，不与外人一起数落伴侣。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0402",
+  "text": "当伴侣在场时，不夸奖任何其他异性，也不提起前任的任何事。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0403",
+  "text": "当对方临时说赶不过来时，就近给出一个低成本的替代碰面方案。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0404",
+  "text": "当自己已收拾完毕且不确定能成时，先评估出门的投入是否值得再决定。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0405",
+  "text": "当要与人同场接触异性时，避免和明显比你更有优势的人一起出现。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0406",
+  "text": "当进入私密空间前，先检查并清理对方留下的个人物品痕迹。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ }
+]

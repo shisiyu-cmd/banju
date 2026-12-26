@@ -1,0 +1,492 @@
+[
+ {
+  "id": "K2172",
+  "text": "当看到软件匹配数量很多却无实际进展时，应警惕虚假繁荣，只统计同城适龄且有效回应的人数。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K2173",
+  "text": "当想提升眼部神采与整体英气时，修整浓稀适中的利落眉形并减少眼皮浮肿，放大黑眼珠暴露度。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2174",
+  "text": "当亲密前戏脱衣接触时，留意双方体表是否有异常破损、红肿或疱疹，发现风险果断止步。",
+  "stages": [
+   "close",
+   "td"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K2175",
+  "text": "当发现小城市或熟人圈女生极其顾忌同伴眼光时，务必安排一对一私下约见避开群体牵制。",
+  "stages": [
+   "td",
+   "offline"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K2176",
+  "text": "当对方拿工作学习受挫当爽约借口时，先点破她逃避见面的托词，再用她看重的原则反向绑定履约。",
+  "stages": [
+   "conflict",
+   "online"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2177",
+  "text": "当女生在情绪缓和后试探性提起彼此互删时，彻底无视互删这个不利话题，给足台阶直接切换成约咖啡的带领。",
+  "stages": [
+   "recover",
+   "online"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K2178",
+  "text": "当对方谈及自己咬牙实现早年抱负的经历时，呼应他坚守初心的不易并分享类似坚持，从侧面高度认可其人品。",
+  "stages": [
+   "longterm",
+   "connect"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2179",
+  "text": "当评估高阶对象的真实付出上限时，优先考察其是否创业经商，因为工薪族扣除房车贷后余裕极低。",
+  "stages": [
+   "approach",
+   "base"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K2180",
+  "text": "当想展现个人审美与优渥生活背景时，应通过童年趣事与消费细节自然带出，切忌生硬自夸或直接开空头支票。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K2181",
+  "text": "当敲定约会正餐品类时，可选粤式茶点或东南亚风味等色彩丰富且易分食菜系，兼顾口味与氛围。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K2182",
+  "text": "当次日重启对话对方表示居家未出门时，借天气与宠物视角俏皮接话，自然引出见面由头",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K2183",
+  "text": "当需要长期稳定控制妆造开销时，筛选高分店铺中的基础档位并洽谈次卡优惠，降低日常形象维护成本。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2184",
+  "text": "当想打动晚婚且内心敏锐的女性时，须通过深度共情接纳其过往创伤并陪她走出低谷。",
+  "stages": [
+   "close",
+   "longterm"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K2185",
+  "text": "当酒吧暧昧气氛已经到位准备转场时，切忌因求稳带对方去灯光惨白喧闹的夜宵店，以免瞬间破坏氛围。",
+  "stages": [
+   "td",
+   "close"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K2186",
+  "text": "当对方动辄用节日表示或回复速度指责你不爱时，识别这是情绪勒索信号，勿用物质换取认可。",
+  "stages": [
+   "conflict",
+   "longterm"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2187",
+  "text": "当面对三年未联系且刚经历分手的旧识想破冰时，以低压力日常话题切入忌趁虚而入或说教。",
+  "stages": [
+   "recover",
+   "connect"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K2188",
+  "text": "当与条件优越的女性聊及未来规划时，应承诺情绪兜底与精神支持而非炫耀物质或装修生活。",
+  "stages": [
+   "longterm",
+   "online"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2189",
+  "text": "当在同城页主动私信陌生女生时，优先筛选分享颜值穿搭的普通创作者，避开营销情感与理财类账号。",
+  "stages": [
+   "approach",
+   "online"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K2190",
+  "text": "当刚加上联系方式却发现对方屏蔽动态时，坦荡直接点破而非装作不知。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K2191",
+  "text": "当需要维持高水准故事吸引力时，剔除所有无用铺垫只留密集转折，并用高能量手势和肢体语言稳住注意力。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K2192",
+  "text": "当女生深夜靠连麦打发时间或节假日独自留守时，识别其孤独感与低竞争窗口，直接给出温暖具体的陪伴提议。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K2193",
+  "text": "当通过付费推广放大优质作品曝光时，只投放数据远超平时的内容且仅定向女性，借此校准平台受众。",
+  "stages": [
+   "base",
+   "online"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K2194",
+  "text": "当进行口腔前戏探索伴侣敏感部位时，严格保持口腔湿润并严禁向体内吹气以免造成危险。",
+  "stages": [
+   "close",
+   "longterm"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K2195",
+  "text": "当发出转场邀请想确认对方意图时，需明确强调只有我们两个人独处，以此筛选掉只想凑热闹的人。",
+  "stages": [
+   "td",
+   "online"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K2196",
+  "text": "当对方因身边环境习惯物质讨好而固守期待时，接纳对方这一认知视角已经形成，不用非黑即白的态度去指责。",
+  "stages": [
+   "conflict",
+   "longterm"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2197",
+  "text": "当重新验证好友请求表达态度时，先礼貌指责其无故删人的失礼行为，立住自身底线而非卑微乞求重连。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K2198",
+  "text": "当关系陷入一方进步另一方停滞的僵局时，主动学习并扩展能力边界，防止价值落差撕裂亲密关系。",
+  "stages": [
+   "longterm",
+   "conflict"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2199",
+  "text": "当约会或搭讪多在商街与高端灯光场所进行时，底妆适当提亮反而更衬环境光线，不会显得突兀假白。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K2200",
+  "text": "当发现自己只凭聊天木讷就急着淘汰老实人时，要警惕把愿真付出的人筛光，只留下擅长话术的消耗者。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K2201",
+  "text": "当接触本地家境优渥学历高却不善言辞的男生时，看清对方可能存在的挑剔或家庭规矩，衡量自身是否愿意顺从包容。",
+  "stages": [
+   "offline",
+   "longterm"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K2202",
+  "text": "当线上聊天聊到美食与生活品味时，具体描述食材产地与烹饪细节以展现真实生活阅历。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K2203",
+  "text": "当筛选待精修的个人底片时，优先挑选眼神有神且下颌轮廓清晰的成片，眼部无神或线条杂乱则重拍。",
+  "stages": [
+   "base",
+   "online"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2204",
+  "text": "当直接刺激最敏感部位时，摒弃大力猛舔的错误做法而采用湿润轻柔的点挑拨压搅节奏。",
+  "stages": [
+   "close",
+   "longterm"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K2205",
+  "text": "当借助造型出格的道具让对方帮忙操作时，保持一脸淡定假装稀松平常，反差恶趣味最易拉近距离。",
+  "stages": [
+   "td",
+   "close"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K2206",
+  "text": "当遭遇深夜低落或人际摩擦心生怨气时，严禁在公开动态发长文吐槽宣泄，避免显露低情商吓退他人。",
+  "stages": [
+   "conflict",
+   "online"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2207",
+  "text": "当复盘约会发现对方始终停留在浅层客套时，检查是否遗漏了让对方了解自己的核心信息。",
+  "stages": [
+   "recover",
+   "offline"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K2208",
+  "text": "当推进深入关系被问及是否还会认识他人时，坦诚表明足够喜欢就会收心专注，用真实吸引替代空头保证。",
+  "stages": [
+   "longterm",
+   "close"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2209",
+  "text": "当发现自己设定的择偶条件要求对方既贴心又懂风情时，警惕筛选出阅历极深的老手，学会包容真诚者的木讷。",
+  "stages": [
+   "approach",
+   "base"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K2210",
+  "text": "当拿到联系方式却经常加不上好友时，需排查头像昵称是否自然，并在验证申请中注明认识来源。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K2211",
+  "text": "当双方喝酒玩游戏且自己技术占优时，刻意把胜负控制在六四开左右，并在切换游戏时找理由互怼营造有趣感。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K2212",
+  "text": "当在动态中附带地点定位时，只在少数合适场景偶尔标记，避免频繁打卡显得刻意炫耀。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K2213",
+  "text": "当想要在照片中拉长身材比例显高时，将画面底边紧贴脚尖不留白，或采用略微仰拍的膝上大半身构图。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2214",
+  "text": "当认识互有好感但同行的两名女生时，选择分别单独添加联系方式而避免拉群导致后续尴尬。",
+  "stages": [
+   "close",
+   "approach"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K2215",
+  "text": "当在互动游戏中尝试肢体升级时，结合轻触反应与眼神放松度判断对方当前接受边界。",
+  "stages": [
+   "td",
+   "close"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K2216",
+  "text": "当对方反复纠缠你与其他异性的关系时，反问她对前任的真实感受，借用同构逻辑把质问权踢回对方。",
+  "stages": [
+   "conflict",
+   "recover"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2217",
+  "text": "当不知如何打破长时间沉默时，可借节日问候或直接提问轻巧开局，待对方礼貌回复后再顺势延展。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K2218",
+  "text": "当步入婚姻并规划生育方式时，综合评估分娩对盆底与私密状态的损伤，提前做好产后恢复预案。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2219",
+  "text": "当遇到极其稀缺的理想长择对象时，应从广撒网切换为针对其特质的精准定制策略。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K2220",
+  "text": "当发现无论怎么融合同行者依然严防死守时，果断留下联系方式转约白天单独碰面，不在此地硬耗。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K2221",
+  "text": "当对方提出必须开车来接才肯出门时，绝不因讨好而远距离接送，亮出除非是正式伴侣否则不接人的原则。",
+  "stages": [
+   "offline",
+   "online"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ }
+]

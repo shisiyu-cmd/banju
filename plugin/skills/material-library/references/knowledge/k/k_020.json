@@ -1,0 +1,499 @@
+[
+ {
+  "id": "K0972",
+  "text": "当需要解释为何暂未轻率确认关系时，可表明不愿用空头承诺敷衍欺骗，将审慎态度转化为真诚担当。",
+  "stages": [
+   "close",
+   "longterm"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K0973",
+  "text": "当确认双方均释放明确且真诚的双向好感后，在坦诚尊重与清晰边界基础上确立关系，避免含糊试探消耗。",
+  "stages": [
+   "close",
+   "longterm"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K0974",
+  "text": "当对方已有好感却因矜持需要理由台阶时，应顺势提供体面且真诚的缓冲解释，切忌生硬逼迫表态。",
+  "stages": [
+   "close",
+   "td"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K0975",
+  "text": "当在融洽交流中觉得时机合适时，顺势自然提议互加联系方式并礼貌收尾，不拖泥带水纠缠拖延。",
+  "stages": [
+   "close",
+   "approach"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K0976",
+  "text": "当关系建立起深度信任且准备确认前，主动坦诚真实家庭过往并适度留白，赋予对方充分的知情与退出自由。",
+  "stages": [
+   "close",
+   "longterm"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K0977",
+  "text": "当对方因好感而主动频繁联系时，避免轻易给满确定认可，以专注自身生活和适度交集拉扯维持对方的持续投入。",
+  "stages": [
+   "close",
+   "online"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K0978",
+  "text": "当面对关系名分顾虑与邀约延后时，可先坦诚认可好感并说明审慎缘由，以退为进弱化急迫攻击感。",
+  "stages": [
+   "close",
+   "conflict"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K0979",
+  "text": "当对方持续安排见面并在吸引与安全感上与你对齐时，顺应自然节奏推进关系落地，无需再机械套用固定套路。",
+  "stages": [
+   "close",
+   "longterm"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K0980",
+  "text": "当察觉自身对他人产生强烈好感与期待时，留意想象空间对情绪的放大作用，防止过度脑补后遭遇现实落差反噬。",
+  "stages": [
+   "connect",
+   "base"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0981",
+  "text": "当发现单纯堆砌物质标签换来的关注偏功利且难以持续时，重心转向培养松弛度、情绪稳定性与非评判性接纳。",
+  "stages": [
+   "connect",
+   "longterm"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0982",
+  "text": "当互动涉及共同工作圈或熟人社交圈且存在多方交集时，应审慎评估现实连锁风险，守住人际分寸避免失控冲突。",
+  "stages": [
+   "connect",
+   "longterm"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0983",
+  "text": "当对某一特定对象产生强烈执念而打破一贯处事原则时，过度破例会削弱自身定力，应维持应有的自我一致性。",
+  "stages": [
+   "connect",
+   "longterm"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0984",
+  "text": "当具体人物被抽离生活背景压缩成单一符号时，主动补全其真实处境与多面细节，拒绝脱离事实的情绪博弈。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0985",
+  "text": "当感觉自己被外界表象或夸张叙事吸引时，先剥离氛围滤镜核实基础信息，防范表面光环遮蔽关键事实漏洞。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0986",
+  "text": "当靠背诵台词应付交流且在对方不按套路出牌时卡壳，应及时停止死记硬背，转向培养稳固的内核定力与应变力。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0987",
+  "text": "当把互动对象奉为唯一裁判而陷入被挑选焦虑时，应在心理上将其还原为平等交流者，守住自身独立视角。",
+  "stages": [
+   "connect",
+   "approach"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0988",
+  "text": "当只记住了巧妙的反问句式却在紧绷状态下急促说出口时，先暂停背诵技巧，优先稳住自身情绪松弛度再开口。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0989",
+  "text": "当互动中发现自己时刻紧盯每句话是否得体导致像木偶般僵硬时，放下必须完美的执念，允许自己自然流露。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0990",
+  "text": "当日常聚餐或协作中被征询意见时，切忌习惯性附和说我都行，应平静明确地表达自身真实的饮食与安排偏好。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0991",
+  "text": "当刻意练习保持冷静却变得冷漠僵硬、丧失亲和力时，适时注入流动感与自然呼吸，防止把自己变成无感木偶。",
+  "stages": [
+   "connect",
+   "base"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0992",
+  "text": "当遇到复杂生活难题或人际摩擦时，展现出清晰的判断力与解决问题的智慧，往往能形成持久的深层吸引力。",
+  "stages": [
+   "connect",
+   "longterm"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0993",
+  "text": "当试图模仿他人外在人设却显得别扭僵硬时，用持续做减法取代堆砌外壳，打磨契合自身性格的风格。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0994",
+  "text": "当拥有物质条件或职业头衔却在关系中屡屡被动时，停止单纯堆砌外在条件，转而锤炼沉着定力与清晰边界。",
+  "stages": [
+   "connect"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0995",
+  "text": "当考虑用夸张人设或虚假包装来提升短期吸引时，坚持在真实状态基础上优化细节，确保言行与日常一致可持续。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0996",
+  "text": "当在日常叙事中借助重音与节奏变化引导对方情绪联想时，须尊重对方表层理性判断，不得以此剥夺自主选择权。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0997",
+  "text": "当顺风时容易飘飘然、逆风时瞬间卑微时，校准内外一致性，保持不卑不亢且松弛自然的边界感。",
+  "stages": [
+   "connect",
+   "longterm"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0998",
+  "text": "当试图仅靠背诵暗示话术绕过自身形象与能力建设时，应同步打磨外在整洁与情绪稳定，拒绝走纯技巧捷径。",
+  "stages": [
+   "connect",
+   "base"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0999",
+  "text": "当试图营造某种风格却发现与自身性格严重不符时，立即停止刻意扮演伪装，选择自然舒适的表达方式。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1000",
+  "text": "当互动中脑海塞满条条框框并死守强硬姿态时，应立刻放下胜负心，恢复松弛幽默的自然交流状态。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1001",
+  "text": "当为了迎合外部评价标准而对自我过度施压、拼命伪装姿态时，及时觉察微行为中的紧绷感并回归真实节奏。",
+  "stages": [
+   "connect",
+   "base"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1002",
+  "text": "当对模糊线索产生强烈联想与期待时，清醒分辨脑海投射与对方真实承诺的边界，不把自我脑补当成既定事实。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1003",
+  "text": "当因害怕出错而过度自我审查时，停止小心翼翼地讨好迎合，允许自己在交流中自然试错。",
+  "stages": [
+   "connect",
+   "approach"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1004",
+  "text": "当试图靠昂贵礼物或不断压抑原则来换取关系安稳时，应停止单向讨好与道具依赖，建立随时理性抽离的独立底气。",
+  "stages": [
+   "connect",
+   "longterm"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1005",
+  "text": "当遇到直接外放型对象在互动中频繁调侃或开玩笑时，应冷静分辨随性玩笑与真实投入，勿因局部信号过度幻想。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1006",
+  "text": "当觉得零散技巧在实际对话中总接不上时，改为研读完整未剪辑的互动脉络，重点观察起承转合。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1007",
+  "text": "当对他人伸出援手或表达善意时，应源于自身乐意与教养，不附带情绪索取或期待对方立刻以好感作为回报。",
+  "stages": [
+   "connect",
+   "longterm"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1008",
+  "text": "当发现自身言行线索与所陈述条件互相矛盾时，对方往往优先采信直观感受，因此须确保表达神态与履历匹配。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1009",
+  "text": "当看到对方准备在人流密集处拍照时，可结合现场观察给出更清静机位的建议，以自然向导姿态拉近距离。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1010",
+  "text": "当自我检视近期沟通是否丧失平等位势时，对照自身在对方犹豫或沉默时的反应，确认未通过委曲求全换取认可。",
+  "stages": [
+   "connect",
+   "base"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1011",
+  "text": "当准备在沟通中借鉴表达技巧时，应坚持先立稳自身原则与尊重边界的前提，让所有语言发自内心且自然流畅。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1012",
+  "text": "当自身外在物质条件不占明显优势时，转向打磨松弛状态、个人魅力与互动主导感，减少单向迎合与筹码堆砌。",
+  "stages": [
+   "connect",
+   "base"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1013",
+  "text": "当担忧对方记不住自己说了多少精彩词句时，回归传递整体舒适感觉本身，用真诚松弛的状态替代密集信息倾泻。",
+  "stages": [
+   "connect",
+   "base"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1014",
+  "text": "当因前期投入大量时间精力而不敢拒绝无理要求时，把过往投入与当下风险分开核算，风险超限果断止损。",
+  "stages": [
+   "connect",
+   "conflict"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1015",
+  "text": "当误以为条件好就能解决全部相处难题时，及时校准认知盲区，在提升现实实力同时刻意打磨内在定力与边界。",
+  "stages": [
+   "connect"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1016",
+  "text": "当尚未确立排他关系而接触多位对象时，若无力做好时间隔离与信息风控便不盲目并行，避免因细节疏漏毁掉信任。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1017",
+  "text": "当面对外形出众的结识对象心生拘谨时，要坚持平等常规的判断标准，不因对方外貌条件而放弃正常质疑权利。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1018",
+  "text": "当在多线互动中发现他人产生排他性误解或越界试探时，保持坦诚尊重与清晰尺度，避免模糊操作引发信任危机。",
+  "stages": [
+   "connect",
+   "conflict"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1019",
+  "text": "当发现自己对某段关系急切确认或患得患失时，及时抽离部分注意力，防止需求感过载削弱张力。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1020",
+  "text": "当发现自己表面礼貌顺从却内心满腹算计或急切索取时，应立即停止功利迎合，回到坦荡自然且边界清晰的平等态度。",
+  "stages": [
+   "connect"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1021",
+  "text": "当长期生活圈封闭导致破冰困难且互动拘谨时，应积极拓展健康社交圈并参与群体活动，积累正向社交认可。",
+  "stages": [
+   "connect",
+   "approach"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ }
+]

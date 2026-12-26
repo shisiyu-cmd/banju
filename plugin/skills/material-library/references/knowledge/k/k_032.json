@@ -1,0 +1,497 @@
+[
+ {
+  "id": "K1572",
+  "text": "当邀约或关键沟通中对方长期顾左右而言他、回避明确回应时，保持清醒底线视情况确认或果断留白止损。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1573",
+  "text": "当提前邀约被对方质疑约太早时，可礼貌解释为提前预约以示尊重，既显自身生活有规划又给足对方重视感。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1574",
+  "text": "当因对方热情回应而膨胀、因延迟回复而恐慌时，觉察外部反馈依赖，收回情绪遥控器以稳住节奏。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1575",
+  "text": "当发现自己线下表达与线上聊天反差过大让人感到违和时，统一日常沟通语气与行事标准，保持连贯自然。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1576",
+  "text": "当隔一段时间恢复线上对话时，自然分享当下想法并顺带了解对方基本近况，用平等筛选姿态替代低位追问。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1577",
+  "text": "当总围绕对方提问却聊不热络时，应改掉盘问习惯，像日常闲聊般主动分享自身趣事与感受以建立对等沟通节奏。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1578",
+  "text": "当沟通陷入冗长铺垫导致对方失去耐心时，应精简每一句表达，确保同时兼顾明确推进方向与平衡自身需求感。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1579",
+  "text": "当互动中急切想通过反复解释或大量情绪输出来换取回应时，立刻收住过度倾诉，避免显露焦急渴求感带来压迫。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1580",
+  "text": "当对方在文字拉扯中提出令人不适的过度试探时，切忌为讨好而强忍顺从，应直接亮明态度表达界限后回归正常交流。",
+  "stages": [
+   "online",
+   "conflict"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1581",
+  "text": "当对方给出推辞或客套解释时，不要只盯着字面理由轻信或纠结，而要结合实际投入与后续动态综合判断。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1582",
+  "text": "当关系尚处于陌生或熟悉阶段、安全感还未稳固时，严禁开低俗玩笑或越界试探，避免瞬间留下轻浮失礼的坏印象。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1583",
+  "text": "当打算在线上主动发起邀约或推进建议时，用坦荡直白的表达搭配自然情境说明，并预留余地避免压迫感。",
+  "stages": [
+   "online",
+   "close"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1584",
+  "text": "当复盘聊天记录时总是死抠某一两句台词是否完美，立刻把注意力拉回整体话题切换与推进节奏，不迷信单一话术。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1585",
+  "text": "当通过社交软件刚与对方建立联系时，避免长篇大论解释个人资料，应简短回应并顺势反问促进双向交换。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1586",
+  "text": "当线上或线下聊天试图带动对方情绪起伏时，须配合真诚倾听与反馈，避免只顾单向输出套路而忽视对方感受。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1587",
+  "text": "当纠结破冰后隔多久发消息或聊多久再邀约时，放弃套用固定公式，结合当时场景与对方反馈灵活定节奏。",
+  "stages": [
+   "online",
+   "approach"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1588",
+  "text": "当对方在约会后次日主动问候或分享做饭与工作切片时，敏锐识别窗口已打开，顺势发出具体邀约避免拖延。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1589",
+  "text": "当发现对方回复意愿低并非因为自己嘴笨时，先检查并完善真实有辨识度的个人主页，以降低陌生沟通的初始阻力。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1590",
+  "text": "当发起临近邀约且已错过常规正餐时间时，应灵活切换为喝饮品、小酌或散步等轻量聚会，以降低对方的赴约压力。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1591",
+  "text": "当首次约会未达成预期收尾进入间隔期时，线上保持自然沟通与平稳节奏，切忌心态失衡急于施压或情绪质问。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1592",
+  "text": "当未获热情回应而想通过密集发消息或加码献殷勤来换取确定感时，应立刻停手，避免暴露急切与焦虑情绪。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1593",
+  "text": "当线上主页形象尚属空白或存在短板时，切忌急于推进亲密话题，应先打磨干净自然的日常照片与头像以降低沟通阻力。",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1594",
+  "text": "当对方在约会现场配合但回家冷静后态度转冷甚至反悔疏离时，先反思推进速度是否超出其日常预期，切忌追问。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1595",
+  "text": "当进入双方熟悉阶段交流日常兴趣与生活见闻时，注意观察对方的回复频率与篇幅，保持双方投入度基本对等而不单向透支。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1596",
+  "text": "当对方初次以路远或太懒推脱赴约时，切忌包办一切来迎合，应简短回应算了并立即停止主动联系。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1597",
+  "text": "当对方以没洗头或化妆要两小时为由拖延时，切忌卑微表示多久都等，可轻度调侃其太隆重并切换为轻松短聚场景。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1598",
+  "text": "当准备重新开启健康社交却不知从何改起时，先从穿搭仪容与生活质感入手更新真实个人主页，降低初始沟通门槛。",
+  "stages": [
+   "online",
+   "approach"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1599",
+  "text": "当对方故意回复没懂或装糊涂进行观望试探时，切忌把刚才的话换个说法重复解释，应直接点出前半句重点保持笃定。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1600",
+  "text": "当对方连续抛出试探或挑剔提问时，切忌有问必答地陷入被动解释，应适度反问其动机以维持平等对话节奏。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1601",
+  "text": "当发现自己认真解释后对方又接连抛出更刁钻的问题时，要立刻停止无限自证，通过点破或反问收回对话主动权。",
+  "stages": [
+   "online",
+   "conflict"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1602",
+  "text": "当准备在争议热点中发表观点或回应分歧时，先核查自身评价标准是否一致，避免将具体个体简单符号化。",
+  "stages": [
+   "online",
+   "conflict"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1603",
+  "text": "当破冰话题已顺利打开局面并建立初步好感时，应顺势切入具体场所敲定与邀约，避免在线上漫无目的闲聊耗尽热度。",
+  "stages": [
+   "online",
+   "close"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1604",
+  "text": "当聊天中开玩笑对方却未接茬甚至有些较真时，应以平和松弛的态度适度留白顺势带过，绝不陷入冗长辩解或正面争论。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1605",
+  "text": "当见面时间地点已经敲定后，应主动降低线上聊天频率仅作轻量点缀，避免线上聊满而透支线下新鲜感。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1606",
+  "text": "当再次邀约曾未成行的对象担心显得急迫时，应采用直接邀约加自然情境理由的句式，在亮明意图的同时削弱刻意感。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1607",
+  "text": "当看到易引发争议的同类表达时，先结合完整上下文与语气判断真实意图，不先入为主预设恶意或刻意冒犯。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1608",
+  "text": "当经营个人社交主页或日常环境呈现时，保持真实自然且前后逻辑一致，不靠虚假堆砌或脱离实际的伪装博取关注。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1609",
+  "text": "当直接发出见面邀请担心给对方造成压迫感时，可前置最近正好想做某事的个人状态理由，让邀约显得松弛又顺理成章。",
+  "stages": [
+   "online",
+   "close"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1610",
+  "text": "当线上遇到对方试探或冷淡质疑时，不发长篇大论解释小作文，改用简短、带有自身态度的文字或语音从容回应。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1611",
+  "text": "当想铺垫共同交集又怕生硬时，不必直接问约不约，可用假设两人一起喝酒或探店的轻松调侃将彼此放进同一场景。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1612",
+  "text": "当感到被对方冷落或误解而想发长篇大论解释自证时，立即收手，把精力放回主线事务并维持平稳的情绪定力。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1613",
+  "text": "当聊天正处热络或刚建立连接时，切忌一次性摊开过多底牌与生活细节，保留自然的探索空间。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1614",
+  "text": "当线上沟通只顾追问对方动态而忽略分享自己时，主动在对话中自然讲述个人经历与态度，建立真实立体的印象。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1615",
+  "text": "当担心失去机会而想急切讨好或慌乱解释时，主动稳住情绪并降低需求感，以从容自然的节奏维持平等交流。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1616",
+  "text": "当网聊易陷入逐句追问时，可在同回合内先简短回应对方近况，再发一张个人日常切片同步传递生活状态。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1617",
+  "text": "当铺垫约会时对方试探询问你想干嘛，切忌躲闪绕弯或画大饼，应直接简明说出具体活动以展现坦荡态度。",
+  "stages": [
+   "online",
+   "close"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1618",
+  "text": "当对方释放改期窗口却不知如何接话时，用带温和语气的建议替代生硬反问，能传递顺其自然的松弛感并稳住姿态。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1619",
+  "text": "当对方在聊天中的热情明显低于自己时，停止时刻想着升级话题或证明自己，将沟通频率与篇幅调至同频。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1620",
+  "text": "当对方提出时间或地点等客观阻力时，不必纠结，直接以主导姿态给出两个可行替代安排帮对方省去决策成本。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1621",
+  "text": "当聊到对方正在做的事却忍不住连环追问细节时，立刻停止查户口式提问，改为输出自身生活切片来激发好奇。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ }
+]

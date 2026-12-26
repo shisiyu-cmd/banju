@@ -1,0 +1,480 @@
+[
+ {
+  "id": "K0672",
+  "text": "当腿型有短板时，选择长款修身裤装遮盖缺陷而非短款或宽松款。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0673",
+  "text": "当选择鞋子时，按增高、好看、舒适三项中优先满足两项来挑选。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0674",
+  "text": "当判断自身在婚恋市场的真实位置时，用相亲对象的质量来评估，而非追求者数量。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0675",
+  "text": "当对方表达不舍分离时，把话题从时间安排转向延长相处时长，顺势敲定更早见面。",
+  "stages": [
+   "close",
+   "offline"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K0676",
+  "text": "当互动时间有限且场地即将打烊时，集中用深度话题游戏快速拉升关系，不铺开多个环节。",
+  "stages": [
+   "offline",
+   "base"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0677",
+  "text": "当已有一个对象明确答应赴约时，停止继续邀约其他人，把精力集中在这一个对象上。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0678",
+  "text": "当计划推进某件事时，先按完整流程预留充足时间，再判断是否开始执行。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0679",
+  "text": "当准备经营一段长期关系时，提前为日常联系、约会和见面预留固定时间。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0680",
+  "text": "当皮肤状态影响外观时，用化妆或护肤手段遮盖改善后再赴约。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0681",
+  "text": "当对方以心里有别人为由推脱时，先复盘上次约会体验而非纠结其说辞。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0682",
+  "text": "当约会预算有限时，避开正餐时段安排见面以降低消费。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0683",
+  "text": "当规划约会地点时，把各环节间距控制在步行可达范围内避免打车。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0684",
+  "text": "当季节天气恶劣时，把约会全程安排在同一室内场所内完成。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0685",
+  "text": "当确定约会地点前，提前确认营业状态并预订好位置。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0686",
+  "text": "当对方问起行程安排时，只说跟我走，不当面打电话咨询商家。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0687",
+  "text": "当见面初期时，主动询问对方冷热并帮其擦汗、关心穿着是否舒适。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0688",
+  "text": "当选择约会场所时，避开博物馆、爬山、压马路等对方无兴趣的项目。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0689",
+  "text": "当对方主动吐露真实价值观时，先认真倾听并表达共情，再判断关系走向。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0690",
+  "text": "当对方已给出可得性信号时，控制关系推进节奏，不一次性满足其全部期待。",
+  "stages": [
+   "td",
+   "base"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0691",
+  "text": "当对方在短时间内就答应约会且穿着随意时，据此判断其开放程度并调整投入。",
+  "stages": [
+   "offline",
+   "base"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0692",
+  "text": "当判断对方对你有好感但尚未明确时，延长相处时间以排除其他竞争者的介入。",
+  "stages": [
+   "base",
+   "offline"
+  ],
+  "primary": "base",
+  "scene": "close"
+ },
+ {
+  "id": "K0693",
+  "text": "当与对方交谈时，减少语气词和铺垫废话，用简洁肯定的句子表达重点。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0694",
+  "text": "当对方面前出现其他人时，对所有在场者都用肯定句说话，不露怯。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0695",
+  "text": "当约会开始时，先交换基本信息让对方有安全感，再逐步深入话题。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0696",
+  "text": "当对方已卸下防备时，再开始调情制造暧昧氛围，不提前越级推进。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0697",
+  "text": "当发生亲密关系后，主动留对方过夜并陪对方吃早餐，再补一次正式表白。",
+  "stages": [
+   "td",
+   "close"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0698",
+  "text": "当需要在通讯录中隐藏联系人时，将备注改为同事或客服类中性名称。",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0699",
+  "text": "当同时与多人保持关系时，把约会时间错开安排，避免撞期。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0700",
+  "text": "当节日无法分身时，统一以出差为由回避，事后补送礼物。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0701",
+  "text": "当想维持稳定关系时，控制见面频率，每月只安排少量见面。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0702",
+  "text": "当自己有需求想约对方时，先评估自己能为对方提供什么价值。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0703",
+  "text": "她问你是不是经常搭讪、对谁都这样时，只回是或不是，不解释也不自证，答完把话拉回自己那条线。",
+  "stages": [
+   "online",
+   "offline",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "test"
+ },
+ {
+  "id": "K0704",
+  "text": "也可以当没听见，不停顿也不反问，语气照常继续说自己的事，不接本身就是一种回答。",
+  "stages": [
+   "online",
+   "offline",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "test"
+ },
+ {
+  "id": "K0705",
+  "text": "她说你经常搭讪，就顺着夸张歪曲——答对啊我幼儿园就开始了，用自嘲把它变成共同的笑点。",
+  "stages": [
+   "online",
+   "offline",
+   "base"
+  ],
+  "primary": "offline",
+  "scene": "test"
+ },
+ {
+  "id": "K0706",
+  "text": "她仍接话、反问、语气带笑就是试探；开始缩短回复、不接话题、明确喊停就是拒绝。",
+  "stages": [
+   "online",
+   "offline",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "test"
+ },
+ {
+  "id": "K0707",
+  "text": "第一次见面约在人流多的商场或咖啡店，白天或傍晚，别约太晚也别约在住处附近。",
+  "stages": [
+   "online",
+   "offline",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "date"
+ },
+ {
+  "id": "K0708",
+  "text": "约的时候把时间地点一次说清，不给她出选择题；她答应了就把怎么走、在哪碰头说明白。",
+  "stages": [
+   "online",
+   "offline",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "date"
+ },
+ {
+  "id": "K0709",
+  "text": "第一次见面留好退路：说清几点结束，结束后让她自己回去，不硬留也不追问下一场。",
+  "stages": [
+   "online",
+   "offline",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "date"
+ },
+ {
+  "id": "K0710",
+  "text": "当每次外出破冰实践结束后复盘时，重点检视自身表达自然度与临场松弛感，而不以交换结果论成败。",
+  "stages": [
+   "recover",
+   "approach"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0711",
+  "text": "当持续高压或抑郁耗竭已接近心理承受极限时，应严肃将其视为健康议题，及时接受规范的心理或医疗评估。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0712",
+  "text": "当进行阶段性复盘发现多个状态卡点时，本周只锁定一个最易破坏状态的坏习惯并落实具体替代动作。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0713",
+  "text": "当相似互动场景触发过往敏感或莫名防备时，应以清醒视角区分历史情绪投射与当下事实，不被旧伤左右判断。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0714",
+  "text": "当工作受挫或压力骤增想靠花钱麻痹时，改用运动锻炼或冥想调节替代宣泄，避免事后空虚愧疚。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0715",
+  "text": "当把关系安全感全部寄托在单方妥协上时，应深刻明白真正的安稳源于独立生活，保留随时抽身并重新开始的底气。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0716",
+  "text": "当高强度维持特定人设角色感到身心俱疲时，应及时剥离身份包袱，正视真实情绪并允许自己回归普通状态。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0717",
+  "text": "当经历争议或现实磨砺而心神不宁时，用规律作息与扎实日常来承托自己，在正常节奏中锻炼抗压韧性。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0718",
+  "text": "当因期待落空而情绪剧烈波动甚至走向极端对立时，先抽离并审视过往脑补落差，以客观事实替代情绪钟摆。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0719",
+  "text": "当因过往经历陷入长期情绪内耗而停滞不前时，应看清事件前因后果与现实边界，用当下的具体行动替代空想焦虑。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0720",
+  "text": "当受挫后忍不住归咎运气或他人时，主动转回问题导向视角，寻找自己下次可优化的具体环节。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0721",
+  "text": "当痛苦时企图通过危险刺激或不当方式转移注意力时，应果断叫停自损行为，借助专业支持逐步重建生活秩序。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ }
+]

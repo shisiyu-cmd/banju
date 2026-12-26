@@ -1,0 +1,465 @@
+[
+ {
+  "id": "K0620",
+  "text": "当对方问及出身地时，只回答到省市一级，不主动透露更细的层级。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0621",
+  "text": "当练习与陌生人对视时，坚持到对方先移开目光再结束本次练习。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0622",
+  "text": "当练习赞美陌生人时，针对对方身上具体特点开口，不索取联系方式。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0623",
+  "text": "当练习搭讪时，与对方持续对话超过半分钟，不假装问路来开场。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0624",
+  "text": "当某项练习已能轻松完成时，立即升级到难度更高的下一项任务。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0625",
+  "text": "当练习中遇到卡点时，当天线上向指导者反馈问题而非自行硬扛。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0626",
+  "text": "当与对方交谈时，直接说明来意和欣赏对方的具体原因，直到对方明白。",
+  "stages": [
+   "approach",
+   "online"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0628",
+  "text": "当对方暗示可来你家时，立刻回应并给出具体碰面安排，不拖延等待。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0629",
+  "text": "当自己暂时无法赴约时，先说明当前状况并约定下一个明确时间点。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0630",
+  "text": "当自身条件尚不足时，先放低姿态积累经验，待实力提升后再争取对等。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0631",
+  "text": "当面对高价值对象感到自卑时，仍照常开口互动，不因害怕被看低而退缩。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0632",
+  "text": "当与对方同车出行时，主动由自己驾驶，让对方保持专注投入。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0633",
+  "text": "当关系卡在熟悉阶段无法深入时，用出人意料的专属小安排制造记忆点。",
+  "stages": [
+   "offline",
+   "base"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0634",
+  "text": "当每次与对方见面时，更换不同风格的着装保持新鲜感。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0635",
+  "text": "当对方未及时回复时，不连续追问轰炸，先了解其真实处境再回应。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0636",
+  "text": "当对方身体接受但心理抗拒推进时，用过渡性提议降低其心理门槛。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0637",
+  "text": "当不知说什么时，围绕对方外在细节提出具体问题延续对话。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0638",
+  "text": "当首次约会结束时，用送对方回家和明确表达心意来传递认真态度。",
+  "stages": [
+   "offline",
+   "close"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0639",
+  "text": "当看到让自己眼前一亮的穿搭时，立刻拍照或询问链接并保存记录。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0640",
+  "text": "当关系推进到某个亲密阶段后，下次见面保持同等进度，不倒退回避。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0641",
+  "text": "当想拒绝对方的肢体接触时，用摸头或捏脸等小动作配合温和话语回应。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0642",
+  "text": "当夸赞对方时，按状态加细节加感受加独特性的顺序具体说出。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0643",
+  "text": "当对方在接触初期开黄腔或大幅升级肢体时，直接判定其不尊重并停止推进。",
+  "stages": [
+   "connect",
+   "td"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0644",
+  "text": "当关系相处一段时间后，在两次约会内主动给出明确的肢体进展信号。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0645",
+  "text": "当关系近期变得平淡时，主动策划一次新场景的约会来制造波动。",
+  "stages": [
+   "offline",
+   "longterm"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0646",
+  "text": "当对方对你心不在焉时，故意表达不满让对方来哄你，制造情绪起伏。",
+  "stages": [
+   "base",
+   "offline"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0647",
+  "text": "当关系长期平缓时，主动更换穿搭风格或安排新鲜活动来补充刺激。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0648",
+  "text": "当相处一直顺利优雅时，主动安排一些狼狈粗糙的共同体验来加深联结。",
+  "stages": [
+   "base",
+   "offline"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0649",
+  "text": "当想成为对方不可替代的人时，先找出对方内心缺口再针对性满足。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0650",
+  "text": "当准备首次见面时，提前练熟一项对方感兴趣的专长以便现场出彩。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0651",
+  "text": "当关系深入后，在私下相处时切换到撒娇温柔的角色，在外保持大方精明。",
+  "stages": [
+   "td",
+   "base"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0652",
+  "text": "当对方拒绝你的推进节奏时，先替对方说出其真实顾虑再顺势化解。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0653",
+  "text": "当现场转场、亲密接触与暧昧话题三项同时达成时，果断推进下一步。",
+  "stages": [
+   "td",
+   "recover"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0655",
+  "text": "当下一场约见时间冲突时，用临时被朋友拖住的理由让对方延迟到场。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0656",
+  "text": "当介绍自己的兴趣爱好时，挑那些能让对方直接受益的项目来讲。",
+  "stages": [
+   "connect"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0657",
+  "text": "当首次约会时，把重心放在塑造良好第一印象上，决定是否有后续。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0658",
+  "text": "当双方都喝到微醺状态时，再开始推进关系升级，而非一上桌就拉伸。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0659",
+  "text": "当每次约会开始时，把进度归零重新积累，不沿用上次的亲密程度。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0660",
+  "text": "当想快速判断对方是否保守时，观察初次见面能否顺利产生肢体接触。",
+  "stages": [
+   "offline",
+   "base"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0661",
+  "text": "当对方回应表情或简短消息时，直接用带进攻性的调侃回复推进话题。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0662",
+  "text": "当话题每推进一层时，肢体接触同步推进一层，两个维度并行前进。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0663",
+  "text": "当关系推进遇到卡点时，逐层拆解卡点，用具体案例推翻对方原有观念。",
+  "stages": [
+   "td",
+   "recover"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0664",
+  "text": "当说服和讲道理让互动变沉闷时，插入游戏或调侃让气氛活跃后再推进。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0665",
+  "text": "当对方从远处赶来赴约且明确给出具体项目时，直接按当晚见面推进。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0666",
+  "text": "当同时有多个可选对象时，优先推进机会更大的那个，不急于回应次要对象。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0667",
+  "text": "当对方主动询问出门细节时，回复不急并让对方收拾好后再告知时间。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0668",
+  "text": "当对方从事特定职业时，不预设其行为模式，直接通过实际接触验证判断。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0669",
+  "text": "当邀约被对方以不知道去哪为由回应时，直接提出带对方玩的具体安排。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0670",
+  "text": "当对方发来消息表达空闲时，立刻发出简短具体的见面邀约而非闲聊。",
+  "stages": [
+   "offline",
+   "online"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0671",
+  "text": "当穿搭想显得干净有质感时，选择素色基础款上衣而非花哨款式。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ }
+]

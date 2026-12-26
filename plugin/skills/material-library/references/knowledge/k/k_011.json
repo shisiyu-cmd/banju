@@ -1,0 +1,464 @@
+[
+ {
+  "id": "K0511",
+  "text": "当对方无法给出确定时间时，先接受并保留其他安排，不空等。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0512",
+  "text": "当在普通社交软件上寻找对象收效甚微时，转向用户活跃度更高的内容平台。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0513",
+  "text": "当与对方互动时，用握手或靠近等轻微接触测试其是否排斥。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0514",
+  "text": "当对方不排斥轻微接触时，逐级加大肢体接触强度，观察反应再推进。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0515",
+  "text": "当对方表现出社恐或抗拒接触时，根据现场反应调整节奏，不强推动作。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0516",
+  "text": "当对方有既定安排或时间限制时，缩短互动战线，尽早提出下一步。",
+  "stages": [
+   "close"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K0517",
+  "text": "当与对方约会时，在前几分钟内询问对方当天最晚能待多久及后续安排。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0518",
+  "text": "当准备约对方喝酒或转场时，提前查好当地酒吧位置和交通路线备用。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0519",
+  "text": "当对方释放模糊的示好信号时，先核实其是否只是习惯性客套再决定投入。",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0520",
+  "text": "当某个环节指标未达成时，立即启动预设的补救方案补足缺口。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0522",
+  "text": "当发现自身形象等具体短板时，直接解决该问题而非用替代方式绕过。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0524",
+  "text": "当对方临时改口说去别处时，不追问原因，按对方意愿决定是否继续。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0525",
+  "text": "当准备接触心仪对象时，先设定为短期互动预期，不预设长期关系目标。",
+  "stages": [
+   "base",
+   "approach"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0527",
+  "text": "当准备搭讪时，明确锁定目标并径直走向对方，不假装路过或绕行。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0528",
+  "text": "当与对方交谈时，观察其身体距离是否后退，据此判断服从度再决定推进。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0529",
+  "text": "当对方靠近你私密空间时，顺势推进互动，不退让保持距离。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0530",
+  "text": "当对方愿意分享个人特质时，点明你欣赏的具体品质，让对方感到被理解。",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0531",
+  "text": "当聊天氛围舒适时，顺势提出下次具体活动邀约，传递愿再见的信号。",
+  "stages": [
+   "offline",
+   "online"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0532",
+  "text": "当对方已答应单独见面时，直接安排私密场合推进，不再反复试探。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0533",
+  "text": "当对方在社交场合来回走动时，不主动挽留，只叮嘱其注意安全并适时收尾对话。",
+  "stages": [
+   "close"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K0534",
+  "text": "当对方次日主动发消息并表达想念时，直接回应并顺势推进见面安排。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0535",
+  "text": "当对方问你喜欢什么类型时，直接把问题转回对方是否喜欢你。",
+  "stages": [
+   "connect"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0536",
+  "text": "当对方用模糊态度回应你的试探时，不急于追问，保持节奏继续观察。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0537",
+  "text": "当被问及年龄且与已透露的职业信息矛盾时，报出与身份相符的年龄段。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0538",
+  "text": "当选定目标场所后，直接锁定人流质量最高的位置守点搭讪。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0539",
+  "text": "当发现目标时，不绕路不犹豫，径直走过去开口，事后再微调方式。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0540",
+  "text": "当环境不适合开口时，等对方移动到合适位置再搭话，但不久拖。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0541",
+  "text": "当对方回避你的带领提议时，先增加相处舒适度，再尝试推进下一步。",
+  "stages": [
+   "base",
+   "offline"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0542",
+  "text": "当筛选对方时，同时观察其配合度与社交状态，不必按固定顺序逐项进行。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0543",
+  "text": "当到达陌生城市时，先查当地高端商圈与人流最密集的街区，再定落脚点。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0544",
+  "text": "当目标时段与地点不匹配时，先选该时段人最多的地方再行动。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0546",
+  "text": "当对方连基本礼貌回应都没有时，直接判定无窗口并停止联系。",
+  "stages": [
+   "close"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K0547",
+  "text": "当发现对方有明显窗口时，立即将其列为当前重点目标优先推进。",
+  "stages": [
+   "connect"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0548",
+  "text": "当想提升外在形象时，直接模仿有结果的颜值博主而非自行摸索。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0549",
+  "text": "当对方明显敷衍时，先判断其是否极度看重金钱，再决定是否继续。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0551",
+  "text": "当想低成本约见时，选择人均消费低的场所作为见面地点。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0552",
+  "text": "当内心开始找理由不出手时，立刻停止分析，直接开口搭话。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0553",
+  "text": "当开口搭话时，保持音量让对方听清，语气和动作都要坚定。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0554",
+  "text": "当对方表示不会某项游戏时，直接换一个对方会玩的互动方式。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0555",
+  "text": "当互动进行到中途时，借机靠近对方并说出具体的赞美。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0556",
+  "text": "当自己缺乏价值时，先提升自身，再谈做真实的自己。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0557",
+  "text": "当对方言行反复时，保持自身节奏稳定，让对方跟着你的反馈走。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0558",
+  "text": "当在一个城市搭讪受挫时，调整心态收拾情绪，继续出门推进不放弃。",
+  "stages": [
+   "base",
+   "approach"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0559",
+  "text": "当到达陌生城市时，先扫遍各商圈聚集地，判断哪里最适合搭讪。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0560",
+  "text": "当想聊旅行话题时，先看旅行博主攻略，用其经历当谈资开场。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0561",
+  "text": "当搭讪开场时，有意识看向对方眼睛，而非低头念自己的话。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0562",
+  "text": "当对方不与你眼神对视时，判断其大概率不会停下听你讲话。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0563",
+  "text": "当互动中对方上钩时，放松自己身体与语气，顺势推进关系。",
+  "stages": [
+   "connect"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0564",
+  "text": "当与对方相处时，全程传递真实的个性样本，而非只靠话术。",
+  "stages": [
+   "connect",
+   "online",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0565",
+  "text": "当对方以模糊理由拒绝或敷衍时，直接停止追问并降低投入。",
+  "stages": [
+   "base",
+   "offline"
+  ],
+  "primary": "base",
+  "scene": "close"
+ }
+]

@@ -1,0 +1,487 @@
+[
+ {
+  "id": "K1322",
+  "text": "当想靠背诵表面台词掩盖表达底气不足时，把重心移回稳固内在认知与自我定位，让言谈举止自然流露出踏实感。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1323",
+  "text": "当跨地域或在较晚时段外出破冰时，提前留意街区店铺营业状态与人流变化，避开冷清时段盲目消耗精力。",
+  "stages": [
+   "approach",
+   "base"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1324",
+  "text": "当手持手机拍摄或记录生活走近路人开口时，主动说明仅拍摄自己且不会拍到对方，消除出镜隐私顾虑。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1325",
+  "text": "当离开特定服饰道具或固定套路就感到局促时，应剥离外在依赖，靠专注目光与自然表达建立存在感。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1326",
+  "text": "当自身仍处于紧张不自信状态却生硬套用催眠式暗示时，极易显得刻意油腻，应先练好自然语速与倾听松弛感。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1327",
+  "text": "当借助结构化沟通模型已经建立起基本社交自信时，应逐步摆脱生硬步骤的束缚，恢复舒展自然且真实的个人表达。",
+  "stages": [
+   "approach",
+   "base"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1328",
+  "text": "当发现自己对所有人都套用固定开场白与故事流程时，应停止流水线式重复，避免将对方当成程序应付。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1329",
+  "text": "当切入赞美却容易滑向夸张油腻的套路吹捧时，改从旅游或本地逛街状态、穿搭风格与仪态做轻松观察。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1330",
+  "text": "当在社交推进中遇到阶段性起伏而想彻底放弃时，应通过持续走进真实场景实现压力脱敏，以长期复盘沉淀抗压韧性。",
+  "stages": [
+   "approach",
+   "recover"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1331",
+  "text": "当准备在线上开启破冰互动前，先整理好个人社交主页的生活动态，呈现干净穿搭、健康爱好与自然状态以降低信任门槛。",
+  "stages": [
+   "approach",
+   "online"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1332",
+  "text": "当听闻特定校园或假期人流稀少想打退堂鼓时，走进真实场景亲自观察实践，不用传闻预设障碍。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1333",
+  "text": "当因长期独来独往而在新社交场合缺乏信任背书时，可通过深耕专业特长或主动承担圈层组织工作来建立良好口碑。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1334",
+  "text": "当复盘近期多次社交破冰的反馈数据时，重点梳理反复出现的高频卡点并做局部微调，不因单次失利而全盘推翻。",
+  "stages": [
+   "approach",
+   "recover"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1335",
+  "text": "当临场决策前脑中闪过太张扬或不礼貌的念头时，应先觉察这是保护边界还是自我设限，不再盲从默认剧本。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1336",
+  "text": "当准备外出破冰或与人初见交谈时，应取下墨镜等眼部遮挡物并保持整洁着装，用自然坚定的眼神对视传递真诚。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1337",
+  "text": "当学习沟通方法是为了克服紧张与表达障碍时，应聚焦倾听与自信表达，严禁滑向单向情绪操控与战绩攀比。",
+  "stages": [
+   "approach",
+   "base"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1338",
+  "text": "当学习沟通方法却习惯照搬模仿而水土不服时，应立足自身现实条件保持开放与务实，在真实场景实操中逐步磨合。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1339",
+  "text": "打理个人仪容和服饰质感时，结合自身头型脸型与日常习惯选择发型，并让穿搭契合自然得体的社交氛围。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1340",
+  "text": "当在阶段复盘提炼出具体改进细节后，带着明确的微调重点进入下一轮真实互动，避免只空想不行动导致原地踏步。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1341",
+  "text": "当试图靠空想或久坐等待自信凭空产生时，立刻走进真实生活场景开启对话，用一手实践经验替代脑内预演。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1342",
+  "text": "当因假期或考期导致周边可交流人群明显减少时，将其视为客观时间变量而非自身否定，保持练习节奏。",
+  "stages": [
+   "approach",
+   "recover"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1343",
+  "text": "当在社交与约会中感到刻意紧绷时，回归日常真实的表达与状态，真实松弛感往往比刻意伪装更具说服力。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1344",
+  "text": "当刚认识就频繁大额买单、随叫随到且百依百顺时，极易被归入纯提供保障的角色，从而在互动中丧失主动权。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1345",
+  "text": "当感到理论看得多却依然紧绷时，在保留自身性格底色的前提下走入真实互动，靠实践积累自然松弛感。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1346",
+  "text": "当对方有长辈同行且陪同者明确摆手示意不便时，须第一时间微笑致意并体面退场，充分尊重家庭边界。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1347",
+  "text": "当在街头或社交场合想结识新朋友却犹豫错过时，应将其视为链接真实世界的自由表达，坦荡自然地开口。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1348",
+  "text": "当外出进行户外社交实践前，应先解决饮食并熟悉场地动线，避免生理不适分散临场交流的注意力。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1349",
+  "text": "当面对季节变换或天气不佳想取消正常社交计划时，应少些抱怨环境，顺应现实规律并结合自身精力合理安排出行。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1350",
+  "text": "当长期停留在空想推演或反复推敲话术时，果断转入真实社交场景循序实践，在具体互动反馈中调整分寸。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1351",
+  "text": "当面对高难度社交场景感到紧张畏惧时，做好基础准备后先做小步尝试，用真实经验替代原地空想。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1352",
+  "text": "当因害怕被贴上盲目自信标签而畏首畏尾时，应打破对正常展示魅力的羞耻感，坦荡自然地表达真实想法。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1353",
+  "text": "当面对长辈、权威或伴侣习惯性低姿态与眼神闪躲时，应区分礼貌尊重与卑微顺从，保持平视交流的坦荡体态。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1354",
+  "text": "当行动前觉察到自己对环境或自身不足满腹抱怨时，停止向外归咎情绪，先梳理好当下可调整的基础状态再出发。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1355",
+  "text": "当因紧张导致破冰时眼神游离或神态畏缩时，应提前调整呼吸与精神面貌，避免慌乱试探引发对方防备与婉拒。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1356",
+  "text": "当破冰后确认对方并非自己心仪的类型时，仍须保持教养礼貌走完加好友或道别流程，后续再自然淡化。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1357",
+  "text": "当总停留在空想方法或埋怨外界条件欠佳而停滞不前时，应主动投入真实生活场景，在亲身经历中积累解决问题的经验。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1358",
+  "text": "当在商圈或步行街寻找合适互动练习环境时，先观察各楼层与区域的人流活跃度，避开冷清地段空耗。",
+  "stages": [
+   "approach",
+   "base"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1359",
+  "text": "当面对戴口罩或衣着遮挡而缺乏切入点时，停止空洞套话赞美，转而观察穿搭细节与出行状态展开轻快调侃。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1360",
+  "text": "当在破冰互动中感到紧张想要装腔掩饰时，应保持坚定自然的眼神接触与平和语气，以专注坦荡替代刻意做作。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1361",
+  "text": "当在公共场所准备上前打招呼前，先观察对方是在赶路排队还是专注工作，选择不妨碍通行的节点切入。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1362",
+  "text": "当在合作或拍摄等现实场景中突发好感时，切忌仓促失态打乱原有节奏，应保持自然状态与清晰边界顺势互动。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1363",
+  "text": "当发现自己看了大量方法却长期观望不动时，停止空谈并循序安排真实沟通，在实地反馈中校准偏差。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1364",
+  "text": "当打理个人形象与对外表达方式时，依托自身真实条件与状态自然呈现，拒绝虚假包装带来的紧绷消耗。",
+  "stages": [
+   "approach",
+   "online"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1365",
+  "text": "当处于陌生破冰或能力提升阶段时，戒除急于求成与投机念头，先了解基本规则再按小步骤稳步推进。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1366",
+  "text": "当因过度抬高对方而强迫自己时刻保持姿态导致动作变形时，把对方看作平等普通人，卸下包袱恢复自然沟通。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1367",
+  "text": "当准备开启一段新沟通或重要约会前，先梳理好自身精力、情绪与时间边界，以平稳真实的自我作为起点。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1368",
+  "text": "当在社交平台看到对方高调或性感动态时，切忌直接预设其极度开放并激进推进，应留意包装背后的敏感。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1369",
+  "text": "当打算外出实践却因追求完美状态而迟疑时，只需确认衣着得体并怀抱放松姿态直接出发，在行动中调整。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1370",
+  "text": "当误把初次见面的温和客气当成深度认可时，应立即校准预期，把单次礼貌还原为起点而非确定性的关系承诺。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1371",
+  "text": "当街头仅遇到他人顺路问路或请求安全小忙时，清晰指引并礼貌道别，对无关琐事守住时间精力边界。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ }
+]

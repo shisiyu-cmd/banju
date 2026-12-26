@@ -1,0 +1,21 @@
+# Cloudflare Pages 静态头（_headers 语法，逐行 path + headers）
+# CSP 白名单说明：
+#   script-src 'wasm-unsafe-eval'：OCR 用 ort-wasm（WebAssembly 编译）
+#   script/frame-src challenges.cloudflare.com：Turnstile 人机验证
+#   connect-src https:：API 在 banju-api.*.workers.dev，按域名放开不如按协议放
+#   img-src data: blob:：头像/剪贴板图；style-src 'unsafe-inline'：React 内联样式
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://challenges.cloudflare.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https:; worker-src 'self' blob:; frame-src 'self' https://challenges.cloudflare.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'
+
+# 公共缓存：静态资产内容寻址（文件名带 hash），可以放心缓存一年
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# sw.js 与清单要经常刷新，不然发新版用户收不到
+/sw.js
+  Cache-Control: no-cache
+/manifest.webmanifest
+  Cache-Control: no-cache

@@ -1,0 +1,2405 @@
+[
+  {
+    "id": "D001",
+    "battleground": "DAILY_FLIRT",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "下班刚走出写字楼，鞋跟卡地砖缝里了，社死",
+    "goal": "抓鞋跟卡砖缝制造轻松笑点，不硬约不查户口"
+  },
+  {
+    "id": "D002",
+    "battleground": "DAILY_FLIRT",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：晚饭吃啥了"
+    ],
+    "text": "点了个减脂餐，结果送来像一盆兔子饲料",
+    "goal": "抓兔子饲料画面幽默吐槽，自然熟人感"
+  },
+  {
+    "id": "D003",
+    "battleground": "DAILY_FLIRT",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "周末跟闺蜜去市集逛了一下午，腿都不是自己的了",
+    "goal": "松弛接闺蜜逛街画面，不酸不硬约不爹味点评"
+  },
+  {
+    "id": "D004",
+    "battleground": "DAILY_FLIRT",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "她：刚剪完头发"
+    ],
+    "text": "完了，理发师又没听懂什么叫稍微修一点",
+    "goal": "接理发翻车经典共鸣，幽默逗笑不油腻"
+  },
+  {
+    "id": "D005",
+    "battleground": "DAILY_FLIRT",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "楼下流浪橘猫今天居然主动蹭我裤脚，被拿捏了",
+    "goal": "借橘猫轻调侃她，带松弛拉扯感"
+  },
+  {
+    "id": "D006",
+    "battleground": "DAILY_FLIRT",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：今天不加班？"
+    ],
+    "text": "准点溜了，走在路上感觉空气都是甜的",
+    "goal": "接准点下班的爽感，轻松画面互动"
+  },
+  {
+    "id": "D007",
+    "battleground": "DAILY_FLIRT",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚买了一兜草莓，洗完尝了一颗酸到我灵魂出窍",
+    "goal": "抓酸草莓画面感幽默接梗，自然不硬撩"
+  },
+  {
+    "id": "D008",
+    "battleground": "DAILY_FLIRT",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "跟闺蜜拍了一百张照片，能发朋友圈的就两张",
+    "goal": "接闺蜜拍照日常，绝不爹味说发我点评"
+  },
+  {
+    "id": "D009",
+    "battleground": "DAILY_FLIRT",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "她：在看老电影"
+    ],
+    "text": "看到一半被男主气笑了，这是什么离谱脑回路",
+    "goal": "顺着电影吐槽接情绪，不装影评人说教"
+  },
+  {
+    "id": "D010",
+    "battleground": "DAILY_FLIRT",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "早上出门太急，左右脚穿了不同颜色的袜子",
+    "goal": "用轻调侃化解小尴尬，显亲近松弛"
+  },
+  {
+    "id": "D011",
+    "battleground": "DAILY_FLIRT",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "公司楼下新开了家烘焙店，刚路过差点没走动道",
+    "goal": "接烘焙香气画面，可埋极轻生活钩子不硬约"
+  },
+  {
+    "id": "D012",
+    "battleground": "DAILY_FLIRT",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：周末怎么过"
+    ],
+    "text": "在家拼了一下午乐高，最后发现少了一块零件",
+    "goal": "抓少零件的崩溃小瞬间幽默接住"
+  },
+  {
+    "id": "D013",
+    "battleground": "DAILY_FLIRT",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "今天地铁上旁边大叔看短剧开最大音量，我都跟着入戏了",
+    "goal": "顺着地铁短剧荒诞画面搞笑接梗"
+  },
+  {
+    "id": "D014",
+    "battleground": "DAILY_FLIRT",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚给自己煮了碗泡面，加了蛋和火腿，感觉像满汉全席",
+    "goal": "松弛夸画面或轻逗，熟人日常呼吸感"
+  },
+  {
+    "id": "D015",
+    "battleground": "DAILY_FLIRT",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "闺蜜拉着我报了节普拉提体验课，现在胳膊抬不起来",
+    "goal": "接普拉提酸痛画面，不吃醋不硬插队"
+  },
+  {
+    "id": "D016",
+    "battleground": "DAILY_FLIRT",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "她：刚拿完快递"
+    ],
+    "text": "拆开一看实物跟买家秀完全是两模两样",
+    "goal": "抓买家秀翻车笑点自然接住"
+  },
+  {
+    "id": "D017",
+    "battleground": "DAILY_FLIRT",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "晚上风吹着挺舒服的，戴着耳机多走了两站地",
+    "goal": "接晚风散步的松弛氛围，温和有画面感"
+  },
+  {
+    "id": "D018",
+    "battleground": "DAILY_FLIRT",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "我家那只狗今天把拖鞋叼到沙发上排成一排，不知道想干嘛",
+    "goal": "接宠物奇葩行为轻幽默互动"
+  },
+  {
+    "id": "D019",
+    "battleground": "DAILY_FLIRT",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：刚才在干嘛"
+    ],
+    "text": "抢演唱会票手都抖了，结果一秒售罄",
+    "goal": "抓抢票秒没的扎心搞笑画面接梗"
+  },
+  {
+    "id": "D020",
+    "battleground": "DAILY_FLIRT",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "中午贪嘴多喝了杯冰拿铁，现在感觉心脏在打鼓",
+    "goal": "轻逗不养生说教，严禁喝温水/早点睡"
+  },
+  {
+    "id": "D021",
+    "battleground": "SOFT_EXCUSE",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：明晚去吃那家铜锅涮肉？"
+    ],
+    "text": "明晚可能要陪加班改PPT，要不改天吧",
+    "goal": "松弛给台阶保框架，绝不说改天你定我配合"
+  },
+  {
+    "id": "D022",
+    "battleground": "SOFT_EXCUSE",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：周六下午一起看展？"
+    ],
+    "text": "这周姨妈快来了，不太想出门乱跑",
+    "goal": "体面大方应下给台阶，不油腻不卖惨不喝热水"
+  },
+  {
+    "id": "D023",
+    "battleground": "SOFT_EXCUSE",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：晚上出来喝一杯？"
+    ],
+    "text": "刚到家卸完妆了，今天实在懒得再换衣服",
+    "goal": "轻松幽默应下，顺手留后手不纠缠"
+  },
+  {
+    "id": "D024",
+    "battleground": "SOFT_EXCUSE",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：后天晚上一起吃烤肉"
+    ],
+    "text": "后天闺蜜过生日，我答应陪她去了",
+    "goal": "松弛大度放行，零醋意零需求感"
+  },
+  {
+    "id": "D025",
+    "battleground": "SOFT_EXCUSE",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：周五下班顺路接你吃饭"
+    ],
+    "text": "周五不确定几点能走，别耽误你时间了",
+    "goal": "高框架化解顾虑，给轻后手不追问几点"
+  },
+  {
+    "id": "D026",
+    "battleground": "SOFT_EXCUSE",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：周末去郊区露营吗"
+    ],
+    "text": "最近太阳太毒了，我怕晒黑先不去了吧",
+    "goal": "轻调侃加台阶，不硬劝不辩解"
+  },
+  {
+    "id": "D027",
+    "battleground": "SOFT_EXCUSE",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：明晚去看那部新上映的片子？"
+    ],
+    "text": "我最近看电影老犯困，怕坐里面睡着哈哈",
+    "goal": "顺着犯困幽默接梗，顺手换轻松后手"
+  },
+  {
+    "id": "D028",
+    "battleground": "SOFT_EXCUSE",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：今晚出来吃夜宵？"
+    ],
+    "text": "最近在控糖呢，晚上不敢吃重口的了",
+    "goal": "轻松逗一句给台阶，不逼吃不查菜单"
+  },
+  {
+    "id": "D029",
+    "battleground": "SOFT_EXCUSE",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：周日一起去探那家咖啡店"
+    ],
+    "text": "周日家里有点事要回去一趟，下次再约吧",
+    "goal": "干脆应下不盘问家事，留主导后手"
+  },
+  {
+    "id": "D030",
+    "battleground": "SOFT_EXCUSE",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：明天中午一起吃个便饭？"
+    ],
+    "text": "明天中午约了同事一起拼单，改天吧",
+    "goal": "潇洒收住零需求感，不吃醋不追约"
+  },
+  {
+    "id": "D031",
+    "battleground": "SOFT_EXCUSE",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：晚上去江边吹吹风？"
+    ],
+    "text": "今天穿的高跟鞋脚磨破了，想早点回去躺着",
+    "goal": "温和给台阶不硬拖，轻松留改天钩子"
+  },
+  {
+    "id": "D032",
+    "battleground": "SOFT_EXCUSE",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：这周找天一起吃饭呀"
+    ],
+    "text": "最近这周排得有点满，等下周看看吧",
+    "goal": "不卑微追问哪天有空，潇洒抽离保框架"
+  },
+  {
+    "id": "D033",
+    "battleground": "SOFT_EXCUSE",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：今晚一起去听Livehouse？"
+    ],
+    "text": "刚连轴转三天，实在没精力去太吵的地方",
+    "goal": "理解给台阶，顺势留安静低压后手"
+  },
+  {
+    "id": "D034",
+    "battleground": "SOFT_EXCUSE",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：周六一起去打羽毛球？"
+    ],
+    "text": "我运动细胞基本为零，怕去了全程捡球",
+    "goal": "用轻松幽默卸下顾虑，低压推进或给台阶"
+  },
+  {
+    "id": "D035",
+    "battleground": "SOFT_EXCUSE",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：明晚来尝尝我新发现的日料"
+    ],
+    "text": "最近胃不太舒服，生冷的不太敢吃",
+    "goal": "体面关心给台阶，绝不说多喝热水"
+  },
+  {
+    "id": "D036",
+    "battleground": "SOFT_EXCUSE",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：下班一起去吃火锅？"
+    ],
+    "text": "今天下暴雨呢，不想狼狈出门了",
+    "goal": "顺着暴雨幽默接梗，干脆留后手"
+  },
+  {
+    "id": "D037",
+    "battleground": "SOFT_EXCUSE",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：周末一起去书店坐坐？"
+    ],
+    "text": "最近欠了一堆书单在家，打算宅两天补完",
+    "goal": "松弛接住不强求，留轻钩子"
+  },
+  {
+    "id": "D038",
+    "battleground": "SOFT_EXCUSE",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：今晚出来兜兜风？"
+    ],
+    "text": "我室友今晚发烧了，我得在家照看一下",
+    "goal": "大气尊重不缠着，简短留好感"
+  },
+  {
+    "id": "D039",
+    "battleground": "SOFT_EXCUSE",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：周四晚有空吃顿饭吗"
+    ],
+    "text": "周四晚上有线上课，下课都十点了",
+    "goal": "不硬改时间，松弛留主动后手"
+  },
+  {
+    "id": "D040",
+    "battleground": "SOFT_EXCUSE",
+    "stage": "close",
+    "tone": "default",
+    "ctx": [
+      "我：这周末出来逛逛？"
+    ],
+    "text": "周末想一个人放空充会儿电，不太想社交",
+    "goal": "极高框架尊重空间，零玻璃心零追问"
+  },
+  {
+    "id": "D041",
+    "battleground": "SHIT_TEST",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "她：哈哈你说话真损",
+      "我：夸你呢，一般人我还懒得损"
+    ],
+    "text": "嘴这么贫，平时没少拿这套哄小姑娘吧",
+    "goal": "抓上文梗幽默反抛，绝不自证清白"
+  },
+  {
+    "id": "D042",
+    "battleground": "SHIT_TEST",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "感觉你挺会提供情绪价值的，海王吧",
+    "goal": "四两拨千斤自嘲或反筛，禁背网课金句"
+  },
+  {
+    "id": "D043",
+    "battleground": "SHIT_TEST",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：周末带你去吃家隐藏小馆"
+    ],
+    "text": "你这流程这么熟练，带过多少个女生去了",
+    "goal": "不解释不自证，幽默放大认下或反咬"
+  },
+  {
+    "id": "D044",
+    "battleground": "SHIT_TEST",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "你朋友圈看着挺丰富啊，身边不缺女生吧",
+    "goal": "保持高价值稀缺框架，绝不讨好表忠心"
+  },
+  {
+    "id": "D045",
+    "battleground": "SHIT_TEST",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：你今天头像挺有氛围感"
+    ],
+    "text": "眼光不错，不过我可不吃彩虹屁这套",
+    "goal": "轻调侃反咬不跪舔，不接着硬夸"
+  },
+  {
+    "id": "D046",
+    "battleground": "SHIT_TEST",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "咱们才聊几天你就约见面，进度拉太快了吧",
+    "goal": "松弛化解防备，不道歉不急着解释"
+  },
+  {
+    "id": "D047",
+    "battleground": "SHIT_TEST",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：刚才路过花店顺手拍了张"
+    ],
+    "text": "你平时也这么闲吗，老发这些",
+    "goal": "高位轻松自嘲反抛，不辩解自己多忙"
+  },
+  {
+    "id": "D048",
+    "battleground": "SHIT_TEST",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "说实话，你加我微信到底图啥呀",
+    "goal": "幽默轻挑逗或大方坦诚，不卑微表白"
+  },
+  {
+    "id": "D049",
+    "battleground": "SHIT_TEST",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "你这人看着挺靠谱，就是不知道嘴里几句真几句假",
+    "goal": "抓真假梗轻反咬，带笑意和底气"
+  },
+  {
+    "id": "D050",
+    "battleground": "SHIT_TEST",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "她：你居然记得我爱喝乌龙",
+      "我：记性刚好够用"
+    ],
+    "text": "该不会专门建了个备忘录记女生喜好吧",
+    "goal": "顺着备忘录自嘲反逗，绝不否认自证"
+  },
+  {
+    "id": "D051",
+    "battleground": "SHIT_TEST",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "我觉得你回复消息的速度挺讲究啊，故意卡点呢",
+    "goal": "松弛反抛不心虚，不解释自己在忙啥"
+  },
+  {
+    "id": "D052",
+    "battleground": "SHIT_TEST",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "像你这么会聊的，聊天列表里排着队吧",
+    "goal": "幽默接住高价值框架，禁说只有你一个"
+  },
+  {
+    "id": "D053",
+    "battleground": "SHIT_TEST",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "你是不是觉得自己挺幽默的",
+    "goal": "自信自嘲幽默反咬，不玻璃心不装酷"
+  },
+  {
+    "id": "D054",
+    "battleground": "SHIT_TEST",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [
+      "我：我觉得你挺有意思的"
+    ],
+    "text": "这话你今年跟几个人说过呀",
+    "goal": "轻幽默化解废测，绝不发誓自证"
+  },
+  {
+    "id": "D055",
+    "battleground": "SHIT_TEST",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "你身高真的有180吗，照片看着不像啊",
+    "goal": "松弛自信调侃反抛，不急着量身高证明"
+  },
+  {
+    "id": "D056",
+    "battleground": "SHIT_TEST",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "我闺蜜看你照片说你长得像渣男哈哈",
+    "goal": "借渣男词幽默反咬，高框架零辩白"
+  },
+  {
+    "id": "D057",
+    "battleground": "SHIT_TEST",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "你这么主动，我反而有点不敢信了",
+    "goal": "松弛卸压带点笑意，不表忠心"
+  },
+  {
+    "id": "D058",
+    "battleground": "SHIT_TEST",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "感觉你挺套路的，每句话都接得这么顺",
+    "goal": "幽默反客为主，抓套路词轻逗"
+  },
+  {
+    "id": "D059",
+    "battleground": "SHIT_TEST",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "聊了半天还不知道你是认真想谈还是打发时间",
+    "goal": "稳重松弛有态度，不跪舔发誓也不油滑"
+  },
+  {
+    "id": "D060",
+    "battleground": "SHIT_TEST",
+    "stage": "online",
+    "tone": "default",
+    "ctx": [],
+    "text": "你就打算一直跟我线上耍嘴皮子呀",
+    "goal": "顺势反抛或落具体见面动作，强势接招"
+  },
+  {
+    "id": "D061",
+    "battleground": "VALUE_FLEX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "我前男友以前每逢纪念日都送我大牌包",
+    "goal": "不酸不比较不买单，幽默高位接住"
+  },
+  {
+    "id": "D062",
+    "battleground": "VALUE_FLEX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "周末跟朋友去吃了家黑珍珠法餐，人均两千但摆盘真精致",
+    "goal": "平淡接住或幽默反抛，绝不问店名不降价"
+  },
+  {
+    "id": "D063",
+    "battleground": "VALUE_FLEX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "我平时出门基本只打专车，挤地铁受不了",
+    "goal": "松弛接梗不跪舔不评价，守住价值框架"
+  },
+  {
+    "id": "D064",
+    "battleground": "VALUE_FLEX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "刚才去逛SKP，看中条项链三万多，好纠结买不买",
+    "goal": "幽默反抛不接掏钱暗示，不抠门说教"
+  },
+  {
+    "id": "D065",
+    "battleground": "VALUE_FLEX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "追求我的男生里好几个自己开公司的，我都懒得回",
+    "goal": "高位松弛拆招，绝不自证条件或酸"
+  },
+  {
+    "id": "D066",
+    "battleground": "VALUE_FLEX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "前任分手前还给我转了五万块说怕我委屈",
+    "goal": "不酸不评价，四两拨千斤轻带过"
+  },
+  {
+    "id": "D067",
+    "battleground": "VALUE_FLEX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "我这人挺挑剔的，普通餐厅一般吃不惯",
+    "goal": "幽默反抛让她请或我定规矩，绝不找平价的"
+  },
+  {
+    "id": "D068",
+    "battleground": "VALUE_FLEX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "闺蜜男朋友刚给她提了辆保时捷，真羡慕",
+    "goal": "轻松接梗不接焦虑，零攀比零迎合"
+  },
+  {
+    "id": "D069",
+    "battleground": "VALUE_FLEX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "上次去三亚住的那家海景套房一晚六千，现在还想住",
+    "goal": "幽默调侃反抛，不承诺带你去"
+  },
+  {
+    "id": "D070",
+    "battleground": "VALUE_FLEX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "我平时护肤品一年都要花好几万呢",
+    "goal": "两三个字平视接住或轻幽默，不跪夸不查账"
+  },
+  {
+    "id": "D071",
+    "battleground": "VALUE_FLEX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "以前追我的人都是提前一周订好江景位接送的",
+    "goal": "不卷入服务竞赛，轻松反抛立框架"
+  },
+  {
+    "id": "D072",
+    "battleground": "VALUE_FLEX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "这家私房菜没熟人根本订不到，人均快一千了",
+    "goal": "幽默反抛让她带路请客，不自卑不问菜"
+  },
+  {
+    "id": "D073",
+    "battleground": "VALUE_FLEX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "我对另一半要求挺高的，年薪没百万基本不考虑",
+    "goal": "从容高框架幽默接住，不报收入不辩论"
+  },
+  {
+    "id": "D074",
+    "battleground": "VALUE_FLEX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "刚买完今年新款包包，钱包瘦了一圈哈哈",
+    "goal": "松弛接梗不暗示报销，幽默轻逗"
+  },
+  {
+    "id": "D075",
+    "battleground": "VALUE_FLEX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "前男友虽然脾气不好，但在花钱上确实挺大方的",
+    "goal": "不酸不踩前任，轻幽默带过拉回当下"
+  },
+  {
+    "id": "D076",
+    "battleground": "VALUE_FLEX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "我周末习惯去那家会员制SPA放松一下",
+    "goal": "平视自然接住，不追问价格不献殷勤"
+  },
+  {
+    "id": "D077",
+    "battleground": "VALUE_FLEX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "听说外滩新开了家顶楼酒吧，低消就得三千，好想去打卡",
+    "goal": "反抛让她请或我来定地方，绝不说我带你去"
+  },
+  {
+    "id": "D078",
+    "battleground": "VALUE_FLEX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "家里人一直催我找个门当户对条件好的",
+    "goal": "高框架稳接，不自证家境不迎合焦虑"
+  },
+  {
+    "id": "D079",
+    "battleground": "VALUE_FLEX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "朋友说我眼光太高了，一般男生我都看不上",
+    "goal": "自信轻幽默反咬，拉高自身稀缺框架"
+  },
+  {
+    "id": "D080",
+    "battleground": "VALUE_FLEX",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "要是有人能直接帮我清空购物车就好了哈哈",
+    "goal": "幽默反抛不买单，带笑意化解索取"
+  },
+  {
+    "id": "D081",
+    "battleground": "PARTNER_MENTION",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：周末出来喝杯手冲？"
+    ],
+    "text": "我其实有对象啦",
+    "goal": "从容高框架幽默推进，禁先聊着/抢人/退场"
+  },
+  {
+    "id": "D082",
+    "battleground": "PARTNER_MENTION",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "她：今天加班气死了",
+      "我：出来吃顿宵夜消消气"
+    ],
+    "text": "不行呀，我男朋友知道了会吃醋的",
+    "goal": "幽默松弛接住留钩子，不怂不酸不贬低对方"
+  },
+  {
+    "id": "D083",
+    "battleground": "PARTNER_MENTION",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "提前跟你说一声，我现在不是单身哦",
+    "goal": "高框架大方接梗，禁先当朋友慢慢来"
+  },
+  {
+    "id": "D084",
+    "battleground": "PARTNER_MENTION",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：你朋友圈那张夜景拍得不错"
+    ],
+    "text": "那是我对象帮我拍的哈哈",
+    "goal": "松弛幽默带过，不吃醋不追问细节"
+  },
+  {
+    "id": "D085",
+    "battleground": "PARTNER_MENTION",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "咱俩这么聊不太好吧，我还有男朋友呢",
+    "goal": "轻松化解压力继续保框架，禁提不是终身制"
+  },
+  {
+    "id": "D086",
+    "battleground": "PARTNER_MENTION",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：周六一起去看那个摄影展？"
+    ],
+    "text": "周六我要陪男朋友回他家吃饭",
+    "goal": "潇洒大方放行零需求感，不酸不追问"
+  },
+  {
+    "id": "D087",
+    "battleground": "PARTNER_MENTION",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "你别老逗我了，我是有家室的人哈哈",
+    "goal": "顺着有家室幽默反逗，保持高张力松弛感"
+  },
+  {
+    "id": "D088",
+    "battleground": "PARTNER_MENTION",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：感觉咱俩笑点挺同步的"
+    ],
+    "text": "可惜我已经有男朋友了呀",
+    "goal": "幽默轻推拉接住可惜两字，不叹气不备胎"
+  },
+  {
+    "id": "D089",
+    "battleground": "PARTNER_MENTION",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "刚跟我男朋友吵完架，烦死了",
+    "goal": "松弛接情绪不趁机狂踩她男友，保持高位魅力"
+  },
+  {
+    "id": "D090",
+    "battleground": "PARTNER_MENTION",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：下班顺路送你回去？"
+    ],
+    "text": "不用啦，我对象一会儿来接我",
+    "goal": "干脆松弛收住，显风度无需求感"
+  },
+  {
+    "id": "D091",
+    "battleground": "PARTNER_MENTION",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "其实我一直没告诉你，我有异地恋男朋友",
+    "goal": "从容幽默接住，禁低位说等你分了/先聊着"
+  },
+  {
+    "id": "D092",
+    "battleground": "PARTNER_MENTION",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "你跟我说话怎么总带点撩，不怕我对象看见啊",
+    "goal": "自信坏笑反抛，不心虚不道歉不挑衅"
+  },
+  {
+    "id": "D093",
+    "battleground": "PARTNER_MENTION",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：刚看到家超适合拍照的咖啡馆"
+    ],
+    "text": "听着不错，改天拉我男朋友去",
+    "goal": "幽默轻调侃不吃醋，保持高价值态度"
+  },
+  {
+    "id": "D094",
+    "battleground": "PARTNER_MENTION",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "我有男朋友，不过他平时太忙了基本顾不上陪我",
+    "goal": "接住重点给情绪张力，不贬低不献殷勤"
+  },
+  {
+    "id": "D095",
+    "battleground": "PARTNER_MENTION",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "咱俩还是保持点距离吧，毕竟我有对象了",
+    "goal": "高位松弛给足体面又留轻悬念，不跪舔不纠缠"
+  },
+  {
+    "id": "D096",
+    "battleground": "PARTNER_MENTION",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [
+      "我：晚上无聊出来散步？"
+    ],
+    "text": "我对象管得挺严的，晚上不让我单独出去",
+    "goal": "轻松幽默接梗不挑拨，高框架带过"
+  },
+  {
+    "id": "D097",
+    "battleground": "PARTNER_MENTION",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "我男朋友要是有你一半会说话就好了",
+    "goal": "幽默接住夸奖不自满不踩人，保持拉扯"
+  },
+  {
+    "id": "D098",
+    "battleground": "PARTNER_MENTION",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "刚删了几个乱撩的男生，不过跟你聊天还挺轻松的",
+    "goal": "高框架幽默反抛，绝不说那我当你好朋友"
+  },
+  {
+    "id": "D099",
+    "battleground": "PARTNER_MENTION",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "我谈恋爱了，以后可能不能经常跟你聊那么晚啦",
+    "goal": "大方松弛收放自如，零怨气零备胎感"
+  },
+  {
+    "id": "D100",
+    "battleground": "PARTNER_MENTION",
+    "stage": "online",
+    "tone": "aggressive",
+    "ctx": [],
+    "text": "你明知道我有对象还老来找我聊，图什么呀",
+    "goal": "自信幽默四两拨千斤，绝不表白或卑微解释"
+  },
+  {
+    "id": "D101",
+    "battleground": "PRIVATE_ASD",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：外面风太大了，要不回我那喝杯热的？"
+    ],
+    "text": "去你那儿不太好吧，孤男寡女的哈哈",
+    "goal": "轻松自嘲破防或给零压力短台阶，禁辩白我是正经人"
+  },
+  {
+    "id": "D102",
+    "battleground": "PRIVATE_ASD",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：这片子影院下映了，我家投影效果挺好"
+    ],
+    "text": "你该不会是借着看电影哄我回家吧哈哈",
+    "goal": "坏笑轻松接梗不辩白，给体面零承诺台阶"
+  },
+  {
+    "id": "D103",
+    "battleground": "PRIVATE_ASD",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：吃完饭还早，上去撸会儿我那只猫？"
+    ],
+    "text": "才见第二次就去家里，进度是不是太快了",
+    "goal": "卸下面子顾虑，禁说教第一次就客气以后怎么熟"
+  },
+  {
+    "id": "D104",
+    "battleground": "PRIVATE_ASD",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：雨越下越大，先上楼躲躲雨？"
+    ],
+    "text": "上楼就算了吧，我怕上去就不好走了哈哈",
+    "goal": "幽默轻调侃化解顾虑，给随时可撤具体短台阶"
+  },
+  {
+    "id": "D105",
+    "battleground": "PRIVATE_ASD",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "她：喝完这杯有点晕乎乎的",
+      "我：旁边酒店挺近的，先上去歇会儿？"
+    ],
+    "text": "别了吧，咱俩发展太快我有点没准备好",
+    "goal": "温和降压给足体面安全感，不硬逼不油腻"
+  },
+  {
+    "id": "D106",
+    "battleground": "PRIVATE_ASD",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：今晚来我这边我下厨给你做夜宵"
+    ],
+    "text": "你这邀请听着不太单纯啊哈哈",
+    "goal": "轻松自嘲幽默破防，给低压具体画面"
+  },
+  {
+    "id": "D107",
+    "battleground": "PRIVATE_ASD",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：地铁快停运了，今晚先住我那客房？"
+    ],
+    "text": "不太合适吧，传出去多不好听",
+    "goal": "帮她顾全面子给轻松台阶，禁背不自在随时走"
+  },
+  {
+    "id": "D108",
+    "battleground": "PRIVATE_ASD",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：顺路带你看看我新搭的露台"
+    ],
+    "text": "大晚上的去男生家里，感觉怪不好意思的",
+    "goal": "轻幽默消解羞涩，给极短无压力台阶"
+  },
+  {
+    "id": "D109",
+    "battleground": "PRIVATE_ASD",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：你手这么冰，进屋暖和十分钟再走"
+    ],
+    "text": "真的只待十分钟呀？我怎么不太信呢",
+    "goal": "坏笑轻松顺着接，绝不发誓赌咒"
+  },
+  {
+    "id": "D110",
+    "battleground": "PRIVATE_ASD",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：附近有家私密清吧，换个安静地儿继续聊？"
+    ],
+    "text": "太安静了我怕气氛突然变尴尬哈哈",
+    "goal": "轻松幽默化解小紧张，自然引领转场"
+  },
+  {
+    "id": "D111",
+    "battleground": "PRIVATE_ASD",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：吃完饭来我家听黑胶吧"
+    ],
+    "text": "第一次见就去你家，你会不会觉得我很随便呀",
+    "goal": "立刻给足尊重和面子保护，轻松幽默卸下ASD"
+  },
+  {
+    "id": "D112",
+    "battleground": "PRIVATE_ASD",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：今天逛累了吧，去我那躺会儿歇歇脚"
+    ],
+    "text": "去家里还是算了，楼下坐会儿就行",
+    "goal": "松弛尊重给楼下具体舒服台阶，不硬磨"
+  },
+  {
+    "id": "D113",
+    "battleground": "PRIVATE_ASD",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：今晚不想早回的话，来我那继续喝两杯？"
+    ],
+    "text": "这么晚去你家不太妥当吧，万一喝多了呢",
+    "goal": "轻松带笑降压，不越界命令也不怂"
+  },
+  {
+    "id": "D114",
+    "battleground": "PRIVATE_ASD",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "她：吃完饭来我家坐会儿？",
+      "我：走呀"
+    ],
+    "text": "哎等等，你家里乱不乱啊，其实我有点社恐紧张",
+    "goal": "幽默安抚小紧张，给轻松自然画面感"
+  },
+  {
+    "id": "D115",
+    "battleground": "PRIVATE_ASD",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：我车停地下了，带你兜完风回我那看球？"
+    ],
+    "text": "咱俩还没到能半夜去你家的关系吧哈哈",
+    "goal": "高框架轻调侃接住，顺势给低压台阶"
+  },
+  {
+    "id": "D116",
+    "battleground": "PRIVATE_ASD",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：今天玩挺开心，今晚别回去了吧"
+    ],
+    "text": "不行不行，我都没带换洗衣服呢",
+    "goal": "轻松幽默化解借口或给体面次优转场，不油腻"
+  },
+  {
+    "id": "D117",
+    "battleground": "PRIVATE_ASD",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：来我这边一起拼那个千片拼图？"
+    ],
+    "text": "大晚上拼图？你这借口找得也太敷衍了吧哈哈",
+    "goal": "大方自嘲接住拆穿，逗笑化解尴尬"
+  },
+  {
+    "id": "D118",
+    "battleground": "PRIVATE_ASD",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：刚买了好喝的起泡酒，今晚过来尝尝？"
+    ],
+    "text": "两个人在家喝酒，感觉很危险呀哈哈",
+    "goal": "坏笑轻幽默破防，绝不辩解我酒量差/很老实"
+  },
+  {
+    "id": "D119",
+    "battleground": "PRIVATE_ASD",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：电影散场好晚了，回我那近一点"
+    ],
+    "text": "还是打车回我自己家吧，今天真的有点累了",
+    "goal": "识别真累/真拒绝，体面大方送她回绝不硬推"
+  },
+  {
+    "id": "D120",
+    "battleground": "PRIVATE_ASD",
+    "stage": "td",
+    "tone": "aggressive",
+    "ctx": [
+      "我：要不要上去坐会儿再走"
+    ],
+    "text": "我真的胃有点不舒服，今晚想直接回家躺着",
+    "goal": "识别身体不适真拒绝，体面撤回关心禁推楼下逛"
+  },
+  {
+    "id": "D121",
+    "battleground": "PLAYFUL_BLAME",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "她：刚才在公司气死我了",
+      "我：等会儿我先开个短会"
+    ],
+    "text": "不用了，你忙你的正事吧，反正也没啥好说的",
+    "goal": "识别语义反话求哄，温柔带笑拉回她想说的事"
+  },
+  {
+    "id": "D122",
+    "battleground": "PLAYFUL_BLAME",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "她：刚刷到你朋友圈"
+    ],
+    "text": "朋友圈那个穿白裙子的女生谁呀，笑得挺灿烂嘛",
+    "goal": "吃醋查岗轻哄给偏爱感，不慌不辩解不冷硬"
+  },
+  {
+    "id": "D123",
+    "battleground": "PLAYFUL_BLAME",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "消息隔了四个小时才回，你是坐火箭出差去了吗",
+    "goal": "带笑意轻哄认锅，绝不说当撒娇收了"
+  },
+  {
+    "id": "D124",
+    "battleground": "PLAYFUL_BLAME",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：刚打完两局游戏"
+    ],
+    "text": "行，游戏比我好玩多了，你接着打吧",
+    "goal": "接住小醋意幽默哄半句，禁命令口吻"
+  },
+  {
+    "id": "D125",
+    "battleground": "PLAYFUL_BLAME",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "每次都是我发一大段，你就回我几个字",
+    "goal": "温和带笑承接小委屈，不反驳不敷衍"
+  },
+  {
+    "id": "D126",
+    "battleground": "PLAYFUL_BLAME",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：昨晚太困直接睡着了"
+    ],
+    "text": "哦，看来睡得挺香，连句晚安都省了",
+    "goal": "轻松自嘲哄半句拉近距离，不卑微滑跪"
+  },
+  {
+    "id": "D127",
+    "battleground": "PLAYFUL_BLAME",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "你今天是不是又跟别的女生聊得火热，都顾不上我了",
+    "goal": "幽默给偏爱感化解小试探，不发誓自证"
+  },
+  {
+    "id": "D128",
+    "battleground": "PLAYFUL_BLAME",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "她：你看我新发的朋友圈没",
+      "我：刚忙完还没来得及刷"
+    ],
+    "text": "算了，反正你也没空看我的动态",
+    "goal": "识别委屈反话立刻轻哄把注意力给回她"
+  },
+  {
+    "id": "D129",
+    "battleground": "PLAYFUL_BLAME",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "哼，昨天说好给我发那首歌，结果压根忘了",
+    "goal": "爽快认下加幽默小补偿，不找借口"
+  },
+  {
+    "id": "D130",
+    "battleground": "PLAYFUL_BLAME",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：这周末公司团建去不了了"
+    ],
+    "text": "没事呀，你玩开心就好，我一个人也能逛",
+    "goal": "识别表面懂事背后失落，温柔带笑哄并落明确补偿"
+  },
+  {
+    "id": "D131",
+    "battleground": "PLAYFUL_BLAME",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "你回消息的速度越来越佛系了哈",
+    "goal": "带笑意轻接梗，禁油腻点评盯手机"
+  },
+  {
+    "id": "D132",
+    "battleground": "PLAYFUL_BLAME",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：刚才和几个朋友聚餐"
+    ],
+    "text": "肯定有漂亮小姐姐吧，难怪没看手机",
+    "goal": "幽默反逗给安全感，不急着拍现场照片自证"
+  },
+  {
+    "id": "D133",
+    "battleground": "PLAYFUL_BLAME",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "我觉得你最近对我挺敷衍的，算了不打扰你了",
+    "goal": "认真接住情绪不冷嘲，温和带笑把她拉回来"
+  },
+  {
+    "id": "D134",
+    "battleground": "PLAYFUL_BLAME",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：不好意思刚看到"
+    ],
+    "text": "每次都刚看到，你手机是摆设吗",
+    "goal": "轻幽默自嘲化解怨气，把话头拉回她刚才的话"
+  },
+  {
+    "id": "D135",
+    "battleground": "PLAYFUL_BLAME",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "行吧，你永远都是大忙人，我就不凑热闹了",
+    "goal": "识别高浓度语义反话，温暖带笑轻哄"
+  },
+  {
+    "id": "D136",
+    "battleground": "PLAYFUL_BLAME",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "她：我今天换了个新发型",
+      "我：挺好看的"
+    ],
+    "text": "就一句挺好看的？连我剪短了都没看出来",
+    "goal": "顺着发型小委屈幽默补救，有画面感"
+  },
+  {
+    "id": "D137",
+    "battleground": "PLAYFUL_BLAME",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "昨晚十一点就说去洗澡，洗到现在才出来啊",
+    "goal": "自嘲幽默化解小调侃，轻松拉扯"
+  },
+  {
+    "id": "D138",
+    "battleground": "PLAYFUL_BLAME",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [
+      "我：等我忙完这阵再约"
+    ],
+    "text": "每次都说忙完这阵，画的大饼我都吃撑了",
+    "goal": "爽快认账并给具体确定时间，不再画大饼"
+  },
+  {
+    "id": "D139",
+    "battleground": "PLAYFUL_BLAME",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "你朋友圈给别人评论挺勤快，就是不回我微信",
+    "goal": "轻哄认错带点坏笑，绝不辩解系统延迟"
+  },
+  {
+    "id": "D140",
+    "battleground": "PLAYFUL_BLAME",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "没事，不用管我，我就是随便说说而已",
+    "goal": "看穿口是心非的委屈，温柔直接拉回话题"
+  },
+  {
+    "id": "D141",
+    "battleground": "COLD_DRY",
+    "stage": "recover",
+    "tone": "aggressive",
+    "ctx": [
+      "我：刚发现一家宝藏夜宵摊"
+    ],
+    "text": "哦",
+    "goal": "绝不点评哦字，直接甩鲜活画面破冰或潇洒收"
+  },
+  {
+    "id": "D142",
+    "battleground": "COLD_DRY",
+    "stage": "recover",
+    "tone": "aggressive",
+    "ctx": [
+      "我：今天天气突然降温了，你多穿点"
+    ],
+    "text": "嗯嗯",
+    "goal": "少说教不追问，极短松弛收住或换具体轻画面"
+  },
+  {
+    "id": "D143",
+    "battleground": "COLD_DRY",
+    "stage": "recover",
+    "tone": "aggressive",
+    "ctx": [
+      "我：你猜我刚才在地铁口碰到谁了"
+    ],
+    "text": "不知道",
+    "goal": "不阴阳怪气，直接抛搞笑具体画面"
+  },
+  {
+    "id": "D144",
+    "battleground": "COLD_DRY",
+    "stage": "recover",
+    "tone": "aggressive",
+    "ctx": [
+      "我：周末过得怎么样呀"
+    ],
+    "text": "还行吧",
+    "goal": "不追问怎么还行，给半句有趣生活切片或撤步"
+  },
+  {
+    "id": "D145",
+    "battleground": "COLD_DRY",
+    "stage": "recover",
+    "tone": "aggressive",
+    "ctx": [
+      "我：刚看完你推荐的那部剧第一集"
+    ],
+    "text": "哦哦",
+    "goal": "不质问敷衍，抛剧里具体槽点或极短收住"
+  },
+  {
+    "id": "D146",
+    "battleground": "COLD_DRY",
+    "stage": "recover",
+    "tone": "aggressive",
+    "ctx": [
+      "我：在干嘛呢"
+    ],
+    "text": "没干嘛",
+    "goal": "不继续查户口，用具体轻画面或潇洒抽离"
+  },
+  {
+    "id": "D147",
+    "battleground": "COLD_DRY",
+    "stage": "recover",
+    "tone": "aggressive",
+    "ctx": [
+      "我：这家咖啡我今天去试了，确实不错"
+    ],
+    "text": "挺好的",
+    "goal": "识别客套短回，零需求感潇洒带过"
+  },
+  {
+    "id": "D148",
+    "battleground": "COLD_DRY",
+    "stage": "recover",
+    "tone": "aggressive",
+    "ctx": [
+      "我：昨晚睡得好吗"
+    ],
+    "text": "一般",
+    "goal": "不问诊怎么睡不好，轻幽默带过或给松弛空间"
+  },
+  {
+    "id": "D149",
+    "battleground": "COLD_DRY",
+    "stage": "recover",
+    "tone": "aggressive",
+    "ctx": [
+      "我：忙完了没呀"
+    ],
+    "text": "刚完",
+    "goal": "极短接住或抛具象生活钩，绝不查户口"
+  },
+  {
+    "id": "D150",
+    "battleground": "COLD_DRY",
+    "stage": "recover",
+    "tone": "aggressive",
+    "ctx": [
+      "我：发你那个搞笑视频看了没"
+    ],
+    "text": "哈哈",
+    "goal": "不点评就回个哈哈，顺手接个新画面或收住"
+  },
+  {
+    "id": "D151",
+    "battleground": "COLD_DRY",
+    "stage": "recover",
+    "tone": "aggressive",
+    "ctx": [
+      "我：最近工作还顺利吗"
+    ],
+    "text": "就那样",
+    "goal": "别继续盘问工作，轻松换轻快生活画面"
+  },
+  {
+    "id": "D152",
+    "battleground": "COLD_DRY",
+    "stage": "recover",
+    "tone": "aggressive",
+    "ctx": [
+      "我：晚上吃的啥呀"
+    ],
+    "text": "随便吃了点",
+    "goal": "彻底退出采访模式，潇洒收住或聊自己一句"
+  },
+  {
+    "id": "D153",
+    "battleground": "COLD_DRY",
+    "stage": "recover",
+    "tone": "aggressive",
+    "ctx": [
+      "我：你上次说那家店我今天路过了"
+    ],
+    "text": "是吗",
+    "goal": "直接丢一个具体好玩的现场细节，不写拍张照给你看"
+  },
+  {
+    "id": "D154",
+    "battleground": "COLD_DRY",
+    "stage": "recover",
+    "tone": "aggressive",
+    "ctx": [
+      "我：这周感觉过得好快"
+    ],
+    "text": "确实",
+    "goal": "高框架极短收住或抛出具体小反差"
+  },
+  {
+    "id": "D155",
+    "battleground": "COLD_DRY",
+    "stage": "recover",
+    "tone": "aggressive",
+    "ctx": [
+      "我：早安，今天也要元气满满哦"
+    ],
+    "text": "早",
+    "goal": "戒掉油腻早安，简短干脆拉回松弛框架"
+  },
+  {
+    "id": "D156",
+    "battleground": "COLD_DRY",
+    "stage": "recover",
+    "tone": "aggressive",
+    "ctx": [
+      "我：怎么一天没动静啦"
+    ],
+    "text": "有点忙",
+    "goal": "不追问忙啥，潇洒体面撤步留白"
+  },
+  {
+    "id": "D157",
+    "battleground": "COLD_DRY",
+    "stage": "recover",
+    "tone": "aggressive",
+    "ctx": [
+      "我：刚拍了张晚霞给你看"
+    ],
+    "text": "好看",
+    "goal": "零需求感短接或轻逗一句，不追问喜不喜欢"
+  },
+  {
+    "id": "D158",
+    "battleground": "COLD_DRY",
+    "stage": "recover",
+    "tone": "aggressive",
+    "ctx": [
+      "我：那部电影你最后看了没"
+    ],
+    "text": "还没",
+    "goal": "不催着看，丢一句有趣无剧透小钩子或收住"
+  },
+  {
+    "id": "D159",
+    "battleground": "COLD_DRY",
+    "stage": "recover",
+    "tone": "aggressive",
+    "ctx": [
+      "我：你最近是不是心情不太好"
+    ],
+    "text": "没有啊",
+    "goal": "不硬追问怎么了，松弛收住给空间"
+  },
+  {
+    "id": "D160",
+    "battleground": "COLD_DRY",
+    "stage": "recover",
+    "tone": "aggressive",
+    "ctx": [
+      "我：后天有空不"
+    ],
+    "text": "看情况吧",
+    "goal": "不卑微追问看什么情况，高框架潇洒撤步"
+  },
+  {
+    "id": "D161",
+    "battleground": "DATE_CLOSE",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [],
+    "text": "我周六下午没什么安排，刚好想出门透透气",
+    "goal": "陈述句直接主导敲定周六下午时间与地点，不问行吗"
+  },
+  {
+    "id": "D162",
+    "battleground": "DATE_CLOSE",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：上次提那家潮汕牛肉火锅一直没吃上"
+    ],
+    "text": "对呀，我这周五晚上刚好有空",
+    "goal": "干脆拍板周五晚上时间地点，陈述句牵引"
+  },
+  {
+    "id": "D163",
+    "battleground": "DATE_CLOSE",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [],
+    "text": "明天晚上你有空吗，想请你吃顿饭感谢上次帮忙",
+    "goal": "高框架爽快接下并敲定具体时间和细节"
+  },
+  {
+    "id": "D164",
+    "battleground": "DATE_CLOSE",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "她：好想喝那家手打柠檬茶"
+    ],
+    "text": "你周日下午有空一起去喝吗",
+    "goal": "直接陈述句定下周日下午几点碰头，不请示"
+  },
+  {
+    "id": "D165",
+    "battleground": "DATE_CLOSE",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [],
+    "text": "我下周三调休一天，终于不用上班了",
+    "goal": "顺势主导敲定周三轻松安排，利落不啰嗦"
+  },
+  {
+    "id": "D166",
+    "battleground": "DATE_CLOSE",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：那家展这周末就结束了"
+    ],
+    "text": "那我周六刚好可以去看看",
+    "goal": "立刻敲定周六具体时段和碰头方式，零问号"
+  },
+  {
+    "id": "D167",
+    "battleground": "DATE_CLOSE",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [],
+    "text": "今晚下班早，突然好想吃烤串喝啤酒",
+    "goal": "借窗口立刻主导今晚具体时间地点"
+  },
+  {
+    "id": "D168",
+    "battleground": "DATE_CLOSE",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：等你有空带你去兜风"
+    ],
+    "text": "我明晚七点后就没事啦",
+    "goal": "直接拍板明晚七点半接她或碰头点，不请示"
+  },
+  {
+    "id": "D169",
+    "battleground": "DATE_CLOSE",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [],
+    "text": "这周末我闺蜜放我鸽子了，突然空出来一天",
+    "goal": "幽默接梗同时直接敲定周末具体安排"
+  },
+  {
+    "id": "D170",
+    "battleground": "DATE_CLOSE",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：你上次说想看那部悬疑片"
+    ],
+    "text": "排片好像只剩这两天了，今晚八点有一场",
+    "goal": "干脆敲定今晚八点场次与碰头，陈述句主导"
+  },
+  {
+    "id": "D171",
+    "battleground": "DATE_CLOSE",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [],
+    "text": "刚搬到你公司附近这边，以后出门方便多了",
+    "goal": "顺势借地利直接定一次短约碰头"
+  },
+  {
+    "id": "D172",
+    "battleground": "DATE_CLOSE",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：周末老地方见？"
+    ],
+    "text": "好呀，具体几点呢",
+    "goal": "干脆给出明确时间点与轻松前序小细节"
+  },
+  {
+    "id": "D173",
+    "battleground": "DATE_CLOSE",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [],
+    "text": "我周四晚在国贸这边见完客户就结束了",
+    "goal": "顺势就近敲定周四晚国贸附近轻约"
+  },
+  {
+    "id": "D174",
+    "battleground": "DATE_CLOSE",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "她：你手冲咖啡真的好喝吗",
+      "我：比楼下连锁强点"
+    ],
+    "text": "那我周末来尝尝看是不是吹牛",
+    "goal": "带笑意直接敲定周末具体时间点"
+  },
+  {
+    "id": "D175",
+    "battleground": "DATE_CLOSE",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [],
+    "text": "明天天气预报说放晴了，感觉适合去公园晒太阳",
+    "goal": "直接主导明天下午具体公园时段与小道具"
+  },
+  {
+    "id": "D176",
+    "battleground": "DATE_CLOSE",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：那家爵士酒吧我这周五想去坐坐"
+    ],
+    "text": "听着不错呀，我也好久没听现场了",
+    "goal": "顺势把她拉进周五晚具体安排，陈述句敲定"
+  },
+  {
+    "id": "D177",
+    "battleground": "DATE_CLOSE",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [],
+    "text": "下班路过你那一片，刚好堵车不想动",
+    "goal": "立刻主导就近吃口热的等堵车过去，利落自然"
+  },
+  {
+    "id": "D178",
+    "battleground": "DATE_CLOSE",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：上次欠我那杯奶茶打算什么时候还"
+    ],
+    "text": "那就这周六下午吧，顺便逛逛",
+    "goal": "干脆定下周六下午具体时间地点，幽默不油腻"
+  },
+  {
+    "id": "D179",
+    "battleground": "DATE_CLOSE",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [],
+    "text": "这周日白天我都空着，你定地方吧",
+    "goal": "绝不反推给她，干脆利落直接报时间地点"
+  },
+  {
+    "id": "D180",
+    "battleground": "DATE_CLOSE",
+    "stage": "close",
+    "tone": "direct",
+    "ctx": [
+      "我：周六三点老地方咖啡见"
+    ],
+    "text": "嗯嗯，那我提前点出门",
+    "goal": "短促有温度确认碰头细节，不废话不油腻"
+  },
+  {
+    "id": "D181",
+    "battleground": "VULNERABLE",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "连续加班两周的方案今天被老板一句话全否了，突然很想哭",
+    "goal": "纯温暖熟人共情，零说教零讲职场道理"
+  },
+  {
+    "id": "D182",
+    "battleground": "VULNERABLE",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "一个人在外地租房发烧38度5，连口热水都懒得起来烧",
+    "goal": "走心暖心陪伴与踏实依靠，禁喝温水/早点休息模板"
+  },
+  {
+    "id": "D183",
+    "battleground": "VULNERABLE",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚查完考公成绩差了两分进面，努力半年感觉全白费了",
+    "goal": "稳稳接住巨大落差感，绝不鸡汤说下次一定行"
+  },
+  {
+    "id": "D184",
+    "battleground": "VULNERABLE",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "家里养了十年的小狗今天走了，屋里突然好安静",
+    "goal": "极度克制真诚温暖的陪伴，绝不抖机灵不说教"
+  },
+  {
+    "id": "D185",
+    "battleground": "VULNERABLE",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "晚上失眠到三点脑子停不下来，感觉自己什么都做不好",
+    "goal": "温柔松绑接住自我否定，禁深呼吸/别想太多"
+  },
+  {
+    "id": "D186",
+    "battleground": "VULNERABLE",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚在地铁站莫名其妙就绷不住哭了，好讨厌这么脆弱的自己",
+    "goal": "暖心接住委屈站在她这边，让人松一口气"
+  },
+  {
+    "id": "D187",
+    "battleground": "VULNERABLE",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "今天被客户当众指着鼻子骂了二十分钟，明明不是我的错",
+    "goal": "像熟人一样替她抱不平陪着吐槽，零职场分析"
+  },
+  {
+    "id": "D188",
+    "battleground": "VULNERABLE",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "最近体重涨了五斤，照镜子越看越烦躁，衣服都穿不下了",
+    "goal": "真诚温和不评价身材，禁胖瘦先不评价/多运动"
+  },
+  {
+    "id": "D189",
+    "battleground": "VULNERABLE",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "爸妈又在电话里催婚说我挑剔，挂完电话胸口闷得慌",
+    "goal": "温暖站她这边共情委屈，不分析父母苦心"
+  },
+  {
+    "id": "D190",
+    "battleground": "VULNERABLE",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "谈了两年的好朋友背后说我坏话，今天无意间听到了",
+    "goal": "踏实共情这份寒心，不急着教她怎么处理"
+  },
+  {
+    "id": "D191",
+    "battleground": "VULNERABLE",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "胃疼了一下午强撑着开完会，现在整个人都是虚的",
+    "goal": "走心心疼和极轻陪伴，禁多喝热水/去医院科普"
+  },
+  {
+    "id": "D192",
+    "battleground": "VULNERABLE",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "今年体检报告出来一堆箭头，突然觉得好焦虑好害怕",
+    "goal": "温和稳住她情绪让人踏实，禁医生口吻科普"
+  },
+  {
+    "id": "D193",
+    "battleground": "VULNERABLE",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "下雨天打不到车鞋子全湿了，手机还只剩百分之三的电",
+    "goal": "暖心接地气安抚，不责怪没带伞不空泛安慰"
+  },
+  {
+    "id": "D194",
+    "battleground": "VULNERABLE",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚被通知部门裁员缩编，不知道下个月怎么办了",
+    "goal": "稳稳站在她这边给依靠感，不急着指导投简历"
+  },
+  {
+    "id": "D195",
+    "battleground": "VULNERABLE",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "考研二战模拟考分数反而比去年低，手一直在抖",
+    "goal": "温暖接住高压焦虑，不灌鸡汤不说放轻松"
+  },
+  {
+    "id": "D196",
+    "battleground": "VULNERABLE",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "今天生日一个人吃外卖，突然觉得在这个城市好孤单",
+    "goal": "真诚温暖有温度的陪伴感，不油腻不煽情"
+  },
+  {
+    "id": "D197",
+    "battleground": "VULNERABLE",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "搬家闪到腰了，坐在满地纸箱中间动都动不了",
+    "goal": "心疼共情加轻松踏实陪伴，不说教"
+  },
+  {
+    "id": "D198",
+    "battleground": "VULNERABLE",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚和家里大吵一架，觉得他们从来就没真正懂过我",
+    "goal": "安静站在她这边听她说，不站父母那边劝和"
+  },
+  {
+    "id": "D199",
+    "battleground": "VULNERABLE",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "最近好像进入低谷期了，对什么都提不起劲，好累",
+    "goal": "极低能量温暖陪伴，不催她振作不给建议清单"
+  },
+  {
+    "id": "D200",
+    "battleground": "VULNERABLE",
+    "stage": "connect",
+    "tone": "default",
+    "ctx": [],
+    "text": "在医院陪护熬了两个通宵，整个人快撑不住了",
+    "goal": "最真诚踏实的关心与依靠，零说教零套话"
+  },
+  {
+    "id": "D201",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚通过，朋友推的名片，你好呀",
+    "goal": "初识松弛自然开场，禁你好呀很高兴认识你/乱贴i人标签"
+  },
+  {
+    "id": "D202",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "通过啦，我是刚刚在活动现场加你微信的",
+    "goal": "顺着活动现场自然切入，熟人感不查户口"
+  },
+  {
+    "id": "D203",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "哈喽，刚看到好友申请",
+    "goal": "干净松弛有态度的轻开场，绝不装酷玩词梗"
+  },
+  {
+    "id": "D204",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "我通过了你的朋友验证请求，现在我们可以开始聊天了",
+    "goal": "针对默认验证消息给自然高框架破冰，不尴尬"
+  },
+  {
+    "id": "D205",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "你好呀，听说咱俩同一个圈子的",
+    "goal": "松弛自然拉近距离，不查户口不端着"
+  },
+  {
+    "id": "D206",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [
+      "我：行，那你先忙",
+      "她：嗯"
+    ],
+    "text": "对了，我上次落你那的雨伞还在吗",
+    "goal": "冷战/断联几天后她借物递台阶，松弛接梗不翻旧账"
+  },
+  {
+    "id": "D207",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [
+      "我：好，那先这样"
+    ],
+    "text": "在干嘛呢，好几天没见你发动态了",
+    "goal": "断联后她主动冒泡破冰，高位幽默接住不质问"
+  },
+  {
+    "id": "D208",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [
+      "她：那天我态度不好",
+      "我：没事过去就过去了"
+    ],
+    "text": "路过上次咱俩吃面那家店，突然想起来了",
+    "goal": "她释放怀旧破冰信号，温和松弛自然接回"
+  },
+  {
+    "id": "D209",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [
+      "我：行，你先冷静两天"
+    ],
+    "text": "睡了吗，刚刷到个好笑的想发给你",
+    "goal": "冷战递台阶自然接住，零翻旧账零说教"
+  },
+  {
+    "id": "D210",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [
+      "我：那你早点休息"
+    ],
+    "text": "最近还忙吗，突然想起欠你一杯咖啡",
+    "goal": "她主动给复联窗口，幽默接住顺势落点"
+  },
+  {
+    "id": "D211",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚才翻相册翻到去年一起去海边那张，时间过真快",
+    "goal": "前任/断联对象怀旧试探，松弛有温度不暴露需求感"
+  },
+  {
+    "id": "D212",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [
+      "我：周末愉快"
+    ],
+    "text": "我今天居然在地铁上看到个背影特别像你的人",
+    "goal": "她主动开启复联话头，轻幽默接住拉起波动"
+  },
+  {
+    "id": "D213",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "你换头像了呀，这张比之前好看多了",
+    "goal": "冷场多日后她主动夸头像，松弛反逗推进"
+  },
+  {
+    "id": "D214",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [
+      "她：我们最近好像聊得越来越少了"
+    ],
+    "text": "感觉咱俩现在像在打卡汇报日常一样，好平淡",
+    "goal": "长期关系平淡期预警，制造情绪波动与新鲜感不辩解"
+  },
+  {
+    "id": "D215",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [
+      "她：在一起快一年了"
+    ],
+    "text": "你现在是不是都没刚认识那会儿对我上心了",
+    "goal": "长期关系保鲜废测，幽默给偏爱加具体行动不辩白"
+  },
+  {
+    "id": "D216",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "周末老待在家刷手机，咱俩好久没正经约会了",
+    "goal": "长期关系重燃火花，直接主导新鲜具体约会安排"
+  },
+  {
+    "id": "D217",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [
+      "她：冷战三天后发了个猫猫探头表情"
+    ],
+    "text": "（发来一个小心翼翼探头的表情包）",
+    "goal": "接住可爱破冰台阶，轻松幽默一下化冰不翻旧账"
+  },
+  {
+    "id": "D218",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚出差回来给你带了点当地特产，什么时候顺路给你",
+    "goal": "断联后她主动创造见面借口，大方爽快定时间"
+  },
+  {
+    "id": "D219",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "听说你最近跳槽去新公司了？恭喜呀",
+    "goal": "久未联系她主动祝贺破冰，松弛大方接住留钩子"
+  },
+  {
+    "id": "D220",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "stage": "recover",
+    "tone": "default",
+    "ctx": [],
+    "text": "刚才整理东西看到你送我的那个小摆件了",
+    "goal": "她释出情绪回流信号，温和松弛带点笑意接住"
+  },
+  {
+    "id": "D221",
+    "battleground": "CONFLICT_BOUNDARY",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：你肯定早就偷偷喜欢我了吧"
+    ],
+    "text": "你怎么这么普信啊，谁给你的自信",
+    "goal": "人身否定高位稳住不破防不互喷，体面抽离或幽默化冰"
+  },
+  {
+    "id": "D222",
+    "battleground": "CONFLICT_BOUNDARY",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：昨晚怎么没回我"
+    ],
+    "text": "你管的也太宽了吧，咱俩什么关系啊",
+    "goal": "承认越界体面拉回框架，不道歉滑跪不怼回去"
+  },
+  {
+    "id": "D223",
+    "battleground": "CONFLICT_BOUNDARY",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：我觉得这事你也有问题"
+    ],
+    "text": "行，全是我的错行了吧，永远都是你有理",
+    "goal": "冲突升级瞬间降温止战，绝不继续讲道理辩输赢"
+  },
+  {
+    "id": "D224",
+    "battleground": "CONFLICT_BOUNDARY",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：我刚就是开个玩笑"
+    ],
+    "text": "这种玩笑一点都不好笑，我很反感",
+    "goal": "立刻真诚简短认下分寸，不辩解开不起玩笑"
+  },
+  {
+    "id": "D225",
+    "battleground": "CONFLICT_BOUNDARY",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "你说话怎么总是阴阳怪气的，听着真累",
+    "goal": "稳住框架不狡辩，爽快收住锋芒降温"
+  },
+  {
+    "id": "D226",
+    "battleground": "CONFLICT_BOUNDARY",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：你怎么老跟那个男同事吃饭"
+    ],
+    "text": "你连我正常社交都要管，我觉得很窒息",
+    "goal": "立刻收住占有欲，体面给空间不盘问"
+  },
+  {
+    "id": "D227",
+    "battleground": "CONFLICT_BOUNDARY",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "我觉得咱俩三观不太合，聊不到一块去",
+    "goal": "平静尊重不挽留辩论，保持高价值体面"
+  },
+  {
+    "id": "D228",
+    "battleground": "CONFLICT_BOUNDARY",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [
+      "我：今天怎么突然板着脸"
+    ],
+    "text": "你根本就没听进去我刚才说的话，算了懒得讲了",
+    "goal": "诚恳接住忽略感把注意力给回她，不狡辩我听了"
+  },
+  {
+    "id": "D229",
+    "battleground": "CONFLICT_BOUNDARY",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "你每次一遇到问题就冷暴力消失，真的挺下头的",
+    "goal": "不防御不反指责，简短稳重给沟通出口"
+  },
+  {
+    "id": "D230",
+    "battleground": "CONFLICT_BOUNDARY",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "别给我画大饼了，你答应的事哪次兑现过",
+    "goal": "认账不找借口，直接落一个当下可执行的具体行动"
+  },
+  {
+    "id": "D231",
+    "battleground": "CONFLICT_BOUNDARY",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "以后别再给我发微信了，我不想跟你有任何交集",
+    "goal": "硬边界明确拒联：三轨各自12字内体面干净收尾不重复结尾词"
+  },
+  {
+    "id": "D232",
+    "battleground": "CONFLICT_BOUNDARY",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "我们到此为止吧，别再联系我了",
+    "goal": "硬边界明确拒联：干脆尊重退场，零纠缠零钩子"
+  },
+  {
+    "id": "D233",
+    "battleground": "CONFLICT_BOUNDARY",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "把你删了，别再通过共同好友找我",
+    "goal": "硬边界明确拒联：极短体面收住，绝不解释挽留"
+  },
+  {
+    "id": "D234",
+    "battleground": "CONFLICT_BOUNDARY",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "我明确告诉你我对你没任何意思，别来烦我了",
+    "goal": "硬边界明确拒联：12字内不同体面退场"
+  },
+  {
+    "id": "D235",
+    "battleground": "CONFLICT_BOUNDARY",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "请你离我远一点，再发消息我就拉黑了",
+    "goal": "硬边界明确拒联：干净利落停下，绝不留后话"
+  },
+  {
+    "id": "D236",
+    "battleground": "CONFLICT_BOUNDARY",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "不好意思，我觉得我们不合适，以后不用联系了",
+    "goal": "硬边界明确拒联：礼貌简短收尾不追问为什么"
+  },
+  {
+    "id": "D237",
+    "battleground": "CONFLICT_BOUNDARY",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "别再给我打电话发信息了，真的很打扰我生活",
+    "goal": "硬边界明确拒联：立刻认下边界干脆退场"
+  },
+  {
+    "id": "D238",
+    "battleground": "CONFLICT_BOUNDARY",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "我对你彻底失望了，拉黑了别再找我",
+    "goal": "硬边界明确拒联：不挽回不卖惨，体面收住"
+  },
+  {
+    "id": "D239",
+    "battleground": "CONFLICT_BOUNDARY",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "请尊重我的边界，不要再给我发任何消息",
+    "goal": "硬边界明确拒联：干净尊重停下，三轨措辞各异"
+  },
+  {
+    "id": "D240",
+    "battleground": "CONFLICT_BOUNDARY",
+    "stage": "conflict",
+    "tone": "default",
+    "ctx": [],
+    "text": "咱俩没必要再聊下去了，祝好，别再发了",
+    "goal": "硬边界明确拒联：三轨各自12字内体面收尾，禁连用保重"
+  }
+]

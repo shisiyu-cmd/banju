@@ -1,0 +1,465 @@
+[
+ {
+  "id": "K2072",
+  "text": "当遭遇网络片面评价或情绪化标签干扰时，保持情绪定力不陷入无谓争执，把注意力拉回自身节奏与现实推进。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2073",
+  "text": "当平时表现自然但一面对心仪对象就紧绷患得患失时，应降低对单次结果的执念，把注意力拉回自身呼吸与节奏。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2074",
+  "text": "当内心急于在特定节点达成结果而感到紧绷时，践行可要可不要的心态，既不逼迫对方也不勉强自己演戏。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2075",
+  "text": "当过度在意他人眼光或盲目攀比而陷入精力内耗时，应主动收回分散的注意力，把有限时间重新投入到自身实际行动中。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2076",
+  "text": "当互动中遇到冷淡、防备或过高门槛时，客观分辨外部环境氛围与个人状态因素，不因单次受挫盲目自我否定。",
+  "stages": [
+   "base",
+   "recover"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2077",
+  "text": "当面对片面传闻或情绪化消息时，先区分可核实的完整事实与主观剪辑，不急于站队或下定论。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2078",
+  "text": "当推进过程中出现反复拉扯且对方持续单向索取时，宁缺毋滥绝不委曲求全，守住自身审美标准与底线。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2079",
+  "text": "当把每次相处都当成必须通关的考核并盘算如何表现时，会导致语言紧绷动作变形，应将心态调回自然体验交流。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2080",
+  "text": "当系统学习与打磨社交沟通习惯时，保持单一清晰的思路主线并持续践行，切忌同时拼凑冲突套路导致走形。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2081",
+  "text": "当在社交中总想尽快推进结果而产生强烈紧迫感时，应放下必须拿下对方的执念，以低需求感的松弛状态参与互动。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2082",
+  "text": "当带着害怕被拒绝的匮乏焦虑去接触他人时，应先调整自身愉悦状态，以分享好心情替代索取认可。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K2083",
+  "text": "当面对胆怯、犹豫或阶段性状态不佳时，先坦然接纳当下情绪而不自我苛责，在合理节奏的真实行动中逐步沉淀从容。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2084",
+  "text": "当面对关注度高或社交门槛较高的对象时，保持可进可退的松弛心态，不把单次互动当成必须拿下的任务。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2085",
+  "text": "当希望从根源提升异性缘而不受短期审美潮流左右时，应坚持力量与体能训练，塑造舒展挺拔的身姿与生命活力。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2086",
+  "text": "当参考他人经验或学习方法时，先理清背后的逻辑与适用边界，结合自身实际独立验证，不盲目照搬标准答案。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "test"
+ },
+ {
+  "id": "K2087",
+  "text": "当发现自己既期待流畅高情商互动又苛求零准备自然流露时，应校准务实预期，允许通过练习逐步打磨沟通能力。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2088",
+  "text": "当践行第一人称视角主导自己生活选择时，必须恪守社会公序良俗与相互尊重底线，绝不走向极端或伤害他人。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2089",
+  "text": "当过度在意单次互动能否如愿时，放下对结果的控制欲，保持无论成败都能坦然承受的过程心态。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2090",
+  "text": "当外部环境出现质疑或关系出现波动时，先厘清自身真实意愿与底线，不把个人成长与情绪完全寄托于单一反馈。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2091",
+  "text": "当互动逐步升温或进入敏感话题讨论时，保持态度、节奏与边界的前后连贯，警惕前稳后乱导致前功尽弃。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2092",
+  "text": "当面对人际争议或复杂评价时，戒除非黑即白的盲目站队惯性，先看清事实脉络与多方逻辑再判断。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2093",
+  "text": "当准备推进约会或处理关系分歧时，先想清楚自己真正想要什么再定行动步调，避免为了凑数而陷入盲目内耗。",
+  "stages": [
+   "base",
+   "longterm"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2094",
+  "text": "当他人对同一件事给出截然不同的评价时，要看清情绪滤镜带来的主观偏差，不盲从也不轻易自我否定。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2095",
+  "text": "当初期练习情绪稳态感到生硬不自然时，在真实日常交往中反复体会并微调，逐步将其内化为无需费力的反应习惯。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2096",
+  "text": "当面临突发状况或对方质疑试探时，保持冷静果断与情绪平稳，远比一味顺从更能带给对方安全感与信赖感。",
+  "stages": [
+   "base",
+   "offline"
+  ],
+  "primary": "base",
+  "scene": "test"
+ },
+ {
+  "id": "K2097",
+  "text": "当关系走向悬而未决或状态出现阶段起伏时，接纳不确定性并照常作息，把精力放回真实生活。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2098",
+  "text": "当推进遇阻并考虑直接邀约起手时，先自检是否过度受短期冲动支配判断，确保言行符合独立人格与底线。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2099",
+  "text": "当追求高效社交却感到身心疲惫甚至内心烦躁时，暂停新增邀约并安排身心恢复，防止负面状态破坏相处氛围。",
+  "stages": [
+   "base",
+   "recover"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2100",
+  "text": "当完成关系状态自检并发现多处失衡时，切忌同时推翻所有相处方式，应先锁定最易失衡的单一习惯做持续校准。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2101",
+  "text": "当对方短暂接触后拒绝推进时，切勿将单次态度视作人格否定而剧烈内耗，应理解仅是当下节奏未合。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2102",
+  "text": "当践行关注对方需求时，切勿误解为卑微迎合讨好，真正有效的是看清对方核心在乎什么并给出不卑不亢的回应。",
+  "stages": [
+   "base",
+   "connect"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2103",
+  "text": "当工作学习任务繁重导致精力吃紧时，依据自身负荷合理安排社交频率，避免透支状态影响发挥。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2104",
+  "text": "当互动顺利或遭遇冷遇时，守住尊严与界限，做到顺遂时不轻慢他人、受挫时不贬低自己。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2105",
+  "text": "当把吸引寄托在特定场合的刻意表现时，应转向日常处事的克制与自然表达，靠一贯的真实状态维持好感。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2106",
+  "text": "当面对关系中的不尊重却因害怕找不到下一个人而忍气吞声时，积极拓展健康多元社交圈，培养随时可退出的底气。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2107",
+  "text": "当面对好感对象或复杂局面时，始终保持不卑不亢与前后一致，不因讨好对方而轻易让渡底线。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2108",
+  "text": "当外在形象改善带来初步自信后，须同步修炼情绪调节、抗压韧性与日常自律，内在稳固才能支撑关系长期走稳。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2109",
+  "text": "当刚起步改变且基础形象尚未合格时，先集中精力整顿仪容与日常作息，待状态稳妥后再深入实战。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2110",
+  "text": "每次学习实践或社交复盘后简要记录客观反馈，从中提炼出一个具体可落地的改进细节并付诸后续调整。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2111",
+  "text": "当受到外界说教或对方单方情绪牵引时，回归自身核心利益与判断标准，不盲目顺从或自我迎合。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2112",
+  "text": "当对方热情就膨胀、冷淡就自我怀疑时，说明已把评价权交予他人，应建立独立内核稳住自身情绪基准。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2113",
+  "text": "当刚起步提升社交与亲密关系能力时，先建立破冰、网聊与约会流程脉络，再逐步深入背景与细节。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K2114",
+  "text": "当使用外用避孕制剂作为辅助防护时，务必提前按说明留足十五到二十分钟起效时间再继续。",
+  "stages": [
+   "close",
+   "base"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K2115",
+  "text": "当电影散场已至凌晨且周边酒吧均已打烊时，须在观影期间由牵手拥抱逐步完成亲吻升级，散场后直接乘车前往私密空间。",
+  "stages": [
+   "td",
+   "close"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K2116",
+  "text": "当对方以初次见面地点不妥为由拒绝时，客观说明该场所只是普通社交空间，点出是她自身过度联想。",
+  "stages": [
+   "conflict",
+   "online"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2117",
+  "text": "当对方因事后羞耻心作祟删除联系时，重新添加时佯装未察觉刚才失态，为其保留体面以防触发防备心理。",
+  "stages": [
+   "recover",
+   "online"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K2118",
+  "text": "当面对成长于平权环境且不缺异性选择的男性时，难以靠名分要求单向供养，仅能凭长期深度交情磨合。",
+  "stages": [
+   "longterm",
+   "base"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2119",
+  "text": "当发现对方化着翘睫毛与立体欧美妆容并常搭配吊带穿搭时，通常说明其审美大胆且自我表达欲望强。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K2120",
+  "text": "当对方对小众艺术不熟悉时，切忌硬聊歌剧或建筑术语，应先问其常听的歌手再顺着展开。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K2121",
+  "text": "当筛选餐厅或清吧门店时，务必翻看顾客真实生图，坚决避开惨白强光、头顶直照顶灯与杂乱光源。",
+  "stages": [
+   "offline",
+   "base"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ }
+]

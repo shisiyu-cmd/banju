@@ -1,0 +1,52 @@
+﻿name = "banju-api"
+main = "dist/worker.js"
+compatibility_date = "2026-11-01"
+
+[triggers]
+crons = ["17 */6 * * *"]
+
+# 站点（Pages）与 API（Worker）分开部署：
+#   · Pages 上只有渲染器，没有语料；
+#   · 语料与判断链只在这个 Worker 里，别人的浏览器拿不到。
+[vars]
+VERSION = "3.47.0"
+FREE_PER_DAY = "40"
+FREE_PER_DAY_IP = "120"
+
+# 每台设备每天多少轮。没绑 DB 时 = 不限额（本地 dev 默认这样）。
+[[d1_databases]]
+binding = "DB"
+database_name = "banju-api"
+database_id = "YOUR_BANJU_API_D1_ID"
+
+# 语料在 Worker 包里（不进客户端）。想改成 R2 就加：
+# [[r2_buckets]]
+# binding = "KB"
+# bucket_name = "banju-corpus"
+
+# Worker→Worker 走 workers.dev 域名会被 CF 内部路由拦成 404（实测空 body），
+# 所以服务端写话术时用 service binding 直接调 banju-relay，不走公网域名。
+# Workers AI：检索重排用（bge-reranker-base）。调用失败时调用方自己降级。
+[ai]
+binding = "AI"
+
+[[vectorize]]
+binding = "KVEC"
+index_name = "banju-k"
+
+[[vectorize]]
+binding = "PBVEC"
+index_name = "banju-pb"
+
+[[vectorize]]
+binding = "PAIRVEC"
+index_name = "banju-pairs"
+
+[[vectorize]]
+binding = "CASEVEC"
+index_name = "banju-cases"
+
+[[services]]
+binding = "RELAY"
+service = "banju-relay"
+

@@ -1,0 +1,491 @@
+[
+ {
+  "id": "K1222",
+  "text": "当计划向重要合作或长期关系做出承诺时，应先自检权责边界与潜在风险，确保双方在透明规则下稳定同行。",
+  "stages": [
+   "longterm",
+   "connect"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1223",
+  "text": "当面对多线自由与绝对信任无法兼得的两难时，必须戒除侥幸拧巴心态，做出清晰取舍并坦荡承担相应责任与代价。",
+  "stages": [
+   "longterm",
+   "conflict"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1224",
+  "text": "当亲密关系交织大额资金投入、创业项目或关联方合作时，须坚持账目透明与独立制衡，严防情绪化信任导致财务失控。",
+  "stages": [
+   "longterm",
+   "close"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1225",
+  "text": "当自身具备充足支付能力并涉及大额资金或长期承诺时，须明确权责边界与风险隔离，不因情绪上头盲目兜底。",
+  "stages": [
+   "longterm",
+   "close"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1226",
+  "text": "当恋爱或婚姻涉及个人与家庭核心资产时，严禁将其与对方关联业务混同运作，须建立独立评估与风险隔离机制。",
+  "stages": [
+   "longterm",
+   "close"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1227",
+  "text": "当与熟人合伙从兴趣协作转向商业化运作时，应先明确权责分工与收益分配机制，切忌仅凭初期默契推进。",
+  "stages": [
+   "longterm",
+   "conflict"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1228",
+  "text": "当开始用体谅包容或深情专一为对方的失衡索取牵强辩解时，应立刻识破自我合理化陷阱，客观重估关系健康度。",
+  "stages": [
+   "longterm",
+   "conflict"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1229",
+  "text": "当复盘关系发现边界模糊或成长懈怠时，应锁定最易失衡的一个环节，制定本周即可落地的具体改进。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1230",
+  "text": "当高压工作结束情绪出现波动回潮时，把健康饮食与规律睡眠融入日常，用稳定节律托住情绪底盘。",
+  "stages": [
+   "longterm",
+   "recover"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1231",
+  "text": "当因缺乏选择余地而把无奈顺从当成专一美德时，应清醒审视自身真实处境，避免日后积累隐忍委屈而引发失衡。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1232",
+  "text": "当潜意识认为只要自己足够退让顺从就能换取长久安稳时，应摒弃这一脆弱假设，以平等互尊重新校准双方关系定位。",
+  "stages": [
+   "longterm",
+   "connect"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1233",
+  "text": "当伴侣以支持共同事业为由要求大额投入却回避权责约定时，应明确区隔情感信任与商业决策，守住风险可控底线。",
+  "stages": [
+   "longterm",
+   "conflict"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1234",
+  "text": "当把全部生活重心和情绪起伏系于单一伴侣身上时，极易在关系波动时丧失判断，必须保留多元生活支点与独立节奏。",
+  "stages": [
+   "longterm",
+   "base"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1235",
+  "text": "当过度计算投入回报而把情感往来当成冰冷交易时，应警惕关系工具化倾向，及时找回相互理解与共情的真实温度。",
+  "stages": [
+   "longterm",
+   "close"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1236",
+  "text": "当把物质条件或过往成就当成感情里的万能筹码时，应及时调整心态，同步修习边界感、情绪自控与内核稳定性。",
+  "stages": [
+   "longterm",
+   "base"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1237",
+  "text": "当认为确定名分或领证后即可一劳永逸时，不可忽视形象管理与互动趣味，需持续维持生活活力与情感张力。",
+  "stages": [
+   "longterm",
+   "close"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1238",
+  "text": "当把社交与提升过成机械打卡任务而麻木无力时，应放下按攻略完成指标的执念，去做真正让自己开心的小事。",
+  "stages": [
+   "longterm",
+   "recover"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1239",
+  "text": "当为了证明偏爱与诚意而主动揽下远超自身承受范围的非对称责任时，应及时刹车，保留独立判断与生活节奏。",
+  "stages": [
+   "longterm",
+   "connect"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1240",
+  "text": "当认为只要不断提供物质保障就能换取真心时，停止单向无原则顺从，转向展现认知深度与情绪稳定的独立人格。",
+  "stages": [
+   "longterm",
+   "connect"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1241",
+  "text": "当把确定恋爱或婚姻关系视为个人成长的终点而停止自我精进时，应重拾长远视野，持续拓展能力边界与生活品质。",
+  "stages": [
+   "longterm",
+   "base"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1242",
+  "text": "当发现自己与心仪对象在人生阶段或职业规划上无法并行时，坦然接受现实差异并收回执念，专注自己的成长主线。",
+  "stages": [
+   "longterm",
+   "recover"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1243",
+  "text": "当团队或关系陷入复杂僵局且多方焦虑推诿时，主动承担统筹协调角色并匹配合适人选，用扛事能力沉淀深层信任。",
+  "stages": [
+   "longterm",
+   "base"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1244",
+  "text": "当身处有伴侣或交叉熟人网络产生心动诱惑时，严守单身自由与诚信契约底线，绝不抱侥幸心理多线越界。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1245",
+  "text": "当出现明显不适却总用为了大局或以后会好来劝说自己忍耐时，应停止自欺式合理化，直面关系里的真实失衡信号。",
+  "stages": [
+   "longterm",
+   "conflict"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1246",
+  "text": "当在关系中虽有稳定收入却仍感被动时，不可只靠物质加码，需同步提升情感共鸣、推进张力与沟通话语权。",
+  "stages": [
+   "longterm",
+   "connect"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1247",
+  "text": "当生活重心被压缩进单一关系的小圈层时，应主动走出舒适区探索外部世界，保持独立思考与长远眼光。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1248",
+  "text": "当一段关系开始出现精力透支与边界模糊迹象时，须提前设定可承受的时间与财物上限，确保随时有能力抽身。",
+  "stages": [
+   "longterm",
+   "conflict"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1249",
+  "text": "当在互动中养成清晰表达与情绪稳定习惯后，将其迁移至日常工作推进中，让事业表现与魅力相互滋养。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1250",
+  "text": "当察觉自己因害怕对方离开而不断加大物质投入或无条件顺从时，应清醒认识到花钱无法自动换来真爱与尊重。",
+  "stages": [
+   "longterm",
+   "recover"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1251",
+  "text": "当面临职场内部产生私人好感萌芽时，始终把职业伦理与双方体面放在首位，不将复杂情感纠葛带入工作。",
+  "stages": [
+   "longterm",
+   "conflict"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1252",
+  "text": "当坚持宁缺毋滥的择偶与交友原则时，既不在喜欢的人面前卑微丢掉底线，也不对意见不同或无感的人敷衍轻慢。",
+  "stages": [
+   "longterm",
+   "connect"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1253",
+  "text": "当因害怕孤独或缺乏选择余地而想委曲求全时，稳住内心笃定感与基本原则，绝不用无底线退让来勉强维持。",
+  "stages": [
+   "longterm",
+   "connect"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1254",
+  "text": "当误以为只要在相处中足够顺从迁就就能换来长久安稳时，应果断纠正这种错觉，明确划出不可让步的相处底线。",
+  "stages": [
+   "longterm",
+   "base"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1255",
+  "text": "当过度依赖沟通技巧而忽略自身状态提升时，应清醒认识到长期信任考验全靠真实魅力、情绪稳定与主体性作为支撑。",
+  "stages": [
+   "longterm",
+   "base"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1256",
+  "text": "当在关系相处中发觉自己开始不断迎合对方而丢失主见时，应及时停下反思并表达真实立场，维护独立完整的人格。",
+  "stages": [
+   "longterm",
+   "conflict"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1257",
+  "text": "当因为缺乏选择余地而想被迫妥协迁就对方时，应守住清醒判断与个人原则，避免日后因压抑不甘引发情绪反扑。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1258",
+  "text": "当拥有财富地位或体能优势却在关系中屡陷被动时，应明白外部条件不能替代主导特质，须补齐边界感与决断力。",
+  "stages": [
+   "longterm",
+   "base"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1259",
+  "text": "当在亲密关系中习惯交出财务主导权或靠买单证明爱意时，须立刻止损并建立平等互惠边界，避免沦为单向供养。",
+  "stages": [
+   "longterm",
+   "conflict"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1260",
+  "text": "当认为只要怀抱真诚就无需调整表达方式，或试图用话术替代担当时，都应及时纠偏，坚持真诚与沟通能力并行。",
+  "stages": [
+   "longterm",
+   "connect"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1261",
+  "text": "当外在仪态已经达标但长期交往仍易失衡时，把重心转向抗压韧性与原则底线，避免有表无里。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1262",
+  "text": "面临人生大事抉择或外界频繁催促时，先倾听内心真实需求并守住主见，不被外部声音带乱自身生活与情感节奏。",
+  "stages": [
+   "longterm",
+   "base"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1263",
+  "text": "当习惯用送礼或无底线迁就来维系关系时，立刻停止单向物质与情绪供养，建立平等互惠与双向投入的边界意识。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1264",
+  "text": "当因当下缺乏合适交往人选而产生焦虑感时，冷静区分真正契合与暂时稀缺，不因急于摆脱孤单而勉强将就妥协。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1265",
+  "text": "当发现自己在职场果断主事但在伴侣面前却小心翼翼哄劝时，把工作中的定力与主见同步迁入亲密沟通中。",
+  "stages": [
+   "longterm",
+   "conflict"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1266",
+  "text": "当自身在职场外部表现强势却在亲密关系里低姿态迁就时，须警惕强弱位势倒置，守住平等对话的话语权与吸引张力。",
+  "stages": [
+   "longterm",
+   "connect"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1267",
+  "text": "当察觉自己只扮演默默兜底的生活保障者而失去个人魅力时，应重拾独立观点与幽默节奏，重新激发对方的欣赏欲。",
+  "stages": [
+   "longterm",
+   "td"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1268",
+  "text": "当日常情绪总是围绕伴侣的一举一动产生内耗时，应把注意力拉回自身，专注升级外在形象与拓展个人兴趣专长。",
+  "stages": [
+   "longterm",
+   "recover"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1269",
+  "text": "当确立稳定关系或达成情感节点后，切忌产生任务已完成的躺平心态，应持续拓展眼界与能力防止停滞。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1270",
+  "text": "当情绪回稳并厘清自身真实的关系定位与底线后，再去决定继续推进、调整模式或理性放手，避免在患得患失中妥协。",
+  "stages": [
+   "longterm",
+   "recover"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1271",
+  "text": "当步入同居或亲友往来等紧密阶段时，仍应有意识保留独立的个人空间、兴趣圈层与自主生活节奏。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ }
+]

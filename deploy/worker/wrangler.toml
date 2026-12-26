@@ -1,0 +1,43 @@
+name = "banju-relay"
+main = "dist/relay.js"
+compatibility_date = "2026-11-01"
+# 这个 CF 账号下有两个账号可见，不写死会报 "More than one account available"
+account_id = "YOUR_CLOUDFLARE_ACCOUNT_ID"
+
+[triggers]
+crons = ["37 */6 * * *"]
+
+[build]
+command = "node -e \"import(require('node:fs').existsSync('worker/build.mjs') ? './worker/build.mjs' : '../../worker/build.mjs')\" -- --relay"
+
+# 免费额度：10 万次请求/天、D1 5GB
+# 部署：npx wrangler deploy
+#
+# 可选变量：
+#   RELAY_TOKEN   邀请码，设了之后客户端必须带对才能用
+#   UPSTREAM_KEY  服务器兜底 Key（不给用户 Key 时用；留空就要求用户自带）
+#   MAX_PER_DAY   每台设备每天多少次，默认 100
+
+[vars]
+MAX_PER_DAY = "100"
+# 自助注册即试用多少天 / 每天多少次（到期自动降回免费版，不封号）
+DEFAULT_DAYS = "7"
+DEFAULT_QUOTA = "15"
+# 发信通道：gas = 走 Gmail（Apps Script 桥，不需要域名）；改回 brevo/resend 需重部署
+MAIL_PROVIDER = "gas"
+# 主站自定义域名（用于重置密码链接、邮件回调、/account 跳转）
+SITE_URL = "https://banju.example.com"
+# Turnstile 的公开 site key（可以公开，写在前端）
+TURNSTILE_SITE_KEY = "YOUR_TURNSTILE_SITE_KEY"
+VERSION = "3.47.0"
+
+# D1 数据库：`npx wrangler d1 create banju` 之后把返回的 id 填进来
+[[d1_databases]]
+binding = "DB"
+database_name = "banju"
+database_id = "YOUR_BANJU_RELAY_D1_ID"
+
+# Service Binding 到 banju-api：供 /api/ask 问教练直连云端三库向量检索 + 重排（不走公网 workers.dev，零 404）
+[[services]]
+binding = "API"
+service = "banju-api"

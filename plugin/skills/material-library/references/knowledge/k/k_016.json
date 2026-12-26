@@ -1,0 +1,494 @@
+[
+ {
+  "id": "K0772",
+  "text": "当面对阶段性困难导致心态剧烈起伏不知所措时，应先问清客观事实与核心问题再行动，用具体解题动作替代盲目内耗。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0773",
+  "text": "当意识到解释已开始越描越黑却停不下来时，果断切断当下话题或动作，不与上一秒的失误死磕纠缠。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0774",
+  "text": "当面对分手冷淡或既定结果时，先停止反复抗拒与纠结，把注意力转回当下可调整的具体行动。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0775",
+  "text": "当卡在未决状态而内心焦虑时，避免带着立刻消除情绪的执念去对抗，应以平和态度如实体验当下感受。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0776",
+  "text": "当互动受阻引发强烈不甘与心理落差时，复盘前期是否存在过度单向倾注，后续及时收回无回应的额外付出。",
+  "stages": [
+   "recover",
+   "longterm"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0777",
+  "text": "当对比多样化情感案例仍找不到方向时，先映照自身最常遇挫的场景，观察成熟做法是如何疏通卡点的。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0778",
+  "text": "当出现持续性情绪低落且日常功能明显受损时，及时寻求专业医疗与心理评估，不用自我心理调适替代诊疗。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0779",
+  "text": "当经历分歧或离开而停滞不前时，不要把单次受挫当作终点，梳理经验后稳住状态重新向前看。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0780",
+  "text": "当一次邀约或交流被拒后陷入全盘自我否定时，应拆解开场、节奏、边界与匹配度，区分待改进习惯与时机不合。",
+  "stages": [
+   "recover",
+   "offline"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0781",
+  "text": "当某段关系推进受阻需要复盘原因时，应串联聊天记录、现场反馈与各阶段变化看全貌，切忌孤立截取单句下结论。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0782",
+  "text": "当阶段性复盘近期社交得失时，避免贪大求全，每次只锁定一两个最突出的沟通细节做针对性改善。",
+  "stages": [
+   "recover",
+   "offline"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0783",
+  "text": "当经历关系告别或落空而感到明显难受情绪时，允许难受感自然存在而不压抑对抗，照常推进当下手头该做的日常。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0784",
+  "text": "当单次沟通出现起伏或对方态度冷淡时，客观复盘是否流露了过高需求感，不为单次波动过度内耗而打乱自身主线。",
+  "stages": [
+   "recover",
+   "online"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0785",
+  "text": "当经历严重关系挫折或背叛而自我怀疑时，先果断止损停止情绪化纠缠，不急于找替代对象填补空虚而是重塑认知。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0786",
+  "text": "当每次线下交流或活动结束时，立即做简短复盘记录自然瞬间与急躁卡点，在持续微调中沉淀稳定习惯。",
+  "stages": [
+   "recover",
+   "offline"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0787",
+  "text": "当系统复盘并定位当前推进卡点时，先判断是缺乏吸引还是缺乏可得性与安全感，切忌盲目叠加话术或刻意加速。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0788",
+  "text": "当遭遇态度摇摆、敷衍推脱或明确拒绝而内心受挫时，保持礼貌风度好聚好散，绝不情绪化失态或言语纠缠。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0789",
+  "text": "当复盘近期沟通表现觉得问题繁多无从下手时，应每次仅聚焦一两个具体可改的细微动作进行微调，拒绝全面推翻自己。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0790",
+  "text": "当与对方发生小摩擦或状态出现偏差时，在表达真实态度后及时终止反刍，不让同一件小事消耗一整天的精力。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0791",
+  "text": "当过去积累的社交顺从惯性在新互动中再次冒头时，刻意练习表达真实想法与拒绝过度妥协，扭转低姿态讨好习惯。",
+  "stages": [
+   "recover",
+   "connect"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0792",
+  "text": "当遇到单次冷淡回应就想自我否定时，停止频繁推翻原有思路，保持行动连贯性以观察客观规律。",
+  "stages": [
+   "recover",
+   "approach"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0793",
+  "text": "当遭逢拒绝或冷遇陷入自我怀疑时，把单次结果与自我价值剥离，以平稳心态重新聚焦眼前生活。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0794",
+  "text": "当面对冷淡或外界刺激而陷入急于自证时，应及时觉察情绪接管信号，暂停无效追问并通过复盘校准节奏。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0795",
+  "text": "当再次联系曾拒绝自己的人却在退缩与生硬追问间摇摆时，应以自然生活切片作后缀发出新邀约，避免制造压迫感。",
+  "stages": [
+   "recover",
+   "online"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0796",
+  "text": "当发出冷却后的轻量邀约时，明确表示只是简短碰面且不合则散，帮助对方卸下怕被纠缠的防线。",
+  "stages": [
+   "recover",
+   "online"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0797",
+  "text": "当对方因担心相处麻烦或有压力而提出疏离时，可提出极短时长、毫无负担且绝不纠缠的轻量见面邀约来打破防御。",
+  "stages": [
+   "recover",
+   "online"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0798",
+  "text": "当外界环境嘈杂或关系出现波动时，先稳住自身作息与情绪底线再谈推进，不盲目发起情绪对抗。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0799",
+  "text": "当一段互动长期带来高度焦虑、自我否定且缺乏基本尊重时，应及时抽离寻求支持并理性止损，不再执着纠缠。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0800",
+  "text": "当早期过度热情导致对方产生观望或退缩时，不争吵也不拉黑断联，维持得体社交礼貌并撤回多余献殷勤。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0801",
+  "text": "当关系波动让人想挽回局面时，先问清自己是真正珍视这段关系并明确需求，还是单纯出于不甘心与胜负欲在较劲。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0802",
+  "text": "当看到恶意评论或片面质疑而想逐条反驳或跟风站队时，主动抽离外部噪音，把精力放回自身的真实生活节奏。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0803",
+  "text": "当关系刚从冷淡中恢复或略有升级时，切忌立刻放松自律恢复高频黏腻，应维持前期建立的独立节奏防止回落。",
+  "stages": [
+   "recover",
+   "longterm"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0804",
+  "text": "当主动表达或推进互动遭遇拒绝与误解挫折时，既不逃避退缩也不愤世嫉俗，稳住内心重心后继续保持全情投入。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0805",
+  "text": "当发现对方态度变淡想挽回局面时，切忌加倍献殷勤、追问或指责，应体面拉开礼貌距离以重建平等张力。",
+  "stages": [
+   "recover",
+   "online"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0806",
+  "text": "当对方开始频繁放大细节缺点并寻找挑剔理由时，识别这是吸引减弱的信号，先稳住自身节奏而非慌乱解释。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0807",
+  "text": "当自身条件不错却未获热情回应时，停止委屈抱怨，把客观条件当作生活底座而非换取青睐的筹码。",
+  "stages": [
+   "recover",
+   "connect"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0808",
+  "text": "当遭遇明确拒绝或沟通失误时，停止陷入懊悔内耗，迅速剥离情绪包袱并提取客观经验投入下次行动。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0809",
+  "text": "当梳理难以推进的情感卡点时，应把双方情感意愿、自身沟通能力与现实外部条件分开审视，避免把矛盾混为一谈。",
+  "stages": [
+   "recover",
+   "longterm"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0810",
+  "text": "当因害怕被拒而将对方婉拒放大为自我否定时，记住抗拒耐受力源于多次真实开口，把拒绝视为常态。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0811",
+  "text": "当双方好感下滑且对方对细节产生负面解读时，切忌反复发长文辩解，应先暂停纠缠并调整自身互动状态。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0812",
+  "text": "当遭拒后容易出现表情僵硬或情绪内耗时，练习立刻接纳结果并微笑收场，快速恢复原有的日常节奏。",
+  "stages": [
+   "recover",
+   "approach"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0813",
+  "text": "当互动陷入冷淡僵局或沟通持续受阻时，应先暂停高频联系与急切推进，把注意力彻底拉回自身生活与工作。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0814",
+  "text": "当约会后对方态度冷却或提出暂停时，严禁反复解释、纠缠挽留或盲目送礼，这类举动只会加重压迫并拉低气场。",
+  "stages": [
+   "recover",
+   "online"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0815",
+  "text": "面对阶段性挫折或互动卡顿时，先客观梳理问题所在并尝试寻找具体解法，在持续行动中锻炼心理韧性。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0816",
+  "text": "当对方给出表面借口而显露疏离时，切勿被单一理由带偏自责，应客观审视双方近期互动状态与边界变化。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0817",
+  "text": "当察觉前期互动已经暴露过多急切感或需求感时，不靠突然冷脸补救，而是通过自然有分寸的相处逐步回正。",
+  "stages": [
+   "recover",
+   "connect"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0818",
+  "text": "当遭遇单次拒绝或回应冷淡而产生自我怀疑时，应将其归因于时机或契合度差异，切忌把局部结果放大成全盘否定。",
+  "stages": [
+   "recover",
+   "approach"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0819",
+  "text": "当复盘发现自己在面对对方挑刺时陷入反复解释，下次应及时止损收住话头，把精力留给顺畅有意义的互动。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0820",
+  "text": "当面对冷战、暧昧不明或纠纷暂无定论时，克制立刻索要非黑即白答案的冲动，允许局面暂时处于未定状态。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0821",
+  "text": "当关系回暖期对方主动抛出隐晦的关系试探话题时，应保持平和接纳且语气笃定克制，不因急于锁定而失态。",
+  "stages": [
+   "recover",
+   "close"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ }
+]

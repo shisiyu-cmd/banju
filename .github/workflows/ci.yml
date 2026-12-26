@@ -1,0 +1,114 @@
+name: ci
+
+# 为什么要有这份 CI
+# ----------------
+# 项目里有**两套内核**：Python（server/）和 TypeScript（web/src/core/）。
+# 它们靠 data/fixtures/kernel.json 对拍保持一致，而这份夹具是**生成**出来的。
+#
+# 没有 CI 的时候，改一条 Python 正则、忘了重新生成夹具，对拍照样全绿 ——
+# 两边已经分叉，但没人知道。这个 workflow 就是那道闸门：
+#   1. 重新生成夹具，如果和仓库里的不一致 → 失败（提醒：改了内核要提交夹具）
+#   2. 跑 Python 测试
+#   3. 跑 TS 对拍 + 教练引擎断言 + 前端用例
+#   4. 用 MRW_REMOTE=1 远程构建，再扫产物里有没有语料（本地模式产物本来就带）
+#   5. Worker / 账号 Worker 的语法与构建检查
+# 线上闸门的验证不在 CI 里：需要真实部署，用 tools/worker_smoke.mjs 手动跑。
+
+# 安全基线：actions 只读、超时兜底，避免一个挂起的步骤吃满额度
+permissions:
+  contents: read
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  kernel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Python 依赖（标准库优先，numpy 用于向量索引）
+        run: |
+          python -m pip install --upgrade pip
+          pip install numpy
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: 安装根工具链（Worker build 用 esbuild）
+        run: npm ci
+
+      - name: 安装前端依赖（只用 lockfile，不静默兜底）
+        working-directory: web
+        run: npm ci
+
+      # Python 静态资源测试会启动服务器并读取本次提交的 web/dist。
+      - name: 前端类型检查与远程构建
+        working-directory: web
+        env:
+          MRW_REMOTE: "1"
+          MRW_SAME_ORIGIN: "1"
+        run: npm run build
+
+      - name: Python 仓库测试
+        env:
+          MRW_REPO_ONLY: "1"
+        run: |
+          echo "::notice::私有微信标注集与外部 social-wingman 脚本不入库。发布前在本机运行 python tests/run_all.py -q 验证完整套件。"
+          python tests/run_all.py -q
+
+      - name: 重新生成夹具
+        run: python tools/make_fixtures.py
+
+      - name: 夹具必须与代码同步
+        run: |
+          if ! git diff --quiet data/fixtures/kernel.json; then
+            echo "::error::夹具与内核不一致。改了 server/ 或 web/src/core/ 之后请提交新的夹具。"
+            git --no-pager diff --stat data/fixtures/kernel.json
+            exit 1
+          fi
+
+      - name: TS 内核对拍
+        working-directory: web
+        run: npm run parity
+
+      - name: 教练引擎回归
+        run: node tools/coach_check.mjs
+
+      - name: Mikey 对答节奏、场景和事实检查
+        run: node tools/test_mikey_router.mjs
+
+      - name: 前端用例回归
+        run: node eval/check.mjs
+
+      - name: 语料不许进包（远程构建产物）
+        run: python -X utf8 tools/check_bundle_priv.py
+
+      - name: 主 Worker 构建（esbuild）
+        run: node worker/build.mjs
+
+      - name: Worker缓存与闸门回归
+        run: node tools/worker_audit_check.mjs
+
+      - name: 账号 Worker 语法检查
+        run: |
+          for f in deploy/worker/src/*.js deploy/pages/_worker.js deploy/pages/functions/api/relay.js; do
+            node --check "$f"
+          done
+
+  artifacts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: 产物清单（缺失就失败，不再 || true）
+        run: python tools/check_artifacts.py

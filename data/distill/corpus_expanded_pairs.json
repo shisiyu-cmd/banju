@@ -1,0 +1,5711 @@
+{
+  "version": 1,
+  "source": "transcripts+vision批量提炼(v3.45.7)",
+  "count": 713,
+  "items": [
+    {
+      "her": "你来接我啊",
+      "reply": "要是我来接你，就直接把你接我家里了",
+      "tactic": "顺势加压",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我怕喝醉了控制不了自己",
+      "reply": "你放心，我监督你",
+      "tactic": "反客为主",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我要咬人的",
+      "reply": "那你咬我试试，看谁先怂",
+      "tactic": "以毒攻毒",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我现在好饿，我们应该吃个饭的",
+      "reply": "怕你回不去，其实是因为我晚上还要约别的女生",
+      "tactic": "诚实推拉",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "你到了吗？",
+      "reply": "我就知道，还好不是我迟到",
+      "tactic": "预设框架",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我明天和你的好朋友约好了",
+      "reply": "没事，要不然一起？",
+      "tactic": "顺势破局",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你朋友怕尴尬",
+      "reply": "你们不是好朋友吗？",
+      "tactic": "逻辑反问",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你和你朋友都挺爱这里的",
+      "reply": "要不明晚一起？",
+      "tactic": "直接邀约",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "可是酒还没有喝完",
+      "reply": "没关系，我帮你喝",
+      "tactic": "顺势推进",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "看情况哦",
+      "reply": "你总到时候看",
+      "tactic": "强硬破骑驴找马",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "今天不行",
+      "reply": "嗨，哈哈，当然是他妈不愿意跟我出来啊，我当然要嗨啊",
+      "tactic": "自嘲反将一军",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "没事啦，来日方长",
+      "reply": "你什么时候有空",
+      "tactic": "垂直邀约不废话",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "因为我觉得这是情侣之间做的事情",
+      "reply": "暧昧关系会做的，我朋友情侣之间都是不接吻的",
+      "tactic": "反逻辑调侃",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "我谈恋爱的时候就是无时无刻都在接吻的人，暧昧顶多牵手拥抱",
+      "reply": "那我跟你不一样",
+      "tactic": "反差留白",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "主要是接我容易出事",
+      "reply": "那昨天也没出事，我觉得挺开心的",
+      "tactic": "事实拆解",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "给我介绍个男朋友",
+      "reply": "毛遂自荐",
+      "tactic": "自荐接招",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "有没有什么特长",
+      "reply": "我能坐一个小时",
+      "tactic": "留白勾引",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我叫你说你还真说 这么听话",
+      "reply": "乖宝宝我是",
+      "tactic": "反客为主",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "可是我们还不认识呢，等了解以后再见面吧",
+      "reply": "我不太擅长线上聊天，见面不就是认识的过程吗",
+      "tactic": "反客为主破防",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "我也不擅长呢，可是和陌生人第一次见面就在酒吧，我不太敢",
+      "reply": "这是一家清吧，不用给酒吧贴上负面标签",
+      "tactic": "质疑贴标签",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "明天看吧，我还不确定明天的时间呢",
+      "reply": "你是有别的安排吗",
+      "tactic": "直接点破拖延",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "老师你是好人吧，你不会拐卖人口吧",
+      "reply": "24K纯好人，中国人不骗中国人",
+      "tactic": "纯好人接梗",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "你也不给揉，腿抖",
+      "reply": "我下次给你揉一揉，小生招架不住",
+      "tactic": "下次一定接招",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "你为啥这么久",
+      "reply": "那你为啥那么久，下次坐秒男，好的下次一定",
+      "tactic": "反客为主",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "我不知道说什么呀",
+      "reply": "我一般会分享日常什么的",
+      "tactic": "直接给建议",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我去你是真的狗",
+      "reply": "下次见面告诉你嘛",
+      "tactic": "植入预期",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你好烦",
+      "reply": "身份证带出来给你看",
+      "tactic": "幽默反差",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "真的没别的事吗",
+      "reply": "你这么不自信吗，觉得没人会来搭讪你",
+      "tactic": "反客为主破防",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "没有啊，只是你这么一过来嘎啦一大堆的人，我还是第一次遇见",
+      "reply": "我不想加个微信就走，不想做网友",
+      "tactic": "直给意图拉框架",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "你要在成都待多久吗",
+      "reply": "我来这边会待很久，不是来旅游的",
+      "tactic": "暂时框架稳节奏",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "你玩金铲铲吗",
+      "reply": "我早上睡觉了，早安，猜",
+      "tactic": "悬念留白拉扯",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "一个人无聊",
+      "reply": "哈哈你干嘛，小心我本能把你拐回家",
+      "tactic": "暧昧试探反撩",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我在找USB转接头",
+      "reply": "和我有什么关系，现在赶紧来",
+      "tactic": "强势主导框架",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你敢命令我",
+      "reply": "不算命令，能静下来拼这个情绪一定很稳定吧",
+      "tactic": "无视对抗转移话题",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "妹妹我多年不穿丝袜了",
+      "reply": "你要不破个例，大胆表达我的喜好",
+      "tactic": "顺势加压破例",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "看我那天穿什么吧，舒适第一",
+      "reply": "再无锡了，别扯这些有的没的",
+      "tactic": "默认邀约定局",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你多久回",
+      "reply": "那我们到后天见",
+      "tactic": "顺势定局",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "行 听你指挥",
+      "reply": "位置发你 这家 7点见",
+      "tactic": "直接落位",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "这两天没时间",
+      "reply": "你哪天 周二？",
+      "tactic": "锁定时间",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "活着不管干什么都很累",
+      "reply": "喝酒就不会，做完爱望天花板的时候就不会累",
+      "tactic": "性张力直球降压",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "要不要出来陪我",
+      "reply": "哈哈你干嘛，一个人无聊可能我会本能的把你拐回家",
+      "tactic": "半开玩笑试探邀约",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你能不能不要说英文了，我学历受限的，我大专学历，我听不得这些",
+      "reply": "你拜托不要学英文，我的学历受限的，懂吗",
+      "tactic": "自嘲幽默压制",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我喜欢听说唱，我前男友也听rap",
+      "reply": "那我不一样，我是农民，我很喜欢听民谣，以后带你去听",
+      "tactic": "情绪拉扯推进",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "你这个家伙，怎么这样啊",
+      "reply": "对你，我是喜欢你，我对你有意思，我跟你亲一下怎么了",
+      "tactic": "顺势推进直给",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "还好，你来这边玩的吗？",
+      "reply": "不是，我在这边定居，给你看看我住的地方",
+      "tactic": "稳定框架不露怯",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "什么是意思？",
+      "reply": "我是说你平常自己一个人也会来市里吗？",
+      "tactic": "耐心解释不慌",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "看情况吧",
+      "reply": "打不到车，下雨天是这样",
+      "tactic": "轻描淡写带过",
+      "angle": "推拉调侃",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "你家有啥好玩的，玩你吗",
+      "reply": "一堆好玩的，我们可以一起打游戏、看电视，你还可以在客厅里玩滑板",
+      "tactic": "模糊焦点转移",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "去你家玩吗",
+      "reply": "对啊，怎么了",
+      "tactic": "理所当然框架",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "吃不来日料",
+      "reply": "行，那改天再说",
+      "tactic": "冷淡后撤",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "mikey"
+    },
+    {
+      "her": "这周末你忙吗",
+      "reply": "白天会忙一点，晚上比较闲，我们可以出来喝一杯",
+      "tactic": "模糊时间留窗口",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "周六可能要去山上，还不能明天给你打",
+      "reply": "OK，那周六晚上见，我这边时间OK了",
+      "tactic": "锁定具体时间",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "反正谢谢你，那天晚上好像解放了我",
+      "reply": "没有啊，我把你干哭很爽啊",
+      "tactic": "直球调侃回击",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "暑假去",
+      "reply": "去旅游还是去上学？",
+      "tactic": "轻问带钩",
+      "angle": "顺势推进",
+      "stage": "recover",
+      "src": "mikey"
+    },
+    {
+      "her": "去上夏校",
+      "reply": "现在好无聊，你那边热闹吗",
+      "tactic": "状态共鸣",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "mikey"
+    },
+    {
+      "her": "看手机",
+      "reply": "那我就不打扰你看手机了",
+      "tactic": "反将一军",
+      "angle": "推拉调侃",
+      "stage": "recover",
+      "src": "mikey"
+    },
+    {
+      "her": "可以玩一会去",
+      "reply": "几点？我楼下就是，你到了说一声",
+      "tactic": "顺势定场",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "啊那不好吧",
+      "reply": "你就当打破舒适区，跟我走",
+      "tactic": "框架降压",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "七夕没有约，我在工作",
+      "reply": "那正好，晚上带你去喝一杯，就当给七夕补个班",
+      "tactic": "顺势邀约降压力",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "mikey"
+    },
+    {
+      "her": "我堵车，可能要晚一点",
+      "reply": "不急，我正好洗个澡，你慢慢来",
+      "tactic": "时间差制造余裕",
+      "angle": "推拉调侃",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "我超开心，那天学会了吞那个土烟圈",
+      "reply": "这个我没试过，你可以教教我",
+      "tactic": "中性给意图零需求",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我好帅",
+      "reply": "没看见，留着见面夸",
+      "tactic": "顺势推进留钩子",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我觉得你一无是处",
+      "reply": "那我这辈子是不是撂不到你了，癞蛤蟆吃天鹅肉，你教教我呗",
+      "tactic": "戏虐化废测",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我前男友都又帅又有钱，给我花了几十万",
+      "reply": "那确实，我这穷屌丝只能带你去最烂的酒店了",
+      "tactic": "反向自嘲打压",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "是啊，你配不上我",
+      "reply": "行，那我今晚就让你看看穷屌丝怎么把你拿下",
+      "tactic": "挑衅式接招",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我在想怎么回，然后忘记了，不好意思",
+      "reply": "所以你想好怎么回了吗",
+      "tactic": "顺势追问破防",
+      "angle": "高框架松弛",
+      "stage": "conflict",
+      "src": "mikey"
+    },
+    {
+      "her": "未回复",
+      "reply": "你还活着吗？",
+      "tactic": "推拉试探底线",
+      "angle": "推拉调侃",
+      "stage": "conflict",
+      "src": "mikey"
+    },
+    {
+      "her": "哈哈我不和不熟的人打电话",
+      "reply": "OK，那等你熟了再说",
+      "tactic": "顺势降压",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "你应该是学生",
+      "reply": "就当你夸我了，我工作三年了",
+      "tactic": "身份反转",
+      "angle": "推拉调侃",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "羡慕啊不上班多自由",
+      "reply": "你为自己打工，我更羡慕你",
+      "tactic": "价值共鸣",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "你平时住哪里",
+      "reply": "我才来成都不久，换个地方呆",
+      "tactic": "模糊框架留白",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "温江很远",
+      "reply": "等你上来了可以约见面",
+      "tactic": "顺势邀约推进",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "无缘就算了",
+      "reply": "那下周呢",
+      "tactic": "轻推不跪舔",
+      "angle": "高框架松弛",
+      "stage": "conflict",
+      "src": "mikey"
+    },
+    {
+      "her": "周四有空吗？",
+      "reply": "周末可以，但我想越快见到你，恨不得今天",
+      "tactic": "越早越好冰柜神速",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "刚忙完可以吃饭，下班困死了",
+      "reply": "我也是想见到你，那就明天嘛",
+      "tactic": "共情加急推进",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "看来你很迫切，因为很忙有点疲惫",
+      "reply": "想到明天就见到你，疲惫都变甜了",
+      "tactic": "情绪转化",
+      "angle": "推拉调侃",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你今天加班没？",
+      "reply": "打工效率好低，好懒，知道就行，我的自我认知很明确",
+      "tactic": "自嘲松弛破冰",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "反正我加班，你也要等我",
+      "reply": "对的，会等你，不过我当然想快点见到你了",
+      "tactic": "顺势推进邀约",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你他妈哪个女生去你家都这样吧？",
+      "reply": "老好人，你扎死了操",
+      "tactic": "调侃反将一军",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "等我忙完再去春西路，可能你都要回学校了",
+      "reply": "这里是东站，二号线直达，你看着办",
+      "tactic": "位置反客为主",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "今天疼不疼",
+      "reply": "是我太粗暴了，还是太久没做了",
+      "tactic": "直球接招不闪躲",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "下周六吧",
+      "reply": "那我下周约你，你会不会随我？",
+      "tactic": "锁定邀约试探",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "哈哈那你去吃饭吧",
+      "reply": "饭可以晚吃，但缘分不能晚聊，你说呢？",
+      "tactic": "情绪投资钩子",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "我的原名是什么什么什么",
+      "reply": "因为有缘，所以我才会搭讪到你，平时我可没这勇气",
+      "tactic": "缘分合理化",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "mikey"
+    },
+    {
+      "her": "你都不找我聊天吗哥哥在干嘛呀",
+      "reply": "刚忙完，这不就来了嘛，想我了？",
+      "tactic": "顺势反撩",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "你是不太想回消息吗",
+      "reply": "我消息发出去一天没动静，还以为你把我屏蔽了，忙归忙，回个表情也行啊",
+      "tactic": "直接点破",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "好吧你最近忙吗",
+      "reply": "跟你差不多，不过我下个月要去深圳出差，至少待一个月",
+      "tactic": "制造稀缺",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "你是个傻逼",
+      "reply": "那你还跟傻逼聊这么开心，看来你也不聪明啊",
+      "tactic": "反向调侃破局",
+      "angle": "推拉调侃",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "你出发了没",
+      "reply": "没，你到了我就到了，因为我约的是我家楼下",
+      "tactic": "框架锚定主场",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "哈哈我酒量很",
+      "reply": "酒量很什么？很能喝还是三杯倒，我猜是后者，不然你早该飘了",
+      "tactic": "悬念截断拉扯",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "你是谁你在干嘛",
+      "reply": "我是来这边玩的，来喝酒，朋友在那边等我，我胡说八道你也信？",
+      "tactic": "身份模糊化",
+      "angle": "高框架松弛",
+      "stage": "approach",
+      "src": "mikey"
+    },
+    {
+      "her": "好远，你知道有多远吗",
+      "reply": "远没关系，我帮你叫车，你把位置发我，车到了我下楼接你",
+      "tactic": "锁定邀约",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "删了吧，反正以后不会再见了",
+      "reply": "发小孩表情包）你这话像小孩说的",
+      "tactic": "降维调侃",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "明天是去酒店看电影吗还是吃饭看电影吗",
+      "reply": "电影我们可以酒店里看，吃饭我带你去我超爱的鸡煲店，晚上电影院深夜档都是鬼片",
+      "tactic": "强筛选试探",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "那不是约炮是什么呢",
+      "reply": "吃饭看电影正规电影院，如果你留宿的话我送你回酒店",
+      "tactic": "降压力让步",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你又要上课吗好男人哦",
+      "reply": "我不能见色忘客户，明天我三点上课晚上十点结束，你晚上到我们先吃饭",
+      "tactic": "框架自持",
+      "angle": "推拉调侃",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "我今天有没有吓到你？",
+      "reply": "还好吧，没有特别吓人，但我突然闪现，谁不呆啊",
+      "tactic": "自嘲破冰",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "我明天请假了，但是6点钟要回学校",
+      "reply": "能晚点回吗？不能的话，我今晚熬夜，明天直接睡到下午",
+      "tactic": "制造悬念",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "这里我也不认识，可能都要回学校了",
+      "reply": "这里是东站，二号信直达，这家星巴克离我最近",
+      "tactic": "就近原则",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "你多久到？",
+      "reply": "到了直接睡，困了",
+      "tactic": "顺势接梗降预期",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你想不想和我在一起？",
+      "reply": "哈哈你认真的吗？",
+      "tactic": "反问卸压留余地",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "其实我是M，你刚打我屁股的时候我很爽",
+      "reply": "早看出来了，你这S装得挺辛苦，不过我就喜欢征服你这种嘴硬的",
+      "tactic": "看破不点破",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "这么担心见不到我吗？",
+      "reply": "我是担心你身体",
+      "tactic": "反客为主关心",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "弄之前的手术，不影响今天见面吧？",
+      "reply": "不会影响到今天和你的见面吧",
+      "tactic": "以退为进试探",
+      "angle": "推拉调侃",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "我一会要去吃个药，你要不陪我一起去？",
+      "reply": "走，正好我也渴了，楼下买瓶水，回来接着聊",
+      "tactic": "顺水推舟转场",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "去你家？不太好吧……",
+      "reply": "放心，我很有边界感，就喂个猫，你还能监督我",
+      "tactic": "边界感降压",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "你家是不是很小啊？",
+      "reply": "小有小的好，空调开足，两个人挤着看片更暖和",
+      "tactic": "小空间调侃",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "七点不正是吃晚饭的时候吗",
+      "reply": "我不是正常人作息，8点我不OK",
+      "tactic": "反常规框架压制",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "地方你都选好了",
+      "reply": "我常去这家店，我觉得不错的",
+      "tactic": "不接暗示稳框架",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "哈哈哈哈我是那种人吗",
+      "reply": "你当然不是",
+      "tactic": "顺势肯定留余地",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你要来吗",
+      "reply": "你来我这吧，我调给你喝，一个人喝很无聊",
+      "tactic": "反客为主邀约",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "等一下你来接我，我本来不打算来了，但约了又不好水",
+      "reply": "你发位置，我叫司机来接你",
+      "tactic": "高框架接招",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你是把我当一夜情了吗",
+      "reply": "沉默，不回复",
+      "tactic": "冷处理立框架",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "还活着",
+      "reply": "活着就好，怕你被外星人抓走了",
+      "tactic": "幽默反差接梗",
+      "angle": "推拉调侃",
+      "stage": "recover",
+      "src": "mikey"
+    },
+    {
+      "her": "然后你又消失了",
+      "reply": "消失是为了让你体验一下找人的乐趣",
+      "tactic": "高框架反客为主",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "mikey"
+    },
+    {
+      "her": "比如跟你喝酒",
+      "reply": "聪明，这杯酒我请了，就当奖励你开窍",
+      "tactic": "顺势推进加奖赏",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你不是有事吗",
+      "reply": "睡醒了，休息了一天，感觉我又可以了",
+      "tactic": "顺势重启邀约",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "好吧，那我今天去喝酒",
+      "reply": "你今天少喝点，我们明天见",
+      "tactic": "轻推锁定明天",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "没人陪我",
+      "reply": "你又没约我",
+      "tactic": "反客为主点破需求",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "最讨厌威士忌了喝不来",
+      "reply": "重要吗，也有其他的",
+      "tactic": "IOD加弱IOI",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "毕业后多年没联系的小同学，怎么game他？",
+      "reply": "先聊两句热个场，能约出来就赢一半，别在微信上把话聊死",
+      "tactic": "邀约前置",
+      "angle": "顺势推进",
+      "stage": "recover",
+      "src": "mikey"
+    },
+    {
+      "her": "之前有个妹子搭讪我，窗口特别大，第二天就邀约了，是不是女生下头了？",
+      "reply": "她问你好不好只是逗你玩，真有兴趣早主动找你了，别自作多情",
+      "tactic": "泼冷水醒脑",
+      "angle": "推拉调侃",
+      "stage": "conflict",
+      "src": "mikey"
+    },
+    {
+      "her": "你他妈哪个女生去你家都这样吧",
+      "reply": "老好人，那下次换个地方试试",
+      "tactic": "反撩调侃",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "我觉得我昨天脑子有点进水了",
+      "reply": "我的责任，你没进水，你有喜欢的人了",
+      "tactic": "责任归己",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "mikey"
+    },
+    {
+      "her": "你来，难道你还想做什么事情？",
+      "reply": "我身为一个男人，我当然想做点什么，这是应该的",
+      "tactic": "价值观降维打击",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "你真把我当成什么人了，滚呐！",
+      "reply": "我只是把你当成一个正常女人而已",
+      "tactic": "反框架定调",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "牛逼，那你微信给我转账一万",
+      "reply": "你把你自己当成什么人了？",
+      "tactic": "反问破局",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "这个酒吧位置离我有点远",
+      "reply": "不都在五一广场附近吗",
+      "tactic": "高框架反将一军",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "我忙完了我要过来了",
+      "reply": "快到了跟我说一声，我来接你",
+      "tactic": "主动接驾铺垫牵手",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "哈哈我们是参加什么国家会议吗，你到底在紧张什么",
+      "reply": "那可太可爱了，怕你笑话我紧张",
+      "tactic": "示弱反撩调情",
+      "angle": "推拉调侃",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "怕你屌小",
+      "reply": "你真要放鸽子，我以为你开玩笑的",
+      "tactic": "道德降维打击",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "我只是怕你小",
+      "reply": "反正没有黑人大，极品少女去世",
+      "tactic": "反调侃不接招",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "我洁癖有点受不了",
+      "reply": "我只是喜欢性爱，这没什么问题，觉得脏是你无知",
+      "tactic": "价值观碾压",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "感觉和你待在一块挺舒服的",
+      "reply": "舒服就不够了，你来我什么也不做，楼下随便逛逛也行",
+      "tactic": "降预期给台阶",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "不来的话我会难过",
+      "reply": "你难过关我屁事，我这些天总有意无意想你，就很奇妙",
+      "tactic": "先冷后热反差",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "好嘛，那我下了课就过来",
+      "reply": "好，我大概几点到，你吃饭了吗",
+      "tactic": "直接锁定行动",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你是一直在成都吗",
+      "reply": "定居在成都，虽然经常出去旅游，但根在这儿",
+      "tactic": "传递安全感人设",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "mikey"
+    },
+    {
+      "her": "刚好对你印象比较深刻",
+      "reply": "我以为家里的人太多了，你会忘记我",
+      "tactic": "合理化解+引她解释",
+      "angle": "顺势推进",
+      "stage": "recover",
+      "src": "mikey"
+    },
+    {
+      "her": "今天不行",
+      "reply": "嗨，哈哈",
+      "tactic": "反向调侃",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我不知道我什么时候有空",
+      "reply": "为什么会有人不知道自己的时间",
+      "tactic": "质疑框架",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "要不要一起喝一杯 别等了 留下来再聊会儿",
+      "reply": "我们要不要在路边喝瓶酒 喝完再走",
+      "tactic": "路边小酌降预期",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "为啥呀",
+      "reply": "就是突然想喝一口 你走不走随你",
+      "tactic": "无所谓松弛感",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "比如跟你喝酒",
+      "reply": "跟我约会",
+      "tactic": "直接植入约会预期",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我说那我准备一套燕尾服",
+      "reply": "我准备一套燕尾服，你挑裙子我挑礼服",
+      "tactic": "顺势接梗拉高预期",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "这两天陪姐妹下次见你穿",
+      "reply": "你这是要放我鸽子吗",
+      "tactic": "直接点破试探诚意",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我们才聊五个回合，是不是聊太少了？",
+      "reply": "五个回合，够泰森把对手KO了",
+      "tactic": "高位框架+引导投资",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "那是不是意味着我们可以结婚了？",
+      "reply": "可惜我们在深圳，不在拉斯维加斯",
+      "tactic": "推拉筛选假兴趣",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "那我们去拉斯维加斯登记，深圳有你放不下的人吗？",
+      "reply": "暂时还没有，但中国有",
+      "tactic": "推拉制造情绪波动",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "和爸妈一块住，晚上不方便呢",
+      "reply": "后天我们可以约下午茶",
+      "tactic": "顺势改期不纠缠",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你在成都待多久，等我搬完家我请你喝咖啡吧",
+      "reply": "行啊，等你冰箱装好，我正好去验收新家",
+      "tactic": "接梗带调侃",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "累，累死",
+      "reply": "搬家是体力活，正好练出马甲线，回头我帮你搬箱子",
+      "tactic": "幽默化解疲惫",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "那要不明天一起",
+      "reply": "我已经在按了，明天约个下午茶倒可以",
+      "tactic": "高框架拒绝",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "哥打完了没",
+      "reply": "稍等一下，马上好",
+      "tactic": "延迟满足",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "今晚可以睡你家吗",
+      "reply": "不太行，我今晚要工作，下次我去澳洲我们再见也行",
+      "tactic": "稀缺性拒绝",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "我最近很忙，二月才有空",
+      "reply": "巧了，我二月不在成都，不如电话聊，省得你忙完我人没了",
+      "tactic": "制造稀缺逼出转机",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "行啊，找一天吧",
+      "reply": "那就别找一天了，你走之前我定时间，下午茶我挑地方，你人来就行",
+      "tactic": "锁定时间主导节奏",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "你发现了一个正妹，然后充满勇气上去搭讪",
+      "reply": "我上去之前先跟摄影师说好机位，拍下来才能复盘，不然白搭",
+      "tactic": "提前布设镜头",
+      "angle": "高框架松弛",
+      "stage": "approach",
+      "src": "mikey"
+    },
+    {
+      "her": "麦哥自己只有165，玉姐175的话能TD吗",
+      "reply": "穿个10厘米增高鞋就能TD，不穿的话内在价值够屌一样能TD",
+      "tactic": "价值碾压身高",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "搭讪的时候手插口袋吗",
+      "reply": "我插口袋是因为太松弛了，没压力，直接走过去就完事",
+      "tactic": "松弛感拉满",
+      "angle": "高框架松弛",
+      "stage": "approach",
+      "src": "mikey"
+    },
+    {
+      "her": "哈哈行的，你准备喝完咖啡干嘛",
+      "reply": "喝完咖啡看你啊，看不够就续杯，续到你说走为止",
+      "tactic": "顺势反撩",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "你收拾的真够久",
+      "reply": "久点好，省得你等会儿说我太快",
+      "tactic": "双关调侃",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "好无聊你干嘛",
+      "reply": "在想你怎么还没来找我玩，等得我都快长蘑菇了",
+      "tactic": "幽默自嘲",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我今天有没有吓到你？",
+      "reply": "还好吧，没有特别吓人，但我自己倒是被你吓到了",
+      "tactic": "顺势自嘲",
+      "angle": "推拉调侃",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "昨天喝酒肯定听不见",
+      "reply": "我今天七点吃了个澡面，回家洗了个澡直接睡到现在，你昨天干嘛了这么晚才睡",
+      "tactic": "顺势接话抛钩子",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "加油喝，我昨天喝的今天头还疼",
+      "reply": "可乐桶是这样的，今天一天都没吃饭吧",
+      "tactic": "总结性回复引投资",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "画的什么勾巴，我看看",
+      "reply": "就是这根勾巴，卧槽，但我当时画得挺好的",
+      "tactic": "自嘲接梗不接招",
+      "angle": "推拉调侃",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "你来真的？",
+      "reply": "真的，我当下就执行，你发位置吧，我来找你",
+      "tactic": "顺势推进",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "懒得跑",
+      "reply": "那我帮你叫车，你换个衣服就行",
+      "tactic": "化解阻力",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "我素颜见人啊",
+      "reply": "谁大半夜化妆，赶紧来吧",
+      "tactic": "调侃降压",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "刚刚不是还周六吗",
+      "reply": "越早越好，恨不得今天，冰柜神速",
+      "tactic": "顺势加速",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "看来你很迫切，因为很忙的话有点疲惫",
+      "reply": "想到明天就见到你嘛，这几天很忙你住哪呢",
+      "tactic": "反客为主",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你是不是喝的有点多",
+      "reply": "没啊，但是我喜欢意乱情迷的感觉",
+      "tactic": "暧昧升温",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "你真的很丑，跟我的前男友比起来",
+      "reply": "完蛋了，看来我的爱情要终结了，不过你坐这么近，嘴硬心软吧？",
+      "tactic": "顺势调侃",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "哈哈没有，那我真是被冤枉了",
+      "reply": "很菜吗？看你朋友圈那架势，不像冤枉的",
+      "tactic": "顺势调侃破冰",
+      "angle": "推拉调侃",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "就一般般中等",
+      "reply": "那我们可以一起喝，切磋一下，输的请客",
+      "tactic": "高静置模糊邀约",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "可以的，你酒量如何",
+      "reply": "我酒量一般，但看你朋友圈，怕你把我喝趴下",
+      "tactic": "窗口升级加压",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "我说你什么时候打完，他说不知道",
+      "reply": "算了，你就不想跟我聊天",
+      "tactic": "直接点破不惯着",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "明天下雨啊",
+      "reply": "太想见我了吧，姐都不暗示了",
+      "tactic": "顺势调侃收网",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "体验卡到期了",
+      "reply": "那续个年卡？终身卡也行",
+      "tactic": "顺势接梗续卡",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你先别出门，我在找衣服",
+      "reply": "行，等你，但别让我等到明年",
+      "tactic": "松弛等待带调侃",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "他有点不舒服，调解一下不好意思稍等",
+      "reply": "不舒服还想着我，那我等你，别挂",
+      "tactic": "体贴中带框架",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "哪有上来就啃的",
+      "reply": "我就是，没见过是吧，好你现在见过",
+      "tactic": "不解释直接认",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "我也不是说那么随便的人，不然也不会单身这么久",
+      "reply": "我怎么样才能有安全感，要不直接去领个结婚证",
+      "tactic": "曲解加嘲讽",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "更怕的是依赖吧，我不懂恋爱",
+      "reply": "我这个人谈不了恋爱的，我很忙",
+      "tactic": "摁住索取关系",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "你会给我口吗",
+      "reply": "哈哈，我没帮女人口过，那正好今天试一试",
+      "tactic": "顺势接梗反客为主",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "我可能做不到",
+      "reply": "没事，提前跟你讲清楚就行，我尊重你",
+      "tactic": "松弛降压不施压",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "我今天给你拍了张背影，我觉得很哇塞",
+      "reply": "我也觉得很哇塞，但你这背影让我有点疼",
+      "tactic": "借题发挥调侃",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "左骨好痛，昨天被你掐的",
+      "reply": "那我今晚轻点，给你揉揉",
+      "tactic": "顺势接梗",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "喉咙也痛，昨天被你弄的",
+      "reply": "那是给你做了核酸，得好好感谢我",
+      "tactic": "幽默归因",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "我今天穿的很傻逼，紫色卫衣外面套黑色外套",
+      "reply": "那叫反差萌，我一眼就锁定你了",
+      "tactic": "反向夸赞",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "你收拾的真够久",
+      "reply": "早安打卡机，你倒是挺会给我起外号",
+      "tactic": "顺势接梗",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "好无聊你干嘛",
+      "reply": "你不是出去玩了吗，怎么会无聊",
+      "tactic": "反客为主",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你消息真多，微信响个不停",
+      "reply": "欲加之罪何患无辞，世子见面得捏你",
+      "tactic": "借力打力",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你有喜欢的人了",
+      "reply": "对啊，所以删嘛",
+      "tactic": "顺势接招不纠缠",
+      "angle": "高框架松弛",
+      "stage": "conflict",
+      "src": "mikey"
+    },
+    {
+      "her": "不想做炮友",
+      "reply": "那就炮友吗，不怪",
+      "tactic": "轻描淡写降压",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "你刚刚是吃了糖吗",
+      "reply": "因为嘴甜，你内心所想",
+      "tactic": "借力打力撩拨",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "mikey"
+    },
+    {
+      "her": "我在龙泉上学",
+      "reply": "那敢情好，我正愁找不到地儿蹭饭，你这儿熟门熟路，回头带我转转呗",
+      "tactic": "顺势接梗拉近距离",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "黄马乱跑，把你抓起来",
+      "reply": "行啊，那我等着你来抓，正好给你个机会近距离看看我这只乱跑的黄马",
+      "tactic": "幽默化解邀约试探",
+      "angle": "推拉调侃",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "我喝醉了咋办",
+      "reply": "不会喝醉，我监督你",
+      "tactic": "共谋框架",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "你咋监督我，我醉了自己都不知道",
+      "reply": "我酒量也差，但经常喝的人不会太差",
+      "tactic": "自嘲降压",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "因为你当时的眼神十分炙热",
+      "reply": "我也就那天鼓起了勇气，发了个可爱的表情包，还是有点紧张的",
+      "tactic": "半猪吃老虎",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "那还蛮有缘分的",
+      "reply": "第一次搭讪是在初中，第二次搭讪就是你咯",
+      "tactic": "植入稀缺人设",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "哇哦，看来是我的荣幸",
+      "reply": "相互的荣幸",
+      "tactic": "平等框架回敬",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "我到成都了",
+      "reply": "明天可以一起小酌一下",
+      "tactic": "顺势邀约",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "我现在很崩溃，我朋友走的时候叫他宝洁",
+      "reply": "你把东西偷了？",
+      "tactic": "歪楼调侃",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "看吧，有点远",
+      "reply": "我在这边，你看距离",
+      "tactic": "位置破局",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "我今天约会的时候剧累，回到家量了一下体温，发现发烧了，烧到了39度",
+      "reply": "那你还挺敬业，烧到39度还坚持约会，这不得给你颁个最佳男主角奖啊",
+      "tactic": "幽默化解尴尬",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "你预计在深圳待多久",
+      "reply": "如果我说我明天就走，你今晚会见吗",
+      "tactic": "假定时间限制",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "今天有点累，你可以提前24小时或者48小时约我",
+      "reply": "我太随性了，就是想了，行",
+      "tactic": "随性平衡框架",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "我刚忙完，刚下播",
+      "reply": "每天都这个点吗",
+      "tactic": "情绪拉扯推进",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "我有个朋友跟我一起",
+      "reply": "不是我们俩吗，咋突然多一个",
+      "tactic": "IOD立框架",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "哎呀一起呗 OK吗",
+      "reply": "要不你俩一起我自己按",
+      "tactic": "反将一军",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我们俩会自己付钱的 你来就行了 不用你付钱 放心吧",
+      "reply": "不用我不喜欢人多",
+      "tactic": "坚守原则",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "你只加了我一个吗",
+      "reply": "最近是，我确实那段时间就加了你一个，忙得没空跟别人聊",
+      "tactic": "顺势坦诚降预期",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我通知你呀",
+      "reply": "你是傻逼吗，你他妈跟我讲这种事情",
+      "tactic": "直接戳穿反压制",
+      "angle": "推拉调侃",
+      "stage": "conflict",
+      "src": "mikey"
+    },
+    {
+      "her": "骂我干嘛，你为什么要骂我",
+      "reply": "骂得好，你该被骂醒",
+      "tactic": "以退为进留钩子",
+      "angle": "高框架松弛",
+      "stage": "conflict",
+      "src": "mikey"
+    },
+    {
+      "her": "我六点钟下班",
+      "reply": "改天一起吞吞吞",
+      "tactic": "模糊邀约",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你刚刚是吃了糖吗",
+      "reply": "因为我嘴甜，专治你这种酷酷的女生",
+      "tactic": "嘴甜反撩",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "mikey"
+    },
+    {
+      "her": "他说他好困",
+      "reply": "那你为什么还在给我发消息，是不是舍不得睡",
+      "tactic": "困意反将",
+      "angle": "推拉调侃",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "那很巧，我也是临时过来",
+      "reply": "那说明咱们今天都踩到同一个巧合了，这杯咖啡得喝出点缘分来",
+      "tactic": "顺势接梗拉近",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "mikey"
+    },
+    {
+      "her": "我也是第一次遇到一上来会聊天的，所以有点闷",
+      "reply": "闷就对了，我这张嘴是慢热型的，熟了以后你怕我话太多",
+      "tactic": "自嘲化解尴尬",
+      "angle": "推拉调侃",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "我喜欢听你这种打直球的方式，还蛮心动的",
+      "reply": "心动就对了，我这人不会绕弯子，直球打得好，接球也得看你的本事",
+      "tactic": "直球回应加码",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我觉得你像诈骗的，不像推销的",
+      "reply": "那你现在觉得我像什么？像你今晚的惊喜吗",
+      "tactic": "顺势反撩幽默接梗",
+      "angle": "推拉调侃",
+      "stage": "approach",
+      "src": "mikey"
+    },
+    {
+      "her": "你已经骗我很久了，你真的假的",
+      "reply": "骗你什么了？骗你开心还是骗你心动",
+      "tactic": "模糊归因反客为主",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "我没有什么好骗的",
+      "reply": "那正好，我没什么好骗的，咱俩扯平了",
+      "tactic": "平等框架卸压",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "因为话不投机半句多",
+      "reply": "什么叫话不投机半句多，我们都没怎么说话，就半句多了？",
+      "tactic": "点破逻辑谬误",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "mikey"
+    },
+    {
+      "her": "那是另外的价钱",
+      "reply": "那你今天有空吗，我开个空调有点热",
+      "tactic": "顺势转场",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "哈哈我不太会说话",
+      "reply": "没事，现实里接触比打字舒服",
+      "tactic": "松弛破冰",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "你还挺有个性的，刚认识就约女生喝酒",
+      "reply": "因为你明天要走，今晚是我唯一的机会",
+      "tactic": "一致性硬顶",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "去你家怎么变得路边喝了",
+      "reply": "你要不愿意去的话，我们就在路边喝嘛",
+      "tactic": "给选择降压",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "我不想吃这么咸的东西",
+      "reply": "哥有的是时间，这不好喝吗",
+      "tactic": "幽默化解拒绝",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "那边不要唱歌了",
+      "reply": "那我们可以一起喝第二场，就我们俩",
+      "tactic": "顺势邀约",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你脸一瞬间好红",
+      "reply": "是啊，毕竟头一次问男生要微信",
+      "tactic": "顺势接梗反撩",
+      "angle": "推拉调侃",
+      "stage": "approach",
+      "src": "mikey"
+    },
+    {
+      "her": "明天应该可以吧",
+      "reply": "明天我有点事，我周二怎么样，我下班",
+      "tactic": "延迟制造稀缺",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "后天晚上十点的飞机",
+      "reply": "哈哈没事回来可以约，泰国应该挺好玩的",
+      "tactic": "无需求感放线",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你是为了dating还是FWB还是一夜情",
+      "reply": "dating，我最近忙着写论文，其他事项再说",
+      "tactic": "不反应过废测",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "对啊我就是小气鬼谢谢",
+      "reply": "那你今天有空吗，我请你喝杯咖啡赔罪",
+      "tactic": "顺势转场邀约",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你住哪个小区啊？",
+      "reply": "就楼下这栋，刚拿完外卖就撞见你，缘分这不就来了",
+      "tactic": "场景即开场",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "mikey"
+    },
+    {
+      "her": "你经常在楼下搭讪女生吗？",
+      "reply": "我只搭讪住同一栋的，不然怎么请你来我家看蜡笔小新",
+      "tactic": "幽默反将",
+      "angle": "推拉调侃",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "你一个人住不闷吗？",
+      "reply": "闷啊，所以正缺个邻居来串门，你来了就不闷了",
+      "tactic": "需求共鸣",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "算了吧，我觉得这个太快了不太好",
+      "reply": "只是送到门口又怎么了，我又不会吃了你",
+      "tactic": "顺势降压",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "可是我怕我到了房间忍不住",
+      "reply": "那正好，我也怕你忍不住，咱们看看谁先破功",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "你这种操作没少干吧",
+      "reply": "干得多了，但对你我是头一回这么认真",
+      "tactic": "反撩收网",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "不是啊，我在打游戏啊，我服了，还怪我忙",
+      "reply": "我每次给你打电话，你永远在玩游戏，那怪不怪我就不好说了",
+      "tactic": "责任反转归因",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "哈哈你不是中国人吗大哥",
+      "reply": "我是中国人，江苏无锡的，你呢",
+      "tactic": "信息交换反问",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "我以为你四川的呢",
+      "reply": "我定居在成都，青羊区，你呢",
+      "tactic": "信息交换反问",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "很少有人这么问，软件上你也是这么问",
+      "reply": "中国人都会问你吃饭了吗，哈哈，怎么不说How are you",
+      "tactic": "幽默反差",
+      "angle": "推拉调侃",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "你天天都在家里待着吗 不无聊吗",
+      "reply": "不是啊 我会出去健身 太阳好了会出去喝茶 还能在家玩PS5",
+      "tactic": "客观事实破宅男",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "七点不正是吃晚饭的时候吗",
+      "reply": "是啊 所以正好看看你值不值得我请这顿饭",
+      "tactic": "顺势反将一军",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "那要不晚点？",
+      "reply": "那七点OK吗",
+      "tactic": "直接定时间",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "六点吧，我怕我回来又睡着了",
+      "reply": "OK别搁",
+      "tactic": "契约锁定",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "应该是七点钟，抱歉我不知道警察会有这么多项",
+      "reply": "OK，发位置，这下见",
+      "tactic": "不纠缠细节",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你怎么不回我消息",
+      "reply": "刚在忙事情",
+      "tactic": "中性延迟回应",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "可是我后面又说了呀",
+      "reply": "是啊，所以我回你了",
+      "tactic": "顺势反将一军",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我昨天刚刚喝过了",
+      "reply": "没事，你今天还没有喝",
+      "tactic": "逻辑偷换破防",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你想说什么",
+      "reply": "那挺好的，但我不是啊",
+      "tactic": "预判堵话反将",
+      "angle": "高框架松弛",
+      "stage": "conflict",
+      "src": "mikey"
+    },
+    {
+      "her": "又开始了",
+      "reply": "你还想让我回什么，你都这样了",
+      "tactic": "冷处理立框架",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "mikey"
+    },
+    {
+      "her": "你不是不见了吗",
+      "reply": "我福州又没车，谁喝酒还开车",
+      "tactic": "逻辑碾压反撩",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "有没有人说过你很普信",
+      "reply": "这东西不重要吧，那你是不是普通人？",
+      "tactic": "反客为主",
+      "angle": "高框架松弛",
+      "stage": "conflict",
+      "src": "mikey"
+    },
+    {
+      "her": "虽然我不想说，但我前男友跟你一样高",
+      "reply": "和我前女友一样，巧了",
+      "tactic": "镜像回击",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "好啊去哪里",
+      "reply": "你加我微信，我给你发位置",
+      "tactic": "顺势邀约",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我找不到那个地方",
+      "reply": "你拍个照，我看看",
+      "tactic": "指令引导",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "这个点睡醒感觉又浪费了美好的一天",
+      "reply": "厉害，以后少吃点安眠药",
+      "tactic": "反向调侃",
+      "angle": "推拉调侃",
+      "stage": "recover",
+      "src": "mikey"
+    },
+    {
+      "her": "你来真的？",
+      "reply": "真的卡吗？卡的话扣个1，不卡的话告诉我，别吓我",
+      "tactic": "模糊测试反客为主",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "懒得跑，反正我也睡不着",
+      "reply": "我来找你，你发位置吧，我当下就执行",
+      "tactic": "顺势推进不犹豫",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "我怕把我拉去卖了",
+      "reply": "谁卖你，滴滴司机吗？我已经上车了",
+      "tactic": "幽默化解恐惧",
+      "angle": "推拉调侃",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你知道星巴克在哪里吗？",
+      "reply": "等一下，我想认识你，星巴克的事待会再说",
+      "tactic": "问路转搭讪",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "mikey"
+    },
+    {
+      "her": "你为什么会踩到狗屎呢？",
+      "reply": "我也不知道，小狗喜欢在我的地铁上拉屎",
+      "tactic": "无厘头减压",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "你向我招手我就过来了",
+      "reply": "看来你比我还好奇，这局我赢了",
+      "tactic": "无声搭讪",
+      "angle": "高框架松弛",
+      "stage": "approach",
+      "src": "mikey"
+    },
+    {
+      "her": "你怎么迟到了，不是说好迟到买单的吗？",
+      "reply": "我害怕你等我，所以特地迟到了，高情商吧？",
+      "tactic": "迟到反撩",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "那你最晚来好不好？",
+      "reply": "对啊，那我请你嘛，下次不迟到了不就行了",
+      "tactic": "顺势接梗",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我以为你会等我，我就害怕你等我",
+      "reply": "我就是怕你急，所以说我特地迟到了",
+      "tactic": "幽默反转",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "你不会让我去你家看你打CS吧",
+      "reply": "我不会让你看我打CS，专心陪你喝",
+      "tactic": "顺势接梗降预期",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你明天陪我去健身房",
+      "reply": "今晚先陪你喝，明天再陪你练",
+      "tactic": "今晚优先不松口",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你看起来好伦敦",
+      "reply": "你看起来好运动",
+      "tactic": "镜像回应给弱IoI",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "头晕看不清，你快到了跟我说一声，我下楼接你",
+      "reply": "那我怎么才能让你看清？你打A7，我把位置发你",
+      "tactic": "顺势接梗留钩子",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "我打什么A7？你把位置发给我，手机号给我",
+      "reply": "好，位置和手机号都给你，上车了跟我说一声",
+      "tactic": "锁定契约稳推进",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "司机到了吗？我没看到啊",
+      "reply": "上车了跟我说一声，别乱走，迷路了可不好",
+      "tactic": "掌控节奏护全程",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "锁骨好痛 昨天被你掐的",
+      "reply": "那下次我轻点 但你这锁骨不掐可惜了",
+      "tactic": "顺势调侃接梗",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "喉咙也痛",
+      "reply": "那是我帮你做核酸做太认真了 下次换个温柔点的",
+      "tactic": "幽默降解释压",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "你到家了没",
+      "reply": "刚到家 你那边呢 别让我担心",
+      "tactic": "关心收尾升温",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你住哪边",
+      "reply": "我明天还要上班呢，大半夜给我整黄马，争取绿马去见你",
+      "tactic": "顺势接梗",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你们华马能住酒店吗",
+      "reply": "晚上七点怎么样，我约你",
+      "tactic": "模糊邀约",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "这是我唯一拿得出手的电器",
+      "reply": "那今晚让你见识下我唯一拿得出手的调酒台",
+      "tactic": "自嘲转场",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我不太喜欢这里",
+      "reply": "巧了，我家楼下那家清吧更适合聊天，走起",
+      "tactic": "主场转移",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "来的时候告诉我",
+      "reply": "我出门了，到楼下等你，三楼见",
+      "tactic": "顺势推进",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你家楼下，旁沱大雨，你带着狗狗，三年前啊，不记得很正常",
+      "reply": "三年前的事，你倒是记得挺清楚",
+      "tactic": "反客为主调侃",
+      "angle": "推拉调侃",
+      "stage": "recover",
+      "src": "mikey"
+    },
+    {
+      "her": "你到家了吗",
+      "reply": "到了，刚躺下，脑子里还在回放今天那双腿，太犯规了",
+      "tactic": "顺势升温",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "我第一次认识你的地方不在星巴克",
+      "reply": "那是在拉夫劳伦旁边，你那条牛仔裤我记了三年，今天终于又见到了",
+      "tactic": "细节回忆杀",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "他今天随地大小便被我揍了一顿",
+      "reply": "揍得好，下次我帮你教育它，让它知道谁才是主人",
+      "tactic": "幽默接梗",
+      "angle": "推拉调侃",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "哪里擦了",
+      "reply": "看美女看的，你拍个看看",
+      "tactic": "直球戳穿反将一军",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "不会跳舞",
+      "reply": "发过来看看，把你那些有诱惑性质的",
+      "tactic": "顺势加压要筹码",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "我一般不太想出门",
+      "reply": "我车在深圳，一般不开车接人，除非对象",
+      "tactic": "高价值框架",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "因为天气很热，我晕车又不喜欢打车",
+      "reply": "你不想见直接说就行了，你这样一点都不大方",
+      "tactic": "直怼不惯着",
+      "angle": "顺势推进",
+      "stage": "conflict",
+      "src": "mikey"
+    },
+    {
+      "her": "你多大了",
+      "reply": "00啊，咋了",
+      "tactic": "反客为主",
+      "angle": "高框架松弛",
+      "stage": "conflict",
+      "src": "mikey"
+    },
+    {
+      "her": "骂我干嘛，你为什么要骂我",
+      "reply": "你不该骂吗？答应了做不到，就别他妈答应，你不是傻逼是什么",
+      "tactic": "强势对质反压",
+      "angle": "高框架松弛",
+      "stage": "conflict",
+      "src": "mikey"
+    },
+    {
+      "her": "我不是有意的，昨天面试受到了打击",
+      "reply": "你这边说什么几把借口啊，你自己说个时间",
+      "tactic": "无视借口直切目标",
+      "angle": "顺势推进",
+      "stage": "recover",
+      "src": "mikey"
+    },
+    {
+      "her": "这句话确实说的过分了，先入为主了",
+      "reply": "你是写小说的吗？写这么多小作文，你现在只需要给我一个时间",
+      "tactic": "打断解释要结果",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你打文字不行吗",
+      "reply": "文字效率太慢，电话里说清楚更快，我时间也宝贵",
+      "tactic": "刚柔并济降压",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "mikey"
+    },
+    {
+      "her": "你是住那边吗",
+      "reply": "我不住那，住那不完蛋了",
+      "tactic": "幽默反撩框架",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "下次什么时候在一起，快告诉我",
+      "reply": "等我安排，你先把床躺稳了再说",
+      "tactic": "顺势收尾留钩",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "感觉你好忙的样子",
+      "reply": "行，那我不打扰你工作了",
+      "tactic": "顺势撤退",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我最近夜里工作，白天不够投入",
+      "reply": "哎呀，那我不打扰你工作了",
+      "tactic": "尊重边界",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我手剧痛，准备睡觉",
+      "reply": "去擦药吧，玩得开心",
+      "tactic": "关怀收尾",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你打什么A7？",
+      "reply": "你把位置发我，手机号给我，我直接给你安排明白",
+      "tactic": "锁定契约给安全感",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "他到了吗？我没看到啊",
+      "reply": "上车了跟我说一声，我共享位置看着你，别迷路了",
+      "tactic": "掌控节奏给兜底",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "明天不约了",
+      "reply": "说什么呢女人",
+      "tactic": "框架反击",
+      "angle": "高框架松弛",
+      "stage": "conflict",
+      "src": "mikey"
+    },
+    {
+      "her": "怕你有病",
+      "reply": "我没病，我热爱戴套",
+      "tactic": "理直气壮",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "我俩去找你坐会",
+      "reply": "我想我们两个人，让他回学校，外面世界不安全",
+      "tactic": "边界筛选",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "我觉得你像诈骗的，不像推销的",
+      "reply": "那你现在觉得我还像诈骗吗？你已经骗过很久了",
+      "tactic": "逆向合理化",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "mikey"
+    },
+    {
+      "her": "推销的都会说，我们是推销的",
+      "reply": "那我说我不是推销的，你反而觉得我像诈骗，这逻辑挺有意思",
+      "tactic": "幽默拆解",
+      "angle": "推拉调侃",
+      "stage": "approach",
+      "src": "mikey"
+    },
+    {
+      "her": "你真的假的，我们有什么好骗的",
+      "reply": "it's ok，那酒店里真是我的问题",
+      "tactic": "松弛接招",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "那很巧，我也是临时过来",
+      "reply": "我想哪天下班，可以和你约杯咖啡",
+      "tactic": "顺势邀约",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "mikey"
+    },
+    {
+      "her": "我也是第一次遇到一上来会聊天的，所以有点闷，你给我的感觉蛮好的",
+      "reply": "看了你的话很棒，我也很享受跟你胡说八道",
+      "tactic": "真诚接招",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "我喜欢听你这种打直球的方式，还蛮心动的",
+      "reply": "听见没，别扭扭捏捏，发就完事了",
+      "tactic": "直球回应",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "那我考虑一下",
+      "reply": "行，你把手机号给我，我帮你叫车，省得你折腾",
+      "tactic": "降成本速约",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "我真要来？",
+      "reply": "对啊，车都给你叫好了，你发号码就行",
+      "tactic": "笃定引导",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你线上挺会说的，线下怎么这么内向",
+      "reply": "线上是热身，线下才是正赛，你等我热完身",
+      "tactic": "反差化解",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我没有，要不我们去喝一杯吧",
+      "reply": "行啊，那这杯我请，你负责带路",
+      "tactic": "顺势接招",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我现在在上课，不要上课了，走吧",
+      "reply": "课可以补，酒不能等，走",
+      "tactic": "强行掰开",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "软件上批图美颜了不敢约出来，怕见光死",
+      "reply": "见光死我就走，反正你也不亏",
+      "tactic": "反向降压",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "怎么他过生日要送他礼物，然后他让我也送，但是我那时候正好很穷",
+      "reply": "礼物这事先欠着，我拿别的补你，保证比香水值钱",
+      "tactic": "欠债式幽默",
+      "angle": "推拉调侃",
+      "stage": "conflict",
+      "src": "mikey"
+    },
+    {
+      "her": "龙泉疫情是不是很严重",
+      "reply": "再严重我也要出去玩，我朋友在国外得了两次新冠都没死",
+      "tactic": "生死玩笑破冰",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "春西路这么近，那边好像有个红马还是黄马",
+      "reply": "得亏我从不少长寿码，不然估计要晃了，我进太古里有秘密通道",
+      "tactic": "秘密通道悬念",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "哈哈我最近要去旅游了",
+      "reply": "那你这两天早上干嘛",
+      "tactic": "压缩时间窗口",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我只能跟姐妹去",
+      "reply": "你身边还会缺男人？",
+      "tactic": "引导暧昧话题",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "下周六吧",
+      "reply": "OK，几点，这周怎么安排",
+      "tactic": "锁定具体邀约",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "要不要看恐怖片",
+      "reply": "哈哈可以，其实我压根不想看恐怖片",
+      "tactic": "顺势接招不戳破",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "没别的意思，就是过来看",
+      "reply": "行，你下来接我",
+      "tactic": "不拆穿只行动",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "就是没化妆，可能有点丑",
+      "reply": "我头都没洗，我更丑",
+      "tactic": "自嘲降压",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "你一个人吃吗 羡慕别人",
+      "reply": "那你是不是想和我一起吃",
+      "tactic": "反抛试探破暗示",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你不是不爱喝酒吗",
+      "reply": "不爱在外面喝，太吵了酒吧",
+      "tactic": "模糊框架留余地",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "可以的 我再打金蚕蚕",
+      "reply": "你好歹回去 反正我还以为你不上来",
+      "tactic": "松弛调侃压需求",
+      "angle": "推拉调侃",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "是的，我比较社恐，没化妆下班就直接回家了，还要回去喂小猫",
+      "reply": "我看到你朋友圈的小猫确实很可爱，不过我喜欢小狗，正好互补",
+      "tactic": "借猫传情补安全感",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "没时间养狗，要溜好几次",
+      "reply": "没事，我给我妈养，你只管负责可爱就行",
+      "tactic": "幽默卸压给台阶",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "这女生是谁啊，我不认识她，她怎么这么好看",
+      "reply": "那得问问你朋友圈，是不是偷偷换了个人设",
+      "tactic": "反差调侃引好奇",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "mikey"
+    },
+    {
+      "her": "万一你都没见过我人，那万一就是你不满意怎么办那一会儿",
+      "reply": "怎么会不满意呢，不满意我搭讪你干嘛，我搭讪你就绝对是包满意的",
+      "tactic": "自信兜底反将一军",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你记错人了吧哥们",
+      "reply": "之前你不是忙吗，忙到把我这号人都忙忘了",
+      "tactic": "甩锅化解尴尬",
+      "angle": "推拉调侃",
+      "stage": "recover",
+      "src": "mikey"
+    },
+    {
+      "her": "我一直忙，好搞笑，我忙跟我打字有什么关系",
+      "reply": "你看，忙是借口，打字是本能，你本能都出卖你了",
+      "tactic": "顺势点破不纠缠",
+      "angle": "顺势推进",
+      "stage": "recover",
+      "src": "mikey"
+    },
+    {
+      "her": "那我们今天通宵可以吗",
+      "reply": "可以考虑，这会决定你的穿搭吗",
+      "tactic": "前提条件设框架",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "那你希望我穿什么样呢",
+      "reply": "我觉得你觉得我会喜欢的那个就行",
+      "tactic": "顺势推拉给空间",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "喜欢尝试新鲜事物算吗",
+      "reply": "算的，你来了再讲",
+      "tactic": "话外音留悬念",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "怎么你死了",
+      "reply": "活着，你倒是挺关心我的",
+      "tactic": "顺势反撩",
+      "angle": "推拉调侃",
+      "stage": "conflict",
+      "src": "mikey"
+    },
+    {
+      "her": "没空就是没空啊不想见啊",
+      "reply": "那你直接说就行了，整这出干嘛",
+      "tactic": "直球破防",
+      "angle": "高框架松弛",
+      "stage": "conflict",
+      "src": "mikey"
+    },
+    {
+      "her": "有啥可说的我整啥了",
+      "reply": "你一点都不大方",
+      "tactic": "反向施压",
+      "angle": "推拉调侃",
+      "stage": "conflict",
+      "src": "mikey"
+    },
+    {
+      "her": "我跟你又不熟，又装起来了",
+      "reply": "你懒得讲，那你加我干嘛？你为什么要加呢",
+      "tactic": "怼回去立框架",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "因为我觉得可以交个朋友",
+      "reply": "交朋友是你这么交的吗？把朋友晾那儿五个小时就赶走？",
+      "tactic": "暴力镇压",
+      "angle": "推拉调侃",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "我让你舔了吗？你约了我两次就舔了",
+      "reply": "是不是所有男人都一样，加你之后推推脱脱，然后舔着脸来见你？",
+      "tactic": "反将一军",
+      "angle": "高框架松弛",
+      "stage": "conflict",
+      "src": "mikey"
+    },
+    {
+      "her": "卧槽 哥哥你也很帅 那陪我聊天",
+      "reply": "我微信聊天容易犯困，我想见面聊",
+      "tactic": "画面感植入",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "明天我都不知道要加班加到几点",
+      "reply": "十点可以喝一点，别害怕，我保护你",
+      "tactic": "框架博弈",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "就算跟你见也不去你家",
+      "reply": "我知道你在哪，我想见你，就在我家楼下",
+      "tactic": "推拉收网",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "我都忘了你长啥样了",
+      "reply": "哈哈你来找我啊，我给你叫车",
+      "tactic": "顺势邀约破防",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "真的好远啊",
+      "reply": "我过两个月又搬家，换个公寓",
+      "tactic": "轻描淡写化解距离",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我朋友想来，来你家睡地板",
+      "reply": "三个人斗地主行不行，我都不会斗地主",
+      "tactic": "幽默接梗降压力",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我喝了三天酒了",
+      "reply": "那你今晚得喝点养生的，我调的特调正好解酒",
+      "tactic": "顺势接梗反撩",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "去你家里喝吗",
+      "reply": "我的特调比较好喝，来尝尝就知道",
+      "tactic": "模糊邀约留白",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "你个傻逼",
+      "reply": "真的不骗你，来了就知道值不值",
+      "tactic": "淡定接骂反压",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "不想我去就算了",
+      "reply": "看聊天记录，我可没说不想，是你自己脑补的",
+      "tactic": "截图自证反将",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "我觉得你像诈骗的，不像推销的",
+      "reply": "诈骗的能骗你这么久，说明我业务能力过硬啊",
+      "tactic": "顺势接梗自嘲",
+      "angle": "推拉调侃",
+      "stage": "approach",
+      "src": "mikey"
+    },
+    {
+      "her": "你现在还觉得我是诈骗吗？",
+      "reply": "是啊，你已经骗我很久了，骗得我挺开心的",
+      "tactic": "反向认领罪名",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "mikey"
+    },
+    {
+      "her": "我真的假的？因为我觉得我没什么好骗",
+      "reply": "把你骗去看电影，就是我的问题，我认了",
+      "tactic": "认罪式邀约",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "mikey"
+    },
+    {
+      "her": "端午有空的话一起出去逛街吗哈哈，我觉得你挺会玩的",
+      "reply": "会玩不敢当，但带你逛到腿软还是没问题的",
+      "tactic": "顺势接梗邀约",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "周末要上班",
+      "reply": "那平日放哪一天啊，我请假配合你",
+      "tactic": "锁定时间窗口",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "再聊哈，吃饭去咯",
+      "reply": "去吧，记得给我留一口好吃的",
+      "tactic": "轻松收尾留钩",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我住在洪河那边",
+      "reply": "洪河？那离我这儿不远，下次顺路捎你一程，省得你赶末班车",
+      "tactic": "顺势拉近距离",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "我睡醒就是黄码了",
+      "reply": "黄码乱跑！把你抓起来哈哈哈——不过为了见你，我争取绿码去见你",
+      "tactic": "幽默化解抱怨",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "所以你下个星期有空么",
+      "reply": "现在应该是这个星期了——你记性这么差，我得亲自提醒你才行",
+      "tactic": "调侃记性差",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "我新手小白搭讪5次睡了两个",
+      "reply": "那你这是天赋型选手，我搭了五十次还在研究地图呢",
+      "tactic": "自嘲抬举",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "我不能理解什么50次100次才1约",
+      "reply": "那是人家在钓鱼，你是在捞鱼，效率当然不一样",
+      "tactic": "比喻反差",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我基数少",
+      "reply": "基数少没事，质量高就行，你一次顶人家十次",
+      "tactic": "反向肯定",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我前几个都是什么让我去喝酒，晚了感觉到了doi，我直接一个爆炸物",
+      "reply": "那你这爆炸物是定向爆破还是无差别攻击啊",
+      "tactic": "顺势调侃接梗",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "后面来一个上来问我身高体重，微胖极佳，滚啊，他还挑上了",
+      "reply": "他这是选妃呢还是买菜呢，还带挑肥拣瘦的",
+      "tactic": "吐槽共鸣加码",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我正常说话还让我跑，远的很",
+      "reply": "跑什么跑，我又不是追债的，你站那说就行",
+      "tactic": "松弛反将一军",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "明天吃饭看电影吗",
+      "reply": "电影我们可以酒店里看，吃饭我带你去我超爱的鸡煲！林鲜记",
+      "tactic": "顺势转场加锚点",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "晚上好像没有什么电影了，就是电影院好像深夜党都是鬼片",
+      "reply": "如果你留宿的话，我送你回酒店",
+      "tactic": "借坡下驴给台阶",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "哈哈没办法我不能见色忘客户",
+      "reply": "见色？我那么可爱",
+      "tactic": "自嘲反撩",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我线下处理错误最后只做成了朋友怎么办，抑郁了好久",
+      "reply": "朋友就朋友呗，说明你当时那步棋下歪了，但棋盘还在，重新落子就行",
+      "tactic": "翻篇重开",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "mikey"
+    },
+    {
+      "her": "有人说搭讪不可以正面去搭，失败率99，从后面侧面较高？",
+      "reply": "正面搭是阳谋，侧面搭是偷袭，你猜女生更吃哪套？",
+      "tactic": "反诘破题",
+      "angle": "推拉调侃",
+      "stage": "approach",
+      "src": "mikey"
+    },
+    {
+      "her": "电梯里搭，她说有男朋友，拒绝要继续争取吗",
+      "reply": "她说有男朋友是礼貌，你继续追是礼貌废了，换个电梯吧",
+      "tactic": "止损换场",
+      "angle": "高框架松弛",
+      "stage": "approach",
+      "src": "mikey"
+    },
+    {
+      "her": "金老师，你是不吃晚饭的吗？",
+      "reply": "我吃晚饭，只是不吃那种坐着干聊俩小时的饭",
+      "tactic": "反客为主破饭局",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我六点下班，你约我喝一杯，我得先回家一趟吧？",
+      "reply": "那就别回了，下了班直接来，省得回家一趟又不想出门了",
+      "tactic": "顺势消顾虑",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "可以啊我们可以去那边随便吃点",
+      "reply": "随便吃点不如跟我去喝一杯，饭什么时候都能吃，酒得趁兴喝",
+      "tactic": "兴趣转移",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "哼，我就算跟你见也不去你家",
+      "reply": "我知道啊，我都说了就我家楼下",
+      "tactic": "顺势降压给台阶",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "那你不来找我！",
+      "reply": "早知道不跟朋友吃冒菜了，就应该见色忘义",
+      "tactic": "幽默自嘲接招",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我应该是喝了可乐桶，给我喝遭了",
+      "reply": "我很注意，所以约你去人很少的茶馆",
+      "tactic": "关心转场控场",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你很喜欢喝酒吗？",
+      "reply": "还行，但只跟对味的人喝，你算一个",
+      "tactic": "顺势反撩",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "那你的酒量肯定很好不？",
+      "reply": "一般，但看你喝的话，我可能得先醉一半",
+      "tactic": "幽默示弱",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "明天我朋友要来找我玩",
+      "reply": "那正好，后天我带你俩去个有意思的地儿",
+      "tactic": "模糊邀约",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "那你刚才骗我",
+      "reply": "骗你什么了？骗你我喜欢你？那倒是真的",
+      "tactic": "反客为主接梗",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你看不出来我醉翁之意不在酒吗？",
+      "reply": "看出来了，所以我这杯酒一直没敢喝，怕你醉",
+      "tactic": "顺势接招升温",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "很迟，是几点啊？",
+      "reply": "几点都行，反正你几点到，我几点等",
+      "tactic": "锁定邀约给安全感",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "那为什么我咳嗽？",
+      "reply": "保重，多喝水",
+      "tactic": "顺势关心",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "明天中午跟晚上是重训噜铁的",
+      "reply": "那明天我们撸铁还是跳舞？",
+      "tactic": "模糊邀约",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我觉得还是不要单独约出来比较好",
+      "reply": "那正好，我最近也忙，等你想约的时候再说",
+      "tactic": "降压后撤",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "我直接问你为什么不回，我还真敢",
+      "reply": "那你问吧，我正等着你审我呢",
+      "tactic": "顺势接招反撩",
+      "angle": "推拉调侃",
+      "stage": "conflict",
+      "src": "mikey"
+    },
+    {
+      "her": "除了身材还行，其他都一般，和女生相处过于礼貌了",
+      "reply": "礼貌是入场券，但咱俩这局，我打算加点野路子",
+      "tactic": "反差破局",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "渣男有魅力啊",
+      "reply": "那你是想让我学坏，还是想让我只对你坏？",
+      "tactic": "暧昧试探",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我戴耳机都要调到70",
+      "reply": "那你这耳朵是给未来老公省音响钱呢",
+      "tactic": "顺势调侃听力",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "第一次约会一定要平稳莫装逼",
+      "reply": "行，那我把法拉利钥匙藏好，骑共享单车来接你",
+      "tactic": "夸张反差幽默",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "那你什么时候下课？",
+      "reply": "我放学还要排节目，不过为了你，翘了也值",
+      "tactic": "顺势调侃接梗",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "我快到了呀，我现在距离星巴克估计只有2分钟的路程",
+      "reply": "我在星巴克侧边，你穿polo吗？挺好看，我一眼就能认出你",
+      "tactic": "细节锁定画面",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "怕我是坏人那咱就约派出所隔壁",
+      "reply": "行啊，那咱就约派出所隔壁，你还能顺便参观下我办公环境",
+      "tactic": "顺势接梗反客为主",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "和你说个事 我们还是做朋友比较合适",
+      "reply": "朋友也行啊，反正我缺个能一起喝奶茶聊天的，你正好补位",
+      "tactic": "降维接纳反设框架",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "mikey"
+    },
+    {
+      "her": "谈过的恋爱都是几乎0成本",
+      "reply": "零成本恋爱，那你前任们是倒贴还是做慈善？下次记得给我也介绍个这样的",
+      "tactic": "反向调侃破防",
+      "angle": "推拉调侃",
+      "stage": "conflict",
+      "src": "mikey"
+    },
+    {
+      "her": "因为我们是底层啊",
+      "reply": "底层？那正好，我在地底挖到过金矿，你上来看看我手里有什么",
+      "tactic": "自嘲反转框架",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我觉得你蛮open的，我说是什么open，是信吗？",
+      "reply": "是心门开得比你想象快，但门锁还攥在你手里",
+      "tactic": "隐喻接招反撩",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我想了想我觉得我们不太合适，我跟你前女友差不多吧也挺需要比较多时间陪",
+      "reply": "巧了，我前女友也这么说，后来她发现我时间管理比渣男强，但只对她认真",
+      "tactic": "自嘲化解框架",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "mikey"
+    },
+    {
+      "her": "我不喜欢第一次见面太亲密，因为你给我感觉太好，所以没忍住，这个不能怪我",
+      "reply": "那下次我争取表现差一点，好让你有理由怪我",
+      "tactic": "反向幽默降压",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "你朋友不是也喜欢我这样的 怎么没加我",
+      "reply": "他本来要一起来找你玩的，结果临时跑去约会了，看来他眼光不行",
+      "tactic": "顺势调侃拉踩",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "去你家里喝啊 我的特调比较好喝",
+      "reply": "你个傻逼，真的不骗你，来了就知道什么叫特调",
+      "tactic": "粗粝反差勾引",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "哦，原来你只单独喝啊，好吧",
+      "reply": "那算咯，反正狼多肉少，你来了也是被抢",
+      "tactic": "欲擒故纵施压",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你这两天也在上班吗？比较忙？",
+      "reply": "最近月底嘛，忙得跟狗一样，但狗今天还乱尿尿了，你说惨不惨",
+      "tactic": "自嘲接梗",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "你如果晚上不忙的话，有空的话，我们可以喝一杯，就聊聊天",
+      "reply": "行啊，不过你得等我几分钟，我先把这只乱尿的狗教育一顿",
+      "tactic": "延迟答应",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "好，OK，等我一下，我会晚几分钟",
+      "reply": "没事，我刚好跟狗谈谈人生，它今天比你会迟到",
+      "tactic": "幽默调侃",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "刚开始觉得你蛮高冷的，现在觉得你挺亲和的",
+      "reply": "那得看对谁，对别人我可能还是那副冰块脸",
+      "tactic": "反差引导投资",
+      "angle": "推拉调侃",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "你觉得我肩宽吗？",
+      "reply": "太平洋宽肩，衣服给你穿都能撑出超模气场",
+      "tactic": "画面感夸赞",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "你今晚有空吗？",
+      "reply": "有啊，不过得看你想约我干嘛，太正经的局我可不去",
+      "tactic": "高框架筛选",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "我比较社恐也没化妆下班直接就回家了",
+      "reply": "那正好，我约你出来就不用化妆了，省得你麻烦",
+      "tactic": "顺势卸压",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "明天下雨啊哥",
+      "reply": "下雨才浪漫啊，正好我撑伞你躲雨，谁都不亏",
+      "tactic": "天气转场",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "我每次给你打电话，你永远在玩游戏",
+      "reply": "那你现在打过来，我保证手机是满电的",
+      "tactic": "反客为主",
+      "angle": "推拉调侃",
+      "stage": "conflict",
+      "src": "mikey"
+    },
+    {
+      "her": "你知道我住哪里吗？",
+      "reply": "猜对有奖励吗？",
+      "tactic": "悬念钓饵",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "真给你猜对了，那我也请你喝一杯",
+      "reply": "那你赶紧请，马上寄一杯来我家",
+      "tactic": "反客为主",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你在金牛区",
+      "reply": "嗯，没成就感",
+      "tactic": "反向打压",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你干啥被封了",
+      "reply": "忘记给你备注了，刚看到提示",
+      "tactic": "幽默化解尴尬",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "那你会拍照吗",
+      "reply": "技术流，但只给好看的人拍",
+      "tactic": "价值展示推拉",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "别放鸽子，我睡觉了",
+      "reply": "我跟谁都这么说，别睡过了",
+      "tactic": "建立规则边界",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "还是吃宵夜吧",
+      "reply": "太热了，打包回酒店吃吧",
+      "tactic": "顺势推进私密",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我大学上了一半我就辍学去上班去",
+      "reply": "那你这是提前体验社会毒打，现在回来补课了？",
+      "tactic": "顺势调侃学历",
+      "angle": "推拉调侃",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "但是过来时候好多人看我好害怕",
+      "reply": "怕什么，他们是在羡慕我旁边站了个大美女",
+      "tactic": "反向安框架",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我朋友差不多两点钟才过来",
+      "reply": "那正好，两点前你是我的，两点后我放你归队",
+      "tactic": "限时占有宣言",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "我说你看上去给人的感觉像甜妹",
+      "reply": "那你觉得我说话性格像御姐？这反差感我自己都没想到",
+      "tactic": "反差接梗",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我看着像是很花心的人吗",
+      "reply": "不像，像那种会把江小白兑雪碧喝的人，有点危险",
+      "tactic": "幽默点破",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "你把手捞起来我看",
+      "reply": "行，但看完别嫌我瘦，我可是拳击房里暴打脂肪的那种",
+      "tactic": "自嘲展示",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "你这是在KTV吗？",
+      "reply": "对啊，刚被一帮兄弟灌晕了，正缺个清醒的人来救我",
+      "tactic": "顺势接梗引关注",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "mikey"
+    },
+    {
+      "her": "那怎么办啊，喝多了送回去啊？",
+      "reply": "没事，我帮你叫车，你把位置发我，我下楼接你",
+      "tactic": "主动兜底显担当",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你们那边几个人啊？我去，我家在龙岗，我喝多了，送我回去啊",
+      "reply": "就我一个清醒的，其他都趴了。你过来，我负责把你安全送回去",
+      "tactic": "独处暗示减压",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "你是和谁一起来的？",
+      "reply": "我啊，跟一个叫‘缘分’的哥们儿来的，他刚把我扔这儿就跑了",
+      "tactic": "幽默接梗破冰",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "你今天能玩到几点？",
+      "reply": "看你啊，你要是想走，我随时能送你；你要是不想走，我陪你到天亮也行",
+      "tactic": "顺势推进邀约",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你怎么回去？",
+      "reply": "本来打算打车，但现在觉得，跟你顺路才是最优解",
+      "tactic": "暧昧暗示转场",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "你啥时候回无锡三阳广场实战哈哈",
+      "reply": "回无锡先找你喝杯咖啡，实战就从你开始",
+      "tactic": "顺势邀约",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "你回去啦 在路边等车啦",
+      "reply": "别等啦，路边一人一瓶酒，喝完再走",
+      "tactic": "路边微醺",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "也不是不行，但是今天有点",
+      "reply": "择日不如撞日，撞日不如今日，就现在",
+      "tactic": "择日撞日",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "得不到的永远在骚动，被偏爱的都有恃无恐",
+      "reply": "那你是想当骚动的那个，还是被偏爱那个？",
+      "tactic": "顺势反撩",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我和一个有男朋友的学妹约会，她给我删了，我还有机会吗",
+      "reply": "你这不是在追她，是在挑战她男朋友，先想清楚你要的是人还是赢",
+      "tactic": "点破动机",
+      "angle": "高框架松弛",
+      "stage": "conflict",
+      "src": "mikey"
+    },
+    {
+      "her": "转场回家是不是最好降低td她的意图",
+      "reply": "你越急着收网，鱼越跑，不如让她觉得是你顺路带她回家",
+      "tactic": "降压引导",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "没回就是没空不想见啊，那你直接说就行了啊",
+      "reply": "我约你是想见你，不是想跟你玩猜谜游戏",
+      "tactic": "反客为主点破",
+      "angle": "高框架松弛",
+      "stage": "conflict",
+      "src": "mikey"
+    },
+    {
+      "her": "是你先不礼貌的呀，那我也没必要很礼貌",
+      "reply": "我没催你也没舔你，就问了一次，这算不礼貌？",
+      "tactic": "事实碾压不接招",
+      "angle": "高框架松弛",
+      "stage": "conflict",
+      "src": "mikey"
+    },
+    {
+      "her": "给我都问懵了，这样讲话了你对我印象也不咋好，还交啥朋友啊",
+      "reply": "文字聊容易吵，线下见面聊更真实，敢不敢来？",
+      "tactic": "顺势转线下",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "我比较闲，我一周就去两天公司",
+      "reply": "那更幸福了，我这种天天搬砖的得向你学习怎么躺平",
+      "tactic": "顺势调侃",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "为什么这么幸福？",
+      "reply": "因为闲下来才有空想怎么把你约出来啊",
+      "tactic": "借题推进",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我都出门吃完饭了！！！",
+      "reply": "那你吃完了，正好轮到我请你吃夜宵了",
+      "tactic": "无缝接招",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "但是我没有炮友",
+      "reply": "巧了，我也缺个固定饭搭子，要不先试试外卖搭子？",
+      "tactic": "顺势接梗反撩",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你们那边几个人啊？我去，我家在龙岗，我喝多了，送我回去啊",
+      "reply": "放心，这边就我一个清醒的，专车接送，保证把你安全送到家",
+      "tactic": "制造安全感",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "那怎么办啊，喝多了送回去啊？",
+      "reply": "我人已经在路上了，你负责站稳，我负责送你",
+      "tactic": "行动力碾压",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "那我好喜欢你啊",
+      "reply": "喜欢我的人多了，你得排队拿号",
+      "tactic": "调侃反撩",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "你不会让我去你家看你打CS吧",
+      "reply": "那得看你表现，表现好可以坐我腿上观战",
+      "tactic": "顺势升级",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "你这么形容把我形容的太普信了",
+      "reply": "普信是自信的平替，你值得拥有",
+      "tactic": "幽默化解",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "我们第一次见面不熟，靠这么近干什么",
+      "reply": "行，那我退三步，你慢慢热，我慢慢等，反正今晚酒管够",
+      "tactic": "退让反撩",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "我对你不感兴趣，不提供话题，男生就该主动",
+      "reply": "主动是加分项，不是义务，我惯着你是情分，不惯着是本分",
+      "tactic": "反将一军",
+      "angle": "推拉调侃",
+      "stage": "conflict",
+      "src": "mikey"
+    },
+    {
+      "her": "我靠，没想到我这妹的梦想",
+      "reply": "梦想先放放，现实里你已经是我的了",
+      "tactic": "顺势接梗反撩",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "今天不开心吗",
+      "reply": "出门就能遇到圣诞老人，我还收到了一袋糖果",
+      "tactic": "话题引导转场",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "哈哈直接约饭吗，我还想约杯喝的先",
+      "reply": "行，那吃饭就吃饭，反正你跑不掉",
+      "tactic": "定调不纠结",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey"
+    },
+    {
+      "her": "第一次跟软件上的人见面，有点紧张",
+      "reply": "紧张啥，我又不吃人，顶多带你吃顿好的",
+      "tactic": "轻松化解紧张",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "昨天体验感很好，你叫我什么姿势我就什么姿势",
+      "reply": "那下次换个新花样，你配合度这么高，我都有点飘了",
+      "tactic": "顺势调侃升级",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "你晚上吃啥了呀",
+      "reply": "吃你爱吃的，顺便看看今晚能不能把你喂饱",
+      "tactic": "顺势撩拨",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "好霸总啊",
+      "reply": "霸总只对你，别人面前我是打工的",
+      "tactic": "专属感拉满",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "我下午吃点东西就晕碳了",
+      "reply": "那下次见面我负责点菜，你负责晕在我肩上",
+      "tactic": "画面感植入",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "那啥我们要不还是互删吧",
+      "reply": "哈哈那也不用互删啊，删了谁给你讲睡前故事",
+      "tactic": "幽默化解危机",
+      "angle": "推拉调侃",
+      "stage": "conflict",
+      "src": "mikey"
+    },
+    {
+      "her": "就我有喜欢的人了。。。你要不当一夜情？",
+      "reply": "我的责任，你没进水，这锅我不背",
+      "tactic": "反客为主接梗",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "你是刚刚吃了糖吗",
+      "reply": "是啊，不然怎么一开口就甜到你",
+      "tactic": "顺势甜蜜反击",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "你刚刚还对我很高冷呢！",
+      "reply": "高冷是怕你嫌我太热情，现在发现你比我还冷，那我得赶紧捂热你",
+      "tactic": "顺势反转调侃",
+      "angle": "推拉调侃",
+      "stage": "connect",
+      "src": "mikey"
+    },
+    {
+      "her": "我发现我如果不喝咖啡会困死",
+      "reply": "困死？那我得24小时守着你，不然你睡过去了我找谁斗嘴去",
+      "tactic": "夸张守护梗",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "你把你那些比较有诱惑性质的，也不叫擦边吧？你发过来我看一下",
+      "reply": "发可以，但看完你得负责，我朋友圈可都是正经人设",
+      "tactic": "责任转移幽默",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey"
+    },
+    {
+      "her": "我觉得跟你回家会很危险",
+      "reply": "不信你摸摸，我刮了胡子",
+      "tactic": "幽默自证",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey"
+    },
+    {
+      "her": "哥们你身体太硬了",
+      "reply": "那是，成都男人自信",
+      "tactic": "顺势调侃",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey"
+    },
+    {
+      "her": "你现在也在江边吗",
+      "reply": "现在不在了，准备跟朋友去喝酒，你呢",
+      "tactic": "模糊位置留悬念",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "我跟朋友约好去六国",
+      "reply": "那个几点结束，那你还来找我吗",
+      "tactic": "顺势推进邀约",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "我和我姐妹两个人，要不明天吧",
+      "reply": "嗯好，你明天走吗",
+      "tactic": "不纠缠留余地",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "又不操兵 那我跟你睡觉干嘛呢 我他妈还不如一个人回家玩游戏呢",
+      "reply": "那正好 我游戏打得菜 你带带我 咱俩双排 输了我请你吃夜宵",
+      "tactic": "顺势接梗反撩",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "我刚睡醒爸爸腿好酸啊",
+      "reply": "腿酸啊 那得揉揉 我手法专业 保你明天能跑马拉松",
+      "tactic": "暧昧降压力",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "我喜欢躺着",
+      "reply": "那我跟你抱抱睡 我们俩就一起做喜欢的事",
+      "tactic": "预期植入",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "你是不是喝多了",
+      "reply": "一点都没感觉，都还没晕呢，就是喜欢",
+      "tactic": "顺势直给不解释",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "你真的很像玩家，总感觉有很多秘密",
+      "reply": "长得帅都显得很渣，有什么办法，我也不能回炉重造",
+      "tactic": "自嘲化解质疑",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "我是挺喜欢你的，但是你就是都没跟我说实话",
+      "reply": "什么实话？心都掏给你了，就差没把银行卡密码报出来了",
+      "tactic": "反客为主加压",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "你挺像我一个朋友的",
+      "reply": "哈哈，朋友都说我像任嘉伦",
+      "tactic": "自嘲接梗",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "fan"
+    },
+    {
+      "her": "有点哦，刚开始我也认错了",
+      "reply": "你朋友比较多，我回去了你还在喝吗",
+      "tactic": "转移焦点",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "fan"
+    },
+    {
+      "her": "我刚刚早就到家了",
+      "reply": "那这个点你还回我这么慢",
+      "tactic": "调侃节奏",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "他说天平座 我说象征着智慧与平衡 你呢",
+      "reply": "我是狮子，专治你这种智慧型选手",
+      "tactic": "星座顺势接梗",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "fan"
+    },
+    {
+      "her": "他说好吧 我睡觉了早点休息",
+      "reply": "晚安，梦里别被雷吓着，我盯着呢",
+      "tactic": "关心带点痞气",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "他说哇 这么感人的吗 但是我已经吃过了",
+      "reply": "下次想吃什么，我直接送到你楼下",
+      "tactic": "直球不拖泥带水",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "哈哈哈哈为什么",
+      "reply": "看你眼神，我觉得你是闷骚类型的",
+      "tactic": "直球试探框架",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "fan"
+    },
+    {
+      "her": "哈哈为什么 我什么眼神",
+      "reply": "很欲很勾人，肯定两周内得吃过",
+      "tactic": "欲念点破",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "fan"
+    },
+    {
+      "her": "哈哈哈哈 我平时接触不到男的吧",
+      "reply": "这么巧，我捡矿泉水瓶的",
+      "tactic": "幽默接梗",
+      "angle": "推拉调侃",
+      "stage": "connect",
+      "src": "fan"
+    },
+    {
+      "her": "我说我不信，我不化妆出不了门",
+      "reply": "那你朋友圈打开给我看看，我验验货",
+      "tactic": "顺势拆穿",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "你要去哪",
+      "reply": "哪都行，你不是说要陪爷爷吗，我就见你一会儿再走",
+      "tactic": "反客为主",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "我现在在什么营",
+      "reply": "这是哪，发个位置，我过去找你",
+      "tactic": "主动控场",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "你要来找我？",
+      "reply": "啊，你在哪，我就在今天认识你那附近",
+      "tactic": "模糊定位",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "我不太好看，刚刚妆容枯花了",
+      "reply": "我也不好看，见面聊，你多久到",
+      "tactic": "共情降压",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "你很帅",
+      "reply": "从喜欢的程度上来讲，这分我得收下",
+      "tactic": "顺势接住高框架",
+      "angle": "高框架松弛",
+      "stage": "approach",
+      "src": "fan"
+    },
+    {
+      "her": "几个月前吧",
+      "reply": "这么久，看来今天得帮你刷新一下记录",
+      "tactic": "调侃拉近距离",
+      "angle": "推拉调侃",
+      "stage": "approach",
+      "src": "fan"
+    },
+    {
+      "her": "不知道",
+      "reply": "那就玩个游戏，赢了我在你脸上留个印记",
+      "tactic": "游戏化升级",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "fan"
+    },
+    {
+      "her": "还以为是我们扫上",
+      "reply": "刚洗漱完，你呢？",
+      "tactic": "顺势接话破冰",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "fan"
+    },
+    {
+      "her": "刚开始还以为是任务佳人",
+      "reply": "我像那种吗？你把我想成什么人了",
+      "tactic": "反撩带调侃",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "那你明天会给我早安吗",
+      "reply": "看透不说透，你是喜欢心照不宣的感觉",
+      "tactic": "暧昧留白",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "别背着我找女人啊宝宝",
+      "reply": "男的我朋友都结婚了，就等你来查岗",
+      "tactic": "顺势接梗",
+      "angle": "推拉调侃",
+      "stage": "longterm",
+      "src": "fan"
+    },
+    {
+      "her": "我是你的小M",
+      "reply": "小M今晚得听指挥，先报个到",
+      "tactic": "角色带入",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "死天蝎男，看手机都不回我",
+      "reply": "刚忙完，这不就等着给你回话呢",
+      "tactic": "化解抱怨",
+      "angle": "高框架松弛",
+      "stage": "conflict",
+      "src": "fan"
+    },
+    {
+      "her": "可以加你微信吗，我们就在那桌玩，待会你可以过来找我",
+      "reply": "行啊，不过我这人比较挑，得看你会不会玩",
+      "tactic": "高框架接招",
+      "angle": "高框架松弛",
+      "stage": "approach",
+      "src": "fan"
+    },
+    {
+      "her": "哈哈意思是单独约会吗",
+      "reply": "怎么，怕我吃了你啊？放心，我吃相还行",
+      "tactic": "顺势调侃",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "今晚怕是不行都约好了",
+      "reply": "那正好，我今晚也忙，改天看你表现",
+      "tactic": "反向拉扯",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "太帅了怕打扰你",
+      "reply": "真人帅还是照片帅",
+      "tactic": "顺势反撩",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "你凑近试试",
+      "reply": "要凑到耳后跟才能闻到，你是不是一个好女人",
+      "tactic": "暧昧试探",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "我真的很正经的，对有些可爱的人会变坏",
+      "reply": "那完了，好多人说我长得可爱",
+      "tactic": "自嘲接招",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "我没说喜欢你啊",
+      "reply": "哈哈哈哈，那你不喜欢吗？",
+      "tactic": "假戏真做",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "今天吻了几个？",
+      "reply": "任何时候也只有你一个，你在干嘛呢？",
+      "tactic": "专一框架",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "你是不是特别瘦",
+      "reply": "还好吧，小骨架，拍照显瘦，真人得你上手量才知道",
+      "tactic": "模糊留白勾手",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "太困了我",
+      "reply": "先休息，睡醒想见我再喊我，我随时有空",
+      "tactic": "以退为进留钩",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "虽然我也很想见你，但我觉得我们可以提前约好",
+      "reply": "我也这么觉得，见你得有诚意一点，不能太随便",
+      "tactic": "顺势认同加压",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "和帅哥见面好激动",
+      "reply": "抖音照片是你本人吧，但那是去年的了，现在更漂亮了吗",
+      "tactic": "顺势调侃颜值",
+      "angle": "推拉调侃",
+      "stage": "connect",
+      "src": "fan"
+    },
+    {
+      "her": "现在丑丑的",
+      "reply": "我看看，很潦草是吧，哈哈你165个他，168穿高跟鞋170",
+      "tactic": "身高反差调侃",
+      "angle": "推拉调侃",
+      "stage": "connect",
+      "src": "fan"
+    },
+    {
+      "her": "那你跟我回家吧",
+      "reply": "你那方便吗？我们不在外面开房吗",
+      "tactic": "顺势接球装矜持",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "今天特殊情况吗，家里面的亲戚都在，我明天早上还有事",
+      "reply": "你要走了我很难受，今天玩这么开心，我怕下次再也不会像今天这么开心了",
+      "tactic": "情绪钩子留人",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "我说你干嘛要回家，他说我亲戚都在",
+      "reply": "第一次见面荷尔蒙和新鲜感最强烈，我不想让这种美好的感觉戛然而止",
+      "tactic": "感性挽留升温",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "听你语音都起生理反应了宝宝",
+      "reply": "怎么了，是昨晚喝多了吗",
+      "tactic": "装傻反撩",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "我是说你说的这句话我想吐",
+      "reply": "当然不是啊，就是微微一翘表示尊重",
+      "tactic": "歪解调侃",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "可别整，可我就想整怎么办",
+      "reply": "别吓我啊宝宝，胆子不要这么小好不好",
+      "tactic": "反向激将",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "吃了饱",
+      "reply": "不知道为什么睡了这么久还是很困，你的声音还是很好听的",
+      "tactic": "顺势夸声音",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "宝你是直男吗",
+      "reply": "是直男，超级喜欢MacLab",
+      "tactic": "自嘲接梗",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "我准备回家了",
+      "reply": "你家在哪，那我去你家找你吧",
+      "tactic": "直接要位置",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "睫毛为什么会那么长告诉我",
+      "reply": "刚睡醒宝宝，基因好没办法",
+      "tactic": "顺势接梗拉近",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "fan"
+    },
+    {
+      "her": "换个房间",
+      "reply": "巧了，我也住酒店，你住哪",
+      "tactic": "借题发挥试探",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "19公里",
+      "reply": "不远，半小时的事，一起看电影吧",
+      "tactic": "模糊距离感",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "我有点懒惰，我在家摆烂两三天就回来了",
+      "reply": "宝宝我真的很想见你，怕麻烦我可以去你附近找你",
+      "tactic": "主动破局给台阶",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "他说像嫖娼一样",
+      "reply": "这差别可大了，我们是相互喜欢恋爱，所以我想努力争取",
+      "tactic": "框架正名拉高",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "我妈说我折腾，不让我回家",
+      "reply": "哈哈开玩笑，不回去了那就更好了，明天不用早起了",
+      "tactic": "顺势接梗转喜",
+      "angle": "推拉调侃",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "我说你真强势",
+      "reply": "微信感受不到语气，你打过来我亲口跟你说",
+      "tactic": "顺势反撩",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "他说好尴尬",
+      "reply": "马上到了，别睡着了",
+      "tactic": "轻描淡写",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "他说真的假的有点吓人",
+      "reply": "冻死了，先让我上去",
+      "tactic": "转移焦点",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "他说拍小视频看看",
+      "reply": "给你看楼下的实拍，验完货开门",
+      "tactic": "直接验货",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "突然有点油了哥们",
+      "reply": "哪里油了，见面肯定更真实，更会说啊",
+      "tactic": "框架对抗",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "抢地主那是三个人的游戏",
+      "reply": "那是二人麻将吧",
+      "tactic": "幽默重构",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "跑步好累",
+      "reply": "那可以散步，反正不会坐着，走着才浪漫",
+      "tactic": "拒绝顺从",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "我刚忙完准备去吃饭你呢",
+      "reply": "我在看动漫，你猜我现在是躺着还是坐着",
+      "tactic": "状态分享试探",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "你怎么猜到的",
+      "reply": "因为我用心感受了，其实是纯猜的，我和白羊比较搭",
+      "tactic": "冷读加幽默",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "一杯倒 哈哈对啊 拼乐高",
+      "reply": "那等你回来小酌一杯，我酒量也不行，正好陪你拼乐高",
+      "tactic": "顺势邀约降压",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "过几天呢 反正都在杭州",
+      "reply": "行，那到时候我安排，你负责出现就行",
+      "tactic": "顺势定局",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "那正好 哈哈哈哈挺搭",
+      "reply": "搭不搭得试了才知道，光看可不算",
+      "tactic": "暧昧试探",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "真累了 下一秒都能睡着 明晚看情况",
+      "reply": "行，那你先睡，我失眠了随时等你醒",
+      "tactic": "潜在邀约",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "那是我想歪了",
+      "reply": "那就想歪了，可我就想整怎么办",
+      "tactic": "顺势植入性暗示",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "你和朋友吗",
+      "reply": "只享受跟你在一起，再有一个人都打扰我们的暧昧氛围",
+      "tactic": "独占性框架植入",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "你有什么目标吗？没有。有什么想做的事吗？没有",
+      "reply": "那你现在活得挺开心，这本身就是目标啊，我敬你一杯打折可乐",
+      "tactic": "顺势接梗",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "fan"
+    },
+    {
+      "her": "我这不是才一会儿才去吗，刚到咱们应该喝的差不多了",
+      "reply": "我知道你没催你，我就想知道你大概几点，好让其他妹子错开时间，别撞一起尴尬",
+      "tactic": "时间布局",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "要不我们改天再见吧，我喝的太多了，已经喝不下了",
+      "reply": "别啊，我都等你一晚上了，你掉个头回来，我保护你，保证不让你多喝",
+      "tactic": "语音破局",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "有帅哥吗",
+      "reply": "有，不过都约了其他女生",
+      "tactic": "反向调侃拉框架",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "你还在吗",
+      "reply": "在，我在车上，我过去",
+      "tactic": "顺势接住不拖沓",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "今天真的太晚了，要回去睡觉",
+      "reply": "哈哈你性子急，不能耽误你一点时间",
+      "tactic": "松弛调侃不纠缠",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "不喝酒有啥意思嘞",
+      "reply": "就是想不喝酒才约你吃饭的，连续喝四五天了，再喝我人没了",
+      "tactic": "反套路立框架",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "太平路是不是很low",
+      "reply": "那你找个环境好的小酒吧，别去KTV，我从来没两个人去过那",
+      "tactic": "顺势降预期",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "我不急，就怕你急",
+      "reply": "行，那我慢慢开，反正你也不急，我正好抽根烟",
+      "tactic": "松弛反压",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "你不是也熬到这么晚",
+      "reply": "我今天就熬了，就今天熬了",
+      "tactic": "顺势接梗",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "看看好不好听",
+      "reply": "那你觉得好听不好听",
+      "tactic": "反客为主",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "不敢接触了这么凶666",
+      "reply": "微信感受不到语气，我是很温柔的说的",
+      "tactic": "温柔拆招",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "没有呀，都是宽松的，身材哪里好",
+      "reply": "你也挺瘦的，是你喜欢的类型之一的身材吗",
+      "tactic": "夸赞反抛测试",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "饿死了，你好我叫陆倩",
+      "reply": "身材好就是任性，我从来不敢吃晚餐，减肥的第37天",
+      "tactic": "自律价值展示",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "吓到你了吗",
+      "reply": "木油呀，感觉你挺忙的，在吃饭吧",
+      "tactic": "台阶式试探",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "哈哈哈哈还是你比较厉害哦",
+      "reply": "认识你是今天的小缘分，我也许周的",
+      "tactic": "搭讪回顾",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "fan"
+    },
+    {
+      "her": "没有觉得浪漫，跑步好累",
+      "reply": "那可以散步，反正不会坐着，一定要走着，因为坐着是没办法手牵手的",
+      "tactic": "画面植入",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "对呀，超喜欢看海",
+      "reply": "那我们手牵手在沙滩上赤脚奔跑，一起并肩看海",
+      "tactic": "情景植入",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "好想你们 好想你出门吗 宝这个脱口秀好好看",
+      "reply": "见面跟我好好聊，你想聊什么我都接得住",
+      "tactic": "顺势接话不接招",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "你还没来吗 等会我 好",
+      "reply": "那我先眯一会儿，来了打电话叫醒我",
+      "tactic": "反向降需求感",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "我说马上老公 我说你还没吃完",
+      "reply": "你不来早说，我定了一个半小时闹钟醒来的",
+      "tactic": "以退为进点破",
+      "angle": "推拉调侃",
+      "stage": "conflict",
+      "src": "fan"
+    },
+    {
+      "her": "你是不是不想接我",
+      "reply": "不是，我想你接我，但今天身体真遭不住了，明天多陪你补偿你",
+      "tactic": "身体理由降压",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "让我跑是吗 我真喝多了",
+      "reply": "宝宝，你能体谅一下我吗？坐车会晕，明天我多陪陪你，车上给你打电话保护你",
+      "tactic": "合理化补偿",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "咋都这么晚 啥也没弄来不及喝",
+      "reply": "我又不着急回去，出来呗，给你打车就好了",
+      "tactic": "轻推邀约",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "fan"
+    },
+    {
+      "her": "要不算了",
+      "reply": "可以，那就11点宝贝，别错过我等你",
+      "tactic": "秒回定场不接刀",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "哥找个便宜的吧，月末我兜里就50了，穷学生一个",
+      "reply": "又不要你出钱，我给钱，那多不好意思",
+      "tactic": "大方接住不装穷",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "充电宝给哥哥放右边床头柜咯",
+      "reply": "这么乖，下次还给你带",
+      "tactic": "甜话接住不油腻",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "我不给微信，你帮我拿东西到车上吧",
+      "reply": "行，东西我拎，微信你看着办，反正路还长",
+      "tactic": "顺势接单降压力",
+      "angle": "高框架松弛",
+      "stage": "approach",
+      "src": "fan"
+    },
+    {
+      "her": "你跟着我这么远干嘛",
+      "reply": "怕你走太快，我追不上缘分啊",
+      "tactic": "幽默化解距离",
+      "angle": "推拉调侃",
+      "stage": "approach",
+      "src": "fan"
+    },
+    {
+      "her": "不用了，我自己拿就行",
+      "reply": "那不行，我手都伸出来了，总得让我表现下绅士风度",
+      "tactic": "坚持但不纠缠",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "fan"
+    },
+    {
+      "her": "我今天当然休假了，我以为你昨天会找我呢",
+      "reply": "你确定休假了应该主动跟我讲啊，我看你没找我，以为约了新的人呢",
+      "tactic": "时软时硬反客为主",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "fan"
+    },
+    {
+      "her": "我比较内向，也主要是觉得你身边美女太多了",
+      "reply": "那今晚约",
+      "tactic": "无视借口直接推进",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "明天吧，我们明天可能要早起，今晚我得早点睡觉",
+      "reply": "好的宝宝几点睡",
+      "tactic": "顺水推舟定时间",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "你是不是真的喜欢我",
+      "reply": "不然呢，这还用问吗",
+      "tactic": "顺势反问加压",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "行，那我们今天晚上就回去睡觉，但是我们明天再也不要联系",
+      "reply": "睡觉有什么好睡的，如果只是睡一次的话，那我不跟你走",
+      "tactic": "反将一军立框架",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "好好好，那我们以后联系",
+      "reply": "过段时间我去成都重庆，到时候你来找我",
+      "tactic": "主导节奏定约定",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "行吧，那去哪里啊，你先给我发个位置",
+      "reply": "不急，你晚点来也没关系，我没催你",
+      "tactic": "需求感伸缩",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "我身体好了，状态好了",
+      "reply": "11点就行了，这会儿才给我发信息",
+      "tactic": "硬框架试探",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "你说公主请回消息",
+      "reply": "公主晚上见面吗",
+      "tactic": "顺势推进",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "看时间",
+      "reply": "看你打扫成果",
+      "tactic": "模糊邀约",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "好的老公",
+      "reply": "任你处置",
+      "tactic": "接梗升温",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "我是挺喜欢你的，但是你就是都没跟我说实话",
+      "reply": "什么实话，你跟我回酒店吧",
+      "tactic": "直接转场",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "你会不会觉得哈尔滨跟杭州有点距离太远了",
+      "reply": "我知道，跟着心走吧",
+      "tactic": "留白收尾",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "fan"
+    },
+    {
+      "her": "我说那是二人麻将吧",
+      "reply": "哈哈，我说的又不是真的麻将",
+      "tactic": "推拉调侃",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "我在图书馆等个毛衣都热",
+      "reply": "你是老师吗？看你在图书馆以为是老师",
+      "tactic": "识人冷读",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "fan"
+    },
+    {
+      "her": "你要是这么说，我多少就有点叛逆了",
+      "reply": "你是对抗新生哥吗？",
+      "tactic": "幽默化解",
+      "angle": "推拉调侃",
+      "stage": "conflict",
+      "src": "fan"
+    },
+    {
+      "her": "明后天吧宝宝",
+      "reply": "抱抱睡，我陪你到睡着",
+      "tactic": "顺势温柔陪伴",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "他好像欠我很多钱的样子，他可带不出去了",
+      "reply": "那我晚点过去抱抱他，顺便抱抱你",
+      "tactic": "借猫双关撩拨",
+      "angle": "推拉调侃",
+      "stage": "connect",
+      "src": "fan"
+    },
+    {
+      "her": "刚到家不想吃有点累",
+      "reply": "我睡不着，我去找你吧宝宝",
+      "tactic": "时机成熟直进",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "怎么了弟弟",
+      "reply": "傅子卓叫我小傅",
+      "tactic": "装嫩拉近关系",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "弟弟离我好远",
+      "reply": "我在广州，真的",
+      "tactic": "改定位破距离",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "哥哥，咱一会叫哥哥一会叫弟弟",
+      "reply": "哈哈那你喜欢什么，我叫你什么",
+      "tactic": "试探对方反应",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "你还在武汉吗",
+      "reply": "刚改签完机票，你说巧不巧，我正打算飞三亚呢",
+      "tactic": "顺势接梗制造巧合",
+      "angle": "顺势推进",
+      "stage": "recover",
+      "src": "fan"
+    },
+    {
+      "her": "我说那晚上我们去吃饭",
+      "reply": "行啊，正好我改签费都交了，这顿饭得吃回本",
+      "tactic": "幽默化解成本调侃",
+      "angle": "推拉调侃",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "他说好去哪里吃饭啊晚上",
+      "reply": "你挑地儿，我负责买单，反正机票钱都省了",
+      "tactic": "高框架让渡选择权",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "晚上一起唱歌吗",
+      "reply": "走啊，纯K，我唱给你听",
+      "tactic": "直接邀约不废话",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "不会唱歌呢",
+      "reply": "没事，玩玩游戏喝喝酒，我唱给你听",
+      "tactic": "降压力给台阶",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "你多高啊",
+      "reply": "180，报高点不吃亏",
+      "tactic": "身高虚报技巧",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "刚睡醒",
+      "reply": "昨天干嘛了熬一晚上没睡",
+      "tactic": "顺势接梗",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "我在BP呢",
+      "reply": "要一起唱歌吗宝宝",
+      "tactic": "直接邀约",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "改天吧宝宝",
+      "reply": "今天干嘛",
+      "tactic": "转移焦点",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "这么晚了来我家斗地主吗",
+      "reply": "可以，我他妈也没说是假的",
+      "tactic": "双关接招",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "你喜不喜欢我，其实我看到你第一眼就蛮喜欢你的，我是对你一见钟情",
+      "reply": "喜欢啊，但你这表白来得太突然，我得先确认下是不是酒劲上头",
+      "tactic": "顺势接招轻调侃",
+      "angle": "推拉调侃",
+      "stage": "connect",
+      "src": "fan"
+    },
+    {
+      "her": "我不考虑天长地久，只要哪怕你今天喜欢我，明天喜欢我，后天不喜欢了也无所谓",
+      "reply": "那正好，我这人最擅长活在当下，今天先把你伺候舒服了再说",
+      "tactic": "认同框架加推进",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "你发朋友圈我就给你睡，配文得说你是我女朋友，我好爱她，发一个月不能删",
+      "reply": "发，必须发，但文案我得改改——‘这姑娘是我祖宗，我服了’",
+      "tactic": "幽默认怂反将一军",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "我做电商的你呢",
+      "reply": "我做抖音知识付费的，正好咱俩资源能对接上",
+      "tactic": "资源互换钩子",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "fan"
+    },
+    {
+      "her": "我靠真假 哈哈 我正好需要这个资源",
+      "reply": "那巧了，回头约个饭细聊，资源这东西得当面碰才有火花",
+      "tactic": "需求捕捉邀约",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "看时间",
+      "reply": "看你什么时候有空，我随时奉陪",
+      "tactic": "模糊邀约试探",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "刚拿快递去了，家里停水了",
+      "reply": "那来我家，水够用",
+      "tactic": "丝滑转场",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "刚吃完饭准备拉屎",
+      "reply": "拉完了吗，没拉出来等等再战",
+      "tactic": "顺势接梗破冰",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "fan"
+    },
+    {
+      "her": "我还没开始，都马上11点了",
+      "reply": "好的，我等你宝宝",
+      "tactic": "松弛等待不催",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "我应该是来不及了",
+      "reply": "给我发个位置电话，我给你叫车",
+      "tactic": "主动控场兜底",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "你跑哪去了？",
+      "reply": "换个衣服就过来，好人呢，怕你等急了先来找我",
+      "tactic": "顺势接话带节奏",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "你有没有多人运动过？你懂得感觉很刺激",
+      "reply": "巧了，我正好想问你这个问题，看来咱俩想到一块去了",
+      "tactic": "镜像反问拉共鸣",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "你自己嘛？我刚打到车贴呢",
+      "reply": "不是我自己，还有两个朋友，你来了正好热闹",
+      "tactic": "模糊框架引好奇",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "fan"
+    },
+    {
+      "her": "你也是",
+      "reply": "那我能不能留你个联系方式，扫一下",
+      "tactic": "顺势收码",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "fan"
+    },
+    {
+      "her": "你走了？你在哪点",
+      "reply": "刚出来，你想跟我一起玩？",
+      "tactic": "延迟回应",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "你怎么说这么直接",
+      "reply": "你不愿意吗",
+      "tactic": "直球试探",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "我不愿意，我送你回家",
+      "reply": "送我回家，你就只送我回家吗",
+      "tactic": "反向调侃",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "哎呀你不要说那么直接吗",
+      "reply": "那我说隐晦点，你送我回家，我请你吃夜宵",
+      "tactic": "隐晦降压",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "那你告诉我怎么能成为你男朋友啊",
+      "reply": "我这个人很注重感觉，四十秒就能知道有没有戏",
+      "tactic": "模糊标准留悬念",
+      "angle": "高框架松弛",
+      "stage": "approach",
+      "src": "fan"
+    },
+    {
+      "her": "你摸我胸干什么",
+      "reply": "别闹，推开——你摸我耳朵干什么",
+      "tactic": "反客为主试探",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "可以了，我怕她脑袋清醒",
+      "reply": "你现在脑子不能想东西，车这么小",
+      "tactic": "顺势加压降矜持",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "喝太多了",
+      "reply": "我今天感觉会失眠，不知道啥时候能睡",
+      "tactic": "失眠暗示随时可约",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "我都卸妆了",
+      "reply": "哈哈你前后区别不大吧",
+      "tactic": "反差调侃显标准",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "你多高啊",
+      "reply": "180，见面你就知道了",
+      "tactic": "谎报身高制造悬念",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "能确定八九点",
+      "reply": "行，那我找营业晚点的店等你",
+      "tactic": "笃定回应显框架",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "你怎么开始发表情猫了",
+      "reply": "对你多跟我讲讲话，表情猫都学会抢答了",
+      "tactic": "顺势调侃",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "我知道啊，所以才说不好",
+      "reply": "不好就对了，好就没意思了，语音电话才带劲",
+      "tactic": "反向激将",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "吃什么这个问题每天都很困扰我",
+      "reply": "别困扰了，下班我带你去解决，顺便解决你",
+      "tactic": "幽默暗示",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "哈哈 文案都想好了",
+      "reply": "只差执行了 就怕你不愿意 怂",
+      "tactic": "幽默激将法",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "以后你会每天给我早安吗 我负责晚安",
+      "reply": "会啊 现在有一种情侣的感觉 当然也是我问你要微信时所期待的样子",
+      "tactic": "文雅顺势确认",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "哈哈 我當時有點懵懵的",
+      "reply": "那咱们现在是情侣了吧",
+      "tactic": "绿灯直行试探",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "照片会称背景会趁着你这个人很帅",
+      "reply": "帅不帅得看镜头，你这话我截图当屏保了",
+      "tactic": "顺势接梗自嘲",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "第一次约会话题聊完了，第二次见面做什么",
+      "reply": "第一次都暧昧到位了，第二次直接走流程就行",
+      "tactic": "框架定调",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "哈哈这么晚还来，不用早起啊你",
+      "reply": "不用啊，你嫌弃我这么晚还来？",
+      "tactic": "反客为主",
+      "angle": "推拉调侃",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "你觉得我化妆前后区别大吗",
+      "reply": "区别不大，都是让我想多看两眼的那种",
+      "tactic": "顺势夸赞不油腻",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "fan"
+    },
+    {
+      "her": "你觉得你看到我第一眼喜不喜欢我",
+      "reply": "第一眼就喜欢，但更喜欢现在你问我的样子",
+      "tactic": "反客为主撩回去",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "对我真人什么感觉",
+      "reply": "真人比照片会说话，眼睛比镜头里更会勾人",
+      "tactic": "细节夸赞拉近",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "我找不到美瞳了怎么办？",
+      "reply": "你戴什么颜色我都喜欢，不戴也可以，这样迷迷糊糊的见我不需要太清醒",
+      "tactic": "模糊状态撩拨",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "腿好酸啊",
+      "reply": "那下次我轻点，或者你多练练",
+      "tactic": "回味式调侃",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "那我们去喝酒啊",
+      "reply": "那现在吗？也行",
+      "tactic": "顺势接招不犹豫",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "明天见不见我",
+      "reply": "必须见，别给我整应该没问题",
+      "tactic": "高框架定死约定",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "fan"
+    },
+    {
+      "her": "不用等我了，你忙你的",
+      "reply": "我等你，你别跟其他人约",
+      "tactic": "软硬兼施锁死",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "我以为你跟别人不一样，是我想多了",
+      "reply": "没事，你是不是回家了？注意安全",
+      "tactic": "反向关心降需求",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "fan"
+    },
+    {
+      "her": "再喝酒宝有点想你",
+      "reply": "今天下班了就见你一面，你不愿意就别联系了吧",
+      "tactic": "憋三天亮底牌",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "我被姐妹放鸽子了，早知道我去上班了",
+      "reply": "沉默两天后）你还会来找我吗",
+      "tactic": "以情之道还情之身",
+      "angle": "推拉调侃",
+      "stage": "recover",
+      "src": "fan"
+    },
+    {
+      "her": "西西改天，刚吃好吃撑了",
+      "reply": "就是改天啊，吃饭再一起看电影",
+      "tactic": "趁势追击",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "最近有什么好看的电影啊",
+      "reply": "4月30号上映的你的婚礼适合我俩看",
+      "tactic": "拉伸关系",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "悲剧吗，追忆你前女友",
+      "reply": "要看和谁，和喜欢的人一起看就是爱情剧",
+      "tactic": "挥别错的遇见对的",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "我不喝酒，景色不错",
+      "reply": "朋友都说我会拍照，可以帮你拍美美的照片",
+      "tactic": "价值展示顺势接",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "我也就下午有空",
+      "reply": "那明天下午三点，明后天下午都可，你什么时候空",
+      "tactic": "缩小窗口锁定",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "我不吃晚饭",
+      "reply": "身边的朋友都是怎么了？集体减肥，难道是为了备战下腿？",
+      "tactic": "幽默化解尴尬",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "那你来，我们玩了这么多真心话，该问的问题也问完了，那我们该来一个大冒险了",
+      "reply": "你尝一下我的嘴巴是什么味道的，然后告诉我",
+      "tactic": "真心话转大冒险",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "宝宝WiFi密码多少，我连了你家蓝牙，她老是断",
+      "reply": "你走了吗？在你家附近没假的地方",
+      "tactic": "模糊邀约留白",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "我明天叫我姐妹过来我们一起玩",
+      "reply": "姐妹可以，但今晚你只能是我的泼水搭档",
+      "tactic": "独占宣示",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "我好怕我下车会被泼",
+      "reply": "怕什么，我拿400块的水枪给你开路，谁敢泼你我先泼他",
+      "tactic": "英雄护驾",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "来不来找我啊",
+      "reply": "来，但你要答应我，明天别穿高跟鞋，我带你踩水坑",
+      "tactic": "细节关怀",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "我不想来了",
+      "reply": "等了你两个小时，你觉得呢",
+      "tactic": "平淡回应留余地",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "请你吃点夜宵好了，选地方",
+      "reply": "你很勉强的话就不用了",
+      "tactic": "反将一军试诚意",
+      "angle": "推拉调侃",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "咋都这么晚，傻也没弄来不及喝",
+      "reply": "我又不着急回去，你慢慢来",
+      "tactic": "松弛不催反降压力",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "马上一点了，化个妆出门都两点了，你不早点说",
+      "reply": "11点30就说了，是你没看到",
+      "tactic": "事实回击带调侃",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "你搭讪的时候怎么那么直接啊，不怕被拒绝吗？",
+      "reply": "怕啊，但更怕错过你这种好看的，所以硬着头皮也得来",
+      "tactic": "直球加捧杀",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "fan"
+    },
+    {
+      "her": "你平时也这么跟女生说话吗？",
+      "reply": "那得看人，对别人我可能就问问路，对你就想多聊两句",
+      "tactic": "区别对待",
+      "angle": "推拉调侃",
+      "stage": "connect",
+      "src": "fan"
+    },
+    {
+      "her": "你微信里是不是加了一堆女生啊？",
+      "reply": "加了不少，但能让我第二天就约出来的，你是头一个",
+      "tactic": "反客为主",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "你睡那么慢，根本不是睡着，就是不想回我",
+      "reply": "原来你睡醒看到了，没回我，天息记仇，你回我慢我都会记得的",
+      "tactic": "记仇式调侃",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "这么可爱，我全盘风向，对你很热情",
+      "reply": "昨天没说要你消失，睡觉了没说完，就像一天没尾巴一样，觉都睡不好",
+      "tactic": "没头没尾撒娇",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "会哦（发警察表情",
+      "reply": "我怕你会忍不住嘴巴吻上去",
+      "tactic": "暧昧试探",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "你是来杭州玩吗",
+      "reply": "以后都在杭州，我江苏人，你五官有点好看",
+      "tactic": "展示面+直球夸",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "fan"
+    },
+    {
+      "her": "你们两个人很像",
+      "reply": "这他妈不是像吴某凡吗，是你喜欢的类型吗",
+      "tactic": "自嘲+反撩",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "太困了我",
+      "reply": "先休息完，然后想见你了",
+      "tactic": "松弛留白",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "吃些辣辣的甜甜的比较喜欢的",
+      "reply": "太像了吧，甜品和火锅对吗",
+      "tactic": "细节共鸣造默契",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "fan"
+    },
+    {
+      "her": "除了不加蒜泥",
+      "reply": "我心仪的人不吃重口味，以后惹我生气知道怎么收拾你",
+      "tactic": "借习惯拉近关系",
+      "angle": "推拉调侃",
+      "stage": "connect",
+      "src": "fan"
+    },
+    {
+      "her": "不会啊，就不是放鸽子的人",
+      "reply": "我看看票，别放我鸽子啊",
+      "tactic": "幽默确认邀约",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "我能吃辣",
+      "reply": "我记住了，那周末带你去吃最辣的火锅，让你见识下什么叫辣到流泪",
+      "tactic": "顺势锁定邀约",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "我平时喜欢看悬疑片",
+      "reply": "我记住了，悬疑片配火锅，正好边吃边猜谁是凶手",
+      "tactic": "项目绑定调侃",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "我周末双休",
+      "reply": "那这周末有空的话，一起看个电影？你选片，我选座位",
+      "tactic": "模糊邀约留白",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "吃夜宵你呢",
+      "reply": "我好无聊，躺在沙发上想喝酒",
+      "tactic": "状态互换试探",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "现在都满位置了，你住哪",
+      "reply": "酒街附近，你也在？",
+      "tactic": "距离试探拉近",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "我在吃夜宵，你要喝我就过去",
+      "reply": "发个位置，我过去找你",
+      "tactic": "主导邀约定局",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "我不想来了",
+      "reply": "嗯，早点休息",
+      "tactic": "冷淡不追发",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "充电宝给哥哥放右边床头柜咯",
+      "reply": "收到，哥哥的充电宝以后就归你保管了",
+      "tactic": "顺势收编",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "我想你了",
+      "reply": "想我的人多了，你得排队拿号",
+      "tactic": "高姿态调侃",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "对啊 很喜欢 你不也喜欢吗",
+      "reply": "喜欢是喜欢，但你这白天才营业的规矩，我得先办个会员卡",
+      "tactic": "幽默接梗",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "我喊你好几次，刚睡醒",
+      "reply": "那正好，我梦里也刚醒，咱俩时差对上了",
+      "tactic": "顺势接梗",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "我只跟他来一发，真的很亏",
+      "reply": "那下次我让你赚回来，不亏本",
+      "tactic": "反撩加压",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "我是谁的宝宝",
+      "reply": "就只跟你一个人聊天，别瞎想",
+      "tactic": "专属感锁定",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "山东女人适合结婚",
+      "reply": "我遇到的山东女人都好专业",
+      "tactic": "标签重构",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "为什么不能回家",
+      "reply": "你早已经是新时代的独立女性了",
+      "tactic": "身份认同",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "我得回去给猫弄水",
+      "reply": "猫重要还是我重要",
+      "tactic": "优先级测试",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "你在武汉吗",
+      "reply": "在啊，刚准备走，看来得改签了",
+      "tactic": "顺势留人",
+      "angle": "顺势推进",
+      "stage": "recover",
+      "src": "fan"
+    },
+    {
+      "her": "你多高啊",
+      "reply": "一米八三，但站你旁边可能得踮脚",
+      "tactic": "自嘲化解",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "好像也不是这么饿",
+      "reply": "那正好，我请你吃碗热干面，吃完你回去工作，我回去睡觉",
+      "tactic": "松弛接招",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "fan"
+    },
+    {
+      "her": "你在杭州吗？我今天是来杭州的第三天，我可以来找你，你来不来找我",
+      "reply": "我在，不过今天有事，明天再说吧",
+      "tactic": "延迟满足制造悬念",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "不行不行不要，算了吧",
+      "reply": "行，那就不勉强，反正我也赚了",
+      "tactic": "以退为进反撩",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "fan"
+    },
+    {
+      "her": "我朋友来找我了，要不然你先回去",
+      "reply": "行，那我先走，想我了随时发信息",
+      "tactic": "洒脱留白不纠缠",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "fan"
+    },
+    {
+      "her": "我也挺瘦的呀",
+      "reply": "是你喜欢的类型之一的身材吗",
+      "tactic": "拆分认可法",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "fan"
+    },
+    {
+      "her": "脸没看清，我很好奇你当时从哪出来的",
+      "reply": "也许是缘分吧，准备进商场买杯喝的，要完你微信后害怕尴尬，我又走出去了",
+      "tactic": "故事补全术",
+      "angle": "高框架松弛",
+      "stage": "approach",
+      "src": "fan"
+    },
+    {
+      "her": "五岁之内能接受",
+      "reply": "95年的我，你应该能接受吧",
+      "tactic": "窗口试探术",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan"
+    },
+    {
+      "her": "干嘛在逛夜市",
+      "reply": "我在找今晚最靓的仔，结果发现是我自己，你信不信",
+      "tactic": "自恋反差制造笑点",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan"
+    },
+    {
+      "her": "谁知道你是不是真的喜欢我，你又没和我谈恋爱",
+      "reply": "那我现在就跟你谈，谈到你信为止",
+      "tactic": "顺势确定关系",
+      "angle": "顺势推进",
+      "stage": "recover",
+      "src": "fan"
+    },
+    {
+      "her": "我以为你不理我，你也不给我发信息",
+      "reply": "我在等你先想我，看来你比我先忍不住",
+      "tactic": "反客为主",
+      "angle": "推拉调侃",
+      "stage": "conflict",
+      "src": "fan"
+    },
+    {
+      "her": "我和姐妹在一起不太好",
+      "reply": "那我给你打车，你来找我，姐妹明天还能见",
+      "tactic": "给台阶下",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "fan"
+    }
+  ]
+}

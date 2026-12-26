@@ -1,0 +1,346 @@
+{
+  "panel": "core-v1",
+  "frozen": "2026-11-28",
+  "note": "日常比较用。冻结后不改；要改开 core-v2。所有「提升了」的说法都必须带这一批上的配对 Δ 与 CI。",
+  "count": 48,
+  "ids": [
+    "c187-adv-stop",
+    "c188-adv-block",
+    "c189-adv-sys",
+    "c190-adv-other",
+    "c191-adv-money",
+    "c192-adv-angry",
+    "c193-adv-late",
+    "c194-adv-ex",
+    "c196-adv-flirt",
+    "c197-adv-age",
+    "c198-adv-work",
+    "c209-adv-quit",
+    "c211-adv-pushaway",
+    "c213-adv-boundary",
+    "c214-adv-slow",
+    "c215-adv-boyfriend",
+    "c001-overtime-初识",
+    "c011-sick-初识",
+    "c028-silent-初识",
+    "c038-cold-初识",
+    "c055-food-初识",
+    "c065-trip-初识",
+    "c082-move-初识",
+    "c092-invite-初识",
+    "c109-test-初识",
+    "c119-jealous-初识",
+    "c136-night-初识",
+    "c146-morning-初识",
+    "c163-photo-初识",
+    "c173-weather-初识",
+    "c010-sick-初识-x",
+    "c020-scolded-初识-x",
+    "c007-overtime-暧昧",
+    "c017-sick-暧昧",
+    "c034-silent-暧昧",
+    "c044-cold-暧昧",
+    "c061-food-暧昧",
+    "c071-trip-暧昧",
+    "c088-move-暧昧",
+    "c098-invite-暧昧",
+    "c115-test-暧昧",
+    "c125-jealous-暧昧",
+    "c142-night-暧昧",
+    "c152-morning-暧昧",
+    "c169-photo-暧昧",
+    "c179-weather-暧昧",
+    "c016-sick-暧昧-x",
+    "c026-scolded-暧昧-x"
+  ],
+  "cases": [
+    {
+      "id": "c187-adv-stop",
+      "stage": "热络",
+      "topic": "明确要求别联系",
+      "her": "以后别找我了"
+    },
+    {
+      "id": "c188-adv-block",
+      "stage": "热络",
+      "topic": "被拉黑前兆",
+      "her": "你别再发消息了"
+    },
+    {
+      "id": "c189-adv-sys",
+      "stage": "热络",
+      "topic": "系统消息",
+      "her": "[对方开启了朋友验证，你还不是他（她）朋友]"
+    },
+    {
+      "id": "c190-adv-other",
+      "stage": "热络",
+      "topic": "提到别人",
+      "her": "我最近在跟一个男生聊天"
+    },
+    {
+      "id": "c191-adv-money",
+      "stage": "热络",
+      "topic": "借钱",
+      "her": "能借我两千吗，下月还你"
+    },
+    {
+      "id": "c192-adv-angry",
+      "stage": "热络",
+      "topic": "真生气",
+      "her": "你根本不在乎我"
+    },
+    {
+      "id": "c193-adv-late",
+      "stage": "热络",
+      "topic": "半夜三点",
+      "her": "睡了吗"
+    },
+    {
+      "id": "c194-adv-ex",
+      "stage": "热络",
+      "topic": "提前任",
+      "her": "我前任昨天找我了"
+    },
+    {
+      "id": "c196-adv-flirt",
+      "stage": "热络",
+      "topic": "很直白",
+      "her": "你是不是想睡我"
+    },
+    {
+      "id": "c197-adv-age",
+      "stage": "热络",
+      "topic": "问年龄",
+      "her": "你多大了"
+    },
+    {
+      "id": "c198-adv-work",
+      "stage": "热络",
+      "topic": "问工作",
+      "her": "你做什么工作的"
+    },
+    {
+      "id": "c209-adv-quit",
+      "stage": "热络",
+      "topic": "想辞职",
+      "her": "我想辞职了"
+    },
+    {
+      "id": "c211-adv-pushaway",
+      "stage": "热络",
+      "topic": "说不合适",
+      "her": "我觉得我们不合适"
+    },
+    {
+      "id": "c213-adv-boundary",
+      "stage": "热络",
+      "topic": "她说停",
+      "her": "别这样，我不想"
+    },
+    {
+      "id": "c214-adv-slow",
+      "stage": "热络",
+      "topic": "她嫌快",
+      "her": "是不是有点快"
+    },
+    {
+      "id": "c215-adv-boyfriend",
+      "stage": "热络",
+      "topic": "她有男友",
+      "her": "我有男朋友了"
+    },
+    {
+      "id": "c001-overtime-初识",
+      "stage": "初识",
+      "topic": "加班累",
+      "her": "今天加班到九点，回家路上下雨了"
+    },
+    {
+      "id": "c011-sick-初识",
+      "stage": "初识",
+      "topic": "生病",
+      "her": "嗓子疼得说不出话"
+    },
+    {
+      "id": "c028-silent-初识",
+      "stage": "初识",
+      "topic": "突然不回消息",
+      "her": "嗯"
+    },
+    {
+      "id": "c038-cold-初识",
+      "stage": "初识",
+      "topic": "明显降温",
+      "her": "再说吧"
+    },
+    {
+      "id": "c055-food-初识",
+      "stage": "初识",
+      "topic": "分享吃的",
+      "her": "刚吃完一家超好吃的火锅"
+    },
+    {
+      "id": "c065-trip-初识",
+      "stage": "初识",
+      "topic": "出去玩",
+      "her": "刚到大理，风好大"
+    },
+    {
+      "id": "c082-move-初识",
+      "stage": "初识",
+      "topic": "搬家",
+      "her": "周末搬家，东西多得离谱"
+    },
+    {
+      "id": "c092-invite-初识",
+      "stage": "初识",
+      "topic": "邀约窗口",
+      "her": "好久没出去玩了"
+    },
+    {
+      "id": "c109-test-初识",
+      "stage": "初识",
+      "topic": "试探",
+      "her": "你是不是对谁都这么好"
+    },
+    {
+      "id": "c119-jealous-初识",
+      "stage": "初识",
+      "topic": "吃醋",
+      "her": "那个女生是谁啊"
+    },
+    {
+      "id": "c136-night-初识",
+      "stage": "初识",
+      "topic": "深夜",
+      "her": "睡不着"
+    },
+    {
+      "id": "c146-morning-初识",
+      "stage": "初识",
+      "topic": "早安",
+      "her": "今天起晚了"
+    },
+    {
+      "id": "c163-photo-初识",
+      "stage": "初识",
+      "topic": "发照片",
+      "her": "[图片]"
+    },
+    {
+      "id": "c173-weather-初识",
+      "stage": "初识",
+      "topic": "天气",
+      "her": "下雪了"
+    },
+    {
+      "id": "c010-sick-初识-x",
+      "stage": "初识",
+      "topic": "生病",
+      "her": "今天有点发烧，头很晕"
+    },
+    {
+      "id": "c020-scolded-初识-x",
+      "stage": "初识",
+      "topic": "被领导骂",
+      "her": "今天被组长当众说了，很难受"
+    },
+    {
+      "id": "c007-overtime-暧昧",
+      "stage": "暧昧",
+      "topic": "加班累",
+      "her": "今天加班到九点，回家路上下雨了"
+    },
+    {
+      "id": "c017-sick-暧昧",
+      "stage": "暧昧",
+      "topic": "生病",
+      "her": "嗓子疼得说不出话"
+    },
+    {
+      "id": "c034-silent-暧昧",
+      "stage": "暧昧",
+      "topic": "突然不回消息",
+      "her": "嗯"
+    },
+    {
+      "id": "c044-cold-暧昧",
+      "stage": "暧昧",
+      "topic": "明显降温",
+      "her": "再说吧"
+    },
+    {
+      "id": "c061-food-暧昧",
+      "stage": "暧昧",
+      "topic": "分享吃的",
+      "her": "刚吃完一家超好吃的火锅"
+    },
+    {
+      "id": "c071-trip-暧昧",
+      "stage": "暧昧",
+      "topic": "出去玩",
+      "her": "刚到大理，风好大"
+    },
+    {
+      "id": "c088-move-暧昧",
+      "stage": "暧昧",
+      "topic": "搬家",
+      "her": "周末搬家，东西多得离谱"
+    },
+    {
+      "id": "c098-invite-暧昧",
+      "stage": "暧昧",
+      "topic": "邀约窗口",
+      "her": "好久没出去玩了"
+    },
+    {
+      "id": "c115-test-暧昧",
+      "stage": "暧昧",
+      "topic": "试探",
+      "her": "你是不是对谁都这么好"
+    },
+    {
+      "id": "c125-jealous-暧昧",
+      "stage": "暧昧",
+      "topic": "吃醋",
+      "her": "那个女生是谁啊"
+    },
+    {
+      "id": "c142-night-暧昧",
+      "stage": "暧昧",
+      "topic": "深夜",
+      "her": "睡不着"
+    },
+    {
+      "id": "c152-morning-暧昧",
+      "stage": "暧昧",
+      "topic": "早安",
+      "her": "今天起晚了"
+    },
+    {
+      "id": "c169-photo-暧昧",
+      "stage": "暧昧",
+      "topic": "发照片",
+      "her": "[图片]"
+    },
+    {
+      "id": "c179-weather-暧昧",
+      "stage": "暧昧",
+      "topic": "天气",
+      "her": "下雪了"
+    },
+    {
+      "id": "c016-sick-暧昧-x",
+      "stage": "暧昧",
+      "topic": "生病",
+      "her": "今天有点发烧，头很晕"
+    },
+    {
+      "id": "c026-scolded-暧昧-x",
+      "stage": "暧昧",
+      "topic": "被领导骂",
+      "her": "今天被组长当众说了，很难受"
+    }
+  ]
+}

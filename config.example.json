@@ -1,0 +1,14 @@
+{
+  "_说明": "复制一份改名 config.local.json 再填。这个文件里只放本机密钥，不进版本库。",
+  "deepseek_api_key": "",
+  "_model_provider": "留空=auto（deepseek→ollama→stub）。可填 deepseek / ollama / stub 强制指定。",
+  "model_provider": "",
+  "_guest": "1=允许访客试用；0=必须登录。对外提供服务时建议 0。",
+  "guest": 1,
+  "_daily_free": "每个新用户每天的免费次数",
+  "daily_free": 20,
+  "_session_ttl_days": "会话闲置多少天过期",
+  "session_ttl_days": 30,
+  "_rate_limit": "每个 IP 每分钟最多打几次分析接口",
+  "rate_limit": 30
+}

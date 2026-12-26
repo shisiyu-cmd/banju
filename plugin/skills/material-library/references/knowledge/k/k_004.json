@@ -1,0 +1,468 @@
+[
+ {
+  "id": "K0151",
+  "text": "对方愿意解释自己的行为，说明在意你的看法，是积极信号。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0152",
+  "text": "追求阶段的付出不能反映真实品质，长期关系中的表现才值得参考。",
+  "stages": [
+   "longterm",
+   "base"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0153",
+  "text": "突破舒适区需要勇气，但行动前应判断时机与场合是否合适。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0154",
+  "text": "对方明确拒绝后应尊重界限，纠缠只会加剧反感。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0155",
+  "text": "过度展示自己反而削弱吸引力，让对方主动发现你的价值更有效。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0156",
+  "text": "舍弃无意义的消遣和繁杂信息，把注意力集中在自我提升上，才能腾出精力做真正有价值的事",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0157",
+  "text": "金钱多少与吸引异性无关，对方无法直接感知你的经济状况，不必以此作为行动前提",
+  "stages": [
+   "base",
+   "approach"
+  ],
+  "primary": "base",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0158",
+  "text": "把情感困扰当作阶段性任务集中突破，通过后应转向人生其他板块继续成长，而非反复纠缠",
+  "stages": [
+   "base",
+   "recover"
+  ],
+  "primary": "base",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0159",
+  "text": "时间精力有限时，减少低质量的社交数量，把资源投入到少量高质量的互动中",
+  "stages": [
+   "base",
+   "longterm"
+  ],
+  "primary": "base",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0160",
+  "text": "自我提升要趁早开始，年龄越小开始积累，长期收益越大",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0161",
+  "text": "犹豫和过度思考会阻碍行动，先完成当前阶段再考虑后续问题，不必预先担忧结果",
+  "stages": [
+   "base",
+   "approach"
+  ],
+  "primary": "base",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0162",
+  "text": "接触过多碎片化内容会让人产生虚假的成长感，实际能力并不会因此提高",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0163",
+  "text": "主动清理占用时间和精力的干扰源，是自我提升的第一步",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0164",
+  "text": "当对方情绪激动时，先约见面再提及两人专属记忆点，然后表达情绪。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0165",
+  "text": "当对方态度冷淡或犹豫时，先展示自己的生活状态，等对方主动好奇。",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0166",
+  "text": "当身体状态影响亲密表现时，先处理健康问题再进入亲密关系。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0168",
+  "text": "当关系出现裂痕时，整理共同经历中的仪式感时刻，用具体记录唤起对方重视。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0169",
+  "text": "当对方临时改变约定且给出敷衍理由时，停止追问，直接判断其真实动机。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0170",
+  "text": "当对方与同伴同行时，先设法单独约出对方再推进互动。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0171",
+  "text": "当对方连续两次以模糊理由拒绝邀约时，应停止继续约并降低投入。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0172",
+  "text": "当提出明确要求被对方拒绝时，立即撤回此前给予的优待并冷淡处理。",
+  "stages": [
+   "close"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K0174",
+  "text": "当对方向你付出越多时，反而降低投入强度，避免单向讨好。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0175",
+  "text": "当自己难过或受伤时，直接向对方表露脆弱，而非强撑强硬姿态。",
+  "stages": [
+   "td",
+   "recover"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0176",
+  "text": "当双方关系进入稳定期前，提前沟通彼此不可开玩笑的原则与禁区。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0177",
+  "text": "当想了解对方价值观时，用几选几的选择题让对方取舍并观察其排序。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0178",
+  "text": "当对方给出的理由无法核实或前后矛盾时，不追问细节，直接按对方意愿决定是否继续。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0179",
+  "text": "当对方主动发来无实质内容的消息时，用简短回应接住并顺势提出具体邀约。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0180",
+  "text": "当对方答应赴约但表示时间晚时，主动说明可等待并给出具体碰面方式。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0181",
+  "text": "当自己犯错触及对方底线后，及时而平和地表达失望，不哭闹纠缠。",
+  "stages": [
+   "conflict"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0182",
+  "text": "当对方愿意倾诉困难时，先表达陪伴与共渡，再谈具体解决办法。",
+  "stages": [
+   "base",
+   "offline"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0183",
+  "text": "当发现对方在意的小缺陷时，主动接纳并点明，而非回避或纠正。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0184",
+  "text": "当对方提出大量理想化情感要求时，判断其标准易满足，可低成本推进。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0185",
+  "text": "当对方临时改变计划或放鸽子时，不发牢骚不追问，直接停止联系。",
+  "stages": [
+   "close",
+   "base"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K0186",
+  "text": "当发出邀约后对方不回复时，不追发消息，等待对方主动回应。",
+  "stages": [
+   "online",
+   "close"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0187",
+  "text": "当对方口头答应却在上车前反悔时，立即停止纠缠，不再跟随争取。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0188",
+  "text": "当对方以替代方式补偿爽约时，不接受敷衍性弥补，果断拒绝。",
+  "stages": [
+   "conflict"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0189",
+  "text": "当对方释放模糊的跟随信号时，用具体约会提议确认，而非等待对方表态。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0190",
+  "text": "当现场互动已到位且对方不排斥时，果断推进到下一步，不再零散试探。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0192",
+  "text": "当自己条件有限时，先放下脸面顾虑，把主动搭话当作正常招揽来做。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0195",
+  "text": "当对方口头表态与内心意图不一致时，不急于回应其表面说法，先判断其真实诉求。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0196",
+  "text": "当感到对方对你有明显敌意时，不自我怀疑或过度解释，直接保持距离。",
+  "stages": [
+   "conflict"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0197",
+  "text": "当周围舆论一边倒地指责你时，不迎合讨好，坚持按事实和自身立场行事。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0198",
+  "text": "当对方层次较低时，用哄人的好话回应；当对方层次较高时，用有理有据的实话回应。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0199",
+  "text": "当在酒馆与对方喝酒时，可以表达喜欢对方这个人，但不暴露想发生关系。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0200",
+  "text": "当双方长期相处产生矛盾时，减少争吵频率，避免愤怒积累消磨欲望。",
+  "stages": [
+   "conflict",
+   "base"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0201",
+  "text": "当对方挑衅或提出刁钻问题时，不急于解释或道歉，先判断其真实意图。",
+  "stages": [
+   "conflict"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0202",
+  "text": "当对方用模糊话语暗示你意图时，不辩解，只回应关心对方安全等中性内容。",
+  "stages": [
+   "base",
+   "offline"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0203",
+  "text": "当异性对你态度稍好时，不臆测对方对你有兴趣，按正常社交对待。",
+  "stages": [
+   "base",
+   "online"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0204",
+  "text": "当与对方有长期交情且彼此信任时，可提出延期或分期兑现的请求。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0205",
+  "text": "当对方因客观原因无法确定关系却仍愿意付出时，接受帮助但不以此施压。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ }
+]

@@ -1,0 +1,466 @@
+[
+ {
+  "id": "K0457",
+  "text": "当对方追求精神层面的共鸣时，用事业理想与价值观话题深入交流。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0458",
+  "text": "当记录认识的对象时，标注其所在地、姓名和显著特征便于日后回想。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0459",
+  "text": "当锁定一个目标时，做好投入较长时间持续经营的准备再行动。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0460",
+  "text": "当判断对方是否重感情时，观察其对旧友旧岗位的留恋程度。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0461",
+  "text": "当与对方聊天时，用共同经历过的被迫学习等话题引发共鸣。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0462",
+  "text": "当聊到择偶话题时，询问对方眼中适合恋爱与适合结婚的区别。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0463",
+  "text": "当对方表达情感时，用只有你们才懂的专属时刻来回应，而非泛泛而谈。",
+  "stages": [
+   "td",
+   "base"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0464",
+  "text": "当对方犹豫关系推进时，主动说出共同经历与相似心路来消除其顾虑。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0465",
+  "text": "当需要与对方建立话题时，提前了解对方可能感兴趣的作品并储备谈资。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0466",
+  "text": "当展示个人照片时，确保正脸、侧脸、全身各一张让对方直观认清你。",
+  "stages": [
+   "connect"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0467",
+  "text": "当挑选展示照片时，避免重复场景和重复衣着，保持画面多样性。",
+  "stages": [
+   "connect"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0468",
+  "text": "当对方质疑你的说法是否真实时，用具体身份细节回应，不回避不辩解。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0469",
+  "text": "当对方用刁钻问题试探你时，直接承认自身偏好并给出整体判断标准。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0470",
+  "text": "当选择认识新对象的渠道时，优先通过社交圈和内容平台而非过时软件。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0471",
+  "text": "当与对方同处一个场景时，用当下正在做的事作为开场话题切入。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0472",
+  "text": "当对方是学生时，围绕其专业、学校环境和同学关系展开提问。",
+  "stages": [
+   "connect"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0473",
+  "text": "当话题进入自己擅长的领域时，主动把话题引向该方向深入展开。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0474",
+  "text": "当对方反应冷淡时，先排查自身类型是否匹配，而非只换方法。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0475",
+  "text": "当评估自己的认识渠道时，优先选择安全性高且起点对等的介绍来源。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0476",
+  "text": "当想了解对方私人安排时，先聊自身状态再顺势问出同行情况。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0477",
+  "text": "当需要获取对方信息时，把问题穿插进话题中再绕回主线，不集中发问。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0478",
+  "text": "当对方追问你喜欢她什么时，赋予她独有的资格而非泛化的外在条件。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0479",
+  "text": "当对方示好时，及时给出正面反馈，对目标外的人保持礼貌而疏远。",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0480",
+  "text": "当选择搭讪地点时，挑人流聚集、氛围轻松且弯绕好逛的街区而非大型商场。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0481",
+  "text": "当在陌生城市找搭讪地点时，优先去酒吧街等人群密集处而非沿路乱晃。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0482",
+  "text": "当对方长时间未回复时，先假定对方在忙，用轻松理由给自己找台阶再继续聊。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0483",
+  "text": "当对方提到自身生活细节时，顺势展示自己在同类事情上的自律与要求。",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0484",
+  "text": "当对方起步离开时，出声截停并请对方给自己几秒把话讲完。",
+  "stages": [
+   "close"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K0485",
+  "text": "当对方继续走开时，原地站定不跟随，等对方停下再开口。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0487",
+  "text": "当与对方聊到籍贯时，主动说明自己是本地人并简述在此生活的缘由。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0488",
+  "text": "当准备约对方去某地点前，提前一晚亲自到场确认路线、入口与特色。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0489",
+  "text": "当对方主动发来消息时，用轻松调侃回应并顺势推进关系节奏。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0490",
+  "text": "当对方未按预期主动联系时，先表达自己的期待而非质问，再顺势提出具体邀约。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0491",
+  "text": "当对方尚未对你建立足够兴趣时，放软姿态避免对抗，防止对方直接抽离。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0492",
+  "text": "当关系节奏由你掌控且对方已产生兴趣时，果断坚持自己的立场和标准。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0493",
+  "text": "当对方转移话题回避核心问题时，不回应其转移内容，直接推进原本的邀约目标。",
+  "stages": [
+   "base",
+   "offline"
+  ],
+  "primary": "base",
+  "scene": "close"
+ },
+ {
+  "id": "K0495",
+  "text": "当对方用借口推脱时，识别其背后的真实顾虑，针对顾虑直接给出解决方案。",
+  "stages": [
+   "base",
+   "offline"
+  ],
+  "primary": "base",
+  "scene": "close"
+ },
+ {
+  "id": "K0496",
+  "text": "当想判断对方职业背景时，依据其外在呈现与活动场所推断，而非直接询问。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0497",
+  "text": "当对方目标清晰且保留体面身份时，识别其取舍逻辑，据此调整你的互动策略。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0498",
+  "text": "当涉及敏感话题时，主动坦率地摊开讨论，消除尴尬以建立信任。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0499",
+  "text": "当进入亲密接触前，先清洁身体并互相爱抚预热，待双方兴奋后再逐步深入。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0500",
+  "text": "当节日或特殊节点到来时，主动准备礼物以表明心意，而非等待对方开口。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0501",
+  "text": "当开口说话时，保持音量让远处对方能听见，尾音干脆不上扬。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0502",
+  "text": "当日常做事想分心时，先完成既定目标再允许自己放松。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0503",
+  "text": "当与对方交流时，直接说出当下真实想法，不套用固定话术。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0504",
+  "text": "当表达自己想法时，同时关联对方身上可观察的细节。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0505",
+  "text": "当确认对方对你有好感后，放松状态自然推进下一步互动。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0506",
+  "text": "当刚接触对方时，先判断其类型，再选择匹配的表达方式切入。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0507",
+  "text": "当面对条件优越的对方时，第一时间直接表明你的兴趣意图。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0508",
+  "text": "当对方给出身份信息时，据此判断其背景难度再决定投入程度。",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ }
+]

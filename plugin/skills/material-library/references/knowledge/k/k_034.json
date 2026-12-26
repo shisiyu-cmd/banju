@@ -1,0 +1,500 @@
+[
+ {
+  "id": "K1672",
+  "text": "当对方出现延迟回复或态度犹豫的模糊信号时，应克制立刻逼问与争吵的冲动，允许关系暂时悬而未决。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1673",
+  "text": "当对方给出含糊推脱或态度模棱两可时，保持平常心观察其实际注意力与配合度，不陷入自我否定或盲目纠缠。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1674",
+  "text": "当确认自己发出的信息表达得体却未获及时回复时，切勿陷入自我怀疑或连续追问，先稳住自身节奏不把焦虑转嫁。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1675",
+  "text": "当发出邀约却得到忙碌或模糊回应时，应平静接受当下暂无结果，不连环追问并顺其自然回到各自生活安排。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1676",
+  "text": "当对方出现延迟回复或模糊推辞时，避免高度敏感并频繁追问索要答案，保持松弛以观察对方反应。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1677",
+  "text": "当邀约关键节点对方隔很久未回复时，要稳住情绪耐心等待，切忌因焦虑连续补发消息而暴露过高的需求感。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1678",
+  "text": "当纠结对方单次回复冷热而拿不准进展时，应观察对方是否持续把注意力放在你身上，不过度钻牛角尖。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1679",
+  "text": "当对方在邀约或聊天中出现推辞、冷淡或节奏放缓时，保持平常心并顺势留白，不盲目追问也不持续施压。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1680",
+  "text": "当面对对方延迟回复或态度平淡时，坚决克制脑补猜疑与发送质问抱怨的冲动，稳住自身节奏专注日常事务。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1681",
+  "text": "当对方反馈平淡且尚未出现互动窗口时，顺应自然节奏保持留白，绝不逆着对方意愿硬性施压推进。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1682",
+  "text": "当提出见面邀约却遇到推迟、嫌远或模糊回应时，不要急着逼问理由或施压，退回日常状态分享等气氛合适再约。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1683",
+  "text": "当线上收到冷淡、模糊或试探性回复而心里慌乱时，保持自身对话主线冷静留白，不慌忙解释也不连续补发讨好消息。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1684",
+  "text": "当对方在对话中主动延展话题并配合时间安排时，确认这是真实互动窗口，顺势自然衔接下一步具体邀约。",
+  "stages": [
+   "online",
+   "close"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1685",
+  "text": "当对方回复很慢或措辞极其简短时，停止脑补猜疑与连续追问，保持正常生活节奏并给予简短自然的回应或留白。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1686",
+  "text": "当对方明显偏爱轻松趣味互动时，顺应情绪节奏制造玩味调侃与反差感，不要硬套刻板话术或强硬态度。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1687",
+  "text": "当对方延迟未回或对话冷场时，克制连续追发消息的焦虑，先静置数日再用轻量日常或问候自然重启。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1688",
+  "text": "当线上对方回复偏慢且信息少时，未必是没兴趣，可能是慢热或忙碌，应聚焦简洁沟通并尽快导向线下见面。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1689",
+  "text": "当对方给出模糊反馈或关系尚在观望期时，勿把未定状态当成危机去逼问答案，应保持平静允许局面自然演进。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1690",
+  "text": "当对方发出简短反问、调侃或表面推辞时，先冷静观察而非急着解释，重点看其后续是否愿意分享生活或配合行动。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1691",
+  "text": "当某位对象主动延展话题且展现出清晰见面意愿时，顺势聚焦推进具体时间地点，不在犹豫拖延中错失窗口。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1692",
+  "text": "当对方回复平淡或出现短暂冷却时，保持独立生活节奏并保留适度空间，不用密集追问或过度迎合去换取确认。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1693",
+  "text": "当对方回应冷淡、明显推脱或毫无回音时，保持平常心观察对方真实配合度，适度留白而不盲目追问纠缠。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1694",
+  "text": "当对方回复延迟或给出婉拒态度时，切忌反复追问原因或发长篇解释求证，应冷静留白以保留自身从容余地。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1695",
+  "text": "当对方回复看情况或晚点再说等模糊态度时，保持同样随性的回应节奏且不追问催促，降低预期投入。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1696",
+  "text": "当涉及大额资金往来、行程变更或立场反转时，合规留存聊天与通话记录并引入见证，防止单方叙事失真。",
+  "stages": [
+   "offline",
+   "conflict"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1697",
+  "text": "当环境破冰顺畅后，可顺势探讨随性漫游与按攻略打卡等旅行习惯差异，自然展现自身松弛的生活态度。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1698",
+  "text": "当复盘近期约会表现与边界处理时，须核对是否在细节礼貌上懂得体谅安抚，同时在核心原则底线上始终保持坚定不退让。",
+  "stages": [
+   "offline",
+   "recover"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1699",
+  "text": "当在婚礼或聚会等公共场合与异性互动合影时，应注意保持适度距离并尽量邀同行者入镜，规避影像被误读的风险。",
+  "stages": [
+   "offline",
+   "conflict"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1700",
+  "text": "当置身高压社交场景容易被外部氛围裹挟失控时，应提前守住自身作息与行为底线，保持平稳清醒的内核。",
+  "stages": [
+   "offline",
+   "recover"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1701",
+  "text": "当涉及异地出行或票务费用时，坚持信息核验与凭证留存，拒绝在行程不透明时预先垫付钱款。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1702",
+  "text": "当提出换场前害怕被贴轻浮标签时，应接纳正常亲近意愿并剥离外部裁判心态，保持坦荡推进。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1703",
+  "text": "当发现自己时刻监测每句话而显得僵硬机械时，主动放开过度自我审查，用自然松弛感恢复鲜活度。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1704",
+  "text": "当涉及时间投入、重要承诺或金钱利害抉择时，把理性推演与原则底线放在冲动前，不因模糊暗示轻易妥协。",
+  "stages": [
+   "offline",
+   "longterm"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1705",
+  "text": "当面对关键约会或重要场合感到状态紧绷时，理解这是经验不足的正常反应，在持续接触中提升熟悉度并逐步从容。",
+  "stages": [
+   "offline",
+   "approach"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1706",
+  "text": "当提议现场找地方喝茶歇息时，应主动寻找安静且阳光舒适的户外座位并先确认可用，营造松弛交流空间。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1707",
+  "text": "当复盘转场受挫原因时，别只盯着最后一句台词纠结，应优先检视前期谈吐状态是否已建立真实吸引。",
+  "stages": [
+   "offline",
+   "base"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1708",
+  "text": "当具备基础推进经验却仍机械卡死固定时间节点做动作时，应放下僵化公式，根据具体对象性格与现场氛围灵活调整。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1709",
+  "text": "当对方提出行程费用要求时，明确约定凭真实账单与凭证报销结算，拒绝缺乏信任基础的先付钱要求。",
+  "stages": [
+   "offline",
+   "conflict"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1710",
+  "text": "当互动涉及金钱往来、承诺或敏感邀约时，务必守住原则底线并保留自我保护意识，切忌盲目轻信。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1711",
+  "text": "当约会中出现打翻杯子或走错路等突发插曲时，先稳住呼吸与神态，不被意外带偏节奏或慌乱赔罪。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1712",
+  "text": "当自身在形象、表达与约会推进都有欠缺时，结合当下生活阶段排定改进优先级，每次只攻克一个薄弱环。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1713",
+  "text": "当复盘前期进展未果且准备再次约会时，切忌归咎于未饮酒而刻意劝酒，喝咖啡或散步同样重在现场互动质量。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1714",
+  "text": "当遭遇约会临时变动或冷场等突发小插曲时，自检回应是否兼顾了原则底线与现场体面，既不委曲求全也不生硬发难。",
+  "stages": [
+   "offline",
+   "conflict"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1715",
+  "text": "当发现学习了大量沟通方法却仍容易遗忘时，每次学完只锁定一个可落地的微小调整并在交流中验证。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1716",
+  "text": "当复盘发现对方聊得很开心但对你依然所知甚少时，说明单向倾听过多，下次需增加个人态度与经历分享。",
+  "stages": [
+   "offline",
+   "recover"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1717",
+  "text": "当复盘自身社交能力时，应检验剥离固定开场与酒精等辅助条件后，在日常清醒场景下是否仍能自然建立情感连接。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1718",
+  "text": "当出现小失误或短暂紧张时，把它当作湖面被石子激起的涟漪，坦诚自嘲并顺势接纳，让状态自然归于平静。",
+  "stages": [
+   "offline",
+   "recover"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1719",
+  "text": "当习惯夜场小酌推进而遇到白天咖啡约会便手足无措时，要主动放下单一剧本执念，靠稳定内核灵活适配多元对象。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1720",
+  "text": "当近期作息紊乱或身体极度疲惫时，先暂停高频社交并适时休整恢复体能，不带倦容硬撑而导致临场互动变形。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K1721",
+  "text": "当初次见面或约会陷入罗列工作收入与无不良嗜好时，立刻打住履历汇报，改聊个人兴趣与真实体验。",
+  "stages": [
+   "offline",
+   "approach"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ }
+]

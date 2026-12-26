@@ -1,0 +1,698 @@
+{"id": "K0001", "stages": ["approach"], "primary": "approach"}
+{"id": "K0003", "stages": ["approach"], "primary": "approach"}
+{"id": "K0002", "stages": ["close"], "primary": "close"}
+{"id": "K0005", "stages": ["approach"], "primary": "approach"}
+{"id": "K0004", "stages": ["approach"], "primary": "approach"}
+{"id": "K0008", "stages": ["online"], "primary": "online"}
+{"id": "K0009", "stages": ["online"], "primary": "online"}
+{"id": "K0007", "stages": ["approach"], "primary": "approach"}
+{"id": "K0010", "stages": ["online"], "primary": "online"}
+{"id": "K0011", "stages": ["online", "base"], "primary": "online"}
+{"id": "K0012", "stages": ["approach"], "primary": "approach"}
+{"id": "K0014", "stages": ["base"], "primary": "base"}
+{"id": "K0015", "stages": ["base"], "primary": "base"}
+{"id": "K0013", "stages": ["approach"], "primary": "approach"}
+{"id": "K0016", "stages": ["conflict"], "primary": "conflict"}
+{"id": "K0017", "stages": ["base"], "primary": "base"}
+{"id": "K0018", "stages": ["base"], "primary": "base"}
+{"id": "K0019", "stages": ["td", "base"], "primary": "td"}
+{"id": "K0020", "stages": ["base"], "primary": "base"}
+{"id": "K0021", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0023", "stages": ["online"], "primary": "online"}
+{"id": "K0025", "stages": ["td", "offline"], "primary": "td"}
+{"id": "K0024", "stages": ["online"], "primary": "online"}
+{"id": "K0026", "stages": ["online"], "primary": "online"}
+{"id": "K0022", "stages": ["longterm", "base"], "primary": "longterm"}
+{"id": "K0027", "stages": ["base"], "primary": "base"}
+{"id": "K0028", "stages": ["base"], "primary": "base"}
+{"id": "K0029", "stages": ["online", "offline"], "primary": "online"}
+{"id": "K0030", "stages": ["online"], "primary": "online"}
+{"id": "K0031", "stages": ["online"], "primary": "online"}
+{"id": "K0032", "stages": ["online"], "primary": "online"}
+{"id": "K0033", "stages": ["online", "base"], "primary": "online"}
+{"id": "K0034", "stages": ["online", "offline"], "primary": "online"}
+{"id": "K0035", "stages": ["online"], "primary": "online"}
+{"id": "K0036", "stages": ["online", "offline"], "primary": "online"}
+{"id": "K0037", "stages": ["base"], "primary": "base"}
+{"id": "K0038", "stages": ["online"], "primary": "online"}
+{"id": "K0039", "stages": ["base"], "primary": "base"}
+{"id": "K0040", "stages": ["online", "offline"], "primary": "online"}
+{"id": "K0041", "stages": ["base"], "primary": "base"}
+{"id": "K0042", "stages": ["online"], "primary": "online"}
+{"id": "K0043", "stages": ["online"], "primary": "online"}
+{"id": "K0044", "stages": ["base"], "primary": "base"}
+{"id": "K0046", "stages": ["td", "base"], "primary": "td"}
+{"id": "K0045", "stages": ["conflict", "base"], "primary": "conflict"}
+{"id": "K0047", "stages": ["online"], "primary": "online"}
+{"id": "K0048", "stages": ["online"], "primary": "online"}
+{"id": "K0049", "stages": ["online"], "primary": "online"}
+{"id": "K0050", "stages": ["approach"], "primary": "approach"}
+{"id": "K0052", "stages": ["base"], "primary": "base"}
+{"id": "K0053", "stages": ["base"], "primary": "base"}
+{"id": "K0054", "stages": ["base"], "primary": "base"}
+{"id": "K0055", "stages": ["base"], "primary": "base"}
+{"id": "K0051", "stages": ["base"], "primary": "base"}
+{"id": "K0056", "stages": ["base"], "primary": "base"}
+{"id": "K0057", "stages": ["base"], "primary": "base"}
+{"id": "K0058", "stages": ["td"], "primary": "td"}
+{"id": "K0059", "stages": ["base"], "primary": "base"}
+{"id": "K0060", "stages": ["base"], "primary": "base"}
+{"id": "K0061", "stages": ["base"], "primary": "base"}
+{"id": "K0062", "stages": ["online"], "primary": "online"}
+{"id": "K0063", "stages": ["td", "base"], "primary": "td"}
+{"id": "K0065", "stages": ["offline"], "primary": "offline"}
+{"id": "K0064", "stages": ["offline"], "primary": "offline"}
+{"id": "K0066", "stages": ["td"], "primary": "td"}
+{"id": "K0068", "stages": ["approach"], "primary": "approach"}
+{"id": "K0067", "stages": ["td", "base"], "primary": "td"}
+{"id": "K0006", "stages": ["approach"], "primary": "approach"}
+{"id": "K0069", "stages": ["base"], "primary": "base"}
+{"id": "K0071", "stages": ["connect"], "primary": "connect"}
+{"id": "K0070", "stages": ["approach"], "primary": "approach"}
+{"id": "K0073", "stages": ["base"], "primary": "base"}
+{"id": "K0072", "stages": ["td"], "primary": "td"}
+{"id": "K0074", "stages": ["td"], "primary": "td"}
+{"id": "K0080", "stages": ["base"], "primary": "base"}
+{"id": "K0076", "stages": ["online"], "primary": "online"}
+{"id": "K0078", "stages": ["td"], "primary": "td"}
+{"id": "K0077", "stages": ["base"], "primary": "base"}
+{"id": "K0079", "stages": ["td"], "primary": "td"}
+{"id": "K0075", "stages": ["td"], "primary": "td"}
+{"id": "K0082", "stages": ["base"], "primary": "base"}
+{"id": "K0083", "stages": ["close"], "primary": "close"}
+{"id": "K0085", "stages": ["base"], "primary": "base"}
+{"id": "K0086", "stages": ["offline"], "primary": "offline"}
+{"id": "K0084", "stages": ["base"], "primary": "base"}
+{"id": "K0081", "stages": ["td"], "primary": "td"}
+{"id": "K0088", "stages": ["base"], "primary": "base"}
+{"id": "K0089", "stages": ["conflict"], "primary": "conflict"}
+{"id": "K0087", "stages": ["base"], "primary": "base"}
+{"id": "K0090", "stages": ["td"], "primary": "td"}
+{"id": "K0091", "stages": ["base"], "primary": "base"}
+{"id": "K0092", "stages": ["base"], "primary": "base"}
+{"id": "K0096", "stages": ["base"], "primary": "base"}
+{"id": "K0094", "stages": ["base"], "primary": "base"}
+{"id": "K0097", "stages": ["base"], "primary": "base"}
+{"id": "K0093", "stages": ["base"], "primary": "base"}
+{"id": "K0095", "stages": ["base"], "primary": "base"}
+{"id": "K0098", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0099", "stages": ["td"], "primary": "td"}
+{"id": "K0100", "stages": ["base"], "primary": "base"}
+{"id": "K0102", "stages": ["conflict"], "primary": "conflict"}
+{"id": "K0101", "stages": ["base"], "primary": "base"}
+{"id": "K0104", "stages": ["online"], "primary": "online"}
+{"id": "K0103", "stages": ["conflict"], "primary": "conflict"}
+{"id": "K0105", "stages": ["base"], "primary": "base"}
+{"id": "K0107", "stages": ["online"], "primary": "online"}
+{"id": "K0106", "stages": ["conflict"], "primary": "conflict"}
+{"id": "K0108", "stages": ["base"], "primary": "base"}
+{"id": "K0109", "stages": ["base"], "primary": "base"}
+{"id": "K0110", "stages": ["online", "conflict"], "primary": "online"}
+{"id": "K0111", "stages": ["conflict"], "primary": "conflict"}
+{"id": "K0112", "stages": ["longterm", "base"], "primary": "longterm"}
+{"id": "K0113", "stages": ["base"], "primary": "base"}
+{"id": "K0114", "stages": ["base"], "primary": "base"}
+{"id": "K0115", "stages": ["online", "base"], "primary": "online"}
+{"id": "K0116", "stages": ["online", "offline"], "primary": "online"}
+{"id": "K0117", "stages": ["conflict"], "primary": "conflict"}
+{"id": "K0118", "stages": ["online"], "primary": "online"}
+{"id": "K0119", "stages": ["base"], "primary": "base"}
+{"id": "K0120", "stages": ["td", "base"], "primary": "td"}
+{"id": "K0121", "stages": ["close"], "primary": "close"}
+{"id": "K0122", "stages": ["offline"], "primary": "offline"}
+{"id": "K0127", "stages": ["offline"], "primary": "offline"}
+{"id": "K0126", "stages": ["base"], "primary": "base"}
+{"id": "K0124", "stages": ["td"], "primary": "td"}
+{"id": "K0128", "stages": ["base"], "primary": "base"}
+{"id": "K0125", "stages": ["base"], "primary": "base"}
+{"id": "K0123", "stages": ["online"], "primary": "online"}
+{"id": "K0130", "stages": ["base"], "primary": "base"}
+{"id": "K0131", "stages": ["base"], "primary": "base"}
+{"id": "K0129", "stages": ["td"], "primary": "td"}
+{"id": "K0133", "stages": ["approach"], "primary": "approach"}
+{"id": "K0132", "stages": ["td"], "primary": "td"}
+{"id": "K0134", "stages": ["base"], "primary": "base"}
+{"id": "K0137", "stages": ["base"], "primary": "base"}
+{"id": "K0135", "stages": ["base"], "primary": "base"}
+{"id": "K0136", "stages": ["base"], "primary": "base"}
+{"id": "K0138", "stages": ["base"], "primary": "base"}
+{"id": "K0139", "stages": ["online"], "primary": "online"}
+{"id": "K0140", "stages": ["online"], "primary": "online"}
+{"id": "K0142", "stages": ["online", "offline"], "primary": "online"}
+{"id": "K0143", "stages": ["recover"], "primary": "recover"}
+{"id": "K0141", "stages": ["online"], "primary": "online"}
+{"id": "K0144", "stages": ["base"], "primary": "base"}
+{"id": "K0145", "stages": ["td"], "primary": "td"}
+{"id": "K0146", "stages": ["online", "base"], "primary": "online"}
+{"id": "K0148", "stages": ["base"], "primary": "base"}
+{"id": "K0147", "stages": ["base"], "primary": "base"}
+{"id": "K0149", "stages": ["base"], "primary": "base"}
+{"id": "K0150", "stages": ["base"], "primary": "base"}
+{"id": "K0151", "stages": ["base"], "primary": "base"}
+{"id": "K0153", "stages": ["base"], "primary": "base"}
+{"id": "K0152", "stages": ["longterm", "base"], "primary": "longterm"}
+{"id": "K0156", "stages": ["base"], "primary": "base"}
+{"id": "K0154", "stages": ["base"], "primary": "base"}
+{"id": "K0155", "stages": ["base"], "primary": "base"}
+{"id": "K0157", "stages": ["base", "approach"], "primary": "base"}
+{"id": "K0158", "stages": ["base", "recover"], "primary": "base"}
+{"id": "K0159", "stages": ["base", "longterm"], "primary": "base"}
+{"id": "K0160", "stages": ["base"], "primary": "base"}
+{"id": "K0161", "stages": ["base", "approach"], "primary": "base"}
+{"id": "K0162", "stages": ["base"], "primary": "base"}
+{"id": "K0163", "stages": ["base"], "primary": "base"}
+{"id": "K0165", "stages": ["online", "base"], "primary": "online"}
+{"id": "K0164", "stages": ["offline", "td"], "primary": "offline"}
+{"id": "K0168", "stages": ["recover"], "primary": "recover"}
+{"id": "K0166", "stages": ["td"], "primary": "td"}
+{"id": "K0169", "stages": ["offline"], "primary": "offline"}
+{"id": "K0170", "stages": ["offline"], "primary": "offline"}
+{"id": "K0171", "stages": ["offline"], "primary": "offline"}
+{"id": "K0172", "stages": ["close"], "primary": "close"}
+{"id": "K0173", "stages": ["close"], "primary": "close"}
+{"id": "K0174", "stages": ["base"], "primary": "base"}
+{"id": "K0175", "stages": ["td", "recover"], "primary": "td"}
+{"id": "K0176", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0177", "stages": ["connect", "online"], "primary": "connect"}
+{"id": "K0178", "stages": ["base"], "primary": "base"}
+{"id": "K0179", "stages": ["online"], "primary": "online"}
+{"id": "K0180", "stages": ["offline"], "primary": "offline"}
+{"id": "K0181", "stages": ["conflict"], "primary": "conflict"}
+{"id": "K0182", "stages": ["base", "offline"], "primary": "base"}
+{"id": "K0183", "stages": ["td"], "primary": "td"}
+{"id": "K0184", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0185", "stages": ["close", "base"], "primary": "close"}
+{"id": "K0186", "stages": ["online", "close"], "primary": "online"}
+{"id": "K0187", "stages": ["offline"], "primary": "offline"}
+{"id": "K0188", "stages": ["conflict"], "primary": "conflict"}
+{"id": "K0189", "stages": ["offline"], "primary": "offline"}
+{"id": "K0190", "stages": ["offline", "td"], "primary": "offline"}
+{"id": "K0192", "stages": ["approach"], "primary": "approach"}
+{"id": "K0195", "stages": ["base"], "primary": "base"}
+{"id": "K0196", "stages": ["conflict"], "primary": "conflict"}
+{"id": "K0197", "stages": ["base"], "primary": "base"}
+{"id": "K0198", "stages": ["base"], "primary": "base"}
+{"id": "K0199", "stages": ["offline"], "primary": "offline"}
+{"id": "K0200", "stages": ["conflict", "base"], "primary": "conflict"}
+{"id": "K0201", "stages": ["conflict"], "primary": "conflict"}
+{"id": "K0202", "stages": ["base", "offline"], "primary": "base"}
+{"id": "K0203", "stages": ["base", "online"], "primary": "base"}
+{"id": "K0204", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0205", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0206", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0207", "stages": ["base"], "primary": "base"}
+{"id": "K0208", "stages": ["base"], "primary": "base"}
+{"id": "K0209", "stages": ["online"], "primary": "online"}
+{"id": "K0210", "stages": ["longterm", "base"], "primary": "longterm"}
+{"id": "K0211", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0212", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0213", "stages": ["connect"], "primary": "connect"}
+{"id": "K0214", "stages": ["base"], "primary": "base"}
+{"id": "K0215", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0216", "stages": ["base"], "primary": "base"}
+{"id": "K0217", "stages": ["offline", "base"], "primary": "offline"}
+{"id": "K0218", "stages": ["conflict", "online"], "primary": "conflict"}
+{"id": "K0219", "stages": ["online"], "primary": "online"}
+{"id": "K0220", "stages": ["close"], "primary": "close"}
+{"id": "K0221", "stages": ["online", "base"], "primary": "online"}
+{"id": "K0222", "stages": ["online"], "primary": "online"}
+{"id": "K0223", "stages": ["approach"], "primary": "approach"}
+{"id": "K0224", "stages": ["approach"], "primary": "approach"}
+{"id": "K0225", "stages": ["base", "offline"], "primary": "base"}
+{"id": "K0226", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0227", "stages": ["offline"], "primary": "offline"}
+{"id": "K0228", "stages": ["base"], "primary": "base"}
+{"id": "K0229", "stages": ["connect"], "primary": "connect"}
+{"id": "K0230", "stages": ["approach"], "primary": "approach"}
+{"id": "K0231", "stages": ["approach"], "primary": "approach"}
+{"id": "K0232", "stages": ["td"], "primary": "td"}
+{"id": "K0233", "stages": ["base"], "primary": "base"}
+{"id": "K0234", "stages": ["online"], "primary": "online"}
+{"id": "K0235", "stages": ["base"], "primary": "base"}
+{"id": "K0236", "stages": ["base"], "primary": "base"}
+{"id": "K0237", "stages": ["offline", "base"], "primary": "offline"}
+{"id": "K0238", "stages": ["td", "base"], "primary": "td"}
+{"id": "K0239", "stages": ["td"], "primary": "td"}
+{"id": "K0240", "stages": ["offline"], "primary": "offline"}
+{"id": "K0241", "stages": ["online", "base"], "primary": "online"}
+{"id": "K0242", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0243", "stages": ["base"], "primary": "base"}
+{"id": "K0244", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0245", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0246", "stages": ["offline"], "primary": "offline"}
+{"id": "K0247", "stages": ["base"], "primary": "base"}
+{"id": "K0248", "stages": ["connect"], "primary": "connect"}
+{"id": "K0249", "stages": ["online"], "primary": "online"}
+{"id": "K0250", "stages": ["offline", "base"], "primary": "offline"}
+{"id": "K0251", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0252", "stages": ["connect", "online"], "primary": "connect"}
+{"id": "K0253", "stages": ["td"], "primary": "td"}
+{"id": "K0254", "stages": ["base", "offline"], "primary": "base"}
+{"id": "K0255", "stages": ["online", "base"], "primary": "online"}
+{"id": "K0256", "stages": ["base"], "primary": "base"}
+{"id": "K0257", "stages": ["conflict"], "primary": "conflict"}
+{"id": "K0258", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0259", "stages": ["offline", "base"], "primary": "offline"}
+{"id": "K0260", "stages": ["td"], "primary": "td"}
+{"id": "K0261", "stages": ["td"], "primary": "td"}
+{"id": "K0262", "stages": ["recover"], "primary": "recover"}
+{"id": "K0263", "stages": ["base"], "primary": "base"}
+{"id": "K0264", "stages": ["base", "td"], "primary": "base"}
+{"id": "K0265", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0266", "stages": ["connect", "base"], "primary": "connect"}
+{"id": "K0267", "stages": ["online", "connect"], "primary": "online"}
+{"id": "K0268", "stages": ["base", "longterm"], "primary": "base"}
+{"id": "K0269", "stages": ["offline"], "primary": "offline"}
+{"id": "K0270", "stages": ["base"], "primary": "base"}
+{"id": "K0271", "stages": ["base", "offline"], "primary": "base"}
+{"id": "K0272", "stages": ["td"], "primary": "td"}
+{"id": "K0273", "stages": ["td"], "primary": "td"}
+{"id": "K0274", "stages": ["td"], "primary": "td"}
+{"id": "K0275", "stages": ["base"], "primary": "base"}
+{"id": "K0276", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0277", "stages": ["online", "connect"], "primary": "online"}
+{"id": "K0278", "stages": ["close", "td"], "primary": "close"}
+{"id": "K0279", "stages": ["longterm", "td"], "primary": "longterm"}
+{"id": "K0280", "stages": ["td"], "primary": "td"}
+{"id": "K0281", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0282", "stages": ["offline", "base"], "primary": "offline"}
+{"id": "K0283", "stages": ["td"], "primary": "td"}
+{"id": "K0284", "stages": ["base", "td"], "primary": "base"}
+{"id": "K0285", "stages": ["td"], "primary": "td"}
+{"id": "K0286", "stages": ["offline"], "primary": "offline"}
+{"id": "K0287", "stages": ["td"], "primary": "td"}
+{"id": "K0288", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0289", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0290", "stages": ["base", "longterm"], "primary": "base"}
+{"id": "K0291", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0292", "stages": ["approach"], "primary": "approach"}
+{"id": "K0293", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0294", "stages": ["close"], "primary": "close"}
+{"id": "K0295", "stages": ["recover"], "primary": "recover"}
+{"id": "K0296", "stages": ["offline", "close"], "primary": "offline"}
+{"id": "K0297", "stages": ["close"], "primary": "close"}
+{"id": "K0298", "stages": ["offline"], "primary": "offline"}
+{"id": "K0299", "stages": ["offline"], "primary": "offline"}
+{"id": "K0300", "stages": ["base"], "primary": "base"}
+{"id": "K0301", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0302", "stages": ["base"], "primary": "base"}
+{"id": "K0303", "stages": ["td"], "primary": "td"}
+{"id": "K0304", "stages": ["online", "base"], "primary": "online"}
+{"id": "K0305", "stages": ["close"], "primary": "close"}
+{"id": "K0306", "stages": ["base"], "primary": "base"}
+{"id": "K0307", "stages": ["base"], "primary": "base"}
+{"id": "K0308", "stages": ["online", "base"], "primary": "online"}
+{"id": "K0309", "stages": ["td"], "primary": "td"}
+{"id": "K0310", "stages": ["close"], "primary": "close"}
+{"id": "K0311", "stages": ["approach"], "primary": "approach"}
+{"id": "K0312", "stages": ["online"], "primary": "online"}
+{"id": "K0313", "stages": ["base"], "primary": "base"}
+{"id": "K0314", "stages": ["connect"], "primary": "connect"}
+{"id": "K0315", "stages": ["td"], "primary": "td"}
+{"id": "K0316", "stages": ["offline"], "primary": "offline"}
+{"id": "K0317", "stages": ["td"], "primary": "td"}
+{"id": "K0318", "stages": ["td"], "primary": "td"}
+{"id": "K0319", "stages": ["td"], "primary": "td"}
+{"id": "K0320", "stages": ["td", "offline"], "primary": "td"}
+{"id": "K0321", "stages": ["offline", "base"], "primary": "offline"}
+{"id": "K0322", "stages": ["connect"], "primary": "connect"}
+{"id": "K0323", "stages": ["connect"], "primary": "connect"}
+{"id": "K0324", "stages": ["close"], "primary": "close"}
+{"id": "K0325", "stages": ["close"], "primary": "close"}
+{"id": "K0326", "stages": ["online"], "primary": "online"}
+{"id": "K0327", "stages": ["td"], "primary": "td"}
+{"id": "K0328", "stages": ["td"], "primary": "td"}
+{"id": "K0329", "stages": ["td"], "primary": "td"}
+{"id": "K0330", "stages": ["base"], "primary": "base"}
+{"id": "K0331", "stages": ["base"], "primary": "base"}
+{"id": "K0332", "stages": ["base"], "primary": "base"}
+{"id": "K0333", "stages": ["online"], "primary": "online"}
+{"id": "K0334", "stages": ["online"], "primary": "online"}
+{"id": "K0335", "stages": ["online"], "primary": "online"}
+{"id": "K0336", "stages": ["base"], "primary": "base"}
+{"id": "K0337", "stages": ["online"], "primary": "online"}
+{"id": "K0338", "stages": ["td"], "primary": "td"}
+{"id": "K0339", "stages": ["td"], "primary": "td"}
+{"id": "K0340", "stages": ["connect", "online"], "primary": "connect"}
+{"id": "K0341", "stages": ["offline"], "primary": "offline"}
+{"id": "K0342", "stages": ["offline", "base"], "primary": "offline"}
+{"id": "K0343", "stages": ["close", "td"], "primary": "close"}
+{"id": "K0344", "stages": ["connect", "online"], "primary": "connect"}
+{"id": "K0345", "stages": ["connect"], "primary": "connect"}
+{"id": "K0346", "stages": ["base"], "primary": "base"}
+{"id": "K0347", "stages": ["base", "online"], "primary": "base"}
+{"id": "K0348", "stages": ["base"], "primary": "base"}
+{"id": "K0349", "stages": ["offline", "close"], "primary": "offline"}
+{"id": "K0350", "stages": ["close"], "primary": "close"}
+{"id": "K0351", "stages": ["base"], "primary": "base"}
+{"id": "K0352", "stages": ["connect", "online"], "primary": "connect"}
+{"id": "K0353", "stages": ["base"], "primary": "base"}
+{"id": "K0354", "stages": ["base"], "primary": "base"}
+{"id": "K0355", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0356", "stages": ["offline"], "primary": "offline"}
+{"id": "K0357", "stages": ["offline", "base"], "primary": "offline"}
+{"id": "K0358", "stages": ["base"], "primary": "base"}
+{"id": "K0359", "stages": ["base"], "primary": "base"}
+{"id": "K0360", "stages": ["base", "offline"], "primary": "base"}
+{"id": "K0361", "stages": ["offline"], "primary": "offline"}
+{"id": "K0362", "stages": ["offline", "td"], "primary": "offline"}
+{"id": "K0363", "stages": ["td"], "primary": "td"}
+{"id": "K0364", "stages": ["td", "base"], "primary": "td"}
+{"id": "K0365", "stages": ["td"], "primary": "td"}
+{"id": "K0366", "stages": ["td"], "primary": "td"}
+{"id": "K0367", "stages": ["base"], "primary": "base"}
+{"id": "K0368", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0369", "stages": ["online", "base"], "primary": "online"}
+{"id": "K0370", "stages": ["td"], "primary": "td"}
+{"id": "K0371", "stages": ["td", "base"], "primary": "td"}
+{"id": "K0372", "stages": ["td", "recover"], "primary": "td"}
+{"id": "K0373", "stages": ["td"], "primary": "td"}
+{"id": "K0374", "stages": ["offline"], "primary": "offline"}
+{"id": "K0375", "stages": ["td"], "primary": "td"}
+{"id": "K0376", "stages": ["base"], "primary": "base"}
+{"id": "K0377", "stages": ["base"], "primary": "base"}
+{"id": "K0378", "stages": ["base"], "primary": "base"}
+{"id": "K0379", "stages": ["online", "base"], "primary": "online"}
+{"id": "K0380", "stages": ["online", "base"], "primary": "online"}
+{"id": "K0381", "stages": ["td"], "primary": "td"}
+{"id": "K0382", "stages": ["online", "base"], "primary": "online"}
+{"id": "K0383", "stages": ["online"], "primary": "online"}
+{"id": "K0384", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0385", "stages": ["base", "longterm"], "primary": "base"}
+{"id": "K0386", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0387", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0388", "stages": ["offline"], "primary": "offline"}
+{"id": "K0389", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0390", "stages": ["base", "offline"], "primary": "base"}
+{"id": "K0391", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0392", "stages": ["offline", "base"], "primary": "offline"}
+{"id": "K0393", "stages": ["online"], "primary": "online"}
+{"id": "K0394", "stages": ["td"], "primary": "td"}
+{"id": "K0395", "stages": ["td"], "primary": "td"}
+{"id": "K0396", "stages": ["base", "close"], "primary": "base"}
+{"id": "K0397", "stages": ["base"], "primary": "base"}
+{"id": "K0398", "stages": ["offline"], "primary": "offline"}
+{"id": "K0399", "stages": ["td"], "primary": "td"}
+{"id": "K0400", "stages": ["base"], "primary": "base"}
+{"id": "K0401", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0402", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0403", "stages": ["offline"], "primary": "offline"}
+{"id": "K0404", "stages": ["offline"], "primary": "offline"}
+{"id": "K0405", "stages": ["approach"], "primary": "approach"}
+{"id": "K0406", "stages": ["td"], "primary": "td"}
+{"id": "K0407", "stages": ["td"], "primary": "td"}
+{"id": "K0408", "stages": ["td"], "primary": "td"}
+{"id": "K0409", "stages": ["td", "base"], "primary": "td"}
+{"id": "K0410", "stages": ["connect", "online"], "primary": "connect"}
+{"id": "K0411", "stages": ["base"], "primary": "base"}
+{"id": "K0412", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0413", "stages": ["online"], "primary": "online"}
+{"id": "K0414", "stages": ["offline", "base"], "primary": "offline"}
+{"id": "K0415", "stages": ["offline"], "primary": "offline"}
+{"id": "K0416", "stages": ["base"], "primary": "base"}
+{"id": "K0417", "stages": ["base", "offline"], "primary": "base"}
+{"id": "K0418", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0419", "stages": ["td"], "primary": "td"}
+{"id": "K0420", "stages": ["offline"], "primary": "offline"}
+{"id": "K0421", "stages": ["offline"], "primary": "offline"}
+{"id": "K0422", "stages": ["base"], "primary": "base"}
+{"id": "K0423", "stages": ["base"], "primary": "base"}
+{"id": "K0424", "stages": ["approach"], "primary": "approach"}
+{"id": "K0425", "stages": ["base"], "primary": "base"}
+{"id": "K0426", "stages": ["base"], "primary": "base"}
+{"id": "K0427", "stages": ["base"], "primary": "base"}
+{"id": "K0428", "stages": ["approach"], "primary": "approach"}
+{"id": "K0429", "stages": ["offline", "base"], "primary": "offline"}
+{"id": "K0430", "stages": ["td"], "primary": "td"}
+{"id": "K0431", "stages": ["offline"], "primary": "offline"}
+{"id": "K0432", "stages": ["base"], "primary": "base"}
+{"id": "K0433", "stages": ["base"], "primary": "base"}
+{"id": "K0434", "stages": ["connect"], "primary": "connect"}
+{"id": "K0435", "stages": ["online", "base"], "primary": "online"}
+{"id": "K0436", "stages": ["connect"], "primary": "connect"}
+{"id": "K0437", "stages": ["base"], "primary": "base"}
+{"id": "K0438", "stages": ["online", "base"], "primary": "online"}
+{"id": "K0439", "stages": ["connect"], "primary": "connect"}
+{"id": "K0440", "stages": ["base"], "primary": "base"}
+{"id": "K0441", "stages": ["base"], "primary": "base"}
+{"id": "K0442", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0443", "stages": ["conflict"], "primary": "conflict"}
+{"id": "K0444", "stages": ["base"], "primary": "base"}
+{"id": "K0445", "stages": ["base"], "primary": "base"}
+{"id": "K0446", "stages": ["base"], "primary": "base"}
+{"id": "K0447", "stages": ["online"], "primary": "online"}
+{"id": "K0448", "stages": ["td"], "primary": "td"}
+{"id": "K0449", "stages": ["online", "base"], "primary": "online"}
+{"id": "K0450", "stages": ["td"], "primary": "td"}
+{"id": "K0451", "stages": ["td"], "primary": "td"}
+{"id": "K0452", "stages": ["offline", "base"], "primary": "offline"}
+{"id": "K0453", "stages": ["td"], "primary": "td"}
+{"id": "K0454", "stages": ["base"], "primary": "base"}
+{"id": "K0455", "stages": ["base"], "primary": "base"}
+{"id": "K0456", "stages": ["td"], "primary": "td"}
+{"id": "K0457", "stages": ["online", "connect"], "primary": "online"}
+{"id": "K0458", "stages": ["base"], "primary": "base"}
+{"id": "K0459", "stages": ["base"], "primary": "base"}
+{"id": "K0460", "stages": ["base"], "primary": "base"}
+{"id": "K0461", "stages": ["online"], "primary": "online"}
+{"id": "K0462", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0463", "stages": ["td", "base"], "primary": "td"}
+{"id": "K0464", "stages": ["td"], "primary": "td"}
+{"id": "K0465", "stages": ["online"], "primary": "online"}
+{"id": "K0466", "stages": ["connect"], "primary": "connect"}
+{"id": "K0467", "stages": ["connect"], "primary": "connect"}
+{"id": "K0468", "stages": ["online", "connect"], "primary": "online"}
+{"id": "K0469", "stages": ["base"], "primary": "base"}
+{"id": "K0470", "stages": ["base"], "primary": "base"}
+{"id": "K0471", "stages": ["offline"], "primary": "offline"}
+{"id": "K0472", "stages": ["connect"], "primary": "connect"}
+{"id": "K0473", "stages": ["online"], "primary": "online"}
+{"id": "K0474", "stages": ["base"], "primary": "base"}
+{"id": "K0475", "stages": ["base"], "primary": "base"}
+{"id": "K0476", "stages": ["online"], "primary": "online"}
+{"id": "K0477", "stages": ["connect", "online"], "primary": "connect"}
+{"id": "K0478", "stages": ["td"], "primary": "td"}
+{"id": "K0479", "stages": ["online", "base"], "primary": "online"}
+{"id": "K0480", "stages": ["approach"], "primary": "approach"}
+{"id": "K0481", "stages": ["approach"], "primary": "approach"}
+{"id": "K0482", "stages": ["online"], "primary": "online"}
+{"id": "K0483", "stages": ["online", "base"], "primary": "online"}
+{"id": "K0484", "stages": ["close"], "primary": "close"}
+{"id": "K0485", "stages": ["approach"], "primary": "approach"}
+{"id": "K0486", "stages": ["connect"], "primary": "connect"}
+{"id": "K0487", "stages": ["online"], "primary": "online"}
+{"id": "K0488", "stages": ["offline"], "primary": "offline"}
+{"id": "K0489", "stages": ["online"], "primary": "online"}
+{"id": "K0490", "stages": ["online", "recover"], "primary": "online"}
+{"id": "K0491", "stages": ["approach", "connect"], "primary": "approach"}
+{"id": "K0492", "stages": ["td"], "primary": "td"}
+{"id": "K0493", "stages": ["base", "offline"], "primary": "base"}
+{"id": "K0494", "stages": ["offline"], "primary": "offline"}
+{"id": "K0495", "stages": ["base", "offline"], "primary": "base"}
+{"id": "K0496", "stages": ["approach"], "primary": "approach"}
+{"id": "K0497", "stages": ["base"], "primary": "base"}
+{"id": "K0498", "stages": ["connect", "online"], "primary": "connect"}
+{"id": "K0499", "stages": ["td"], "primary": "td"}
+{"id": "K0500", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0501", "stages": ["approach"], "primary": "approach"}
+{"id": "K0502", "stages": ["base"], "primary": "base"}
+{"id": "K0503", "stages": ["base"], "primary": "base"}
+{"id": "K0504", "stages": ["connect", "online"], "primary": "connect"}
+{"id": "K0505", "stages": ["offline", "td"], "primary": "offline"}
+{"id": "K0506", "stages": ["approach"], "primary": "approach"}
+{"id": "K0507", "stages": ["approach"], "primary": "approach"}
+{"id": "K0508", "stages": ["online", "base"], "primary": "online"}
+{"id": "K0509", "stages": ["approach"], "primary": "approach"}
+{"id": "K0510", "stages": ["offline"], "primary": "offline"}
+{"id": "K0511", "stages": ["offline"], "primary": "offline"}
+{"id": "K0512", "stages": ["approach"], "primary": "approach"}
+{"id": "K0513", "stages": ["td"], "primary": "td"}
+{"id": "K0514", "stages": ["td"], "primary": "td"}
+{"id": "K0515", "stages": ["offline"], "primary": "offline"}
+{"id": "K0516", "stages": ["close"], "primary": "close"}
+{"id": "K0517", "stages": ["offline"], "primary": "offline"}
+{"id": "K0518", "stages": ["offline"], "primary": "offline"}
+{"id": "K0519", "stages": ["online", "base"], "primary": "online"}
+{"id": "K0520", "stages": ["base"], "primary": "base"}
+{"id": "K0521", "stages": ["offline", "base"], "primary": "offline"}
+{"id": "K0522", "stages": ["base"], "primary": "base"}
+{"id": "K0523", "stages": ["base"], "primary": "base"}
+{"id": "K0524", "stages": ["offline"], "primary": "offline"}
+{"id": "K0525", "stages": ["base", "approach"], "primary": "base"}
+{"id": "K0526", "stages": ["offline"], "primary": "offline"}
+{"id": "K0527", "stages": ["approach"], "primary": "approach"}
+{"id": "K0528", "stages": ["td"], "primary": "td"}
+{"id": "K0529", "stages": ["td"], "primary": "td"}
+{"id": "K0530", "stages": ["online", "base"], "primary": "online"}
+{"id": "K0531", "stages": ["offline", "online"], "primary": "offline"}
+{"id": "K0532", "stages": ["offline", "td"], "primary": "offline"}
+{"id": "K0533", "stages": ["close"], "primary": "close"}
+{"id": "K0534", "stages": ["online", "offline"], "primary": "online"}
+{"id": "K0535", "stages": ["connect"], "primary": "connect"}
+{"id": "K0536", "stages": ["online"], "primary": "online"}
+{"id": "K0537", "stages": ["base"], "primary": "base"}
+{"id": "K0538", "stages": ["approach"], "primary": "approach"}
+{"id": "K0539", "stages": ["approach"], "primary": "approach"}
+{"id": "K0540", "stages": ["approach"], "primary": "approach"}
+{"id": "K0541", "stages": ["base", "offline"], "primary": "base"}
+{"id": "K0542", "stages": ["base"], "primary": "base"}
+{"id": "K0543", "stages": ["base"], "primary": "base"}
+{"id": "K0544", "stages": ["approach"], "primary": "approach"}
+{"id": "K0545", "stages": ["approach"], "primary": "approach"}
+{"id": "K0546", "stages": ["close"], "primary": "close"}
+{"id": "K0547", "stages": ["connect"], "primary": "connect"}
+{"id": "K0548", "stages": ["base"], "primary": "base"}
+{"id": "K0549", "stages": ["online"], "primary": "online"}
+{"id": "K0550", "stages": ["approach"], "primary": "approach"}
+{"id": "K0551", "stages": ["offline"], "primary": "offline"}
+{"id": "K0552", "stages": ["approach"], "primary": "approach"}
+{"id": "K0553", "stages": ["approach"], "primary": "approach"}
+{"id": "K0554", "stages": ["offline"], "primary": "offline"}
+{"id": "K0555", "stages": ["online", "connect"], "primary": "online"}
+{"id": "K0556", "stages": ["base"], "primary": "base"}
+{"id": "K0557", "stages": ["base"], "primary": "base"}
+{"id": "K0558", "stages": ["base", "approach"], "primary": "base"}
+{"id": "K0559", "stages": ["approach"], "primary": "approach"}
+{"id": "K0560", "stages": ["online"], "primary": "online"}
+{"id": "K0561", "stages": ["approach"], "primary": "approach"}
+{"id": "K0562", "stages": ["base"], "primary": "base"}
+{"id": "K0563", "stages": ["connect"], "primary": "connect"}
+{"id": "K0564", "stages": ["connect", "online", "offline"], "primary": "connect"}
+{"id": "K0565", "stages": ["base", "offline"], "primary": "base"}
+{"id": "K0566", "stages": ["td"], "primary": "td"}
+{"id": "K0567", "stages": ["approach"], "primary": "approach"}
+{"id": "K0568", "stages": ["approach"], "primary": "approach"}
+{"id": "K0569", "stages": ["approach"], "primary": "approach"}
+{"id": "K0570", "stages": ["approach"], "primary": "approach"}
+{"id": "K0571", "stages": ["base"], "primary": "base"}
+{"id": "K0572", "stages": ["offline"], "primary": "offline"}
+{"id": "K0573", "stages": ["recover", "close"], "primary": "recover"}
+{"id": "K0574", "stages": ["online", "base"], "primary": "online"}
+{"id": "K0575", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0576", "stages": ["connect", "offline"], "primary": "connect"}
+{"id": "K0577", "stages": ["base", "offline"], "primary": "base"}
+{"id": "K0578", "stages": ["approach"], "primary": "approach"}
+{"id": "K0579", "stages": ["connect"], "primary": "connect"}
+{"id": "K0580", "stages": ["approach"], "primary": "approach"}
+{"id": "K0581", "stages": ["approach"], "primary": "approach"}
+{"id": "K0582", "stages": ["approach"], "primary": "approach"}
+{"id": "K0583", "stages": ["online"], "primary": "online"}
+{"id": "K0584", "stages": ["approach"], "primary": "approach"}
+{"id": "K0585", "stages": ["base"], "primary": "base"}
+{"id": "K0586", "stages": ["approach"], "primary": "approach"}
+{"id": "K0587", "stages": ["approach"], "primary": "approach"}
+{"id": "K0588", "stages": ["online", "base"], "primary": "online"}
+{"id": "K0589", "stages": ["close", "longterm"], "primary": "close"}
+{"id": "K0590", "stages": ["offline"], "primary": "offline"}
+{"id": "K0591", "stages": ["connect", "online"], "primary": "connect"}
+{"id": "K0592", "stages": ["td"], "primary": "td"}
+{"id": "K0593", "stages": ["offline"], "primary": "offline"}
+{"id": "K0594", "stages": ["approach"], "primary": "approach"}
+{"id": "K0595", "stages": ["base"], "primary": "base"}
+{"id": "K0596", "stages": ["approach"], "primary": "approach"}
+{"id": "K0597", "stages": ["close"], "primary": "close"}
+{"id": "K0598", "stages": ["offline"], "primary": "offline"}
+{"id": "K0599", "stages": ["base"], "primary": "base"}
+{"id": "K0600", "stages": ["connect"], "primary": "connect"}
+{"id": "K0601", "stages": ["base"], "primary": "base"}
+{"id": "K0602", "stages": ["td"], "primary": "td"}
+{"id": "K0603", "stages": ["base"], "primary": "base"}
+{"id": "K0604", "stages": ["offline"], "primary": "offline"}
+{"id": "K0605", "stages": ["online"], "primary": "online"}
+{"id": "K0606", "stages": ["online"], "primary": "online"}
+{"id": "K0607", "stages": ["offline", "base"], "primary": "offline"}
+{"id": "K0608", "stages": ["offline", "close"], "primary": "offline"}
+{"id": "K0609", "stages": ["approach"], "primary": "approach"}
+{"id": "K0610", "stages": ["connect"], "primary": "connect"}
+{"id": "K0611", "stages": ["base", "online"], "primary": "base"}
+{"id": "K0612", "stages": ["online"], "primary": "online"}
+{"id": "K0613", "stages": ["connect"], "primary": "connect"}
+{"id": "K0614", "stages": ["offline"], "primary": "offline"}
+{"id": "K0615", "stages": ["td"], "primary": "td"}
+{"id": "K0616", "stages": ["close"], "primary": "close"}
+{"id": "K0617", "stages": ["td"], "primary": "td"}
+{"id": "K0618", "stages": ["base"], "primary": "base"}
+{"id": "K0619", "stages": ["base"], "primary": "base"}
+{"id": "K0620", "stages": ["base"], "primary": "base"}
+{"id": "K0621", "stages": ["approach"], "primary": "approach"}
+{"id": "K0622", "stages": ["approach"], "primary": "approach"}
+{"id": "K0623", "stages": ["approach"], "primary": "approach"}
+{"id": "K0624", "stages": ["base"], "primary": "base"}
+{"id": "K0625", "stages": ["online"], "primary": "online"}
+{"id": "K0626", "stages": ["approach", "online"], "primary": "approach"}
+{"id": "K0627", "stages": ["base"], "primary": "base"}
+{"id": "K0628", "stages": ["td"], "primary": "td"}
+{"id": "K0629", "stages": ["offline"], "primary": "offline"}
+{"id": "K0630", "stages": ["base"], "primary": "base"}
+{"id": "K0631", "stages": ["base"], "primary": "base"}
+{"id": "K0632", "stages": ["offline"], "primary": "offline"}
+{"id": "K0633", "stages": ["offline", "base"], "primary": "offline"}
+{"id": "K0634", "stages": ["offline"], "primary": "offline"}
+{"id": "K0635", "stages": ["online"], "primary": "online"}
+{"id": "K0636", "stages": ["td"], "primary": "td"}
+{"id": "K0637", "stages": ["online"], "primary": "online"}
+{"id": "K0638", "stages": ["offline", "close"], "primary": "offline"}
+{"id": "K0639", "stages": ["approach"], "primary": "approach"}
+{"id": "K0640", "stages": ["td"], "primary": "td"}
+{"id": "K0641", "stages": ["td"], "primary": "td"}
+{"id": "K0642", "stages": ["approach", "connect"], "primary": "approach"}
+{"id": "K0643", "stages": ["connect", "td"], "primary": "connect"}
+{"id": "K0644", "stages": ["td"], "primary": "td"}
+{"id": "K0645", "stages": ["offline", "longterm"], "primary": "offline"}
+{"id": "K0646", "stages": ["base", "offline"], "primary": "base"}
+{"id": "K0647", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0648", "stages": ["base", "offline"], "primary": "base"}
+{"id": "K0649", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0650", "stages": ["offline"], "primary": "offline"}
+{"id": "K0651", "stages": ["td", "base"], "primary": "td"}
+{"id": "K0652", "stages": ["td"], "primary": "td"}
+{"id": "K0653", "stages": ["td", "recover"], "primary": "td"}
+{"id": "K0654", "stages": ["td"], "primary": "td"}
+{"id": "K0655", "stages": ["offline"], "primary": "offline"}
+{"id": "K0656", "stages": ["connect"], "primary": "connect"}
+{"id": "K0657", "stages": ["offline"], "primary": "offline"}
+{"id": "K0658", "stages": ["offline"], "primary": "offline"}
+{"id": "K0659", "stages": ["offline"], "primary": "offline"}
+{"id": "K0660", "stages": ["offline", "base"], "primary": "offline"}
+{"id": "K0661", "stages": ["online"], "primary": "online"}
+{"id": "K0662", "stages": ["td"], "primary": "td"}
+{"id": "K0663", "stages": ["td", "recover"], "primary": "td"}
+{"id": "K0664", "stages": ["online"], "primary": "online"}
+{"id": "K0665", "stages": ["offline"], "primary": "offline"}
+{"id": "K0666", "stages": ["base"], "primary": "base"}
+{"id": "K0667", "stages": ["offline"], "primary": "offline"}
+{"id": "K0668", "stages": ["base"], "primary": "base"}
+{"id": "K0669", "stages": ["offline"], "primary": "offline"}
+{"id": "K0670", "stages": ["offline", "online"], "primary": "offline"}
+{"id": "K0671", "stages": ["base"], "primary": "base"}
+{"id": "K0672", "stages": ["base"], "primary": "base"}
+{"id": "K0673", "stages": ["base"], "primary": "base"}
+{"id": "K0674", "stages": ["base"], "primary": "base"}
+{"id": "K0675", "stages": ["close", "offline"], "primary": "close"}
+{"id": "K0676", "stages": ["offline", "base"], "primary": "offline"}
+{"id": "K0677", "stages": ["offline"], "primary": "offline"}
+{"id": "K0678", "stages": ["base"], "primary": "base"}
+{"id": "K0679", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0680", "stages": ["offline"], "primary": "offline"}
+{"id": "K0681", "stages": ["recover", "base"], "primary": "recover"}
+{"id": "K0682", "stages": ["offline"], "primary": "offline"}
+{"id": "K0683", "stages": ["offline"], "primary": "offline"}
+{"id": "K0684", "stages": ["offline"], "primary": "offline"}
+{"id": "K0685", "stages": ["offline"], "primary": "offline"}
+{"id": "K0686", "stages": ["offline"], "primary": "offline"}
+{"id": "K0687", "stages": ["offline"], "primary": "offline"}
+{"id": "K0688", "stages": ["offline"], "primary": "offline"}
+{"id": "K0689", "stages": ["online", "connect"], "primary": "online"}
+{"id": "K0690", "stages": ["td", "base"], "primary": "td"}
+{"id": "K0691", "stages": ["offline", "base"], "primary": "offline"}
+{"id": "K0692", "stages": ["base", "offline"], "primary": "base"}
+{"id": "K0693", "stages": ["online"], "primary": "online"}
+{"id": "K0694", "stages": ["approach"], "primary": "approach"}
+{"id": "K0695", "stages": ["offline"], "primary": "offline"}
+{"id": "K0696", "stages": ["td"], "primary": "td"}
+{"id": "K0697", "stages": ["td", "close"], "primary": "td"}
+{"id": "K0698", "stages": ["online", "base"], "primary": "online"}
+{"id": "K0699", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0700", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0701", "stages": ["longterm"], "primary": "longterm"}
+{"id": "K0702", "stages": ["offline"], "primary": "offline"}

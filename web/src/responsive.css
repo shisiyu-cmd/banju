@@ -1,0 +1,639 @@
+/* ============================================================
+   设备适配层：全屏（边到边）+ 平板 + 触摸交互
+   ------------------------------------------------------------
+   参考：
+   - Capacitor 官方 adjustMarginsForEdgeToEdge（Android 15 起强制边到边）
+   - 安全区一律用 env(safe-area-inset-*)，不写死像素
+   - 主流程在 400dp 手机上成立，平板（≥900dp）走两栏 + 内容居中
+   ============================================================ */
+
+:root {
+  /* 兜底：不支持的浏览器里 env() 会取到 0，max() 保证仍有最小留白 */
+  --sat: env(safe-area-inset-top, 0px);
+  --sab: env(safe-area-inset-bottom, 0px);
+  --sal: env(safe-area-inset-left, 0px);
+  --sar: env(safe-area-inset-right, 0px);
+  /* 触摸目标最小值：Material 48dp / HIG 44pt，取 44 */
+  --tap: 44px;
+}
+
+/* ---------------- 全屏：内容顶到状态栏与手势条下面 ---------------- */
+.app {
+  padding-left: var(--sal);
+  padding-right: var(--sar);
+}
+
+.topbar {
+  padding-top: max(10px, var(--sat));
+  padding-left: max(16px, calc(var(--sal) + 8px));
+  padding-right: max(16px, calc(var(--sar) + 8px));
+}
+
+.composer-dock {
+  padding-bottom: max(12px, calc(var(--sab) + 8px));
+  padding-left: max(16px, calc(var(--sal) + 8px));
+  padding-right: max(16px, calc(var(--sar) + 8px));
+}
+
+.sidebar {
+  padding-top: max(14px, calc(var(--sat) + 8px));
+  padding-bottom: max(12px, var(--sab));
+}
+
+/* 抽屉里的侧栏是全屏覆盖的，安全区要自己补 */
+@media (max-width: 860px) {
+  .sidebar {
+    padding-top: max(18px, calc(var(--sat) + 10px));
+    padding-bottom: max(16px, calc(var(--sab) + 8px));
+    padding-left: max(12px, calc(var(--sal) + 12px));
+  }
+}
+
+/* ---------------- 触摸：手指按得准 ---------------- */
+@media (pointer: coarse) {
+  .chip,
+  .mini,
+  .icon-btn,
+  .btn {
+    min-height: var(--tap);
+  }
+  .mini {
+    min-width: var(--tap);
+  }
+  .chip {
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+  /* 触摸设备没有 hover，去掉会「粘住」的高亮 */
+  .conv-item:hover,
+  .model-row:hover {
+    background: inherit;
+  }
+}
+
+/* ---------------- 平板：两栏 + 内容居中 ---------------- */
+@media (min-width: 900px) {
+  :root {
+    --sidebar-w: 264px;
+  }
+
+  /* 正文别拉满整块屏：一行太长就没法读 */
+  .transcript-inner {
+    max-width: 760px;
+    padding-top: 32px;
+    padding-bottom: 28px;
+  }
+  .composer-dock > * {
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* 平板上字号抬一档，和桌面观感一致 */
+  .turn-her { font-size: 15.5px; }
+  .script-text { font-size: 15px; }
+
+  /* 弹窗在大屏上给足宽度，但不铺满 */
+  dialog.dialog {
+    width: min(88vw, 640px);
+    max-height: 88vh;
+  }
+  dialog.dialog.wide {
+    width: min(92vw, 820px);
+  }
+  .mem-panel {
+    width: min(72vw, 560px);
+  }
+}
+
+/* 横屏手机 / 小平板：侧栏常驻但更窄 */
+@media (min-width: 861px) and (max-width: 1100px) {
+  :root {
+    --sidebar-w: 232px;
+  }
+  .transcript-inner {
+    max-width: 680px;
+  }
+  .composer-dock > * {
+    max-width: 680px;
+  }
+}
+
+/* ---------------- 大屏横向：设置页两列，少滚一点 ---------------- */
+@media (min-width: 1100px) and (min-height: 700px) {
+  dialog.dialog.wide .dialog-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 26px;
+    align-items: start;
+  }
+  dialog.dialog.wide .dialog-form > .settings-head,
+  dialog.dialog.wide .dialog-form > .local-mode,
+  dialog.dialog.wide .dialog-form > .local-actions,
+  dialog.dialog.wide .dialog-form > .models,
+  dialog.dialog.wide .dialog-form > .model-form,
+  dialog.dialog.wide .dialog-form > .presets,
+  dialog.dialog.wide .dialog-form > .hint {
+    grid-column: 1 / -1;
+  }
+}
+
+
+/* ---------------- 厂商预设（本地模式） ---------------- */
+.provider-presets {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  padding-bottom: 2px;
+}
+.provider-presets::-webkit-scrollbar { display: none; }
+.preset-chip {
+  flex: none;
+  padding: 8px 13px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--fg) 12%, transparent);
+  background: color-mix(in srgb, var(--fg) 4%, transparent);
+  color: var(--fg2);
+  font-size: 12.5px;
+  white-space: nowrap;
+}
+.preset-chip.on {
+  border-color: color-mix(in srgb, #5b6cff 55%, transparent);
+  background: color-mix(in srgb, #5b6cff 18%, transparent);
+  color: #dfe4ff;
+}
+@media (pointer: coarse) {
+  .preset-chip { min-height: 40px; }
+}
+
+/* ---------------- 模型搜索 ---------------- */
+.model-picker-wrap { display: flex; flex-direction: column; gap: 8px; }
+.model-search {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid color-mix(in srgb, var(--fg) 12%, transparent);
+  background: color-mix(in srgb, var(--fg) 4%, transparent);
+  color: var(--fg);
+  font-size: 13.5px;
+}
+
+
+/* ---------------- 弹窗让开系统栏 ---------------- */
+dialog.dialog {
+  margin-top: max(12px, var(--sat));
+  margin-bottom: max(12px, var(--sab));
+  max-height: calc(100dvh - var(--sat) - var(--sab) - 24px);
+}
+.mem-panel {
+  margin-top: max(16px, var(--sat));
+  margin-bottom: max(16px, var(--sab));
+  max-height: calc(100dvh - var(--sat) - var(--sab) - 32px);
+}
+.sidebar.open {
+  padding-top: max(18px, calc(var(--sat) + 10px));
+}
+
+/* 窄屏上预设换行，不横着藏一半 */
+@media (max-width: 430px) {
+  .provider-presets {
+    flex-wrap: wrap;
+    overflow-x: visible;
+  }
+}
+
+
+/* ---------------- 矮屏（手机横屏 / 分屏） ----------------
+   400px 高的窗口里，顶栏 + 输入区能吃掉 300px，正文只剩 88px。
+   这里把两头的留白压到最小，空态直接收起来 —— 用户在横屏时
+   想看到的是输入框和最近的对话，不是一句标语。 */
+@media (max-height: 560px) {
+  .topbar {
+    padding-top: max(6px, var(--sat));
+    padding-bottom: 6px;
+    gap: 8px;
+  }
+  .topbar-title h1 { font-size: 13.5px; }
+  .composer-dock {
+    padding-top: 8px;
+    padding-bottom: max(6px, var(--sab));
+  }
+  .composer-input { min-height: 44px; max-height: 30vh; }
+  .composer-bar { margin-top: 4px; }
+  .empty { display: none; }
+  .transcript-inner {
+    gap: 14px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+  .sidebar { padding-top: max(10px, calc(var(--sat) + 6px)); gap: 8px; }
+  .sidebar-foot { display: none; }
+}
+
+
+/* ---------------- 窄屏顶栏：收进「更多」 ---------------- */
+.more-wrap { position: relative; display: flex; }
+.more-btn { display: none; }
+
+/* 平板窄窗也只保留标题、模型和更多菜单，避免顶栏挤成一排小字。 */
+@media (max-width: 680px) {
+  .wide-only { display: none !important; }
+  .more-btn {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    border: 1px solid color-mix(in srgb, var(--fg) 12%, transparent);
+    background: color-mix(in srgb, var(--fg) 5%, transparent);
+    color: var(--fg);
+    font-size: 18px;
+    line-height: 1;
+  }
+  .more-menu {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 8px);
+    min-width: 168px;
+    padding: 6px;
+    border-radius: 14px;
+    background: color-mix(in srgb, var(--bg2) 96%, transparent);
+    border: 1px solid color-mix(in srgb, var(--fg) 12%, transparent);
+    box-shadow: 0 18px 44px -20px rgba(0,0,0,.7);
+    z-index: 60;
+    display: flex;
+    flex-direction: column;
+  }
+  .more-menu button,
+  .more-menu a {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: var(--fg);
+    font-size: 13.5px;
+    text-align: left;
+    text-decoration: none;
+    padding: 11px 12px;
+    border-radius: 9px;
+  }
+  .more-menu button:active,
+  .more-menu a:active { background: color-mix(in srgb, var(--fg) 9%, transparent); }
+  .topbar .model-name {
+    max-width: 44vw;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}
+
+
+/* ---------------- 回到底部 ---------------- */
+.jump-bottom {
+  position: absolute;
+  right: max(16px, calc(var(--sar) + 12px));
+  bottom: calc(100% + 10px);
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid color-mix(in srgb, var(--fg) 14%, transparent);
+  background: color-mix(in srgb, var(--bg2) 92%, transparent);
+  color: var(--fg);
+  font-size: 17px;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 10px 26px -12px rgba(0,0,0,.8);
+  z-index: 25;
+}
+.composer-dock { position: relative; }
+
+
+/* ---------------- 键盘弹出时不要整页滚 ----------------
+   Android 的 adjustResize 会把 WebView 压矮，如果 html/body 可滚动，
+   浏览器为了让输入框可见会滚动整页 —— 顶栏就跟着滚出屏幕。
+   这里把页面钉死，只让消息流自己滚。 */
+html, body {
+  overflow: hidden;
+  overscroll-behavior: none;
+  height: 100dvh;
+}
+#root, .app {
+  height: 100dvh;
+}
+.app { overflow: hidden; }
+
+
+/* ============================================================
+   底栏（输入区下面那一行）
+   ------------------------------------------------------------
+   之前的问题：原生 select 28px 高、chip 44px 高，一行里三种高度；
+   「清空」紧贴「关系档案」；窄屏还会换行。
+   现在统一高度、统一圆角，破坏性操作推到最右。
+   ============================================================ */
+
+.composer-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: nowrap;
+  min-height: 40px;
+}
+
+.composer-bar { position: relative; z-index: 30; }
+
+/* 来源：自绘下拉（原生 select 的系统弹层在深色主题里是白底，不受控） */
+.src-chip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  height: 36px;
+  padding: 0 26px 0 11px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--fg) 12%, transparent);
+  background: color-mix(in srgb, var(--fg) 4%, transparent);
+  color: var(--fg2);
+  font-size: 12.5px;
+  line-height: 1;
+}
+.src-chip:hover {
+  color: var(--fg);
+  border-color: color-mix(in srgb, var(--fg) 22%, transparent);
+}
+.src-chip::after {
+  content: "";
+  position: absolute;
+  right: 11px;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  margin-top: -5px;
+  border-right: 1.5px solid var(--fg3);
+  border-bottom: 1.5px solid var(--fg3);
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+.src-btn {
+  height: 100%;
+  display: inline-flex;
+  align-items: center;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  padding: 0;
+  max-width: 40vw;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.src-menu {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 0;
+  z-index: 60;
+  min-width: 132px;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  border-radius: 12px;
+  border: 1px solid var(--line2);
+  background: color-mix(in srgb, var(--bg) 90%, var(--fg) 10%);
+  backdrop-filter: blur(18px) saturate(1.2);
+  -webkit-backdrop-filter: blur(18px) saturate(1.2);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.46);
+}
+.src-item {
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 12.5px;
+  color: var(--fg2);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.src-item:hover {
+  background: color-mix(in srgb, var(--fg) 8%, transparent);
+  color: var(--fg);
+}
+.src-item.on {
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+}
+
+.bar-spacer { flex: 1 1 auto; }
+
+.composer-bar .chip {
+  flex: none;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 13px;
+  border-radius: 999px;
+  font-size: 12.5px;
+}
+.composer-bar .danger-ghost {
+  color: color-mix(in srgb, #ff8a80 82%, var(--fg));
+  border-color: color-mix(in srgb, #ff8a80 26%, transparent);
+  background: color-mix(in srgb, #ff8a80 8%, transparent);
+}
+
+/* 触摸设备：抬到 44px，符合手指的最小目标 */
+@media (pointer: coarse) {
+  .src-chip,
+  .composer-bar .chip {
+    height: 44px;
+  }
+  .src-chip { padding: 0 30px 0 14px; }
+  .composer-bar .chip { padding: 0 15px; }
+}
+
+/* 键盘快捷键提示只在有鼠标的宽屏显示 */
+.kbd-hint { display: none; }
+@media (hover: hover) and (pointer: fine) and (min-width: 760px) {
+  .kbd-hint { display: inline; }
+}
+
+/* 极窄屏：关系档案收成「档案」，别挤爆 */
+@media (max-width: 380px) {
+  .composer-bar .chip { padding: 0 10px; font-size: 12px; }
+}
+
+
+/* 设置弹窗底部：吸底，不用滚到底才能保存 */
+dialog.dialog .dialog-actions.sticky {
+  position: sticky;
+  bottom: 0;
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  padding: 12px 0 max(4px, var(--sab));
+  margin-top: 8px;
+  background: linear-gradient(180deg,
+      transparent 0%,
+      color-mix(in srgb, var(--sheet-foot, var(--bg)) 88%, transparent) 30%,
+      var(--sheet-foot, var(--bg)) 100%);
+  backdrop-filter: blur(14px);
+  border-top: 1px solid color-mix(in srgb, var(--fg) 8%, transparent);
+}
+dialog.dialog .dialog-actions.sticky .btn {
+  min-width: 108px;
+  height: 44px;
+}
+
+
+/* 本地模式下，服务端模型相关 UI 直接不显示（不是藏起来占位） */
+.hide-when-local { display: none !important; }
+
+
+/* ============================================================
+   表单控件：不依赖浏览器默认样式
+   ------------------------------------------------------------
+   真机上踩到的：平板的系统是浅色模式，<input> 没写 background，
+   浏览器就按「浅色」渲染成白底，而文字用我们的 --fg（近白）——
+   白底白字，等于看不见。手机上恰好被 WebView 的强制深色救了。
+   这里把控件全部按主题令牌画，并用 color-scheme 告诉浏览器用哪套原生控件。
+   ============================================================ */
+
+:root[data-theme="dark"] { color-scheme: dark; }
+:root[data-theme="light"] { color-scheme: light; }
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="system"] { color-scheme: dark; }
+}
+@media (prefers-color-scheme: light) {
+  :root[data-theme="system"] { color-scheme: light; }
+}
+
+dialog.dialog input:not([type="checkbox"]):not([type="radio"]),
+dialog.dialog select,
+dialog.dialog textarea,
+.field-row > input,
+.model-search,
+.composer-input {
+  background: color-mix(in srgb, var(--panel) 92%, transparent);
+  color: var(--fg);
+  border: 1px solid color-mix(in srgb, var(--fg) 14%, transparent);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+  outline: none;
+  -webkit-appearance: none;
+  appearance: none;
+}
+dialog.dialog input:not([type="checkbox"]):not([type="radio"])::placeholder,
+.field-row > input::placeholder,
+.model-search::placeholder,
+.composer-input::placeholder {
+  color: color-mix(in srgb, var(--fg) 38%, transparent);
+}
+dialog.dialog input:not([type="checkbox"]):not([type="radio"]):focus,
+dialog.dialog select:focus,
+.field-row > input:focus,
+.model-search:focus {
+  border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 14%, transparent);
+}
+/* 输入框本体（composer）已经有自己的容器样式，别叠加边框 */
+.composer-input {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+  font-size: inherit;
+}
+
+
+/* ============================================================
+   大平板（≥1200dp）：整套 UI 抬一档
+   ------------------------------------------------------------
+   13 寸平板在 1363dp 宽时，14px 正文看着偏小 —— 桌面级屏幕上
+   阅读距离更远，字要更大，正文列也要更宽。
+   ============================================================ */
+@media (min-width: 1200px) {
+  :root {
+    --sidebar-w: 280px;
+    font-size: 16px;
+  }
+
+  .transcript-inner { max-width: 840px; }
+  .composer-dock > * { max-width: 840px; }
+
+  .topbar-title h1 { font-size: 17px; }
+  .chip { font-size: 13.5px; padding: 0 14px; height: 36px; }
+  .sidebar .brand-name { font-size: 15.5px; }
+
+  .composer-input { min-height: 48px; }
+  .composer-bar .chip, .src-chip { height: 40px; font-size: 13.5px; }
+  .btn.primary { font-size: 14.5px; }
+
+  .turn-her { font-size: 17px; }
+  .script-text { font-size: 16px; }
+  .empty-title { font-size: 34px; }
+
+  dialog.dialog { width: min(88vw, 720px); }
+  dialog.dialog.wide { width: min(90vw, 940px); }
+  dialog.dialog input,
+  dialog.dialog select,
+  .field-row > input { font-size: 15px; padding: 12px 14px; }
+  .mem-panel { width: min(64vw, 640px); }
+}
+
+/* 平板竖屏（约 900–1100dp）：侧栏收窄，正文吃满 */
+@media (min-width: 900px) and (max-width: 1199px) {
+  :root { --sidebar-w: 248px; }
+  .transcript-inner { max-width: 720px; }
+  .composer-dock > * { max-width: 720px; }
+}
+
+
+/* 账号弹窗 */
+.account-dialog .acc-tabs {
+  display: flex;
+  gap: 6px;
+  background: color-mix(in srgb, var(--fg) 6%, transparent);
+  border-radius: 12px;
+  padding: 4px;
+  margin-bottom: 14px;
+}
+.account-dialog .acc-tabs button {
+  flex: 1;
+  border: 0;
+  background: transparent;
+  color: var(--fg2);
+  padding: 9px 6px;
+  border-radius: 9px;
+  font: inherit;
+  cursor: pointer;
+}
+.account-dialog .acc-tabs button.on {
+  background: color-mix(in srgb, var(--accent) 22%, transparent);
+  color: var(--fg);
+}
+.account-dialog .acc-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: color-mix(in srgb, var(--fg) 5%, transparent);
+  border: 1px solid color-mix(in srgb, var(--fg) 10%, transparent);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.account-dialog .acc-mail { font-size: 15px; }
+.account-dialog .acc-meta { font-size: 12.5px; color: var(--fg3); margin-top: 2px; }
+
+
+/* 账号 chip：邮箱可能很长，截断显示，别把顶栏挤变形 */
+.chip.account-chip {
+  max-width: 190px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  display: inline-block;
+}
+@media (max-width: 700px) {
+  .chip.account-chip { max-width: 110px; }
+}

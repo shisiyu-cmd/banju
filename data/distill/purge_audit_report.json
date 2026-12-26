@@ -1,0 +1,5166 @@
+{
+  "generatedAt": "2026-12-22T13:05:47.188Z",
+  "totalPairsBefore": 2473,
+  "suspectPairsCount": 287,
+  "purgePairsCount": 255,
+  "keptPairsCount": 32,
+  "totalPbBefore": 2219,
+  "suspectPbCount": 102,
+  "purgePbCount": 1,
+  "purgePairs": [
+    {
+      "her": "你天天来咖啡店 是不是专门来搭讪的",
+      "reply": "我来买咖啡 顺便认识你",
+      "tactic": "自然偶遇",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey",
+      "id": "MP0107",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "解释感强，低框架"
+    },
+    {
+      "her": "其实我觉得你人挺好的，就是没感觉",
+      "reply": "哈哈，谢谢夸奖，那我先去忙了",
+      "tactic": "接受赞美+快速抽离",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey",
+      "id": "MP0172",
+      "flags": [
+        "beta_slop"
+      ],
+      "judge_reason": "备胎退让，客服腔"
+    },
+    {
+      "her": "我有点紧张，我们慢慢来，不用急",
+      "reply": "没关系，我们慢慢来，聊得开心就好",
+      "tactic": "放松氛围",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "id": "MP0206",
+      "flags": [
+        "beta_slop"
+      ],
+      "judge_reason": "无聊附和，无张力"
+    },
+    {
+      "her": "我有点累了，不想聊天",
+      "reply": "没关系，我们可以慢慢走，不用着急",
+      "tactic": "保持轻松氛围",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey",
+      "id": "MP0210",
+      "flags": [
+        "beta_slop"
+      ],
+      "judge_reason": "逻辑不通，废话"
+    },
+    {
+      "her": "他说好神 都不熟 一上来就动手动脚 我都想骂他了",
+      "reply": "下头男下头女 这世上都有 远离加识别就好了",
+      "tactic": "正能量框架",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey",
+      "id": "MP0352",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "说教评判，扫兴"
+    },
+    {
+      "her": "可以，我给他发个位置，很久没见了",
+      "reply": "可以，周六你OK吗？明天见，不要割",
+      "tactic": "直接敲定时间",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey",
+      "id": "MP0386",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "语意不明，串戏"
+    },
+    {
+      "her": "他说可以，好，那到这里其实就已经邀约成功了",
+      "reply": "周五见，你负责美，我负责准时",
+      "tactic": "轻描淡写定局",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey",
+      "id": "MP0393",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "讲师串戏，非对话"
+    },
+    {
+      "her": "反正谢谢你，那天晚上好像解放了我",
+      "reply": "没有啊，我把你干哭很爽啊",
+      "tactic": "直球调侃回击",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey",
+      "id": "MP0507",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "油腻越界，粗俗"
+    },
+    {
+      "her": "好远，你知道有多远吗",
+      "reply": "远没关系，我帮你叫车，你把位置发我，车到了我下楼接你",
+      "tactic": "锁定邀约",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey",
+      "id": "MP0546",
+      "flags": [
+        "beta_slop"
+      ],
+      "judge_reason": "过度付出，舔狗"
+    },
+    {
+      "her": "明天是去酒店看电影吗还是吃饭看电影吗",
+      "reply": "电影我们可以酒店里看，吃饭我带你去我超爱的鸡煲店，晚上电影院深夜档都是鬼片",
+      "tactic": "强筛选试探",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey",
+      "id": "MP0548",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "冗长啰嗦，超字数"
+    },
+    {
+      "her": "这里我也不认识，可能都要回学校了",
+      "reply": "这里是东站，二号信直达，这家星巴克离我最近",
+      "tactic": "就近原则",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey",
+      "id": "MP0553",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "语音残片，错字"
+    },
+    {
+      "her": "昨天喝酒肯定听不见",
+      "reply": "我今天七点吃了个澡面，回家洗了个澡直接睡到现在，你昨天干嘛了这么晚才睡",
+      "tactic": "顺势接话抛钩子",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "mikey",
+      "id": "MP0618",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "流水账，无聊"
+    },
+    {
+      "her": "我也是第一次遇到一上来会聊天的，所以有点闷，你给我的感觉蛮好的",
+      "reply": "看了你的话很棒，我也很享受跟你胡说八道",
+      "tactic": "真诚接招",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey",
+      "id": "MP0768",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "客服式客套，低价值"
+    },
+    {
+      "her": "他说哇 这么感人的吗 但是我已经吃过了",
+      "reply": "下次想吃什么，我直接送到你楼下",
+      "tactic": "直球不拖泥带水",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan",
+      "id": "MP0944",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "舔狗行为，低框架"
+    },
+    {
+      "her": "我说你干嘛要回家，他说我亲戚都在",
+      "reply": "第一次见面荷尔蒙和新鲜感最强烈，我不想让这种美好的感觉戛然而止",
+      "tactic": "感性挽留升温",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan",
+      "id": "MP0977",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "冗长说教，书面腔"
+    },
+    {
+      "her": "我有点懒惰，我在家摆烂两三天就回来了",
+      "reply": "宝宝我真的很想见你，怕麻烦我可以去你附近找你",
+      "tactic": "主动破局给台阶",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan",
+      "id": "MP0987",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "暴露需求，低框架"
+    },
+    {
+      "her": "要不我们改天再见吧，我喝的太多了，已经喝不下了",
+      "reply": "别啊，我都等你一晚上了，你掉个头回来，我保护你，保证不让你多喝",
+      "tactic": "语音破局",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan",
+      "id": "MP1007",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "纠缠不清，越界"
+    },
+    {
+      "her": "让我跑是吗 我真喝多了",
+      "reply": "宝宝，你能体谅一下我吗？坐车会晕，明天我多陪陪你，车上给你打电话保护你",
+      "tactic": "合理化补偿",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan",
+      "id": "MP1027",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "卑微乞求，低价值"
+    },
+    {
+      "her": "行吧，那去哪里啊，你先给我发个位置",
+      "reply": "不急，你晚点来也没关系，我没催你",
+      "tactic": "需求感伸缩",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "fan",
+      "id": "MP1041",
+      "flags": [
+        "beta_slop"
+      ],
+      "judge_reason": "被动等待，无主导"
+    },
+    {
+      "her": "你会不会觉得哈尔滨跟杭州有点距离太远了",
+      "reply": "我知道，跟着心走吧",
+      "tactic": "留白收尾",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "fan",
+      "id": "MP1047",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "空洞鸡汤，无实质"
+    },
+    {
+      "her": "他好像欠我很多钱的样子，他可带不出去了",
+      "reply": "那我晚点过去抱抱他，顺便抱抱你",
+      "tactic": "借猫双关撩拨",
+      "angle": "推拉调侃",
+      "stage": "connect",
+      "src": "fan",
+      "id": "MP1052",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "油腻越界，逻辑混乱"
+    },
+    {
+      "her": "我以为你跟别人不一样，是我想多了",
+      "reply": "没事，你是不是回家了？注意安全",
+      "tactic": "反向关心降需求",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "fan",
+      "id": "MP1109",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "低框架备胎退让"
+    },
+    {
+      "her": "我被姐妹放鸽子了，早知道我去上班了",
+      "reply": "沉默两天后）你还会来找我吗",
+      "tactic": "以情之道还情之身",
+      "angle": "推拉调侃",
+      "stage": "recover",
+      "src": "fan",
+      "id": "MP1111",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "低框架卑微索取"
+    },
+    {
+      "her": "你睡那么慢，根本不是睡着，就是不想回我",
+      "reply": "原来你睡醒看到了，没回我，天息记仇，你回我慢我都会记得的",
+      "tactic": "记仇式调侃",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "fan",
+      "id": "MP1130",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "AI客服式记仇说教"
+    },
+    {
+      "her": "我不想来了",
+      "reply": "嗯，早点休息",
+      "tactic": "冷淡不追发",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "fan",
+      "id": "MP1145",
+      "flags": [
+        "beta_slop"
+      ],
+      "judge_reason": "低框架直男收尾"
+    },
+    {
+      "her": "你在杭州吗？我今天是来杭州的第三天，我可以来找你，你来不来找我",
+      "reply": "我在，不过今天有事，明天再说吧",
+      "tactic": "延迟满足制造悬念",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "fan",
+      "id": "MP1158",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "低框架推脱，无趣"
+    },
+    {
+      "id": "MP1186",
+      "her": "我不是要找你画画 我想有机会的话可以约你",
+      "reply": "嘿哈喽 我不是推销的 嗯 所以我想和你认识一下 我觉得就是我过来 我是想过来",
+      "tactic": "自然搭讪，避免直接目的性过强",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语音转写残片"
+    },
+    {
+      "id": "MP1187",
+      "her": "你是刚毕业吗 你看我现在刚毕业吗 我感觉你很少的感觉 你多大",
+      "reply": "我是零零 你零零 你零零 就是感觉你有点小的感觉 那你是 就是个 你是比较喜",
+      "tactic": "轻松互动，展现自我，引发共鸣",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语音转写口吃"
+    },
+    {
+      "id": "MP1192",
+      "her": "我之前也觉得成都食物太辣，但我现在习惯了",
+      "reply": "哈哈，那我们正好可以一起尝试成都的辣食",
+      "tactic": "建立共鸣",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "无聊查户口式邀约"
+    },
+    {
+      "id": "MP1197",
+      "her": "我觉得你能穿搭上黑客帝谷 很酷",
+      "reply": "哇，你也是吧？哈哈，谢谢夸奖",
+      "tactic": "赞美回应",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "beta_slop"
+      ],
+      "judge_reason": "AI客服感谢模板"
+    },
+    {
+      "id": "MP1200",
+      "her": "我觉得你好可爱，谢谢。我叫Mike。我叫Mike。哈喽，哈喽，来旅游的吗",
+      "reply": "不是，我是成都人。哪里，岁年，岁年，有人在拍吗？没有，你该拍了。我们今天是要",
+      "tactic": "直接表达好感，询问对方信息，提出见面",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语音转写串戏"
+    },
+    {
+      "id": "MP1201",
+      "her": "我想要认识你，然后我要自我介绍一下，我在Mike，你学生吗？我很远的地方",
+      "reply": "没有，我觉得我好像就是把你给吓得好，有一点，因为我觉得就是你的眼神一直在闪躲",
+      "tactic": "直接表达感受",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语音转写残片"
+    },
+    {
+      "id": "MP1202",
+      "her": "所以所以你留我微信吧，我想有最后可以约你说",
+      "reply": "可以，好吓人啊，救命，我这么善人，没有，你把我吓得很突然，你加我吧，我希望你",
+      "tactic": "调侃回应，寻求理解",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语音转写残片"
+    },
+    {
+      "id": "MP1212",
+      "her": "嘿 哈喽 哇 我看到你就好眼熟 你等一下 怎么有什么事情吗 我想过来搭设",
+      "reply": "没有没有 你现在需要往前走吗 可以停下来吗 几分钟 有什么事吗 我想跟你聊天",
+      "tactic": "直接表达好感，邀请聊天",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len",
+        "asr_stutter"
+      ],
+      "judge_reason": "语音转写口吃"
+    },
+    {
+      "id": "MP1213",
+      "her": "你是做什么类的 我还在上学 还是上学啊 你知道吗 你很远 我看上去 我以",
+      "reply": "没有没有 我错过了 你发量不多 跟我一样 我是做设计 然后我也会就是压力很大",
+      "tactic": "分享个人情况，寻找共同话题",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len",
+        "truncated_her"
+      ],
+      "judge_reason": "语音转写残片"
+    },
+    {
+      "id": "MP1224",
+      "her": "一直推我出城，一直在推我出城，陪我鼓励一直在鼓励我",
+      "reply": "服务做得不错，靠谱",
+      "tactic": "鼓励法",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "语境错乱，像客服"
+    },
+    {
+      "id": "MP1233",
+      "her": "你是什么星座？",
+      "reply": "我感觉你很射手，为什么？真的，我感觉你比我射手很多。我是Iron，那你猜我是",
+      "tactic": "自我调侃",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "冗长说教，语意不明"
+    },
+    {
+      "id": "MP1245",
+      "her": "我鼓起勇气，话还没说两句就开始紧张",
+      "reply": "把周围人当成NPC，只关注自己需求",
+      "tactic": "NPC理论",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "asr_broken"
+      ],
+      "judge_reason": "说教味重非松弛"
+    },
+    {
+      "id": "MP1252",
+      "her": "你他妈的绝对是个渣男，你这包夹了，怼我的时候可不听你讲话",
+      "reply": "我没有，我没有，你靠我近一点不行吗，不行，你是觉得我会干嘛，那我为什么要靠你",
+      "tactic": "转移话题，避免正面冲突",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语无伦次逻辑乱"
+    },
+    {
+      "id": "MP1253",
+      "her": "你昨天穿的挺酷，挺像S的，真的，像T，帅T",
+      "reply": "那你应该不是，你要在成都的话，写定帅T，成都T一般都这么穿的，你要在成都的话",
+      "tactic": "顺势推进",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "讲课串戏废话多"
+    },
+    {
+      "id": "MP1263",
+      "her": "你好香，你是不是容易出手？",
+      "reply": "什么算那算，这里是大县玩家TV，我是Mikey，现在下午三点钟，我一会将要和",
+      "tactic": "开场白",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "直播间串戏残片"
+    },
+    {
+      "id": "MP1269",
+      "her": "你不喜欢出男吃南美金呀",
+      "reply": "yes yes holy fuck 拿个飞机 hurry up 倒倒了呀我今",
+      "tactic": "直接回应，增加情绪张力",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语音转写乱码"
+    },
+    {
+      "id": "MP1270",
+      "her": "你显然不符合调整",
+      "reply": "马上把鸡巴切掉 哈哈哈哈 不行 我太晚了 我得蹲下 你要不要找地方坐一下",
+      "tactic": "幽默调侃，增加互动性",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "危险低俗内容"
+    },
+    {
+      "id": "MP1271",
+      "her": "你是我啊 他离我不行 你把他拿过来",
+      "reply": "没事 我们先去 找他们 慢慢再说 不要再说 刘文鱼为什么这么好 你跟他说会打",
+      "tactic": "转移话题，避免尴尬",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语音转写乱码"
+    },
+    {
+      "id": "MP1280",
+      "her": "你听得到四川话吗",
+      "reply": "我觉得我现在能听懂了，一开始来这边我听不懂，我说普通话，我那个脑子我要绕一下",
+      "tactic": "互动交流",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "冗长查户口式"
+    },
+    {
+      "id": "MP1282",
+      "her": "你为什么不敢对我进攻呢？",
+      "reply": "我觉得我们还是先做朋友吧，慢慢来",
+      "tactic": "高框架松弛",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "beta_slop"
+      ],
+      "judge_reason": "低框架备胎退让"
+    },
+    {
+      "id": "MP1284",
+      "her": "嗨，我是 Mikey，你想认识我吗？",
+      "reply": "哈哈，当然，你好，我叫 Mikey，很高兴认识你",
+      "tactic": "自我介绍，建立联系",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "beta_slop"
+      ],
+      "judge_reason": "AI客服式客套"
+    },
+    {
+      "id": "MP1287",
+      "her": "你一直都在聊女生的事情，没有聊到我",
+      "reply": "哦，我只是在尝试了解你，但我也可以聊聊我自己哦",
+      "tactic": "转移话题，引入自我话题",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "解释感强无趣"
+    },
+    {
+      "id": "MP1288",
+      "her": "你觉得我怎么样？",
+      "reply": "我觉得你很特别，就像你刚才说的，你来自新疆，那里的风景一定很美吧，我也想听听",
+      "tactic": "顺势推进，分享共同兴趣",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "冗长书面小作文"
+    },
+    {
+      "id": "MP1289",
+      "her": "你为什么总是问我问题，不聊聊你自己呢？",
+      "reply": "哈哈，我确实应该多聊聊自己，我最近在学一门新语言，感觉很有趣，你呢，有没有什",
+      "tactic": "顺势推进，分享个人经历",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "冗长书面小作文"
+    },
+    {
+      "id": "MP1302",
+      "her": "你是不是经常会搭讪？感觉你都习惯了",
+      "reply": "我少你，你是来旅游的还是",
+      "tactic": "即兴调侃破冰",
+      "angle": "推拉调侃",
+      "stage": "connect",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "语句截断不完整"
+    },
+    {
+      "id": "MP1318",
+      "her": "你是哪一人 新疆 你是西北那个地方 他是中国的最南边吧 东北",
+      "reply": "那我加你吧 我少你吧 他的普通话怎么样 听得懂 可以听得懂 我叫Michae",
+      "tactic": "轻松对话",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语音转写乱码"
+    },
+    {
+      "id": "MP1319",
+      "her": "你是本地人吗 我算是吗 你有点收口 还好吧 跟女朋友比诗有点缩统 聊什么",
+      "reply": "那你是哪里人啊 就是 麦芽巴斯坦 啊 对 那为什么 好 我们还有事情 关心一",
+      "tactic": "幽默互动",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语音转写乱码"
+    },
+    {
+      "id": "MP1320",
+      "her": "感觉你挺有气质的，身材挺高挑的，就想上来和你聊一下认识一下",
+      "reply": "嘿，你刚才那个节奏很好，注意这种感觉，你们应该也是学生吧，我也是学生，我现在",
+      "tactic": "夸赞+提问",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "讲课串戏非对话"
+    },
+    {
+      "id": "MP1321",
+      "her": "你觉得成都挺好玩的",
+      "reply": "是的，我去了很多地方之后，发现成都是最舒服的。成都比较自在一点，应该是逍遥城",
+      "tactic": "共鸣分享",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "冗长书面小作文"
+    },
+    {
+      "id": "MP1322",
+      "her": "你平时喜欢在家里面玩PS5",
+      "reply": "然后还有自己在家调酒，我比较喜欢调酒喝。有的时候会调一些比较不好喝的酒，然后",
+      "tactic": "兴趣分享",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "冗长书面小作文"
+    },
+    {
+      "id": "MP1323",
+      "her": "你之前去过哪些地方",
+      "reply": "没有，成都好玩。要出片吧，那边比较出片。确实比成都的街道要出片。我从小那边长",
+      "tactic": "兴趣分享",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语意混乱逻辑不通"
+    },
+    {
+      "id": "MP1330",
+      "her": "你昨天穿的挺酷的，挺像S的，真的，像T，帅T",
+      "reply": "嗯，之前有人觉得我是，有人觉得你是帅T，嗯，那你应该不是，你要在成都的话，写",
+      "tactic": "认同并建立共同兴趣",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语句破碎不知所云"
+    },
+    {
+      "id": "MP1337",
+      "her": "你真的要带我去你家吗？",
+      "reply": "是的，我们可以先看个电影，然后回家休息",
+      "tactic": "提供合理借口",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "robotic_essay"
+      ],
+      "judge_reason": "客服式直男回答"
+    },
+    {
+      "id": "MP1343",
+      "her": "你为什么大学没毕业就工作了？",
+      "reply": "因为我觉得设计师这个职业很适合我，可以坐着画画，还能听小说，挺适合我的",
+      "tactic": "解释原因",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "查户口式无聊自述"
+    },
+    {
+      "id": "MP1348",
+      "her": "你不会是那种会放鸽子的女神 可以 也是 你不会放鸽子是吗 对",
+      "reply": "我不会 好啊 有契约精神 OK 拜拜 我明天 明天見 好吧",
+      "tactic": "确认关系",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "语音残片语无伦次"
+    },
+    {
+      "id": "MP1349",
+      "her": "你觉得你最近就过得开心吗 我觉得能被人搭讪 就是一件很值得开心的一件事情",
+      "reply": "我觉得能被人搭讪 就是一件很值得开心的一件事情 可是你刚刚还要拒绝 我直接跑",
+      "tactic": "情感共鸣",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "复读机且逻辑断裂"
+    },
+    {
+      "id": "MP1350",
+      "her": "哦 你也在旅游的吗",
+      "reply": "No no 我在这边工作，哦 那很好，哎 那你 旅游我很痛心，没关系啦 你什",
+      "tactic": "表达兴趣，提出约会",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语句破碎逻辑混乱"
+    },
+    {
+      "id": "MP1351",
+      "her": "哦哦哦 好的 对 可以 你新疆人吗 我是浙江人 浙江人 我江苏西 你也是",
+      "reply": "那很好 那你旅游我很痛心 没关系啦 你什么时候走 我周一吧 我明天可以约你吗",
+      "tactic": "调侃，表达亲近感",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len",
+        "truncated_her"
+      ],
+      "judge_reason": "语音残片语意不清"
+    },
+    {
+      "id": "MP1352",
+      "her": "你觉得你的技术不少了",
+      "reply": "哎呦 抬举我了，我觉得你很好看 我想和你认识 我想过来认识你，哦哦哦 好的 ",
+      "tactic": "赞美，表达认识意愿",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "油腻越界且语句碎"
+    },
+    {
+      "id": "MP1360",
+      "her": "你平常喜欢做什么运动？",
+      "reply": "我昨天晚上在家里的客厅里看鬼片，不喜欢看鬼片，小时候可喜欢看，长大一点都不喜",
+      "tactic": "分享个人喜好",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "答非所问语句截断"
+    },
+    {
+      "id": "MP1364",
+      "her": "你平常应该很少吵架的，你说跟你前友他们相处应该很少吵架的",
+      "reply": "我想坐一会儿，给你带瓶换水吧，我这里有水",
+      "tactic": "顺势推进",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "上下文完全脱节"
+    },
+    {
+      "id": "MP1370",
+      "her": "你觉得长得差不多啊，不一样就是耳朵要短一点",
+      "reply": "哦，这是比较重一点的那个，它们跟法斗是亲自但是又不太一样，他们的主线都是英斗",
+      "tactic": "类比说明",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "胡言乱语逻辑崩坏"
+    },
+    {
+      "id": "MP1372",
+      "her": "你吃的恶霸群，你有没有看过猫和老鼠里面那只狗，我看过的呀，那个狗就是鹰豆",
+      "reply": "哦，是，我是一向的声音，好想被人理解，但是每个人都有自己的风格和特点，就像狗",
+      "tactic": "情感共鸣，类比说明",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语音转写严重错误"
+    },
+    {
+      "id": "MP1387",
+      "her": "我觉得你能穿搭上黑客帝谷 很酷，有点懵，突然开场有点懵，因为我觉得你好酷",
+      "reply": "你好，我是穿船的学生，好酷啊，对，这样我留你个微信吧，好，你们是哪里人，我山",
+      "tactic": "直接表达欣赏，轻松调侃，顺势推进",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语句破碎像讲课"
+    },
+    {
+      "id": "MP1396",
+      "her": "你看着我像多大，18岁，真的假的？",
+      "reply": "真的假的？我不缺电影，因为我有点脸，有点看不太清楚。不是，中国人，中国女生，",
+      "tactic": "自嘲，展现真实自我",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语句破碎逻辑不通"
+    },
+    {
+      "id": "MP1413",
+      "her": "不好意思我有男朋友了",
+      "reply": "哦，了解，那我们还是保持朋友吧",
+      "tactic": "礼貌转移",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "beta_slop",
+        "partner_retreat"
+      ],
+      "judge_reason": "低框架备胎退让"
+    },
+    {
+      "id": "MP1416",
+      "her": "你好，可以交个朋友吗？我想跟你认识一下",
+      "reply": "当然可以，很高兴认识你",
+      "tactic": "礼貌回应",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "beta_slop"
+      ],
+      "judge_reason": "AI客服式客套"
+    },
+    {
+      "id": "MP1417",
+      "her": "你从哪里过来的？我本来不是拍一下这个墙，放这么多人我看也是拍不上的",
+      "reply": "我是从浙江过来的，这里很多人拍照",
+      "tactic": "轻松调侃",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "平淡无趣查户口"
+    },
+    {
+      "id": "MP1434",
+      "her": "嗨你好，哈喽，我可以和你认识一下吗？放心拍不到你，只能拍到我一个人。我现",
+      "reply": "你做世界上最好的，我找你了，应该拍不到你，拍不到拍不到。你微信不说，你要旅游",
+      "tactic": "直接搭讪，表达兴趣",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语意混乱逻辑不通"
+    },
+    {
+      "id": "MP1435",
+      "her": "嗨，你好，不好意思，不会拍到你，就我配合你认识三名。我家里有一些，我现在",
+      "reply": "嗨，嗨，我赶时间，那这样吧，我在你微信，我我不说话的，就我不會耽誤妳太多時間",
+      "tactic": "赞美外貌，引发话题",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len",
+        "truncated_her"
+      ],
+      "judge_reason": "语音残片/低框架"
+    },
+    {
+      "id": "MP1436",
+      "her": "嗨，你好，嗨，我可以跟妳認識一下嗎？我趕時間，那這樣吧，我在妳微信，我我",
+      "reply": "完了，我根本就不知道语音乐在哪里，我随便给他指的路，我赶紧溜了，妈的fuck",
+      "tactic": "幽默化解尴尬",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len",
+        "truncated_her"
+      ],
+      "judge_reason": "串戏/脏话/残片"
+    },
+    {
+      "id": "MP1440",
+      "her": "我想和你认识一下啊，我今天好酷啊！我叫Mike",
+      "reply": "你好，你是来旅游的吗？对对对，哦，你什么时候走？过两天。嗯，就我还有机会可以",
+      "tactic": "直接表达兴趣和姓名",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "查户口/残片"
+    },
+    {
+      "id": "MP1441",
+      "her": "那个我，我想就是有机会的话，我可以，你今天有空吗？今天啊，干嘛，就想和你",
+      "reply": "你多大了？哇，你不会是零零后本？我不是，我不是。哎，你我想想你明天有空吗？明",
+      "tactic": "直接表达约会意愿和拒绝理由",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "查户口/残片"
+    },
+    {
+      "id": "MP1443",
+      "her": "你我想想你明天有空吗？",
+      "reply": "明天啊，明天再约呗。明天不知道几点起床呢，几点起床？我一般我可能会约你就是，",
+      "tactic": "提出替代方案并说明原因",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "冗长说教/残片"
+    },
+    {
+      "id": "MP1452",
+      "her": "麦哥，我最近在软件上加了一个俄罗斯妹子，但她不会说英语，好尴尬",
+      "reply": "哈哈，语言不通确实尴尬，但这也是一个机会，你可以尝试用其他方式交流，比如表情",
+      "tactic": "用幽默化解尴尬",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "AI客服式建议"
+    },
+    {
+      "id": "MP1456",
+      "her": "累死了上了一天班",
+      "reply": "哦，那你辛苦了，我刚刚在玩PS5，挺有意思的",
+      "tactic": "转移话题",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "beta_slop"
+      ],
+      "judge_reason": "直男套话/无拉扯"
+    },
+    {
+      "id": "MP1459",
+      "her": "你觉得跟我讲话好舒服，你挺会聊天的",
+      "reply": "谢谢，你也很会聊天",
+      "tactic": "肯定回应",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "客套废话/无趣"
+    },
+    {
+      "id": "MP1474",
+      "her": "那我明天约你喝杯咖啡，行吗？今天或明天都可以",
+      "reply": "可以啊，行，那我明天约你喝杯咖啡",
+      "tactic": "提出约会",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "复读机/无框架"
+    },
+    {
+      "id": "MP1475",
+      "her": "你新疆人吗 你浙江人 浙江人 我江苏西 哦 你也在旅游的吗 no no ",
+      "reply": "哦 那很好，哎 那你 旅游我很痛心 哦 没关系啦 你什么时候走 我周一吧 我",
+      "tactic": "重复对方的话，增加互动感",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语无伦次/残片"
+    },
+    {
+      "id": "MP1484",
+      "her": "你觉得Mikey导师更多是叫一个内核，而不是一个树",
+      "reply": "我觉得这个是很重要的，觉得非常靠谱，就两个字靠谱，学大善找Mikey就是两个",
+      "tactic": "肯定导师价值",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "讲课串戏/广告"
+    },
+    {
+      "id": "MP1504",
+      "her": "你今天跳舞的样子真好看，声音也好听",
+      "reply": "谢谢夸奖，我也觉得今天自己不错呢",
+      "tactic": "高框架松弛",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan",
+      "flags": [
+        "beta_slop"
+      ],
+      "judge_reason": "自恋客套/无聊"
+    },
+    {
+      "id": "MP1505",
+      "her": "我想和你认识一下，不是搭讪",
+      "reply": "不是大善，我说不是特效，我又看到一个，我看下脸，哎，你好，你好，我想上个女士",
+      "tactic": "直接表达意图，避免推销感",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "混乱残片/口吃"
+    },
+    {
+      "id": "MP1506",
+      "her": "你多大了，20多，20多，那我可能肚子大，我30，嗯，对，就是想有机会的",
+      "reply": "你还有点进攻性，进攻性要多练，就多练，OK，你回应一下，就是刚刚那个问题，我",
+      "tactic": "回应问题，简化复杂过程",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len",
+        "truncated_her"
+      ],
+      "judge_reason": "讲课串戏/说教"
+    },
+    {
+      "id": "MP1513",
+      "her": "嗨，你好，可以加个微信吗？我刚刚看到你在这边，感觉你看起来很有趣",
+      "reply": "当然可以，我叫Michael，很高兴认识你",
+      "tactic": "轻松开场，提出加微信",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "beta_slop"
+      ],
+      "judge_reason": "客服式礼貌"
+    },
+    {
+      "id": "MP1528",
+      "her": "今天出来玩吗，在杭州吗",
+      "reply": "对啊，我一个月没出来了，想可能是去泡芙吧，别的地方我也不太去，有点想去404",
+      "tactic": "直接询问，表达需求",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "逻辑混乱/残片"
+    },
+    {
+      "id": "MP1529",
+      "her": "有点想去404，太无聊了想玩，你出不出来跟我朋友",
+      "reply": "渴不过我要晚一点，看到没有，为什么要晚一点呢，因为我在过往很多次的把妹过程，",
+      "tactic": "表达犹豫，引导话题",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "讲课串戏/说教"
+    },
+    {
+      "id": "MP1530",
+      "her": "太无聊了，又约我主动喝酒，又说自己一个月没有做爱了",
+      "reply": "这个时候我们就是一个精准目标，说渴不过我要晚一点",
+      "tactic": "明确目标，控制节奏",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "讲课串戏/物化"
+    },
+    {
+      "id": "MP1535",
+      "her": "你看，说你家隔壁，那我每天晚上可能睡不着觉了",
+      "reply": "是啊，你看说你家隔壁，那我每天晚上可能睡不着觉了",
+      "tactic": "顺势推进",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "完全复读/无效"
+    },
+    {
+      "id": "MP1536",
+      "her": "你看，你跟我说话能不能温柔一点啊姐姐。哎我天啊，我还不够温柔啊，我说话都",
+      "reply": "什么要来？姨妈。姨妈我说应该要来了，脾气有点暴躁。你姨妈都是哪一天？不知道，",
+      "tactic": "高框架松弛",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语音转写残片"
+    },
+    {
+      "id": "MP1544",
+      "her": "这个女生一直在废测你，但你给的框架不够，见面还是会跟你拉扯的",
+      "reply": "不要跟她辩论。一旦开始辩论进入理性状态，那就完了。这个时候开始推。情绪覆盖",
+      "tactic": "推拉调侃",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len",
+        "truncated_her"
+      ],
+      "judge_reason": "讲课串戏"
+    },
+    {
+      "id": "MP1546",
+      "her": "人生就是一场冒险和体现，那得多没意思——不过尊重你",
+      "reply": "以退为进。你说：人生就是一场冒险和体现，那得多没意思——不过尊重你。紧接着：",
+      "tactic": "以退为进，再推",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "讲课串戏"
+    },
+    {
+      "id": "MP1548",
+      "her": "建立在成功的自信，被否定就崩塌了",
+      "reply": "自信不是靠外界认可，而是源自内在的价值感",
+      "tactic": "顺势推进",
+      "angle": "顺势推进",
+      "stage": "connect",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "说教小作文"
+    },
+    {
+      "id": "MP1556",
+      "her": "你脸摆在这，我就是因为我我看长相我只看长相，我也不管其他人",
+      "reply": "对对对，你喝多了你现在逻辑不透，我满有喝多，你理解不了我的意思，满有喝多",
+      "tactic": "强调外貌，转移话题",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语音转写残片"
+    },
+    {
+      "id": "MP1557",
+      "her": "你问我要微信，你喜欢我这种类型，他问你要微信的，我说的喜欢不是说那种男女",
+      "reply": "在CH加我微信，你问我喜欢不喜欢，这两个有什么关系，你觉得偏取有真爱吗，你觉",
+      "tactic": "直接提问，引导对方思考",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语音转写残片"
+    },
+    {
+      "id": "MP1558",
+      "her": "我不想聊这么多，我真的不想，我不想聊这么多，我真的不想聊这么多",
+      "reply": "出去马灯上找我，那我改身再和你聊，因为我被删透了，我被拿着删，那不是为什么要",
+      "tactic": "转移话题，避免深入讨论",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语音转写残片"
+    },
+    {
+      "id": "MP1571",
+      "her": "为什么没有结果？",
+      "reply": "行动意愿不强，生活非常被动。没有一个正确的地图，拿着错误的地图去浪费时间精力",
+      "tactic": "反思与自我分析",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "说教小作文"
+    },
+    {
+      "id": "MP1592",
+      "her": "你今晚就自己在家喝点了，回伦教了",
+      "reply": "这么牛逼，生，RG8/) * 就应该见色忘义",
+      "tactic": "调侃式回应",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "乱码/无意义"
+    },
+    {
+      "id": "MP1609",
+      "her": "我觉得这次不要约出来比较好",
+      "reply": "可能就是道德感作祟，上次其他导师也这样，但我就想不透如果是这样，怎先前我约得",
+      "tactic": "道德感分析",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "讲课串戏"
+    },
+    {
+      "id": "MP1610",
+      "her": "早上她来到公司就往我追看，然后说早。态度上有点点化。今天而且中午没什磨印",
+      "reply": "看起来像是一个无需求态度会反而勾起她的好奇，护她顾意偷偷背着男友跟我约。但后",
+      "tactic": "需求感分析",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "讲课串戏"
+    },
+    {
+      "id": "MP1616",
+      "her": "我每次开聊先说我被朋友鸽了，顺其自然在这里散步了",
+      "reply": "哈哈，那也是一种生活态度嘛，不用太在意",
+      "tactic": "调侃",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "客服套话"
+    },
+    {
+      "id": "MP1618",
+      "her": "赞朋友圈保持联络感吗",
+      "reply": "打字也可以，打字也可以，但我感觉打字聊天没有没有语音聊天有意思，因为语音聊天",
+      "tactic": "强调语音沟通的重要性",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "冗长说教"
+    },
+    {
+      "id": "MP1623",
+      "her": "我发现你总是回复得很快，是不是不太想聊？",
+      "reply": "哈哈，不是的，只是有时候反应快一点。其实我也挺想多聊的，你有什么想说的吗？",
+      "tactic": "转换话题，引导对方继续聊天",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "低框架解释"
+    },
+    {
+      "id": "MP1628",
+      "her": "我觉得你蛮open的，是信吗？",
+      "reply": "就是第一次见面贴的这么近，然后我就说，我他妈要跟你画开20cm的距离，所以我",
+      "tactic": "直接表达距离感",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语音转写残片"
+    },
+    {
+      "id": "MP1644",
+      "her": "我不想这么快就进入私密空间",
+      "reply": "我理解，我们可以先在外面吃饭，慢慢来",
+      "tactic": "理解并尊重",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "robotic_essay"
+      ],
+      "judge_reason": "客服式理解"
+    },
+    {
+      "id": "MP1665",
+      "her": "吸引还没到位",
+      "reply": "所以说，要打电话嘛，因为那个文字聊天，文字聊天聊一聊，一辈子都不会很熟，因为",
+      "tactic": "解释行为",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "讲课串戏"
+    },
+    {
+      "id": "MP1668",
+      "her": "我觉得没有冒犯你吧？但你应该很明显的表示了不想和我",
+      "reply": "没有冒犯，只是我不想喝酒，我们喝无酒精的也可以",
+      "tactic": "澄清意图，避免误会",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "逻辑不通"
+    },
+    {
+      "id": "MP1682",
+      "her": "一次跟女生聊太久是不是也不好，都没话题了",
+      "reply": "可以的但是我没办法测试出那个度",
+      "tactic": "适度回应",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "语意不明"
+    },
+    {
+      "id": "MP1687",
+      "her": "刚开始觉得你蛮高冷的，现在觉得你挺亲和的",
+      "reply": "谢谢，我也觉得你很亲切",
+      "tactic": "肯定回应",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "无聊客套"
+    },
+    {
+      "id": "MP1695",
+      "her": "啊这里我就一定要讲一下啊 为什么我随身带玉佩？",
+      "reply": "因为我当时在那个马特洪峰下面，滑到20分钟的时候呢，约会结束收尾TD，我就直",
+      "tactic": "解释行为",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语音残片串戏"
+    },
+    {
+      "id": "MP1696",
+      "her": "你长得挺可爱的，真的长得好漂亮好漂亮",
+      "reply": "真的吗？我操宝宝原来你长这样，怎么没有早点发照片给我，之前没回你消息，我们重",
+      "tactic": "赞美回应",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语句截断不完整"
+    },
+    {
+      "id": "MP1700",
+      "her": "能不能来个挑战，你搭讪第一句不要说hei或者hi",
+      "reply": "搭讪一致性可以理解为慢慢让搭讪成为日常习惯",
+      "tactic": "挑战性提问",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "beta_slop"
+      ],
+      "judge_reason": "讲课说教腔"
+    },
+    {
+      "id": "MP1705",
+      "her": "你好 我说我我说哈喽 还好现实接触不是很社恐",
+      "reply": "你好 还好现实接触不是很社恐 星期五14:14 我比较腩膜 他说我比较面 是",
+      "tactic": "轻松打招呼",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "ASR乱码重复"
+    },
+    {
+      "id": "MP1706",
+      "her": "两千五多大 我喝了三天的酒了，我都想我都想吐了。 我们男人经常性就被搞得",
+      "reply": "嗯，我说就是晚上我们可以一起 玩儿。 刚刚手机锁屏了 你语音没声音啊 你是不",
+      "tactic": "转移话题",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语音残片混乱"
+    },
+    {
+      "id": "MP1707",
+      "her": "你朋友不是也喜欢我这样的 怎么没加我 那个本来是我们两个人来找你玩 的，",
+      "reply": "那个本来是我们两个人来找你玩 的，但是就是他说他要约会去了，然后就约会去了",
+      "tactic": "简单回应",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语音残片重复"
+    },
+    {
+      "id": "MP1708",
+      "her": "当时快到约会的时侯，她突然跟我说要我去接她",
+      "reply": "餐馆见就好了，结果她就跪着，我当时就想起你跟我说的，不影响框架，就没必要去对",
+      "tactic": "轻松调侃",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语句截断不完整"
+    },
+    {
+      "id": "MP1732",
+      "her": "新手的话我建议去长沙吧，我觉得长沙挺easy的",
+      "reply": "我觉得长沙挺easy的，约会的氛围不错",
+      "tactic": "推荐城市",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "语句截断不完整"
+    },
+    {
+      "id": "MP1735",
+      "her": "我有男朋友，你别想",
+      "reply": "我只想和你聊聊，别的我不强求",
+      "tactic": "设定边界",
+      "angle": "推拉调侃",
+      "stage": "conflict",
+      "src": "mikey",
+      "flags": [
+        "beta_slop",
+        "partner_retreat"
+      ],
+      "judge_reason": "低框架备胎退让"
+    },
+    {
+      "id": "MP1752",
+      "her": "我不想和你分手，但我也不想一直受苦",
+      "reply": "我明白你的感受，我们可以先聊聊彼此的底线，看看怎么改进",
+      "tactic": "设框架",
+      "angle": "高框架松弛",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "robotic_essay"
+      ],
+      "judge_reason": "客服式说教"
+    },
+    {
+      "id": "MP1801",
+      "her": "我觉得你对我很好，但我不知道我们是否适合在一起",
+      "reply": "也许我们可以先从朋友开始，慢慢了解彼此",
+      "tactic": "情感铺垫",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "fan",
+      "flags": [
+        "robotic_essay"
+      ],
+      "judge_reason": "低框架备胎退让"
+    },
+    {
+      "id": "MP1816",
+      "her": "我觉得我们已经是正式的了，你应该更在乎我",
+      "reply": "我明白你的期待，我会继续用心陪伴，让我们一起成长",
+      "tactic": "情绪共鸣",
+      "angle": "高框架松弛",
+      "stage": "longterm",
+      "src": "fan",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "AI客服套话"
+    },
+    {
+      "id": "MP1856",
+      "her": "你总是这样敷衍我，是不是不再喜欢我了",
+      "reply": "我并不是不感兴趣，只是有时候不知道怎么聊，我们可以慢慢来",
+      "tactic": "理解回应",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "低框架解释讨好"
+    },
+    {
+      "id": "MP1864",
+      "her": "我觉得这些头发都是钱换来的，换来的我的经历就造就了我今时今日的这样的我就",
+      "reply": "是啊，你的经历真的很丰富，这就是你的魅力所在",
+      "tactic": "共鸣赞美",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "AI客服式夸奖"
+    },
+    {
+      "id": "MP1865",
+      "her": "我觉得至少现在是赚的，对后来他就给我生了两个孩子了",
+      "reply": "你真的很棒，家庭和事业都兼顾得很好",
+      "tactic": "肯定支持",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "AI客服式夸奖"
+    },
+    {
+      "id": "MP1873",
+      "her": "你长得这么漂亮，万一楼道里面有色狼，我怎么办？",
+      "reply": "别担心，我会保护你的，我们可以先去咖啡厅坐坐，然后再决定下一步怎么走",
+      "tactic": "保护框架，转移注意力",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan",
+      "flags": [
+        "robotic_essay"
+      ],
+      "judge_reason": "冗长说教小作文"
+    },
+    {
+      "id": "MP1874",
+      "her": "你酒精过敏，就约其他的嘛，就约其他的",
+      "reply": "对啊，我们可以去喝点饮料，或者做些其他有趣的事情",
+      "tactic": "顺势推进，提出替代方案",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "无聊直男提议"
+    },
+    {
+      "id": "MP1877",
+      "her": "我好像有点看不懂他，他总是若即若离的",
+      "reply": "那是因为他珍惜你，才会这样",
+      "tactic": "神秘感",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "fan",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "低框架舔狗逻辑"
+    },
+    {
+      "id": "MP1883",
+      "her": "你还没有买我喜欢的东西，你还没有追我",
+      "reply": "我一直在努力，只是还没找到合适的方式表达",
+      "tactic": "坦诚回应，避免直接冲突",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "卑微解释越界"
+    },
+    {
+      "id": "MP1884",
+      "her": "你今天晚上肯定搞不定我，我肯定不会让你这样免费白批的",
+      "reply": "我尊重你的选择，但我也希望你能理解我的感受",
+      "tactic": "尊重对方，表达自己的立场",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "客服式尊重废话"
+    },
+    {
+      "id": "MP1910",
+      "her": "你以为你在骗我？",
+      "reply": "我真的是汗手大哥，你是不是夏天很容易出汗？也不是，我就手不怕，是被我朋友传染",
+      "tactic": "调侃互动",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语无伦次串戏"
+    },
+    {
+      "id": "MP1917",
+      "her": "我们可以咨询你，像这些比较小白基础性的问题都可以咨询你，呃酒吧搭讪的时候",
+      "reply": "当然可以，直接加我私聊，我下播后第一时间回答你。酒吧搭讪的话题，我会给你一些",
+      "tactic": "顺势推进",
+      "angle": "高框架松弛",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "asr_broken",
+        "bad_len"
+      ],
+      "judge_reason": "直播间讲课串戏"
+    },
+    {
+      "id": "MP1921",
+      "her": "你跟我女朋友的关系是怎么样的，你想不想看一下？",
+      "reply": "当然想，我跟我女朋友的关系是建立在信任和尊重的基础上的，我很享受这种相处模式",
+      "tactic": "分享关系",
+      "angle": "顺势推进",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "书面演讲腔调"
+    },
+    {
+      "id": "MP1923",
+      "her": "我觉得我们之间好像有点平淡了，怎么办？",
+      "reply": "我们可以尝试一些新的活动，或者聊一些以前没聊过的话题，让关系重新活跃起来",
+      "tactic": "提出解决方案",
+      "angle": "顺势推进",
+      "stage": "longterm",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "说教小作文"
+    },
+    {
+      "id": "MP1924",
+      "her": "你总是很忙，有时候我觉得你不太在乎我",
+      "reply": "工作确实很忙，但我心里一直有你，只是表达方式不同",
+      "tactic": "表达关心",
+      "angle": "高框架松弛",
+      "stage": "longterm",
+      "src": "fan",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "油腻深情模板"
+    },
+    {
+      "id": "MP1931",
+      "her": "你觉得我有什么需要改进的地方？",
+      "reply": "宝贝，你在我眼里完美无缺，但如果你愿意，我们可以一起成长，让彼此变得更优秀",
+      "tactic": "顺势推进",
+      "angle": "顺势推进",
+      "stage": "longterm",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "虚伪客套话术"
+    },
+    {
+      "id": "MP1936",
+      "her": "都是大量的失败横累起来的经验，会单身这么久了",
+      "reply": "失败是成功之母，重要的是从中学习，找到适合你的那个人",
+      "tactic": "顺势推进",
+      "angle": "高框架松弛",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "陈词滥调说教"
+    },
+    {
+      "id": "MP1937",
+      "her": "你下班就直接回家吗",
+      "reply": "我还想约你小酌一下，我直接发我家照片，因为软件影响外卖的话，你可以提高一下速",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "逻辑混乱残片"
+    },
+    {
+      "id": "MP1938",
+      "her": "我看到你朋友圈的小猫，确实很可爱，我喜欢小狗",
+      "reply": "我喜欢小狗，那喜欢小狗的人能换到哪里去呢？是不是像潘红那样？怪不得到哪里去。",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "不知所云乱码"
+    },
+    {
+      "id": "MP1940",
+      "her": "发了一个比较清纯的照片，比较可爱，酷酷的那种，压压的",
+      "reply": "这女生是谁啊，我天哪，我不认识她，她怎么这么好看，我要去跟她聊天",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "夸张做作表演"
+    },
+    {
+      "id": "MP1941",
+      "her": "在打游戏",
+      "reply": "他打游戏，我们已经几个月没联系了，不点赞，就评论的小丑，不要点赞也不要评论，",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "asr_broken",
+        "bad_len"
+      ],
+      "judge_reason": "讲课串戏残片"
+    },
+    {
+      "id": "MP1942",
+      "her": "有时候你真的需要去 哎 帮我倒一杯水帮我给 热水 热水 就是有的时候 我",
+      "reply": "宝贝，我知道你累了，倒水这种小事我来就好，你休息一下，我心疼你",
+      "tactic": "4-10字招式",
+      "angle": "顺势推进",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "养生客服模板"
+    },
+    {
+      "id": "MP1943",
+      "her": "女人的下限是很低的 明白 就是你的现实感 现实感够强是吧 你的现实感够强",
+      "reply": "亲爱的，你的坚持和职业精神让我很佩服，我支持你，我们一起努力，事业和爱情都能",
+      "tactic": "4-10字招式",
+      "angle": "顺势推进",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "答非所问说教"
+    },
+    {
+      "id": "MP1944",
+      "her": "你转盘子 然后遇到你长期关系发现的这个事情 然后他真的什么都不问你 就是",
+      "reply": "我会坦诚地告诉她，我们的关系是复杂的，我会尊重她的感受，同时也希望她能理解我",
+      "tactic": "4-10字招式",
+      "angle": "顺势推进",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "bad_len",
+        "truncated_her"
+      ],
+      "judge_reason": "书面逻辑冗长"
+    },
+    {
+      "id": "MP1945",
+      "her": "你为什么可以接受我的职业 我也很好奇 你跟我讲过 我忘了 你能再说一遍吗",
+      "reply": "亲爱的，我之前跟你说过，你的职业让我看到了你的才华和努力，我很欣赏。你可以随",
+      "tactic": "4-10字招式",
+      "angle": "顺势推进",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "虚伪客套长篇"
+    },
+    {
+      "id": "MP1946",
+      "her": "我小学老师是个女的 现在我都要把她嘎了 自从她击凌我 我他妈就对女生产生",
+      "reply": "宝贝，过去的经历让你感到困扰，但请相信，不是所有女性都像那个老师一样，你值得",
+      "tactic": "4-10字招式",
+      "angle": "顺势推进",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "危险说教越界"
+    },
+    {
+      "id": "MP1961",
+      "her": "我觉得你今天讲的内容很有帮助，以后遇到男生我大概就知道怎么让他给我花钱了",
+      "reply": "哈哈，你这么聪明，我当然得好好教你，以后你肯定能让他心甘情愿地为你花钱",
+      "tactic": "顺势推进",
+      "angle": "高框架松弛",
+      "stage": "longterm",
+      "src": "fan",
+      "flags": [
+        "bad_len",
+        "truncated_her"
+      ],
+      "judge_reason": "油腻说教低框架"
+    },
+    {
+      "id": "MP1968",
+      "her": "你当时那么坚定，一定很紧张吧",
+      "reply": "紧张是肯定的，但更多的是兴奋和期待，因为我知道自己在做什么，而且我对你有信心",
+      "tactic": "顺势推进",
+      "angle": "高框架松弛",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "书面演讲腔冗长"
+    },
+    {
+      "id": "MP1973",
+      "her": "比如说我现在如果谈恋爱的话 我要和一个女生在一起 那我肯定要给她花很多的",
+      "reply": "投资爱情是必要的，但也要注意平衡，不要让物质成为爱情的全部",
+      "tactic": "顺势推进",
+      "angle": "高框架松弛",
+      "stage": "longterm",
+      "src": "fan",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "AI客服式说教"
+    },
+    {
+      "id": "MP1978",
+      "her": "我约她出来每次都会出来，也暗示我过一起过夜，但是我害怕发生关系会很尴尬，",
+      "reply": "感情是循序渐进的，我们可以慢慢来，不必急于一时，你放心，我在这里支持你",
+      "tactic": "给予安全感，稳定情绪",
+      "angle": "顺势推进",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "客服模板无拉扯"
+    },
+    {
+      "id": "MP1979",
+      "her": "因为我觉得那个女的挺真诚的如果她想的是长期关系，我害怕伤害别人",
+      "reply": "真诚很重要，但也要学会保护自己，我们可以坦诚沟通，看彼此是否真的适合长期关系",
+      "tactic": "坦诚沟通，保护自己",
+      "angle": "顺势推进",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "冗长说教小作文"
+    },
+    {
+      "id": "MP1990",
+      "her": "这么开放吗 Wayne好像抖音网红啊这个轮廓 Wayne因为现场搭汕好所",
+      "reply": "哈哈，别那么严肃，我只是个普通人，喜欢轻松点。聊聊天嘛，放松一下",
+      "tactic": "轻松化解，转换话题",
+      "angle": "顺势推进",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "解释辩解低框架"
+    },
+    {
+      "id": "MP2000",
+      "her": "你知不知道？我们公司最老的人接班的，我们公司前是",
+      "reply": "哦？那你是不是很厉害？公司里的人都挺佩服你的吧？",
+      "tactic": "顺势推进",
+      "angle": "高框架松弛",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "查户口无聊提问"
+    },
+    {
+      "id": "MP2001",
+      "her": "你嗓子这么痛，你疯狂吞咽不会更痛吗？其实热水喝多了，然后你多喝那种很烫的",
+      "reply": "哈哈，你这是在关心我吗？那我可要好好珍惜你的这份关心哦",
+      "tactic": "顺势推进",
+      "angle": "高框架松弛",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "油腻越界不真诚"
+    },
+    {
+      "id": "MP2005",
+      "her": "说不定哪天我给的，直接就是开始推了",
+      "reply": "哇，你这么主动，我都被你推得有点心动了，期待那一天的到来",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "需求感过强舔狗"
+    },
+    {
+      "id": "MP2006",
+      "her": "说不定你刚好都在，所以它接下来开始自己在幻想了",
+      "reply": "哈哈，你这么一说，我也开始幻想了，希望那一天能快点到来",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "附和幻想无框架"
+    },
+    {
+      "id": "MP2011",
+      "her": "我觉得你能交往很多女性朋友，你说明你这个人还是挺懂女人的，那你就按道理来",
+      "reply": "哈哈，谢谢夸奖，但我确实在努力改善自己，希望能找到那个对的人",
+      "tactic": "顺势推进",
+      "angle": "高框架松弛",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "beta_slop"
+      ],
+      "judge_reason": "感谢夸奖直男套话"
+    },
+    {
+      "id": "MP2022",
+      "her": "你搭讪的时候 别收微信号啊 直接把他带回家",
+      "reply": "但你说这句话就有问题，你知道最大的问题在哪里吗？就跟你去健身房，你对教练讲，",
+      "tactic": "直接点破，幽默回应",
+      "angle": "推拉调侃",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "讲课串戏残片"
+    },
+    {
+      "id": "MP2023",
+      "her": "你到哪了 拍个照 我来接你",
+      "reply": "六点见了，他说好 早啊，然后早 开宝石联系了 给他发语音 我不知道我这语音发",
+      "tactic": "轻松调侃，展现真实情绪",
+      "angle": "推拉调侃",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语音转写乱码"
+    },
+    {
+      "id": "MP2024",
+      "her": "你能不能不网聊得吃 可不可以不网聊得吃",
+      "reply": "可以啊，你搭讪的时候，别收微信号啊，直接把他带回家，但你说的这句话就有问题，",
+      "tactic": "幽默回应，引导思考",
+      "angle": "推拉调侃",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "讲课串戏残片"
+    },
+    {
+      "id": "MP2025",
+      "her": "你能不能不健身就长肌肉 你不觉得这句话很抽象吗",
+      "reply": "就像我在家里躺着，我能不能就赚钱，不现实，很多时候我们为了拿到一些结果，我们",
+      "tactic": "引导思考，表达观点",
+      "angle": "推拉调侃",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "讲课串戏残片"
+    },
+    {
+      "id": "MP2027",
+      "her": "好可惜我对这方面没什么了解，不然还能帮你想想",
+      "reply": "哈哈，没关系，我只是随便说说，你平时喜欢做什么呢？",
+      "tactic": "顺势推进",
+      "angle": "高框架松弛",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "beta_slop"
+      ],
+      "judge_reason": "查户口无聊提问"
+    },
+    {
+      "id": "MP2030",
+      "her": "你知心破裂，然后把电话挂了，他把电话挂了，我天哪，这个案例确实约等于成功",
+      "reply": "我没有哪个案例是那种就是莫名其妙死，每一个案例我都是我死，我是知道我怎么死，",
+      "tactic": "顺势推进",
+      "angle": "高框架松弛",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "讲课串戏残片"
+    },
+    {
+      "id": "MP2031",
+      "her": "这个女生，这个女生她的那个妆都化完了，这女生的妆都快化完了，都准备来见我",
+      "reply": "当时大半夜凌晨，我给他发位置，准备来我家了，结果出了这么一出事情，我天哪，我",
+      "tactic": "顺势推进",
+      "angle": "高框架松弛",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "bad_len",
+        "truncated_her"
+      ],
+      "judge_reason": "讲课串戏残片"
+    },
+    {
+      "id": "MP2043",
+      "her": "你觉得这个东西重要吗",
+      "reply": "我觉得是先 有鸡还是先有蛋的问题 一个人呢 他是先会经营了 就是你都没有跟他",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "讲课串戏残片"
+    },
+    {
+      "id": "MP2044",
+      "her": "我觉得你不太 不太能有经营长期关系的能力",
+      "reply": "哈哈实话实说 也不算负面的 只是我的价值观 是有点不一样的 我讲这些乱七八糟",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "冗长解释低框架"
+    },
+    {
+      "id": "MP2050",
+      "her": "他也会给自己女朋友 我之前我认识一个朋友 这个朋友他就是属于那种 算是一",
+      "reply": "懂了，这就是所谓的名分型付出，他之前的花心只是表面，真正动心的时候才会愿意付",
+      "tactic": "情绪拉扯",
+      "angle": "推拉调侃",
+      "stage": "longterm",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "说教分析非聊天"
+    },
+    {
+      "id": "MP2051",
+      "her": "感的值。 （看个性签名） 實值不高，風高，不成正比。 先前找其他尊师没有",
+      "reply": "我明白了，你的决定很重要，我会尊重你的空间，自己也会努力拓展社交圈。希望我们",
+      "tactic": "高框架松弛",
+      "angle": "推拉调侃",
+      "stage": "recover",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "客服式尊重退让"
+    },
+    {
+      "id": "MP2052",
+      "her": "早上她来到公司就往我追看，然俊 說早。熊度上有點點化。今天有 而中午.没",
+      "reply": "她对你的态度变化，我感受到了，我会给她一些空间，同时也希望你能找到自己的节奏",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "recover",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "AI客服腔调重"
+    },
+    {
+      "id": "MP2053",
+      "her": "然俊我今天有進另辩公室找人聊天（我女友在追匾），好也遇到 她進來，看到我",
+      "reply": "她对你的关注，我注意到了，我会保持自然，不会让她感到压力",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "recover",
+      "src": "mikey",
+      "flags": [
+        "asr_broken",
+        "truncated_her"
+      ],
+      "judge_reason": "ASR残片串戏"
+    },
+    {
+      "id": "MP2056",
+      "her": "你突然不理我了，是不是我哪里做错了？",
+      "reply": "没有，只是最近有点忙，不是针对你哦。但我想我们还是可以聊聊，你愿意吗？",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "recover",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "卑微解释求聊"
+    },
+    {
+      "id": "MP2059",
+      "her": "你为什么总是不回我消息？",
+      "reply": "不是故意不回，只是有时候事情太多，我会忘记。但你的消息对我来说很重要，我会注",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "recover",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "舔狗式道歉解释"
+    },
+    {
+      "id": "MP2060",
+      "her": "我不想再联系你了，你明白吗？",
+      "reply": "我明白你的感受，但我真的很在乎你。如果你愿意，我们可以先冷静一下，然后再看看",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "recover",
+      "src": "mikey",
+      "flags": [
+        "robotic_essay",
+        "bad_len"
+      ],
+      "judge_reason": "纠缠不休小作文"
+    },
+    {
+      "id": "MP2061",
+      "her": "Mike哥，你回答我一个问题吧，我终于看到你直播了",
+      "reply": "你可以把你的问题发给我，我可以看。对你注重享受过程就行了。以后真的得跟Mik",
+      "tactic": "顺势推进",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "mikey",
+      "flags": [
+        "bad_len",
+        "truncated_her"
+      ],
+      "judge_reason": "直播讲课串戏"
+    },
+    {
+      "id": "MP2062",
+      "her": "Mike，我今天刚分手了，看你直播心情好多了",
+      "reply": "心情好就行，兄弟。心情好的就行。向前看兄弟，我们人生中都会有经历过很多这样子",
+      "tactic": "顺势推进",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "mikey",
+      "flags": [
+        "bad_len",
+        "truncated_her"
+      ],
+      "judge_reason": "称兄道弟串戏"
+    },
+    {
+      "id": "MP2063",
+      "her": "Mike哥，你发现女生撒谎怎么做，教育她不要撒谎",
+      "reply": "教育她不要撒谎，告诉她你不喜欢撒谎的人。这色巴全是生人，尤其是巴主飞翔老师。",
+      "tactic": "顺势推进",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "讲师口吻串戏"
+    },
+    {
+      "id": "MP2064",
+      "her": "Mike哥，你谈了四年多的女朋友分手了，真的难受。现在跟她断联，不知道该",
+      "reply": "向前看兄弟，我们人生中都会有经历过很多这样子分手啊。然后在一起，然后再分手。",
+      "tactic": "顺势推进",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "直播废话串戏"
+    },
+    {
+      "id": "MP2065",
+      "her": "哈哈你能准时回来吧 我也不说自己 没事没事 一晚上都有空等你宝宝",
+      "reply": "你妈呀尽快 好尽快 你看 我跟你讲 我的这个操作 就跟一个 我这真的叫操作 ",
+      "tactic": "调侃暗示",
+      "angle": "推拉调侃",
+      "stage": "recover",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语无伦次串戏"
+    },
+    {
+      "id": "MP2073",
+      "her": "我不想再联系你了，你以后别再找我了",
+      "reply": "好的，我会尊重你的选择，但希望你能过得好",
+      "tactic": "顺势推进",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "备胎式体面收尾"
+    },
+    {
+      "id": "MP2074",
+      "her": "我觉得他在浪费我的时间，所以我把他赶走了",
+      "reply": "你这样果断，真让人佩服。不过，我理解你的时间也很宝贵，我们可以找个合适的时间",
+      "tactic": "顺势推进",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "mikey",
+      "flags": [
+        "bad_len",
+        "truncated_her"
+      ],
+      "judge_reason": "AI客服式回应"
+    },
+    {
+      "id": "MP2075",
+      "her": "我不想我的时间被任何一个女生浪费，因为我跟生命们约定好了",
+      "reply": "你的生活规划真清晰，我也能感受到你对时间的尊重。也许我们可以找个时间，我也能",
+      "tactic": "顺势推进",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "mikey",
+      "flags": [
+        "bad_len",
+        "truncated_her"
+      ],
+      "judge_reason": "逻辑不通AI腔"
+    },
+    {
+      "id": "MP2076",
+      "her": "我总有种羞耻感，怎么回事？我跟你不一样",
+      "reply": "每个人都有自己的感受，不必太在意别人的看法。我们都有自己的生活方式，对吧？",
+      "tactic": "顺势推进",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "心理咨询腔调"
+    },
+    {
+      "id": "MP2078",
+      "her": "我们生活中有很多东西在消耗我们的精力，你知道吗？",
+      "reply": "确实，我们需要学会筛选，专注于对我们真正有价值的事物。也许我们可以一起探讨如",
+      "tactic": "顺势推进",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "书面演讲腔调"
+    },
+    {
+      "id": "MP2095",
+      "her": "你之前对我那么好，现在怎么突然对我冷淡了？",
+      "reply": "可能是我最近心情不好，但我会努力调整的。你放心，我对你还是那个关心你的人",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "recover",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "卑微解释讨好"
+    },
+    {
+      "id": "MP2096",
+      "her": "我最近有点忙，可能没时间回你消息",
+      "reply": "没关系，我理解。你忙你的，我等你回来",
+      "tactic": "理解与包容",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "mikey",
+      "flags": [
+        "beta_slop"
+      ],
+      "judge_reason": "低框架等待备胎"
+    },
+    {
+      "id": "MP2098",
+      "her": "我们还是不要联系了吧，我不想再这样下去了",
+      "reply": "好的，我理解你的感受，我会尊重你的决定",
+      "tactic": "尊重与放手",
+      "angle": "顺势推进",
+      "stage": "recover",
+      "src": "mikey",
+      "flags": [
+        "beta_slop",
+        "truncated_her"
+      ],
+      "judge_reason": "客服式备胎退让"
+    },
+    {
+      "id": "MP2100",
+      "her": "你这么容易就得到她了，很快速就确定关系了，因为正常的大部分男人都是这样的",
+      "reply": "宝贝，我追你的时候是认真的，因为我觉得你值得。我愿意花时间去了解你，去适应你",
+      "tactic": "情感共鸣，承诺未来",
+      "angle": "高框架松弛",
+      "stage": "longterm",
+      "src": "fan",
+      "flags": [
+        "bad_len",
+        "truncated_her"
+      ],
+      "judge_reason": "冗长说教小作文"
+    },
+    {
+      "id": "MP2101",
+      "her": "那我还能渴望你在一起过后，还能对我付出什么吗？",
+      "reply": "当然可以，宝贝。我们的关系不是一成不变的，我会随着时间更加珍惜你，给你更多的",
+      "tactic": "情感承诺，表达未来愿景",
+      "angle": "顺势推进",
+      "stage": "longterm",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "冗长说教小作文"
+    },
+    {
+      "id": "MP2102",
+      "her": "你确定不了关系，约出来你微信上都不能确定关系，见面的嘛也是一模二模三模，",
+      "reply": "宝贝，我明白你的担忧。我会尽快安排见面，让你感受到我的诚意。我们面对面交流，",
+      "tactic": "解决问题，表达诚意",
+      "angle": "顺势推进",
+      "stage": "longterm",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "冗长说教小作文"
+    },
+    {
+      "id": "MP2103",
+      "her": "你说的这些也对，但是可能占我这四个点，其中一点，你会发现女人拒绝你，无非",
+      "reply": "宝贝，我理解你的顾虑。我会从你的角度出发，解决你的担忧。我会用行动证明，我对",
+      "tactic": "理解需求，承诺行动",
+      "angle": "高框架松弛",
+      "stage": "longterm",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "冗长说教小作文"
+    },
+    {
+      "id": "MP2104",
+      "her": "你搭讪也好，你天天把头发弄得跟他妈的狗舔的一样，像个人模狗样的，把新干洗",
+      "reply": "宝贝，我知道我付出了很多，但这些都是因为我喜欢你。确定关系对我来说，同样重要",
+      "tactic": "情感投入，强调关系重要性",
+      "angle": "高框架松弛",
+      "stage": "longterm",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "冗长说教小作文"
+    },
+    {
+      "id": "MP2109",
+      "her": "你是一个很很很 我喝你一口酒要付你200块 那你付不付 不付就算了 算了",
+      "reply": "我是一个很清醒的人，不会纠缠，我们只谈一夜情",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "recover",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "讲课串戏/低质"
+    },
+    {
+      "id": "MP2120",
+      "her": "你都不找我聊天吗 哥哥 在干嘛呀",
+      "reply": "我最近在减脂，只能喝云西森林，其他都不能喝。别喝元气森林，点杯好点的饮品行不",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "recover",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "无聊查户口/跑题"
+    },
+    {
+      "id": "MP2121",
+      "her": "你是不太想回消息吗",
+      "reply": "有一部分女生真的很忙，她们确实会把你给忘记。那种就是舔狗很多男性啊，填狗很多",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "recover",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "讲课串戏/重复"
+    },
+    {
+      "id": "MP2122",
+      "her": "你是不太想回消息吗 我直接问他 你想一下嘛 26号给你发消息 你不回就算",
+      "reply": "我觉得我是配得上这个女生的，完全有配得感。我觉得你回我消息天经地义的，你不回",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "recover",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "讲课串戏/说教"
+    },
+    {
+      "id": "MP2123",
+      "her": "他说哇对不起 昨天加上你之后 就去接家人了 之后就陪他们吃饭 一直没看手",
+      "reply": "哇，那你昨天加上我之后就去接家人了，之后陪他们吃饭一直没看手机，结果消息被吞",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "recover",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "复述废话/无意义"
+    },
+    {
+      "id": "MP2124",
+      "her": "他说好吧 你最近忙吗 他说未来一周会比较忙 你呢 你可以看到 他的兴趣变",
+      "reply": "我看到你的兴趣变好了，你开始打探我的消息，这说明你对我有感觉了。那我们是不是",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "recover",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "讲课串戏/说教"
+    },
+    {
+      "id": "MP2128",
+      "her": "你为什么总是不主动找我，是不是对我没兴趣了？",
+      "reply": "不是的，我只是在调整自己的状态，想给你更好的我。你放心，我对你还是有感觉的",
+      "tactic": "顺势推进",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "低框架解释辩解"
+    },
+    {
+      "id": "MP2130",
+      "her": "我觉得我们可能不适合，还是做朋友吧",
+      "reply": "我理解你的想法，但我觉得我们之间还有机会。给我一个机会，我会努力证明我的改变",
+      "tactic": "顺势推进",
+      "angle": "高框架松弛",
+      "stage": "recover",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "低框架备胎挽留"
+    },
+    {
+      "id": "MP2135",
+      "her": "你下班直接回家等我吧，七八点忙完，我再带你去吃，带你去吃",
+      "reply": "好，那你吃啥？找找看。他说不知道你决定吧。我说行，那我定现在想喝什么给你点，",
+      "tactic": "顺势推进",
+      "angle": "顺势推进",
+      "stage": "recover",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语音转写残片"
+    },
+    {
+      "id": "MP2136",
+      "her": "我觉得家非常重要，那你说你想租一个房子，首先你一定要有自己的经济基础，对",
+      "reply": "我明白你的意思，经济基础确实重要，但我现在还在努力，你给我点时间，我会给你一",
+      "tactic": "表达理解与承诺",
+      "angle": "顺势推进",
+      "stage": "recover",
+      "src": "fan",
+      "flags": [
+        "bad_len",
+        "truncated_her"
+      ],
+      "judge_reason": "冗长说教小作文"
+    },
+    {
+      "id": "MP2138",
+      "her": "很多情感模组告诉你说，就用各种各样的方法去规避给女人付出，他们说的也不是",
+      "reply": "我知道，但我觉得真诚和付出才是最重要的，我会用行动证明给你看",
+      "tactic": "表达真诚与行动力",
+      "angle": "顺势推进",
+      "stage": "recover",
+      "src": "fan",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "AI客服式套话"
+    },
+    {
+      "id": "MP2140",
+      "her": "你为什么很多时候恋爱谈不好，因为你本能的认为，有事没事发个信息约个会，那",
+      "reply": "我以前也是这样想的，但现在我明白了，恋爱需要用心经营，我会给你更多的时间",
+      "tactic": "表达反思与改变",
+      "angle": "顺势推进",
+      "stage": "recover",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "冗长说教小作文"
+    },
+    {
+      "id": "MP2158",
+      "her": "你懂不懂，我就比如说之前我记录了我们在一起的点点滴滴，将来他如果提分手，",
+      "reply": "我觉得挺有创意的，但关键是他是否真的重视这些回忆，如果只是看重钱，可能需要更",
+      "tactic": "情感共鸣，情感投资",
+      "angle": "推拉调侃",
+      "stage": "recover",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "冗长说教小作文"
+    },
+    {
+      "id": "MP2159",
+      "her": "你看中爱情的，看重感情的，我有一些很特别的做法，比如表白时弄花弄鲜花，记",
+      "reply": "听起来很用心，但关键是他是否真的重视这些仪式感，如果他更看重钱，可能这些方法",
+      "tactic": "情感共鸣，情感投资",
+      "angle": "推拉调侃",
+      "stage": "recover",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "冗长说教小作文"
+    },
+    {
+      "id": "MP2160",
+      "her": "如果你有一点点颜值，去搭那种没怎么谈过恋爱、保守、工作忙的白领，这种女的",
+      "reply": "听起来有点冒险，但如果你确实有吸引力，这样的方法可能值得一试，关键是要真诚和",
+      "tactic": "情感共鸣，情感投资",
+      "angle": "顺势推进",
+      "stage": "recover",
+      "src": "fan",
+      "flags": [
+        "bad_len",
+        "truncated_her"
+      ],
+      "judge_reason": "AI客服式建议"
+    },
+    {
+      "id": "MP2161",
+      "her": "如果她是看重感觉且没有工作的，你得聊他妈十吨的聊天记录，你手机的内存清不",
+      "reply": "确实，这种情况下，提供情绪价值很重要，但也要注意保持自己的边界，不要过度投入",
+      "tactic": "情感共鸣，情感投资",
+      "angle": "顺势推进",
+      "stage": "recover",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "冗长说教小作文"
+    },
+    {
+      "id": "MP2162",
+      "her": "聊天热情但恋爱观是保守的，这种女人你跟她在一起，真的是相伯伯，聊天热情代",
+      "reply": "听起来是个宝藏女孩，但也要注意，恋爱观保守可能意味着她需要更多时间来打开心扉",
+      "tactic": "情感共鸣，情感投资",
+      "angle": "顺势推进",
+      "stage": "recover",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "AI客服式建议"
+    },
+    {
+      "id": "MP2165",
+      "her": "你不能跟普通人比 那大部分听我直播的很多是仆女 她仆女的话 他在一个小县",
+      "reply": "我理解你的担忧，但我在大城市，见过的人事物比你想象的多，我相信我能找到更适合",
+      "tactic": "自信回应，展示视野",
+      "angle": "推拉调侃",
+      "stage": "recover",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "直播间串戏"
+    },
+    {
+      "id": "MP2166",
+      "her": "你肯定觉得很多了 他没见过世面嘛 这也很正常 所以我不想就是讲那些 家常",
+      "reply": "我倒是觉得，真正的爱情不是看物质，而是看两个人是否合适，我更看重的是内在",
+      "tactic": "情感共鸣，表达不同看法",
+      "angle": "推拉调侃",
+      "stage": "recover",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "AI客服式建议"
+    },
+    {
+      "id": "MP2167",
+      "her": "你一定会被男人影响 是否对另一半有恋爱期待 能否做到东石西素 这个非常非",
+      "reply": "我明白你的意思，我会保持独立，不会因为恋爱而失去自我，我相信我能处理好这一切",
+      "tactic": "肯定回应，表达自我掌控力",
+      "angle": "推拉调侃",
+      "stage": "recover",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "AI客服式建议"
+    },
+    {
+      "id": "MP2169",
+      "her": "我觉得挺好搞定的，社交软件挺好搞定的。那可能就是你展示面的问题",
+      "reply": "展示面你得到前百分之，你得拍的特别牛逼。不然还是去搭讪，因为你社交软件不牛逼",
+      "tactic": "指出问题，提出改进建议",
+      "angle": "顺势推进",
+      "stage": "recover",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "讲课串戏"
+    },
+    {
+      "id": "MP2170",
+      "her": "长期狙击的妹子变得越来越冷淡呢",
+      "reply": "冷淡你的聊天有没有质量，就是跟他说话的聊天质量，有没有懈怠。你一直在线，你就",
+      "tactic": "分析冷淡原因，提出应对策略",
+      "angle": "顺势推进",
+      "stage": "recover",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "讲课串戏"
+    },
+    {
+      "id": "MP2171",
+      "her": "上次太着急对应关系就死了，转红包不行，你那妈死了呢，肯定不行",
+      "reply": "等他被两三个帅哥扎过之后，年龄再大两岁，他就不那么爱钱了，不这么爱帅了。严控",
+      "tactic": "分析女生心理，提出长期策略",
+      "angle": "顺势推进",
+      "stage": "recover",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "讲课串戏"
+    },
+    {
+      "id": "MP2172",
+      "her": "约会的妹子就找理由离开，然后把我拉黑，是不是见光死？",
+      "reply": "这还不是见光，都把你拉黑了，还不是见光死。哥们，但是你也不是最惨的，因为见光",
+      "tactic": "分析情况，提供心理支持",
+      "angle": "顺势推进",
+      "stage": "recover",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "讲课串戏"
+    },
+    {
+      "id": "MP2190",
+      "her": "嗨，不是推销的，嗨，你好，哎，我不是推销的",
+      "reply": "哈哈，你这么直接，我喜欢！你今天看起来真不错，怎么了？",
+      "tactic": "直接开场，轻松幽默",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "语音转写残片"
+    },
+    {
+      "id": "MP2191",
+      "her": "你说话的口气，他说我不是退销的，但是一般退销的时候不退销，推销的都会说我",
+      "reply": "哈哈，你真会观察，其实我确实不是推销的，我更喜欢真诚的交流",
+      "tactic": "轻松回应，展现真诚",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "语音转写残片"
+    },
+    {
+      "id": "MP2193",
+      "her": "因为你我觉得我没什么好骗，把你拍了酒电影，真是我的问题，假批",
+      "reply": "哈哈，你这么自信，我喜欢！不过，我可不是电影里的角色，咱们现实中见见吧",
+      "tactic": "轻松回应，展现自信",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "油腻越界"
+    },
+    {
+      "id": "MP2194",
+      "her": "你现在的反应，你有没有发现，这个女生她就是一个冷血无情喜欢拒绝男人的人，",
+      "reply": "哈哈，看来你观察得很仔细。其实，搭讪就像一场游戏，关键在于如何把握时机和方式",
+      "tactic": "轻松回应，展现理解",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "AI客服式建议"
+    },
+    {
+      "id": "MP2197",
+      "her": "你有没有什么搭讪的话术推荐？",
+      "reply": "你可以试试这样：你好，我刚刚看到你，觉得你的身材比例很好，想加一下微信认识一",
+      "tactic": "提供具体话术，增加信心",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "查户口式教学"
+    },
+    {
+      "id": "MP2206",
+      "her": "你经常被搭讪吗？一看到你被搭讪就走了",
+      "reply": "没有，我倒觉得挺有趣的，搭讪也是一种交流方式",
+      "tactic": "轻松回应，展现个性",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "AI客服式回答"
+    },
+    {
+      "id": "MP2210",
+      "her": "你今天好累啊",
+      "reply": "你今天是不是去打拳了，我猜的，或者你今天也累了，做了什么累人的事情吗？",
+      "tactic": "开放式提问",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "无聊查户口"
+    },
+    {
+      "id": "MP2211",
+      "her": "Mike，你有练过DAM吗？",
+      "reply": "没有，但我可以教你，DAM就是通过开放式和总结性回复来聊天，你懂了吗？",
+      "tactic": "解释引导",
+      "angle": "高框架松弛",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "讲课串戏"
+    },
+    {
+      "id": "MP2212",
+      "her": "怎么判断女生是适合长期还是短期？",
+      "reply": "看她的反应和直觉，如果她对你有好感，那可能适合长期，但如果她看起来很开放，那",
+      "tactic": "直觉判断",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "冗长说教小作文"
+    },
+    {
+      "id": "MP2214",
+      "her": "那我要怎么获得正反馈呢？",
+      "reply": "通过设定目标，比如至少出手十个，然后根据实际情况调整，这样你会更有动力",
+      "tactic": "目标设定",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "冗长说教小作文"
+    },
+    {
+      "id": "MP2219",
+      "her": "多人聚会要微信，感觉挺有意思的，你有没有什么经验分享？",
+      "reply": "其实关键在于你的朋友，如果他们价值高，你就能轻松拿到微信，而且女生反应也会好",
+      "tactic": "经验分享",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "AI客服式说教"
+    },
+    {
+      "id": "MP2220",
+      "her": "嗨，你好，我不是推销的，你今天看起来很特别，能和你聊聊天吗？",
+      "reply": "哈哈，真的吗？你这么一说，我都有点不好意思了。当然可以，你呢，平时喜欢做什么",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "查户口+客套"
+    },
+    {
+      "id": "MP2223",
+      "her": "你刚刚说的那个女生，真的那么好看吗？",
+      "reply": "当然，那天太古里就她最好看，身材又好，气质又自信。你呢，有没有什么特别喜欢的",
+      "tactic": "赞美+互动",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "查户口+无聊"
+    },
+    {
+      "id": "MP2225",
+      "her": "你刚刚说的那个女生，你们后来怎么样了？",
+      "reply": "加了微信，聊了一会，然后我就去洗车了。你呢，有没有什么特别想了解的人？",
+      "tactic": "分享+互动",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "查户口+无聊"
+    },
+    {
+      "id": "MP2231",
+      "her": "嗨，你好，我叫小芳，你呢？",
+      "reply": "嗨，小芳，我叫Mike，很高兴认识你。你看起来真可爱，今天天气不错吧？",
+      "tactic": "赞美+轻松话题",
+      "angle": "推拉调侃",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "beta_slop",
+        "bad_len"
+      ],
+      "judge_reason": "客服套话+查户口"
+    },
+    {
+      "id": "MP2237",
+      "her": "你刚才搭讪的方式好坚定，我都被你吸引了",
+      "reply": "谢谢，其实我也挺紧张的，但我觉得直接一点会好些。你平时喜欢这样直接的人吗？",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "bad_len",
+        "truncated_her"
+      ],
+      "judge_reason": "低框架解释+查户口"
+    },
+    {
+      "id": "MP2238",
+      "her": "你刚才说搭讪就像问路一样自然，我之前还真没这么想过",
+      "reply": "对啊，关键在于心态，把搭讪当作一种交流，而不是什么奇怪的行为。你愿意试试吗？",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "冗长说教小作文"
+    },
+    {
+      "id": "MP2239",
+      "her": "你刚才搭讪的时候，我注意到你的肢体语言很放松，这是怎么做到的？",
+      "reply": "其实也没啥，就是尽量让自己看起来自然，不要紧张。你呢，平时搭讪会紧张吗？",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "无聊解释+查户口"
+    },
+    {
+      "id": "MP2240",
+      "her": "你刚才说多搭讪就能习惯，我有点不敢，怎么办？",
+      "reply": "别担心，每个人刚开始都会有点紧张。我教你一个小技巧，深呼吸，然后告诉自己，这",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "截断+说教"
+    },
+    {
+      "id": "MP2241",
+      "her": "你刚才说搭讪就像问路一样，我好像没这么想过",
+      "reply": "对啊，很多人觉得搭讪很奇怪，但其实只要心态对了，就会很自然。你愿意试试吗？",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "冗长说教小作文"
+    },
+    {
+      "id": "MP2242",
+      "her": "你刚才说多搭讪就能习惯，我有点害怕呢",
+      "reply": "害怕是正常的，但只有勇敢面对，才能克服。我第一次搭讪的时候也很紧张，但现在就",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "截断+说教"
+    },
+    {
+      "id": "MP2248",
+      "her": "你为什么不去找好看的女生练手呢？",
+      "reply": "我觉得每个人都有自己的魅力，不需要特意去找好看的女生，重要的是学会欣赏和沟通",
+      "tactic": "转移话题",
+      "angle": "推拉调侃",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "书面演讲腔"
+    },
+    {
+      "id": "MP2272",
+      "her": "你搭讪的第一句，不要说",
+      "reply": "我之前有做过无声搭讪，跑到一个女生面前我就看着她，然后女生也看着我，然后我对",
+      "tactic": "无声搭讪技巧分享",
+      "angle": "推拉调侃",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "讲课串戏+截断"
+    },
+    {
+      "id": "MP2273",
+      "her": "你搭讪有销售气场的原因 是因为你认为搭讪是一个不正常行为",
+      "reply": "我之前也是这样，但现在我觉得搭讪就是天经地义的事情，女生都会停下来听我讲话",
+      "tactic": "自我认知转变",
+      "angle": "推拉调侃",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "bad_len",
+        "truncated_her"
+      ],
+      "judge_reason": "讲课串戏"
+    },
+    {
+      "id": "MP2274",
+      "her": "你搭讪时怎么减弱自己的销售气场",
+      "reply": "我之前是假装问路，然后她停下来，我再开始传递意图，因为女生拒绝我们是下意识拒",
+      "tactic": "技巧分享",
+      "angle": "推拉调侃",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "讲课串戏"
+    },
+    {
+      "id": "MP2281",
+      "her": "你觉得什么是内核？自信、丰富、勇敢，还有呢？",
+      "reply": "内核啊，就是内心的强大和自我认同，就像穿上盔甲的战士，但盔甲得靠强壮的躯壳支",
+      "tactic": "深入话题",
+      "angle": "推拉调侃",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "截断+书面腔"
+    },
+    {
+      "id": "MP2283",
+      "her": "你说的这些都很抽象，你能举个例子吗？",
+      "reply": "当然可以，就像一个不自信的人，如果有人告诉他要自信，但他就是做不到，这就是问",
+      "tactic": "具体举例",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "截断+说教"
+    },
+    {
+      "id": "MP2286",
+      "her": "开了房，到了房间里，前面什么都很顺利，直到最后一步，内裤脱掉的时候，他在",
+      "reply": "我就又在那磨，又在那耗，又在那把投影仪装模作样的，把投影仪打开，在那看电影，",
+      "tactic": "情感投入",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "fan",
+      "flags": [
+        "bad_len",
+        "truncated_her"
+      ],
+      "judge_reason": "危险内容+截断"
+    },
+    {
+      "id": "MP2287",
+      "her": "内裤脱掉了，这个女生下面刚把毛给剔干净，扎得我很痛，有可能他不给我那个，",
+      "reply": "然后后面就发生了，发生完逛后呢，这个女的反正就是比较粘人嘛，就是躺在你怀里啊",
+      "tactic": "情感互动",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "油腻越界内容"
+    },
+    {
+      "id": "MP2288",
+      "her": "这个女生其实说实话，要对于大家这个，想要长期恋爱的哥们来讲，跟这种妹子还",
+      "reply": "确实，就是如果你想谈长期恋爱，这种妹子还是挺合适的，真的，就是如果你想谈长期",
+      "tactic": "情感确认",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "fan",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "讲课串戏非对话"
+    },
+    {
+      "id": "MP2289",
+      "her": "你好，我是来旅游的，你把冰冰划给就是同心，我叫Simon，好，再见",
+      "reply": "太强了，我们是维吾尔族，维吾尔做的新疆乌鲁木齐，我们不要抓麻烦。加个微信，我",
+      "tactic": "赞美+自我介绍+邀请加微信",
+      "angle": "顺势推进",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "bad_len"
+      ],
+      "judge_reason": "语音转写乱码"
+    },
+    {
+      "id": "MP2293",
+      "her": "你发现了他是个SB，他是个SAO，我当时我就留意到这个女的，我就感觉我的",
+      "reply": "等晚上忙完我直接，你会发现我非常开门见山，直接就约，提前已经判断好了，他大概",
+      "tactic": "高框架松弛",
+      "angle": "高框架松弛",
+      "stage": "approach",
+      "src": "fan",
+      "flags": [
+        "bad_len",
+        "truncated_her"
+      ],
+      "judge_reason": "语音转写残片"
+    },
+    {
+      "id": "MP2295",
+      "her": "嗨你好 你在健身吗 你先不要跑 我是想过来和你认识一下 我有男朋友在那 ",
+      "reply": "哈哈，原来有男朋友啊，那我就不打扰了。不过下次有机会，我们可以一起聊聊。拜拜",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "partner_retreat",
+        "bad_len"
+      ],
+      "judge_reason": "低框架备胎退让"
+    },
+    {
+      "id": "MP2296",
+      "her": "嗨 你好 你说中文吗",
+      "reply": "当然，中文没问题。你呢？也是中国人吗？",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "asr_stutter"
+      ],
+      "judge_reason": "查户口客服腔"
+    },
+    {
+      "id": "MP2298",
+      "her": "嗨 你好 你好 你说中文吗 走 走 走 走 我是想过来和你认识一下 我来",
+      "reply": "哈哈，你真是个有趣的人。虽然这次没成功，但我欣赏你的勇气和真诚。希望下次有机",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "asr_broken",
+        "bad_len",
+        "asr_stutter"
+      ],
+      "judge_reason": "语音转写乱码"
+    },
+    {
+      "id": "MP2299",
+      "her": "嗨 你好 你好 你好 我看到你之后我就更想 就是嘴角会想笑 对 因为我觉",
+      "reply": "哈哈，谢谢你的夸奖。我也觉得你很可爱，很高兴认识你",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "approach",
+      "src": "mikey",
+      "flags": [
+        "beta_slop",
+        "asr_broken",
+        "asr_stutter"
+      ],
+      "judge_reason": "油腻客服套话"
+    }
+  ],
+  "keptPairs": [
+    {
+      "her": "我觉得你条件一般 但就是感觉你挺特别的",
+      "reply": "特别在哪 说来听听",
+      "tactic": "反抛试探",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey",
+      "id": "MP0103",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "顺势反抛，自然拉扯"
+    },
+    {
+      "her": "你太热情太健谈，后面是不是没戏了",
+      "reply": "热情没问题 但看够不够强",
+      "tactic": "高框架松弛",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey",
+      "id": "MP0109",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "高框架，自信回应"
+    },
+    {
+      "her": "算了，晚一会儿有点工作吧，明后天就走了",
+      "reply": "那你今晚忙完，我楼下等你，带你吃个宵夜再走",
+      "tactic": "趁热打铁",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey",
+      "id": "MP0339",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "强势推进，有胆识"
+    },
+    {
+      "her": "明天要上班，看时间吧，不加班的话可以",
+      "reply": "那你大概几点能确定？我好安排档期，不然我就约别人了",
+      "tactic": "稀缺性施压",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey",
+      "id": "MP0367",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "高价值展示，施压"
+    },
+    {
+      "her": "可是酒还没有喝完",
+      "reply": "没关系，我帮你喝",
+      "tactic": "顺势推进",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey",
+      "id": "MP0463",
+      "flags": [
+        "beta_slop"
+      ],
+      "judge_reason": "暧昧互动，松弛"
+    },
+    {
+      "her": "等我忙完再去春西路，可能你都要回学校了",
+      "reply": "这里是东站，二号线直达，你看着办",
+      "tactic": "位置反客为主",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey",
+      "id": "MP0534",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "冷淡高框，不跪舔"
+    },
+    {
+      "her": "今天有点累，你可以提前24小时或者48小时约我",
+      "reply": "我太随性了，就是想了，行",
+      "tactic": "随性平衡框架",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey",
+      "id": "MP0663",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "真实随性，不卑不亢"
+    },
+    {
+      "her": "我喜欢听你这种打直球的方式，还蛮心动的",
+      "reply": "心动就对了，我这人不会绕弯子，直球打得好，接球也得看你的本事",
+      "tactic": "直球回应加码",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "mikey",
+      "id": "MP0676",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "幽默推拉，高能量"
+    },
+    {
+      "her": "我打什么A7？你把位置发给我，手机号给我",
+      "reply": "好，位置和手机号都给你，上车了跟我说一声",
+      "tactic": "锁定契约稳推进",
+      "angle": "高框架松弛",
+      "stage": "td",
+      "src": "mikey",
+      "id": "MP0731",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "自然推进，高框架"
+    },
+    {
+      "her": "这句话确实说的过分了，先入为主了",
+      "reply": "你是写小说的吗？写这么多小作文，你现在只需要给我一个时间",
+      "tactic": "打断解释要结果",
+      "angle": "高框架松弛",
+      "stage": "close",
+      "src": "mikey",
+      "id": "MP0752",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "强势破局，去情绪化"
+    },
+    {
+      "her": "我喜欢听你这种打直球的方式，还蛮心动的",
+      "reply": "听见没，别扭扭捏捏，发就完事了",
+      "tactic": "直球回应",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "id": "MP0769",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "顺势拉升，有张力"
+    },
+    {
+      "her": "端午有空的话一起出去逛街吗哈哈，我觉得你挺会玩的",
+      "reply": "会玩不敢当，但带你逛到腿软还是没问题的",
+      "tactic": "顺势接梗邀约",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "mikey",
+      "id": "MP0816",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "幽默曲解，带画面感"
+    },
+    {
+      "her": "后面来一个上来问我身高体重，微胖极佳，滚啊，他还挑上了",
+      "reply": "他这是选妃呢还是买菜呢，还带挑肥拣瘦的",
+      "tactic": "吐槽共鸣加码",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "id": "MP0826",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "共情吐槽，同频共振"
+    },
+    {
+      "her": "除了身材还行，其他都一般，和女生相处过于礼貌了",
+      "reply": "礼貌是入场券，但咱俩这局，我打算加点野路子",
+      "tactic": "反差破局",
+      "angle": "高框架松弛",
+      "stage": "connect",
+      "src": "mikey",
+      "id": "MP0850",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "推拉技巧，制造期待"
+    },
+    {
+      "her": "我不喜欢第一次见面太亲密，因为你给我感觉太好，所以没忍住，这个不能怪我",
+      "reply": "那下次我争取表现差一点，好让你有理由怪我",
+      "tactic": "反向幽默降压",
+      "angle": "推拉调侃",
+      "stage": "td",
+      "src": "mikey",
+      "id": "MP0862",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "幽默化解，不卑不亢"
+    },
+    {
+      "her": "你朋友不是也喜欢我这样的 怎么没加我",
+      "reply": "他本来要一起来找你玩的，结果临时跑去约会了，看来他眼光不行",
+      "tactic": "顺势调侃拉踩",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey",
+      "id": "MP0863",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "侧面展示，高价值"
+    },
+    {
+      "her": "刚开始觉得你蛮高冷的，现在觉得你挺亲和的",
+      "reply": "那得看对谁，对别人我可能还是那副冰块脸",
+      "tactic": "反差引导投资",
+      "angle": "推拉调侃",
+      "stage": "connect",
+      "src": "mikey",
+      "id": "MP0869",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "专属感，轻微推拉"
+    },
+    {
+      "her": "我比较社恐也没化妆下班直接就回家了",
+      "reply": "那正好，我约你出来就不用化妆了，省得你麻烦",
+      "tactic": "顺势卸压",
+      "angle": "高框架松弛",
+      "stage": "offline",
+      "src": "mikey",
+      "id": "MP0872",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "消除压力，体贴自然"
+    },
+    {
+      "her": "可以加你微信吗，我们就在那桌玩，待会你可以过来找我",
+      "reply": "行啊，不过我这人比较挑，得看你会不会玩",
+      "tactic": "高框架接招",
+      "angle": "高框架松弛",
+      "stage": "approach",
+      "src": "fan",
+      "id": "MP0962",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "反向筛选，高姿态"
+    },
+    {
+      "her": "我比较内向，也主要是觉得你身边美女太多了",
+      "reply": "那今晚约",
+      "tactic": "无视借口直接推进",
+      "angle": "顺势推进",
+      "stage": "close",
+      "src": "fan",
+      "id": "MP1036",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "干脆利落，直接邀约"
+    },
+    {
+      "her": "你要是这么说，我多少就有点叛逆了",
+      "reply": "你是对抗新生哥吗？",
+      "tactic": "幽默化解",
+      "angle": "推拉调侃",
+      "stage": "conflict",
+      "src": "fan",
+      "id": "MP1050",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "幽默曲解，有拉扯感"
+    },
+    {
+      "her": "那你来，我们玩了这么多真心话，该问的问题也问完了，那我们该来一个大冒险了",
+      "reply": "你尝一下我的嘴巴是什么味道的，然后告诉我",
+      "tactic": "真心话转大冒险",
+      "angle": "顺势推进",
+      "stage": "td",
+      "src": "fan",
+      "id": "MP1118",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "顺势推进，高张力"
+    },
+    {
+      "her": "脸没看清，我很好奇你当时从哪出来的",
+      "reply": "也许是缘分吧，准备进商场买杯喝的，要完你微信后害怕尴尬，我又走出去了",
+      "tactic": "故事补全术",
+      "angle": "高框架松弛",
+      "stage": "approach",
+      "src": "fan",
+      "id": "MP1162",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "真实生活感，自然"
+    },
+    {
+      "id": "MP1260",
+      "her": "你是不是有点设计，你都不跟我对视了",
+      "reply": "哦，可能是因为有点紧张，我在想怎么和你聊天呢",
+      "tactic": "转移话题，减轻压力",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "真诚示弱有拉扯"
+    },
+    {
+      "id": "MP1394",
+      "her": "我觉得你有点色捧，因为你跟我说了这么久，你都没有看过我眼睛，你都没有跟我",
+      "reply": "那我希望你不是因为害怕我才加到我微信",
+      "tactic": "直接表达关心和信任",
+      "angle": "推拉调侃",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "高框架反抛拉扯"
+    },
+    {
+      "id": "MP1523",
+      "her": "卧槽我太难了，叫不到车，我都收拾完了",
+      "reply": "你在哪？那你在附近找个小酒吧喝呗",
+      "tactic": "提供替代方案",
+      "angle": "顺势推进",
+      "stage": "offline",
+      "src": "fan",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "松弛解决/推进"
+    },
+    {
+      "id": "MP1702",
+      "her": "你一般几点钟下班？如果你有空的话，我们可以约杯喝的",
+      "reply": "晚上跟老师有个饭局估计得九点了，可以见也可以不见那种感觉",
+      "tactic": "顺势推进",
+      "angle": "高框架松弛",
+      "stage": "online",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "高框架推拉"
+    },
+    {
+      "id": "MP1743",
+      "her": "这地方太远了",
+      "reply": "我们可以先去我家玩PS5，顺便看看我的猫",
+      "tactic": "兴趣引导",
+      "angle": "推拉调侃",
+      "stage": "offline",
+      "src": "mikey",
+      "flags": [
+        "robotic_essay"
+      ],
+      "judge_reason": "顺势推进邀约"
+    },
+    {
+      "id": "MP1758",
+      "her": "你不是问我为什么哭，我感觉都不像我",
+      "reply": "对你来说是解脱吧？是的话，我也不会一次一次说不分手",
+      "tactic": "高框架松弛",
+      "angle": "高框架松弛",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "真诚短句回应"
+    },
+    {
+      "id": "MP1826",
+      "her": "你是做主播的吗，感觉你像做男模的",
+      "reply": "哪有见面穿西服的，我穿的是宽松流行款",
+      "tactic": "解释并展示自信",
+      "angle": "顺势推进",
+      "stage": "online",
+      "src": "fan",
+      "flags": [
+        "asr_broken",
+        "truncated_her"
+      ],
+      "judge_reason": "自然生活感回复"
+    },
+    {
+      "id": "MP2036",
+      "her": "你能不能别总跟我讲大道理，烦死了",
+      "reply": "行行行，听你的，今晚我闭嘴",
+      "tactic": "顺从示弱",
+      "angle": "高框架松弛",
+      "stage": "longterm",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "松弛幽默短收尾"
+    },
+    {
+      "id": "MP2106",
+      "her": "那怎么办 喝多了送回去啊 你我现在走过去吧 你打 你打完我到了",
+      "reply": "车快到了，你到了告诉我一声，我下去接你",
+      "tactic": "顺势推进",
+      "angle": "推拉调侃",
+      "stage": "recover",
+      "src": "mikey",
+      "flags": [
+        "truncated_her"
+      ],
+      "judge_reason": "自然生活感短句"
+    }
+  ],
+  "purgePlaybook": [
+    {
+      "when": "需要提升聊天或情绪价值",
+      "do": "拆解学习长得丑但能圈到钱的线上女主播",
+      "skeletons": [
+        "要说<能力>，可以跟<对象>学习一下"
+      ],
+      "avoid": "只看颜值",
+      "stage": "online",
+      "src": "fan",
+      "id": "D0753",
+      "flags": [
+        "asr_broken"
+      ],
+      "judge_reason": "价值观扭曲，低俗"
+    }
+  ],
+  "keptPlaybook": [
+    {
+      "when": "想带对方去私密空间前",
+      "do": "先把之后会发生什么摊到明面上说清，别用骗的方式带进去",
+      "skeletons": [
+        "如果去<地点>，你会害怕吗",
+        "我们等下会<发生的事>"
+      ],
+      "avoid": "骗进私密空间",
+      "stage": "close",
+      "src": "mikey",
+      "id": "D0047",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "强调知情同意，合规"
+    },
+    {
+      "when": "对方有意见分歧时",
+      "do": "不辩论，直接认可对方，停止争论并继续推进",
+      "skeletons": [
+        "没关系，<你>说得对"
+      ],
+      "avoid": "强行辩论说服",
+      "stage": "conflict",
+      "src": "mikey",
+      "id": "D0129",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "避免争辩，实战策略"
+    },
+    {
+      "when": "约会后约定次日安排",
+      "do": "不锁死时间，给回不回去两个选项，让她按心情选",
+      "skeletons": [
+        "等<时间>看你<状态>，想<选项A>就<选项A>，不想就再定<选项B>"
+      ],
+      "avoid": "强行锁死安排",
+      "stage": "connect",
+      "src": "fan",
+      "id": "D0181",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "降低需求感，正常策略"
+    },
+    {
+      "when": "对方拒绝咖啡提议",
+      "do": "不纠缠，说明主要想聊天，改选附近短时场所",
+      "skeletons": [
+        "没关系，我主要想跟<你>聊一聊，附近<场所>坐坐"
+      ],
+      "avoid": "强行说服或换远场",
+      "stage": "approach",
+      "src": "mikey",
+      "id": "D0272",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "尊重拒绝，灵活变通"
+    },
+    {
+      "when": "自己不是幽默型时",
+      "do": "不强行幽默，按自己性格聊",
+      "skeletons": [
+        "不强行<幽默>，按<本性>聊"
+      ],
+      "avoid": "强行幽默变小丑",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D0349",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "保持真实，避坑提醒"
+    },
+    {
+      "when": "久未联系想重启聊天",
+      "do": "用第三方话题、相关提问、节日问候或真诚说明忙",
+      "skeletons": [
+        "<热点/城市新闻>你关注了吗？",
+        "<节日>快乐，最近<状态>？"
+      ],
+      "avoid": "目的性太强、直接质问",
+      "stage": "recover",
+      "src": "fan",
+      "id": "D0394",
+      "flags": [
+        "asr_broken"
+      ],
+      "judge_reason": "重启聊天技巧，无害"
+    },
+    {
+      "when": "约会面对心仪对象时",
+      "do": "保持我行我素，不紧盯对方脸色，放松真实表达",
+      "skeletons": [
+        "面对<对象>，我不在乎<对方>怎么想",
+        "把<对方>当成<玩偶>，只关注<自己>"
+      ],
+      "avoid": "紧盯脸色、解释讨好",
+      "stage": "approach",
+      "src": "mikey",
+      "id": "D0491",
+      "flags": [
+        "asr_broken"
+      ],
+      "judge_reason": "心态建设，去讨好化"
+    },
+    {
+      "when": "社交软件聊天或约不出时",
+      "do": "按对方朋友圈找相关话题，直接切入",
+      "skeletons": [
+        "从<朋友圈内容>切入聊<相关话题>"
+      ],
+      "avoid": "没话找话、强行话多",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D0540",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "话题切入策略，正常"
+    },
+    {
+      "when": "靠近对方时",
+      "do": "逐步靠近至二三十厘米，观察接受度；不接受进入安全距离则筛掉",
+      "skeletons": [
+        "我靠近一点，你<是否接受>？",
+        "<距离>差不多，别<过近>"
+      ],
+      "avoid": "隔两米、强行贴近",
+      "stage": "connect",
+      "src": "mikey",
+      "id": "D0647",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "肢体进挪测试，合规"
+    },
+    {
+      "when": "未舌吻或氛围不足时",
+      "do": "不要提回家，改说吃夜宵或逛一逛，转场后再操作",
+      "skeletons": [
+        "我们去<吃夜宵/逛一逛>吧",
+        "先<转场>再<操作>"
+      ],
+      "avoid": "强行带回家",
+      "stage": "close",
+      "src": "fan",
+      "id": "D0969",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "尊重节奏，避免强推"
+    },
+    {
+      "when": "初期对方提问时",
+      "do": "按事实正常回答，不强行幽默",
+      "skeletons": [
+        "<对方问题>，我<正常答案>"
+      ],
+      "avoid": "强行幽默",
+      "stage": "base",
+      "src": "mikey",
+      "id": "D1050",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "自然交流，避坑提醒"
+    },
+    {
+      "when": "女生点单或忙自己事",
+      "do": "只给推荐，不帮点不插话",
+      "skeletons": [
+        "你大概给一个<推荐>就行",
+        "不要<强行插话>"
+      ],
+      "avoid": "献殷勤没话找话",
+      "stage": "base",
+      "src": "mikey",
+      "id": "D1083",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "避免低位跪舔，好规则"
+    },
+    {
+      "when": "线上聊到兴趣或状态",
+      "do": "顺势提低需求邀约，对方忙就不硬拉",
+      "skeletons": [
+        "最近<兴趣>？要不<低需求邀约>"
+      ],
+      "avoid": "强行掰开",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D1085",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "低压邀约，正常策略"
+    },
+    {
+      "when": "约会聊天中找去她家契机",
+      "do": "收集她家有而你没有的事物线索，结尾模糊邀约去她家玩",
+      "skeletons": [
+        "你家有<事物>？我家<缺失>，想去你家玩<事物>"
+      ],
+      "avoid": "强行要求去她家",
+      "stage": "close",
+      "src": "mikey",
+      "id": "D1107",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "模糊邀约技巧，合规"
+    },
+    {
+      "when": "女生约会迟到时",
+      "do": "仅对不尊重时间且无歉意者批评或让其买单；诚恳道歉或客观原因迟到则不打压",
+      "skeletons": [
+        "女生迟到：<诚恳道歉/客观原因>则<不打压>；<无歉意>则<批评/让其买单>"
+      ],
+      "avoid": "别对诚恳道歉者打压",
+      "stage": "conflict",
+      "src": "mikey",
+      "id": "D1175",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "区分情况，非无脑打压"
+    },
+    {
+      "when": "询问近况发现对方独处外出且状态放松",
+      "do": "结合对方当下所在环境与心情，顺势用轻松口吻提出近期见面或小酌邀约。",
+      "skeletons": [
+        "刚忙完吗？难得看你一个人在<地点>附近，要不要过来一起喝两杯？",
+        "看你今晚蛮清闲的，其实我还挺想见见你的，晚点方便出来溜达吗？"
+      ],
+      "avoid": "对方明确在家休息或忙工作时强行邀约",
+      "stage": "online",
+      "src": "fan",
+      "id": "D1241",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "顺势邀约，正常社交"
+    },
+    {
+      "when": "已摸清对方喜好和作息准备邀约",
+      "do": "结合对方喜爱的项目提出模糊邀约，锚定最近的空闲时间",
+      "skeletons": [
+        "那这个周末要是有空的话，咱们一起去吃<对方爱吃的菜系>看场电影",
+        "等你最近这阵忙完，抽个空闲一起去<约会项目>"
+      ],
+      "avoid": "未确认喜好和空闲就强行定死时间地点",
+      "stage": "online",
+      "src": "fan",
+      "id": "D1257",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "个性化邀约，好策略"
+    },
+    {
+      "when": "私密邀约前对方顾虑喝醉或安全问题",
+      "do": "切入同盟视角承诺照顾监督，消除对立防备",
+      "skeletons": [
+        "放心不会喝醉的，有我在旁边监督你，谁欺负你我先替你挡着",
+        "酒精度数很低，我就负责调好味道顺便保护你，喝一点刚好微醺"
+      ],
+      "avoid": "反驳对方多心或强行劝酒",
+      "stage": "close",
+      "src": "mikey",
+      "id": "D1261",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "消除安全顾虑，合规"
+    },
+    {
+      "when": "对方说更喜欢去外面影院看电影",
+      "do": "发送提前拍好的整洁居家环境照打消顾虑，随后轻收尾减压",
+      "skeletons": [
+        "<附上整洁客厅氛围照> 好吧，家里其实也挺舒服的"
+      ],
+      "avoid": "追着解释我家很干净或强行说服",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D1277",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "展示价值，非强迫"
+    },
+    {
+      "when": "约会中双方默契升温但突然陷入冷场",
+      "do": "停止焦虑地强行找话题，微笑看着对方坦然享受安静氛围",
+      "skeletons": [
+        "<保持微笑对视几秒后轻声说> 其实这样安静待着也挺舒服的"
+      ],
+      "avoid": "生怕冷场而喋喋不休地自说自话",
+      "stage": "offline",
+      "src": "mikey",
+      "id": "D1280",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "正常心态建设"
+    },
+    {
+      "when": "铺垫邀约时对方说要去打牌冷淡结束对话",
+      "do": "不追问细节不强行哄聊，干脆顺水推舟让对方去忙",
+      "skeletons": [
+        "那你先去忙吧，玩得开心",
+        "行，那你先过去吧，回头再聊"
+      ],
+      "avoid": "追问玩什么或疯狂找话题讨好",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D1288",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "避免低位纠缠"
+    },
+    {
+      "when": "临近亲密阶段对方突然因眼缘细节提出退却时",
+      "do": "尊重对方感受体面结束当晚互动，不纠缠追问或强行说服",
+      "skeletons": [
+        "没关系，眼缘这种事本来就看感觉，那我先叫车回去了",
+        "既然感觉不对就不勉强，早点休息，注意安全"
+      ],
+      "avoid": "被拒绝后恼羞成怒或反复解释试图说服对方",
+      "stage": "td",
+      "src": "fan",
+      "id": "D1297",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "尊重边界底线"
+    },
+    {
+      "when": "对方反应冷淡且敷衍回复时",
+      "do": "停止密集找话题，降低回复频率进行自然筛选",
+      "skeletons": [
+        "最近刚好忙手头的事，忙完再聊。",
+        "你平时说话都这么惜字如金吗，还挺有意思。"
+      ],
+      "avoid": "连环追问或强行找笑话讨好",
+      "stage": "online",
+      "src": "ocr",
+      "id": "D1312",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "筛选机制合理"
+    },
+    {
+      "when": "氛围未到顶点或轻吻时对方有抗拒时",
+      "do": "不提回家邀约，改约吃夜宵或出门溜达转场重建轻松状态",
+      "skeletons": [
+        "坐得有点闷了，前面有家<夜宵/小摊>挺不错，咱一起去逛逛垫垫肚子吧"
+      ],
+      "avoid": "在对方犹豫抗拒时硬提回家或强行亲密",
+      "stage": "offline",
+      "src": "fan",
+      "id": "D1351",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "尊重抗拒信号"
+    },
+    {
+      "when": "约会氛围升温准备带回私人空间",
+      "do": "提前把去向与担忧摊开询问，再给出好玩有趣的合理台阶",
+      "skeletons": [
+        "去我住的地方坐会儿你会害怕吗，感觉你挺爱冒险的，走吧"
+      ],
+      "avoid": "含糊其辞骗进私密空间导致现场惊慌",
+      "stage": "td",
+      "src": "mikey",
+      "id": "D1374",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "强调知情同意"
+    },
+    {
+      "when": "刚通过好友验证需要破冰并试探对方态度时",
+      "do": "借地域共鸣或签名话题切入，观察对方回复热度",
+      "skeletons": [
+        "看你签名也在这边，算他乡遇故知了，适应这边气候吗",
+        "刚在<城市>这边转悠，你平时喜欢去哪块儿喝咖啡"
+      ],
+      "avoid": "开场不聊日常就直接发定位强行邀约",
+      "stage": "connect",
+      "src": "ocr",
+      "id": "D1386",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "正常破冰策略"
+    },
+    {
+      "when": "约会互动良好想试探坐近或共饮接受度时",
+      "do": "借看东西或开玩笑顺势试探，遭拒立刻笑着退回",
+      "skeletons": [
+        "这边看不太清菜单，坐过来一点儿咱们一起挑",
+        "顺手尝一口你这个味道行吗，哈哈护得这么紧我可不抢"
+      ],
+      "avoid": "对方挪开躲闪或坚持换吸管后还强行贴近",
+      "stage": "offline",
+      "src": "ocr",
+      "id": "D1389",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "尊重肢体边界"
+    },
+    {
+      "when": "约会拉升张力时对方眼神显出防备或僵硬",
+      "do": "立刻后撤情绪施压，用自嘲日常趣事轻松减压，等对方笑出声恢复松弛再聊回来。",
+      "skeletons": [
+        "哎我刚才想起来，今天出门居然差点踩到狗屎，真是气死我了。",
+        "对了你别被我严肃样子唬住，其实我刚刚紧张得话都快说瓢了。"
+      ],
+      "avoid": "对方明显收紧防备还继续强行靠近或追问态度",
+      "stage": "offline",
+      "src": "mikey",
+      "id": "D1430",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "情绪减压技巧"
+    },
+    {
+      "when": "带偏保守且拘谨的对象进入私密空间后",
+      "do": "先播放舒缓带暧昧张力的节奏音乐并聊天调情，帮对方情绪彻底松弛下来",
+      "skeletons": [
+        "先坐着听会歌吧，我挑的这个歌单挺舒服的，喝口水歇一歇。"
+      ],
+      "avoid": "一进门不调动氛围就直接上手强行亲密",
+      "stage": "close",
+      "src": "mikey",
+      "id": "D1463",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "营造安全氛围"
+    },
+    {
+      "when": "试探性靠近或牵手时对方轻轻抽回",
+      "do": "立刻自然收手当作无事发生，继续专注聊天升温后再择机尝试。",
+      "skeletons": [
+        "哈哈看你刚才聊得那么认真，手都忘记放下来了，你接着说那个故事。"
+      ],
+      "avoid": "强行攥住不放或瞬间冷脸陷入尴尬",
+      "stage": "offline",
+      "src": "mikey",
+      "id": "D1477",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "尊重撤回信号"
+    },
+    {
+      "when": "私密空间肢体试探被拒绝时",
+      "do": "立即停手退回安全距离，保持松弛微笑不尴尬不怨怼",
+      "skeletons": [
+        "行，那先乖乖坐着聊会儿，不逗你了。"
+      ],
+      "avoid": "强行纠缠不放或被拒后闷闷不乐",
+      "stage": "close",
+      "src": "mikey",
+      "id": "D1521",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "拒绝后得体应对"
+    },
+    {
+      "when": "线下约会交谈担心冷场或显得像面试时",
+      "do": "提问后先给饱满情绪反馈，再顺着对方回答继续追问",
+      "skeletons": [
+        "真的吗？你当时怎么会想到去尝试这个的？",
+        "听起来好有意思，那后来那件事是怎么收场的呀？"
+      ],
+      "avoid": "一问一答不接情绪或强行模仿他人讲段子",
+      "stage": "offline",
+      "src": "mikey",
+      "id": "D1554",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "避免面试感"
+    },
+    {
+      "when": "对方聊起你不熟悉不喜欢的爱好",
+      "do": "礼貌倾听一两句后诚实带过，自然切回自己熟悉的频道",
+      "skeletons": [
+        "这块我平时确实接触不多，不过听你讲还挺有画面感的，我平时更喜欢<运动或旅行>",
+        "我对这个了解比较浅，你平时除了这个还会玩<别的活动>吗"
+      ],
+      "avoid": "为了讨好对方强行伪装成铁杆爱好者附和",
+      "stage": "connect",
+      "src": "mikey",
+      "id": "D1562",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "避免虚假讨好"
+    },
+    {
+      "when": "聊天中想让对方了解自身优势",
+      "do": "用平静日常的潜沟通流露自信，避免生硬晒物质自证",
+      "skeletons": [
+        "刚忙完手头的事出来吹吹风，今天天气真不错",
+        "平时周末我一般习惯去<健身或看展>，你呢"
+      ],
+      "avoid": "刻意摆拍方向盘或名表强行向对方炫耀身价",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D1565",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "反对物质炫耀"
+    },
+    {
+      "when": "想试探态度尚不明朗的对方是否愿意见面",
+      "do": "抛轻量化咖啡邀约试探反应，若非硬性拒绝便顺着接话转场不逼问。",
+      "skeletons": [
+        "下周有空吗，想约你出来喝杯<饮品>",
+        "看来<客观理由>先把你困住了，那等稳妥点咱们再约"
+      ],
+      "avoid": "强行要求对方给出明确的同意或拒绝",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D1568",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "轻量化邀约"
+    },
+    {
+      "when": "对方坚持恋爱就该靠花钱讨好并发生分歧时",
+      "do": "先认可对方的处境视角再平和亮出个人观念，不强求对方立刻认同。",
+      "skeletons": [
+        "我理解你身边都是这样很正常，不过我对感情的想法不太一样",
+        "你说的那种情况确实存在，只是我更看重彼此真正同频的感觉"
+      ],
+      "avoid": "急着否定对方三观或强行讲道理说服",
+      "stage": "conflict",
+      "src": "mikey",
+      "id": "D1572",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "正常沟通策略"
+    },
+    {
+      "when": "察觉必须靠违心迎合或花钱才能换取回应时",
+      "do": "稳住自身当下的真诚表达与体面风度，坦然接受任何后续走向不勉强。",
+      "skeletons": [
+        "每个人对事物的看法本来就不一样，我不强求你认同，但也坚持自己的节奏",
+        "能聊到一块就多聊聊，实在观念不同也没必要互相勉强"
+      ],
+      "avoid": "为了短期亲密违心承诺或强行讨好",
+      "stage": "base",
+      "src": "mikey",
+      "id": "D1573",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "保持自尊底线"
+    },
+    {
+      "when": "试探邀约被对方以明天已有安排为由婉拒",
+      "do": "不找借口也不强行换话题，只回一句干脆的好吧留白，等对方主动给新时间。",
+      "skeletons": [
+        "好吧，那你先忙你的。",
+        "好吧，那先这样。"
+      ],
+      "avoid": "要求对方推掉朋友约会或急切追问什么时候有空",
+      "stage": "offline",
+      "src": "mikey",
+      "id": "D1586",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "合理社交留白"
+    },
+    {
+      "when": "刚认识总想证明自己条件好",
+      "do": "收起自夸和硬撩，抛低门槛小问题引导她开口参与",
+      "skeletons": [
+        "先别光听我说，看你平时生活挺精彩的，你最拿手的是<某件小事>吗",
+        "我觉得懂挑的人挺有意思的，你平时挑<吃的或玩的>一般看重哪一点"
+      ],
+      "avoid": "不停堆砌个人成就或强行输出长段情绪",
+      "stage": "online",
+      "src": "ocr",
+      "id": "D1613",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "降低需求感技巧"
+    },
+    {
+      "when": "对方正在忙或上课时想约见面",
+      "do": "顺着自身需求做低压力模糊试探，对方忙则体面改期，不强行要求立刻翘班赴约。",
+      "skeletons": [
+        "我这阵子挺想喝一杯的，你最近下班有空出来小酌吗？",
+        "没关系你先忙完，等你哪天得空了我们再约。"
+      ],
+      "avoid": "要求对方立刻放下正事赴约，暴露强需求与压迫感",
+      "stage": "connect",
+      "src": "mikey",
+      "id": "D1638",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "尊重对方时间"
+    },
+    {
+      "when": "推进关系对方犹豫或回避表态时",
+      "do": "认可顾虑并给出低压力的渐进相处选项",
+      "skeletons": [
+        "我们确实还得多相处了解，不急着定下来，先偶尔约着吃顿饭看看感觉。"
+      ],
+      "avoid": "强行逼问答案或单方面宣布关系确认",
+      "stage": "close",
+      "src": "method",
+      "id": "D1649",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "低压推进关系"
+    },
+    {
+      "when": "女生分享某个挑食或独特生活习惯时",
+      "do": "先表示记在心里，再用半开玩笑的宠溺口吻拉近成暧昧关系",
+      "skeletons": [
+        "我记住了，我心仪的人不吃重口味，以后惹我生气知道怎么收拾你了。",
+        "原来你不吃这个啊，那以后一起吃饭我可得记牢，不然哄都哄不好。"
+      ],
+      "avoid": "只干巴巴回一句知道了或强行夸彼此一模一样",
+      "stage": "online",
+      "src": "fan",
+      "id": "D1663",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "建立情感连接"
+    },
+    {
+      "when": "亲密推进时对方以明早有事婉拒",
+      "do": "先安抚她的顾虑，主动分担次日琐事或尊重停下",
+      "skeletons": [
+        "明天要早起办什么事？需要的话我明天陪你去办。",
+        "不熬太晚，要是实在累了我们就先休息。"
+      ],
+      "avoid": "不顾对方顾虑强行施压催促",
+      "stage": "close",
+      "src": "fan",
+      "id": "D1671",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "尊重身体边界"
+    },
+    {
+      "when": "聊到自己不懂的对方擅长话题",
+      "do": "顺着关键词请教细节并赞美其能力，让对方尽情展示",
+      "skeletons": [
+        "哇你当时是怎么做到的，我一直对这个很感兴趣，下次教教我呗",
+        "感觉这事也就你能搞定，后来发生什么了快跟我说说"
+      ],
+      "avoid": "直接拆台说不感兴趣或强行切换回自己话题",
+      "stage": "online",
+      "src": "fan",
+      "id": "D1696",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "提供情绪价值"
+    },
+    {
+      "when": "线上已聊妥赴约但对方见面后对触碰有些矜持时",
+      "do": "不急于九点前结束约会，顺势转场至夜间安静小酌空间延续互动张力",
+      "skeletons": [
+        "这会儿回去还早呢，前面有家环境挺安静的清吧，咱们去坐着喝一杯慢慢聊。",
+        "刚吃饱正好散散步消消食，待会儿带你去个风景不错的地儿吹吹晚风。"
+      ],
+      "avoid": "别在对方稍有退缩时立刻尴尬散场或强行硬碰",
+      "stage": "offline",
+      "src": "fan",
+      "id": "D1749",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "约会转场策略"
+    },
+    {
+      "when": "前期轻微肢体试探被对方口头拒绝时",
+      "do": "立刻停手尊重边界，用轻松玩笑带过尴尬，继续营造舒适氛围。",
+      "skeletons": [
+        "好好好不动不动，看把你紧张的，我们先聊点轻松的。",
+        "行，听你的，那你先帮我看看这边风景怎么样。"
+      ],
+      "avoid": "强行硬碰或被拒后立刻黑脸冷场",
+      "stage": "td",
+      "src": "mikey",
+      "id": "D1764",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "尊重拒绝边界"
+    },
+    {
+      "when": "停滞一段时间重新回到社交场合找状态时",
+      "do": "先花几天适应氛围与节奏，只抓整体推进方向而不抠细枝末节。",
+      "skeletons": [
+        "今天出来就图个轻松，先聊聊看彼此合不合拍。",
+        "先把当下这段相处聊顺，其他的慢慢再看。"
+      ],
+      "avoid": "因为生疏就强行堆砌技巧显得做作",
+      "stage": "base",
+      "src": "mikey",
+      "id": "D1796",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "心态调整建议"
+    },
+    {
+      "when": "第一次见面或线上约聊时，对方眼神游移或不敢直视",
+      "do": "轻笑点头，主动把视线拉回自己的眼睛，夸赞对方的笑容，让氛围自然放松",
+      "skeletons": [
+        "你的笑容挺有感染力的，我都忍不住多看几眼",
+        "眼神有点害羞啊，别担心，我也经常这样"
+      ],
+      "avoid": "直接指责对方不敢看或强行盯着不放",
+      "stage": "approach",
+      "src": "mikey",
+      "id": "D1801",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "缓解社交紧张"
+    },
+    {
+      "when": "文字互动已顺畅，想升级沟通深度时",
+      "do": "借由自然情境或合理理由发起语音通话，避免突兀施压",
+      "skeletons": [
+        "打字太累，要不直接语音聊两句？",
+        "刚想到个好玩的事，打字说不清，接个电话？"
+      ],
+      "avoid": "在关系未稳时强行要求实时通话",
+      "stage": "connect",
+      "src": "mikey",
+      "id": "D1814",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "自然升级沟通"
+    },
+    {
+      "when": "对方在约会现场表现出防备，身体微微后倾并短促回答",
+      "do": "立刻放慢语速，转向轻松话题并给出空间，让她感受到安全感后再逐步深入",
+      "skeletons": [
+        "这里氛围挺好的，你觉得音乐怎么样？",
+        "先不急，先聊聊今天的天气吧"
+      ],
+      "avoid": "强行进入私人话题或持续高压提问",
+      "stage": "offline",
+      "src": "mikey",
+      "id": "D1837",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "正常社交边界"
+    },
+    {
+      "when": "约会或聊天中遇到分歧或对方态度强硬",
+      "do": "不强行说服也不委曲求全，温和表达立场后转移话题或结束对话",
+      "skeletons": [
+        "这个观点挺有意思，不过我保留意见",
+        "行，那咱们换个话题"
+      ],
+      "avoid": "情绪化争吵、人身攻击或卑微妥协",
+      "stage": "offline",
+      "src": "mikey",
+      "id": "D1841",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "健康冲突处理"
+    },
+    {
+      "when": "线下见面时女生表现拘谨或话少",
+      "do": "保持坦荡自然，不刻意找话题填补沉默，用轻松的状态带动氛围",
+      "skeletons": [
+        "其实我也挺安静的",
+        "那就安静喝会儿咖啡吧"
+      ],
+      "avoid": "过度热情、强行尬聊、表现出紧张不安",
+      "stage": "offline",
+      "src": "mikey",
+      "id": "D1842",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "自然互动策略"
+    },
+    {
+      "when": "约会或聊天中感觉对方兴趣度下降",
+      "do": "主动结束对话或缩短约会时间，保留神秘感，不强行挽留",
+      "skeletons": [
+        "那我先走了，改天再聊",
+        "时间不早了，我回去了"
+      ],
+      "avoid": "卑微挽留或过度承诺下次一定",
+      "stage": "offline",
+      "src": "mikey",
+      "id": "D1847",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "避免低位挽留"
+    },
+    {
+      "when": "对方试图用外部条件（如金钱、地位）来测试你",
+      "do": "关注当下的互动状态而非数值，保持松弛",
+      "skeletons": [
+        "钱是身外之物，咱们先聊点开心的。",
+        "这个我不太在意，你呢？"
+      ],
+      "avoid": "急于展示财力或地位，或因被质疑而感到焦虑",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D1876",
+      "flags": [
+        "asr_broken"
+      ],
+      "judge_reason": "心态建设建议"
+    },
+    {
+      "when": "女生在关系中表现出对金钱或物质资源的过度依赖",
+      "do": "温和地引导她关注非物质层面的互动和关系质量",
+      "skeletons": [
+        "我觉得我们的关系不仅仅是金钱，还有更多重要的东西",
+        "我们之间的关系应该建立在更深层次的连接上，不仅仅是物质"
+      ],
+      "avoid": "直接批评或贬低，以免伤害她的自尊",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D1886",
+      "flags": [
+        "asr_broken"
+      ],
+      "judge_reason": "引导价值观互动"
+    },
+    {
+      "when": "对方在约会中突然沉默或显得不感兴趣",
+      "do": "保持冷静，不要急于打破沉默，可以轻描淡写地询问对方是否累了，或者提议换个轻松的话题",
+      "skeletons": [
+        "你看起来有点累，要不要换个话题轻松一下？",
+        "怎么了？看起来你有点沉默，需要休息一下吗？"
+      ],
+      "avoid": "不要表现出焦虑或不安，避免强行打破沉默",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D1892",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "缓解尴尬技巧"
+    },
+    {
+      "when": "女生在聊天中提到她的朋友要一起去旅行，暗示她有其他选择",
+      "do": "用轻松的调侃回应，展示你对她的关注同时不显得急切，暗示你也有自己的社交安排",
+      "skeletons": [
+        "哇，旅行听起来很棒。要不等你回来我们再找时间一起探索城市？",
+        "朋友的旅行计划不错，等你回来我们再来场城市小冒险吧。"
+      ],
+      "avoid": "直接质疑她的选择或表现出不安的占有欲",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D1896",
+      "flags": [
+        "asr_broken"
+      ],
+      "judge_reason": "展示高价值框架"
+    },
+    {
+      "when": "需求感过强或过度讨好",
+      "do": "控制需求感，保持自然表达与适度留白",
+      "skeletons": [
+        "提醒自己保持独立节奏，如‘我觉得我们可以慢慢来，不用急于一时’",
+        "表达关心但不过度，如‘我在这里支持你，但我也需要你给我一些空间’"
+      ],
+      "avoid": "急于求成、过度讨好或在缺乏基础时强行逼近",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D1907",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "控制需求感"
+    },
+    {
+      "when": "面对紧张、恐惧或外界目光",
+      "do": "逐步在真实场景中适应与调整自我暗示，保持松弛",
+      "skeletons": [
+        "深呼吸，提醒自己放松，如‘深呼吸，我可以的’",
+        "专注于对话内容，而不是自己的紧张感"
+      ],
+      "avoid": "因害怕被关注或被评价而退缩、压抑或过度紧绷",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D1908",
+      "flags": [
+        "asr_broken"
+      ],
+      "judge_reason": "克服社交焦虑"
+    },
+    {
+      "when": "她提到“我不太想把私事说太多”，暗示需要保持神秘感",
+      "do": "尊重她的边界，回应时只分享一点轻松的个人小事，留下未说完的悬念，引导她在后续主动透露",
+      "skeletons": [
+        "那我就不多说，我最近在尝试烤披萨，结果差点把厨房炸了",
+        "我这边也有点小秘密，改天再聊吧"
+      ],
+      "avoid": "强行追问或一次性把所有信息倾泻出来，破坏留白的张力",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D1913",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "尊重隐私边界"
+    },
+    {
+      "when": "对方回复冷淡或间隔时间拉长，你感到不安",
+      "do": "关注整体注意力而非单次冷回，保持平常心，适时抛出轻松话题或小笑话，避免追问",
+      "skeletons": [
+        "最近天气挺奇怪的，你喜欢这种雨天吗？",
+        "刚看到一个有趣的段子，想跟你分享。"
+      ],
+      "avoid": "直接问“怎么不回我了”，或表现出强烈需求感",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D1919",
+      "flags": [
+        "asr_broken"
+      ],
+      "judge_reason": "避免追问施压"
+    },
+    {
+      "when": "对方低头看手机，对交流缺乏注意力",
+      "do": "用清晰、不卑不亢的态度引导对方关注当前对话，体现出不卑不亢的主体态度",
+      "skeletons": [
+        "嘿，你看，这个挺有意思的，不如我们一起聊聊？",
+        "你好像有点分心，我们可以聊聊这个，你觉得呢？"
+      ],
+      "avoid": "在旁边干等或自顾自继续说，不敢清晰引导对方关注",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D1944",
+      "flags": [
+        "asr_broken"
+      ],
+      "judge_reason": "建立平等沟通"
+    },
+    {
+      "when": "对方表示在找朋友或有安排",
+      "do": "以轻松自然的方式提议顺路走一段或稍作闲聊，尊重对方时间",
+      "skeletons": [
+        "我们顺路走一段吧，不用着急，聊聊天也好。",
+        "你看起来挺忙的，不如我们先聊聊，不耽误你太多时间。"
+      ],
+      "avoid": "强行劝阻或反复追问，让对方感到为难与压力",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D1946",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "尊重对方行程"
+    },
+    {
+      "when": "对方表示想要找朋友或有后续安排",
+      "do": "顺势陪走一段或聊几句，围绕现场见闻、拍照或生活体验保持轻松互动",
+      "skeletons": [
+        "你看起来很忙，不如我们先聊聊，顺便看看风景。",
+        "你好像有事情，那我们先聊一会儿，不耽误你太多时间。"
+      ],
+      "avoid": "强行打乱对方原本的行程安排",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D1948",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "顺势轻松互动"
+    },
+    {
+      "when": "准备线下约会时，对方表现出犹豫或轻微推辞",
+      "do": "用低压的提议方式给出选择，让她感到掌控感，同时保持轻松氛围",
+      "skeletons": [
+        "如果你这周有空，咱们可以去咖啡馆坐坐，或者下次再约也行。",
+        "你觉得周末去看展览怎么样？不合适也可以换时间。"
+      ],
+      "avoid": "强行指定时间地点或表现出急切想见的情绪",
+      "stage": "td",
+      "src": "mikey",
+      "id": "D1969",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "低压邀约技巧"
+    },
+    {
+      "when": "女生提及异地、忙碌或既有关系等现实阻力时",
+      "do": "先共情并强化当下情绪连接，不贬低第三方，再客观拆解现实可行性",
+      "skeletons": [
+        "确实挺远的，不过要是能见一面，这点距离不算啥",
+        "理解你忙，那我们先保持联系，等空了再约？"
+      ],
+      "avoid": "指责对方或强行逼迫对方解决障碍",
+      "stage": "td",
+      "src": "mikey",
+      "id": "D1971",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "共情与拆解阻力"
+    },
+    {
+      "when": "女生说“我不想太快确定关系”，表达对关系进度的顾虑",
+      "do": "认可她的节奏，表达你对自然发展的期待，同时留下轻微的期待感，保持张力",
+      "skeletons": [
+        "明白，慢慢来更能感受彼此的真实。等我们都准备好再说吧",
+        "好的，保持现在的节奏，等合适的时候自然会有答案"
+      ],
+      "avoid": "强行逼迫或表现出不耐烦",
+      "stage": "td",
+      "src": "mikey",
+      "id": "D1972",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "尊重关系节奏"
+    },
+    {
+      "when": "约会建立高吸引后，女生发日常琐事求关注",
+      "do": "停止主动追问对方状态，只分享自己的状态，间歇性抛出共同场景信号",
+      "skeletons": [
+        "刚跑完步，有点虚"
+      ],
+      "avoid": "像之前一样秒回并关心对方身体",
+      "stage": "longterm",
+      "src": "mikey",
+      "id": "D1980",
+      "flags": [
+        "asr_broken"
+      ],
+      "judge_reason": "保持吸引张力"
+    },
+    {
+      "when": "她在约会现场提到对方的某些行为让她不舒服，想要结束当下互动",
+      "do": "先肯定她的感受，给她一个明确的退出方式，同时保持礼貌，让她感受到你的尊重而不是被逼迫",
+      "skeletons": [
+        "如果不舒服就直接说出来，我完全尊重你的决定"
+      ],
+      "avoid": "强行挽留或说“别这么敏感”，也不要把责任推到她身上",
+      "stage": "offline",
+      "src": "mikey",
+      "id": "D1988",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "尊重边界，正常社交礼仪"
+    },
+    {
+      "when": "对方在聊天中只回了简短的“嗯”“好的”，出现自说自话倾向",
+      "do": "暂停发送，给她空间，等她主动展开话题后再进行双向互动",
+      "skeletons": [
+        "明白，等你有时间再继续聊吧"
+      ],
+      "avoid": "连续刷屏或强行转话题，容易让她产生防备",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D1994",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "避免纠缠，保持互动平衡"
+    },
+    {
+      "when": "对方因顾虑或觉得相处麻烦而提出暂停或疏离",
+      "do": "提出低时间成本、无纠缠压力的轻量邀约",
+      "skeletons": [
+        "下次我们可以约个很快的见面，不用太久，主要是想和你聊聊天"
+      ],
+      "avoid": "强行解释或急于送礼",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D2005",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "低压推进，避免需求感过强"
+    },
+    {
+      "when": "女生说“我对这件事没兴趣”，在试探你的反应",
+      "do": "用抽离共情的方式轻描淡写地接受，同时抛出另一个话题，展示你不被单一兴趣绑住",
+      "skeletons": [
+        "没关系，那我们聊聊你最近的旅行计划？"
+      ],
+      "avoid": "争辩或试图强行让她改变兴趣，容易激起防备",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D2013",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "展示高价值，不被兴趣绑定"
+    },
+    {
+      "when": "对方在聊天中表现出不耐烦或冷淡",
+      "do": "适当调整聊天节奏，给予对方空间",
+      "skeletons": [
+        "如果你现在不方便聊天，那我们改天再聊"
+      ],
+      "avoid": "强行继续聊天或追问",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D2016",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "识别冷淡，及时止损"
+    },
+    {
+      "when": "心情不佳、精力不足或状态欠佳时",
+      "do": "回复：今天可能状态不太好，需要休息一下。有空再聊。",
+      "skeletons": [
+        "今天可能状态不太好，需要休息一下。有空再聊。"
+      ],
+      "avoid": "强行硬撑或带着负面情绪交流",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D2022",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "自我关怀，避免负能量传递"
+    },
+    {
+      "when": "聊天中感觉对方回应简短或敷衍",
+      "do": "停止强行找话题，自然结束对话，保持松弛不逼迫自己",
+      "skeletons": [
+        "好，改天聊"
+      ],
+      "avoid": "连续发送多条消息试图挽回或解释",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D2053",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "停止讨好，保持松弛感"
+    },
+    {
+      "when": "对方表示‘我现在有点忙，稍后再聊’",
+      "do": "微笑点头，回复一句轻松的收尾并留下后续可能的接触点，例如询问对方感兴趣的展览或地点",
+      "skeletons": [
+        "好的，刚好这边有个咖啡店，等会儿有空可以一起去看看"
+      ],
+      "avoid": "强行要求立刻留下微信或继续追问原因",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D2054",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "尊重忙碌，留有余地"
+    },
+    {
+      "when": "女生回复“刚回家，太累了”，明显在暗示不想继续聊天",
+      "do": "用一句轻松的收尾让她记住你的幽默，同时留下后续可能性",
+      "skeletons": [
+        "好好补充能量，等你满血复活再聊"
+      ],
+      "avoid": "继续追问细节或强行延长对话",
+      "stage": "recover",
+      "src": "mikey",
+      "id": "D2056",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "识趣退场，保留好感"
+    },
+    {
+      "when": "女生说我最近状态不好，不想见人",
+      "do": "尊重她的边界，不强行邀约，但保持轻松的连接，表达理解并留一个低压力的后续选项",
+      "skeletons": [
+        "理解，每个人都需要独处时间。我随时都在，不急。"
+      ],
+      "avoid": "追问“为什么”或表现出焦虑和不安",
+      "stage": "recover",
+      "src": "mikey",
+      "id": "D2057",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "尊重拒绝，保持低压连接"
+    },
+    {
+      "when": "对方在街头偶遇时说“我正赶着去下班”，显露时间紧迫",
+      "do": "立刻表达理解并礼貌道别，避免继续追问或硬拽，给对方留出空间后再约下次见面",
+      "skeletons": [],
+      "avoid": "继续逼问行程或强行邀约导致对方反感",
+      "stage": "offline",
+      "src": "mikey",
+      "id": "D2062",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "礼貌退让，避免压迫感"
+    },
+    {
+      "when": "女生在约会时说“我不太喜欢这种地方”，表现出对当前氛围的不适",
+      "do": "快速认同她的感受，随后提出另一种选择，展示你能掌控局面且尊重她的边界",
+      "skeletons": [],
+      "avoid": "争辩或强行坚持原计划",
+      "stage": "offline",
+      "src": "mikey",
+      "id": "D2063",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "灵活应变，尊重对方感受"
+    },
+    {
+      "when": "女生身边有长辈或同伴明确摆手拒绝",
+      "do": "立刻微笑致意并礼貌退场，绝不纠缠或强行施压",
+      "skeletons": [],
+      "avoid": "无视第三方信号继续硬聊",
+      "stage": "offline",
+      "src": "mikey",
+      "id": "D2065",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "识别明确拒绝，立即停止"
+    },
+    {
+      "when": "女生提到某个特定对象时表现出特别关注",
+      "do": "轻描淡写地询问对方的情况，避免表现出嫉妒或过度好奇",
+      "skeletons": [],
+      "avoid": "表现出嫉妒或过度好奇，以免引起对方反感",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D2072",
+      "flags": [
+        "asr_broken"
+      ],
+      "judge_reason": "心态平稳，避免嫉妒暴露"
+    },
+    {
+      "when": "女生说‘今天太累了，想早点休息’",
+      "do": "先表示理解并给她留出空间，随后用轻松的调侃暗示明天还有话题可聊，保持低需求感",
+      "skeletons": [],
+      "avoid": "立刻约她出来或强行转话题，显得不体贴",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D2080",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "体贴收尾，维持低需求感"
+    },
+    {
+      "when": "对方表现出情绪低落或动力不足",
+      "do": "先调整自身情绪与精力，在状态相对平稳时再稳步行动",
+      "skeletons": [],
+      "avoid": "强行逼迫对方行动或在对方状态不佳时持续互动",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D2081",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "情绪管理，避免无效互动"
+    },
+    {
+      "when": "女生只回了一个简短的“嗯”，你不确定她是否还有兴趣",
+      "do": "观察她是否会主动延展话题，若没有则适度留白，转向轻松话题或结束对话",
+      "skeletons": [],
+      "avoid": "连续发送多条信息或强行解释自己的感受",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D2087",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "观察反馈，避免信息轰炸"
+    },
+    {
+      "when": "对方表示‘刚回家，想休息’",
+      "do": "表达理解并给出轻松的收尾，留下开放式的后续可能，让她感到被尊重而不是被打扰",
+      "skeletons": [],
+      "avoid": "继续追问今天的行程或强行约她出来",
+      "stage": "online",
+      "src": "mikey",
+      "id": "D2100",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "尊重休息，留下开放接口"
+    },
+    {
+      "when": "自身气场弱，强行施压或发火",
+      "do": "先提升自身威严感，再考虑施压，否则生气只会显得可爱没威慑力",
+      "skeletons": [
+        "你这话我不爱听 重新说"
+      ],
+      "avoid": "没分量时硬装强势，被当成玩笑",
+      "stage": "connect",
+      "src": "mikey",
+      "id": "D2139",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "实力匹配，避免虚张声势"
+    },
+    {
+      "when": "约会中吸引不够导致关系无法推进",
+      "do": "停止硬推，先补吸引，提升自身价值后再升级关系",
+      "skeletons": [
+        "推不动 就是吸引不够 先补课"
+      ],
+      "avoid": "强行升级关系或纠缠",
+      "stage": "offline",
+      "src": "mikey",
+      "id": "D2187",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "正常实战策略"
+    },
+    {
+      "when": "男生冷静后想继续谈这段关系但心有余悸",
+      "do": "告诉他可以继续但要做好心理准备，同时点明对方今天能这么对你明天也能这么对我，建立清醒认知",
+      "skeletons": [],
+      "avoid": "劝他立刻分手或强行安慰",
+      "stage": "recover",
+      "src": "mikey",
+      "id": "D2218",
+      "flags": [
+        "pb_poison"
+      ],
+      "judge_reason": "建立清醒认知"
+    }
+  ]
+}

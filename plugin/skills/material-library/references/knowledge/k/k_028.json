@@ -1,0 +1,492 @@
+[
+ {
+  "id": "K1372",
+  "text": "当在咖啡馆等安静室内空间准备结识他人时，先轻声确认沟通语言与空闲意愿，尽量降低压迫感。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1373",
+  "text": "当线下初识加上好友后，须知对方当时处于戒备状态无暇细看你，后续仍需靠真实自然的朋友圈日常来建立信任。",
+  "stages": [
+   "approach",
+   "online"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1374",
+  "text": "当内在心态一时难以彻底稳住时，先从发型穿搭与卫生作息入手整顿外在，借清爽形象缓解拘谨。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1375",
+  "text": "当置身受审视或充满压力的社交情境中感到局促时，应转换心理视角不把他人奉为裁判，守住内在定力从容表达。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1376",
+  "text": "当开启新一轮社交实践刚碰壁一两次时，不急于归因失败或推翻方法，而是坚持按周期攒够真实互动样本后再微调。",
+  "stages": [
+   "approach",
+   "recover"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1377",
+  "text": "当发现对方正低头看手机且注意力游离时，不在旁干等或自顾自输出，以清晰且不卑不亢的语气引导其抬头交流。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1378",
+  "text": "当道理都懂却在关键场合迟迟不敢迈出第一步时，先执行自然注视或清晰表达等微行为，用外在行动反向塑造内核。",
+  "stages": [
+   "approach",
+   "base"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1379",
+  "text": "当习惯待在低压力环境而回避人多场合时，刻意选择视线较多或节奏紧凑的环境练习慢速表达以增强心理定力。",
+  "stages": [
+   "approach",
+   "base"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1380",
+  "text": "当对方身边有同伴随行或处于旅游逛街状态时，自然将随行氛围与城市场景纳入闲聊，减少单方面紧绷感。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1381",
+  "text": "当交流时出现说话发紧、眼神闪躲或小动作频繁时，停止自责硬撑，在真实对话练习中逐步松绑紧张感。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1382",
+  "text": "当线下开场打招呼感到紧张时，保持坦荡自然的肢体与语气，避免畏缩胆怯引发对方防备或后续沟通缺乏尊重。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1383",
+  "text": "当破冰开场发现自己眼神游离躲闪或神态慌张时，先放慢语速并稳住视线接触，用平和简明的语气直接说明想认识对方。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1384",
+  "text": "当初识阶段热情高涨想把所有承诺或底牌一次性说满时，学会适度收住表达，保留神秘感与回旋余地。",
+  "stages": [
+   "approach",
+   "online"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1385",
+  "text": "当误把老实合规等同于天生魅力时，停止只证明自己没做错事，主动展现个人态度与相处质感。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1386",
+  "text": "当刚认识心仪对象便情绪上头想顺从讨好时，及时提醒自己还处陌生初期，只保持简短自然的寒暄与生活交流。",
+  "stages": [
+   "approach",
+   "online"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1387",
+  "text": "当因自身吸引维度单一而对关系缺乏筛选判断能力时，应拓宽个人魅力维度，避免因害怕落空而被动接受失衡关系。",
+  "stages": [
+   "approach",
+   "base"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1388",
+  "text": "当破冰时对方表示已有伴侣或当前不便交流时，微笑致意并大方道别转身离开，绝不纠缠也别沮丧。",
+  "stages": [
+   "approach",
+   "recover"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1389",
+  "text": "当街头初次打招呼破冰时，保持微笑与坦荡，说明并非推销只是单纯想认识，确认语言畅通后再自然交换信息。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1390",
+  "text": "当对方独自逛街拍照且回应大方松弛时，切忌只加完好友就匆忙离开，应顺势提议一起散步或找地方喝茶。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1391",
+  "text": "当互动尚处于初期破冰或升温阶段时，减少严肃价值观辩论与道德评判，避免对方因担心被贴标签而收紧防备。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1392",
+  "text": "当破冰频繁遭遇摆手婉拒或加上好友后长期冷淡时，逐一排查仪容穿搭、开口底气和线上主页呈现再针对优化。",
+  "stages": [
+   "approach",
+   "online"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1393",
+  "text": "当在日常对话或约会开场容易紧张失语时，应刻意练习自然眼神接触与清晰陈述观点，不因害怕冒犯而支吾敷衍。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1394",
+  "text": "当互动中感到局促不自信时，别把原因全推给外貌条件，而应着重调整当下呼吸节奏、仪态眼神与聊天掌控感。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1395",
+  "text": "当在集体社交场合展现自身状态时，自然呈现健康作息、运动习惯与专业素养，不刻意讨好也不生硬高冷。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1396",
+  "text": "当身处陌生环境或面临容易退缩的交流时刻时，刻意保持稳健站姿、清晰语调与三秒专注眼神，同时注意自然得体。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1397",
+  "text": "当开口前因担心显得突兀而遮遮掩掩或神态紧绷时，以坦荡语气直接说明偶遇想认识或记录日常的来意。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1398",
+  "text": "当发现自己句与句之间毫无停顿时，主动在关键表达后留白停顿，用从容节奏传递不急切且不怕失去的底气。",
+  "stages": [
+   "approach",
+   "base"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1399",
+  "text": "当因天气不佳或精力略疲而想推迟出门社交时，应按计划先走出去，靠真实环境互动逐步激活自身状态。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1400",
+  "text": "当把自信误当成必胜保证而害怕被拒时，接纳现实中的概率波动，靠输得起的心态敢于果断推进。",
+  "stages": [
+   "approach",
+   "td"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1401",
+  "text": "当现场因对方行程安排未能直接展开即时同行时，不必气馁或急躁，自然交换联系方式后通过后续线上沟通延续热度。",
+  "stages": [
+   "approach",
+   "online"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1402",
+  "text": "当面对条件极为优越的心仪对象感到自卑怯场时，提醒自己双方人格平等并保持不卑不亢，守住自尊与从容分寸。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1403",
+  "text": "当准备开启对话或邀约却怕犯错被拒绝时，应带着了解对方有趣之处的好奇心去分享好心情，而非怕输的算计。",
+  "stages": [
+   "approach",
+   "online"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1404",
+  "text": "当发现自己长期只在初期破冰打转却迟迟不约见面时，安排真实线下相处并在结束后及时复盘卡点。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1405",
+  "text": "当在陌生社交场合准备开口破冰却反复犹豫时，应停止过度权衡并以坦荡自然的状态果断迈出第一步以减少紧绷。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1406",
+  "text": "当因线下紧张而语速过快或急着把话说完时，刻意放慢语速并留出自然停顿，控制好音量与身体小动作。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1407",
+  "text": "当观察到对方正在行进且准备打招呼时，选择不阻碍他人正常通行的平稳节点切入，避免突然拦路制造惊吓。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1408",
+  "text": "当开启对话后发现对方实际年龄或气质与远观预期不符时，应保持微笑坦然接话，绝不当场冷脸或敷衍。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1409",
+  "text": "当处于零基础起步阶段缺乏行动体感时，应先借用具体聊天结构与邀约步骤迈出第一步，积累摩擦后再修内在定力。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1410",
+  "text": "当沟通前缺乏底气而打算靠迎合换取好感时，应先梳理自身状态与得体仪容，以不卑不亢的平等姿态开启交流。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1411",
+  "text": "当开口沟通或做重要决定前犹豫退缩时，先自问若无人评价自己会怎么做，以及被否定后能否依然接纳认可自己。",
+  "stages": [
+   "approach",
+   "base"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1412",
+  "text": "当刚起步互动因过度犹豫而迟迟不敢迈出推进第一步时，可暂用适度的时间节点作为辅助提示，避免无休止拖延。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1413",
+  "text": "当交流中对方因临时行程变化而无法继续停留或见面时，保持不卑不亢与尊重边界，不因单次结果变动而慌乱施压。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1414",
+  "text": "当缺乏社交经验导致面对异性极度紧张拘谨时，先优化日常形象与社交主页呈现并温和破冰，不急于追求复杂话术。",
+  "stages": [
+   "approach",
+   "base"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1415",
+  "text": "当因不够自信而想通过刻意装腔来掩饰紧张时，立刻停止违背本性的伪装，防止前后言行割裂让对方产生生硬违和感。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1416",
+  "text": "当尝试突破舒适区主动社交并感到羞耻或焦虑时，应接纳这是脱离旧习惯的正常反应，在持续实践中化为自然。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1417",
+  "text": "当外形或条件出众的对象在破冰后回复简短偏慢时，将其视为正常的社交防备而非彻底否定，切忌急躁妄断。",
+  "stages": [
+   "approach",
+   "online"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1418",
+  "text": "当挑选外出服饰只顾堆砌大牌标识却显累赘时，应优先关注版型是否利落合身与面料质感是否干净，结合身材自然搭配。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1419",
+  "text": "当尚未开启对话便预设对方看不上自己而过度揣测时，应停止负面脑补投射，以平等好奇的心态自然开启交流。",
+  "stages": [
+   "approach",
+   "online"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1420",
+  "text": "当面对心仪对象拘谨紧绷不敢表达好感时，应放平心态自然展现欣赏并稳步推进节奏，避免刻意压抑真实态度。",
+  "stages": [
+   "approach",
+   "td"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K1421",
+  "text": "当处于人流密集的商业街等高干扰环境开场时，适当缩短铺垫保持简明清晰，不照搬安静环境下的长篇寒暄。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ }
+]

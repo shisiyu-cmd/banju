@@ -1,0 +1,810 @@
+{
+ "total": 4450,
+ "taxonomy": "corpus-stages",
+ "stages": {
+  "base": "基础心法：贯穿全程的观念、状态、自我建设",
+  "approach": "搭讪接近：从零开口、破冰、引起注意",
+  "connect": "建立联系：拿到联系方式、初次互动加深",
+  "online": "线上聊天：微信消息往来、聊天节奏",
+  "offline": "线下互动：见面、约会现场、转场",
+  "td": "亲密升级：身体接触、私密空间、推进节奏",
+  "close": "收尾：结束当次互动、分开、道别",
+  "longterm": "长期关系：稳定期经营、预期与习惯",
+  "conflict": "冲突：争执、冷战、情绪对抗",
+  "recover": "挽回修复：分手、断联后重新建立联系"
+ },
+ "scenes": {
+  "opening": "开场与搭讪",
+  "online": "网聊节奏",
+  "attract": "吸引与展示",
+  "date": "线下约会",
+  "test": "废物测试",
+  "emotion": "情绪处理",
+  "close": "收尾与亲密",
+  "boundary": "边界与修复"
+ },
+ "scene_to_stages": {
+  "opening": [
+   "approach",
+   "connect"
+  ],
+  "online": [
+   "online"
+  ],
+  "attract": [
+   "online",
+   "offline",
+   "base"
+  ],
+  "date": [
+   "offline",
+   "td"
+  ],
+  "test": [
+   "online",
+   "offline",
+   "base"
+  ],
+  "emotion": [
+   "conflict",
+   "longterm",
+   "base"
+  ],
+  "close": [
+   "close",
+   "td"
+  ],
+  "boundary": [
+   "recover",
+   "conflict",
+   "longterm"
+  ]
+ },
+ "stage_to_scene": {
+  "approach": "opening",
+  "connect": "opening",
+  "online": "online",
+  "offline": "date",
+  "td": "close",
+  "close": "close",
+  "conflict": "emotion",
+  "longterm": "emotion",
+  "recover": "boundary"
+ },
+ "by_stage": {
+  "approach": 578,
+  "close": 185,
+  "online": 700,
+  "base": 777,
+  "conflict": 218,
+  "td": 341,
+  "longterm": 254,
+  "offline": 649,
+  "connect": 545,
+  "recover": 203
+ },
+ "by_scene": {
+  "opening": 1246,
+  "close": 548,
+  "online": 741,
+  "emotion": 626,
+  "attract": 400,
+  "date": 660,
+  "test": 13,
+  "boundary": 216
+ },
+ "shards": [
+  {
+   "file": "k_001.json",
+   "count": 50,
+   "range": [
+    "K0001",
+    "K0050"
+   ]
+  },
+  {
+   "file": "k_002.json",
+   "count": 50,
+   "range": [
+    "K0051",
+    "K0100"
+   ]
+  },
+  {
+   "file": "k_003.json",
+   "count": 50,
+   "range": [
+    "K0101",
+    "K0150"
+   ]
+  },
+  {
+   "file": "k_004.json",
+   "count": 50,
+   "range": [
+    "K0151",
+    "K0205"
+   ]
+  },
+  {
+   "file": "k_005.json",
+   "count": 50,
+   "range": [
+    "K0206",
+    "K0255"
+   ]
+  },
+  {
+   "file": "k_006.json",
+   "count": 50,
+   "range": [
+    "K0256",
+    "K0305"
+   ]
+  },
+  {
+   "file": "k_007.json",
+   "count": 50,
+   "range": [
+    "K0306",
+    "K0356"
+   ]
+  },
+  {
+   "file": "k_008.json",
+   "count": 50,
+   "range": [
+    "K0357",
+    "K0406"
+   ]
+  },
+  {
+   "file": "k_009.json",
+   "count": 50,
+   "range": [
+    "K0407",
+    "K0456"
+   ]
+  },
+  {
+   "file": "k_010.json",
+   "count": 50,
+   "range": [
+    "K0457",
+    "K0508"
+   ]
+  },
+  {
+   "file": "k_011.json",
+   "count": 50,
+   "range": [
+    "K0511",
+    "K0565"
+   ]
+  },
+  {
+   "file": "k_012.json",
+   "count": 50,
+   "range": [
+    "K0566",
+    "K0619"
+   ]
+  },
+  {
+   "file": "k_013.json",
+   "count": 50,
+   "range": [
+    "K0620",
+    "K0671"
+   ]
+  },
+  {
+   "file": "k_014.json",
+   "count": 50,
+   "range": [
+    "K0672",
+    "K0721"
+   ]
+  },
+  {
+   "file": "k_015.json",
+   "count": 50,
+   "range": [
+    "K0722",
+    "K0771"
+   ]
+  },
+  {
+   "file": "k_016.json",
+   "count": 50,
+   "range": [
+    "K0772",
+    "K0821"
+   ]
+  },
+  {
+   "file": "k_017.json",
+   "count": 50,
+   "range": [
+    "K0822",
+    "K0871"
+   ]
+  },
+  {
+   "file": "k_018.json",
+   "count": 50,
+   "range": [
+    "K0872",
+    "K0921"
+   ]
+  },
+  {
+   "file": "k_019.json",
+   "count": 50,
+   "range": [
+    "K0922",
+    "K0971"
+   ]
+  },
+  {
+   "file": "k_020.json",
+   "count": 50,
+   "range": [
+    "K0972",
+    "K1021"
+   ]
+  },
+  {
+   "file": "k_021.json",
+   "count": 50,
+   "range": [
+    "K1022",
+    "K1071"
+   ]
+  },
+  {
+   "file": "k_022.json",
+   "count": 50,
+   "range": [
+    "K1072",
+    "K1121"
+   ]
+  },
+  {
+   "file": "k_023.json",
+   "count": 50,
+   "range": [
+    "K1122",
+    "K1171"
+   ]
+  },
+  {
+   "file": "k_024.json",
+   "count": 50,
+   "range": [
+    "K1172",
+    "K1221"
+   ]
+  },
+  {
+   "file": "k_025.json",
+   "count": 50,
+   "range": [
+    "K1222",
+    "K1271"
+   ]
+  },
+  {
+   "file": "k_026.json",
+   "count": 50,
+   "range": [
+    "K1272",
+    "K1321"
+   ]
+  },
+  {
+   "file": "k_027.json",
+   "count": 50,
+   "range": [
+    "K1322",
+    "K1371"
+   ]
+  },
+  {
+   "file": "k_028.json",
+   "count": 50,
+   "range": [
+    "K1372",
+    "K1421"
+   ]
+  },
+  {
+   "file": "k_029.json",
+   "count": 50,
+   "range": [
+    "K1422",
+    "K1471"
+   ]
+  },
+  {
+   "file": "k_030.json",
+   "count": 50,
+   "range": [
+    "K1472",
+    "K1521"
+   ]
+  },
+  {
+   "file": "k_031.json",
+   "count": 50,
+   "range": [
+    "K1522",
+    "K1571"
+   ]
+  },
+  {
+   "file": "k_032.json",
+   "count": 50,
+   "range": [
+    "K1572",
+    "K1621"
+   ]
+  },
+  {
+   "file": "k_033.json",
+   "count": 50,
+   "range": [
+    "K1622",
+    "K1671"
+   ]
+  },
+  {
+   "file": "k_034.json",
+   "count": 50,
+   "range": [
+    "K1672",
+    "K1721"
+   ]
+  },
+  {
+   "file": "k_035.json",
+   "count": 50,
+   "range": [
+    "K1722",
+    "K1771"
+   ]
+  },
+  {
+   "file": "k_036.json",
+   "count": 50,
+   "range": [
+    "K1772",
+    "K1821"
+   ]
+  },
+  {
+   "file": "k_037.json",
+   "count": 50,
+   "range": [
+    "K1822",
+    "K1871"
+   ]
+  },
+  {
+   "file": "k_038.json",
+   "count": 50,
+   "range": [
+    "K1872",
+    "K1921"
+   ]
+  },
+  {
+   "file": "k_039.json",
+   "count": 50,
+   "range": [
+    "K1922",
+    "K1971"
+   ]
+  },
+  {
+   "file": "k_040.json",
+   "count": 50,
+   "range": [
+    "K1972",
+    "K2021"
+   ]
+  },
+  {
+   "file": "k_041.json",
+   "count": 50,
+   "range": [
+    "K2022",
+    "K2071"
+   ]
+  },
+  {
+   "file": "k_042.json",
+   "count": 50,
+   "range": [
+    "K2072",
+    "K2121"
+   ]
+  },
+  {
+   "file": "k_043.json",
+   "count": 50,
+   "range": [
+    "K2122",
+    "K2171"
+   ]
+  },
+  {
+   "file": "k_044.json",
+   "count": 50,
+   "range": [
+    "K2172",
+    "K2221"
+   ]
+  },
+  {
+   "file": "k_045.json",
+   "count": 50,
+   "range": [
+    "K2222",
+    "K2271"
+   ]
+  },
+  {
+   "file": "k_046.json",
+   "count": 50,
+   "range": [
+    "K2272",
+    "K2321"
+   ]
+  },
+  {
+   "file": "k_047.json",
+   "count": 50,
+   "range": [
+    "K2322",
+    "K2371"
+   ]
+  },
+  {
+   "file": "k_048.json",
+   "count": 50,
+   "range": [
+    "K2372",
+    "K2421"
+   ]
+  },
+  {
+   "file": "k_049.json",
+   "count": 50,
+   "range": [
+    "K2422",
+    "K2471"
+   ]
+  },
+  {
+   "file": "k_050.json",
+   "count": 50,
+   "range": [
+    "K2472",
+    "K2521"
+   ]
+  },
+  {
+   "file": "k_051.json",
+   "count": 50,
+   "range": [
+    "K2522",
+    "K2571"
+   ]
+  },
+  {
+   "file": "k_052.json",
+   "count": 50,
+   "range": [
+    "K2572",
+    "K2621"
+   ]
+  },
+  {
+   "file": "k_053.json",
+   "count": 50,
+   "range": [
+    "K2622",
+    "K2671"
+   ]
+  },
+  {
+   "file": "k_054.json",
+   "count": 50,
+   "range": [
+    "K2672",
+    "K2721"
+   ]
+  },
+  {
+   "file": "k_055.json",
+   "count": 50,
+   "range": [
+    "K2722",
+    "K2771"
+   ]
+  },
+  {
+   "file": "k_056.json",
+   "count": 50,
+   "range": [
+    "K2772",
+    "K2821"
+   ]
+  },
+  {
+   "file": "k_057.json",
+   "count": 50,
+   "range": [
+    "K2822",
+    "K2871"
+   ]
+  },
+  {
+   "file": "k_058.json",
+   "count": 50,
+   "range": [
+    "K2872",
+    "K2921"
+   ]
+  },
+  {
+   "file": "k_059.json",
+   "count": 50,
+   "range": [
+    "K2922",
+    "K2971"
+   ]
+  },
+  {
+   "file": "k_060.json",
+   "count": 50,
+   "range": [
+    "K2972",
+    "K3021"
+   ]
+  },
+  {
+   "file": "k_061.json",
+   "count": 50,
+   "range": [
+    "K3022",
+    "K3071"
+   ]
+  },
+  {
+   "file": "k_062.json",
+   "count": 50,
+   "range": [
+    "K3072",
+    "K3121"
+   ]
+  },
+  {
+   "file": "k_063.json",
+   "count": 50,
+   "range": [
+    "K3122",
+    "K3171"
+   ]
+  },
+  {
+   "file": "k_064.json",
+   "count": 50,
+   "range": [
+    "K3172",
+    "K3221"
+   ]
+  },
+  {
+   "file": "k_065.json",
+   "count": 50,
+   "range": [
+    "K3222",
+    "K3271"
+   ]
+  },
+  {
+   "file": "k_066.json",
+   "count": 50,
+   "range": [
+    "K3272",
+    "K3321"
+   ]
+  },
+  {
+   "file": "k_067.json",
+   "count": 50,
+   "range": [
+    "K3322",
+    "K3371"
+   ]
+  },
+  {
+   "file": "k_068.json",
+   "count": 50,
+   "range": [
+    "K3372",
+    "K3421"
+   ]
+  },
+  {
+   "file": "k_069.json",
+   "count": 50,
+   "range": [
+    "K3422",
+    "K3471"
+   ]
+  },
+  {
+   "file": "k_070.json",
+   "count": 50,
+   "range": [
+    "K3472",
+    "K3521"
+   ]
+  },
+  {
+   "file": "k_071.json",
+   "count": 50,
+   "range": [
+    "K3522",
+    "K3571"
+   ]
+  },
+  {
+   "file": "k_072.json",
+   "count": 50,
+   "range": [
+    "K3572",
+    "K3621"
+   ]
+  },
+  {
+   "file": "k_073.json",
+   "count": 50,
+   "range": [
+    "K3622",
+    "K3671"
+   ]
+  },
+  {
+   "file": "k_074.json",
+   "count": 50,
+   "range": [
+    "K3672",
+    "K3721"
+   ]
+  },
+  {
+   "file": "k_075.json",
+   "count": 50,
+   "range": [
+    "K3722",
+    "K3771"
+   ]
+  },
+  {
+   "file": "k_076.json",
+   "count": 50,
+   "range": [
+    "K3772",
+    "K3821"
+   ]
+  },
+  {
+   "file": "k_077.json",
+   "count": 50,
+   "range": [
+    "K3822",
+    "K3871"
+   ]
+  },
+  {
+   "file": "k_078.json",
+   "count": 50,
+   "range": [
+    "K3872",
+    "K3921"
+   ]
+  },
+  {
+   "file": "k_079.json",
+   "count": 50,
+   "range": [
+    "K3922",
+    "K3971"
+   ]
+  },
+  {
+   "file": "k_080.json",
+   "count": 50,
+   "range": [
+    "K3972",
+    "K4021"
+   ]
+  },
+  {
+   "file": "k_081.json",
+   "count": 50,
+   "range": [
+    "K4022",
+    "K4071"
+   ]
+  },
+  {
+   "file": "k_082.json",
+   "count": 50,
+   "range": [
+    "K4072",
+    "K4121"
+   ]
+  },
+  {
+   "file": "k_083.json",
+   "count": 50,
+   "range": [
+    "K4122",
+    "K4171"
+   ]
+  },
+  {
+   "file": "k_084.json",
+   "count": 50,
+   "range": [
+    "K4172",
+    "K4221"
+   ]
+  },
+  {
+   "file": "k_085.json",
+   "count": 50,
+   "range": [
+    "K4222",
+    "K4271"
+   ]
+  },
+  {
+   "file": "k_086.json",
+   "count": 50,
+   "range": [
+    "K4272",
+    "K4321"
+   ]
+  },
+  {
+   "file": "k_087.json",
+   "count": 50,
+   "range": [
+    "K4322",
+    "K4371"
+   ]
+  },
+  {
+   "file": "k_088.json",
+   "count": 50,
+   "range": [
+    "K4372",
+    "K4421"
+   ]
+  },
+  {
+   "file": "k_089.json",
+   "count": 50,
+   "range": [
+    "K4422",
+    "K4471"
+   ]
+  }
+ ]
+}

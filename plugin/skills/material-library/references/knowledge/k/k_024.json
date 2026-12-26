@@ -1,0 +1,499 @@
+[
+ {
+  "id": "K1172",
+  "text": "当向初识对象分享自身背景与经历样本时，结合具体旅行见闻、运动习惯或真实感受表达，让形象更立体。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1173",
+  "text": "当面对心仪对象说话容易为了讨好而放软语气时，保持语调平稳笃定并稳住自身节奏，不因渴望对方肯定而妥协。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1174",
+  "text": "当对方仅在口头上释放好听言辞时，保持客观倾听与适度保留，重点观察其实际行动与后续配合度再做判断。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1175",
+  "text": "当关系仍处于暧昧探索且无明确承诺时，不以伴侣标准单向加码投入，也不靠反复辩解或乞求挽回局面。",
+  "stages": [
+   "connect",
+   "longterm"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1176",
+  "text": "当判断对方是否具备真实推进诚意时，优先观察其是否愿主动约见、付出时间或投入专长，而非轻信空口承诺。",
+  "stages": [
+   "connect",
+   "longterm"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1177",
+  "text": "当因表现拘谨或刻意夸张导致聊天气氛沉闷时，放慢节奏回归日常真实自我，把互动当成自然体验而非考场。",
+  "stages": [
+   "connect",
+   "base"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1178",
+  "text": "当交流氛围自然推进且彼此放松时，顺势提出交换联系方式或后续喝咖啡的小聚邀约，保持姿态坦荡松弛。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1179",
+  "text": "当习惯用单向付出与讨好迎合换取喜爱时，应立刻停止过度付出，明确平等互惠才是建立真实连接的前提。",
+  "stages": [
+   "connect",
+   "longterm"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1180",
+  "text": "当互动初期急于靠自我揭短与倾诉隐私来拉近关系时，应及时收住分寸，保留适度留白与健康边界感。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1181",
+  "text": "当需要确立主导感与分量时，不必先等待对方的认可信号，在尊重前提下保持冷静自洽与清晰边界即具说服力。",
+  "stages": [
+   "connect",
+   "base"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1182",
+  "text": "当对方尚未对你建立充分好感与信任时，切勿过早亮出高姿态或强硬要求，否则容易显得刻意做作而引发疏远。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1183",
+  "text": "当判断关系是否有所进展时，不要只凭主观猜测或对方口头客套下结论，应结合实际行动投入与双向反馈做冷静核对。",
+  "stages": [
+   "connect",
+   "longterm"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1184",
+  "text": "当沟通缺少自然吸引或内心急于求成时，克制过度热情、讨好自证与长篇解释的冲动，保留平等留白让对方主动。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1185",
+  "text": "当互动前期表现自然沉稳而后期突然急切贴近时，应立即稳住自身节奏并保持前后态度一致，防止违和感破坏信任。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1186",
+  "text": "当觉得聊天无趣或节奏不合时，别因怕对方不高兴而硬撑隐忍，礼貌且坦然地提出结束或调整。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1187",
+  "text": "当互动初期心仪对方时，切忌过早暴露极高的顺从度与迫切感，避免让对方觉得无需付出即可随意决定走向。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1188",
+  "text": "在日常相处与聊天中贴合自身真实性格与生活状态，保持放松而不刻意端架子或扮演虚假人设，让关系更可持续。",
+  "stages": [
+   "connect",
+   "longterm"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1189",
+  "text": "交流中不要把获得对方认可放在唯一首位，保持前后一致的平和分寸，避免因患得患失出现态度摇摆或过度暴露。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1190",
+  "text": "当双方好感已经明确建立、互动进入顺畅轨道后，再自然适度地展现自身原则与标准，以增强相处的正向张力。",
+  "stages": [
+   "connect",
+   "close"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1191",
+  "text": "当初期以低姿态讨好相处后，切忌突然生硬切换成强势做派，以免前后反差过大引发对方的质疑与防备。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1192",
+  "text": "与陌生人或初识对象聊天时保持坦荡自然的节奏，避免急切讨好或把承诺与话说得太满，为后续留出缓冲空间。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1193",
+  "text": "当对方释放一点善意时，别急着把全部期待压过去并过早规划长远结果，保持节奏平稳渐进。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1194",
+  "text": "在交流中留意对方是否愿意保持注意力连接并持续回应，将其作为推进与否的基础参考，不在单向冷场中盲目用力。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1195",
+  "text": "当双方尚未建立起真实好感与互动张力时，切忌急于表白、写情书或大搞浪漫仪式，以免暴露迫切感造成压迫。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1196",
+  "text": "当对方本身自信外放且当前互动已十分顺畅时，应避免过度释放可得性而削弱张力，注意在亲近与留白间收放。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1197",
+  "text": "当短暂同行接近对方与朋友汇合的时间节点时，大方礼貌道别并留下轻松的后续联系余地，不纠缠挽留。",
+  "stages": [
+   "connect",
+   "close"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1198",
+  "text": "当准备在约会或聊天中开口回应时，优先校准自身从容平稳的内部状态，而非机械套用表面话术。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1199",
+  "text": "当对方已产生好感却显得犹豫防备时，切忌叠加强硬疏离声明与突兀推进，应给予清晰预期与真诚可得态度。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1200",
+  "text": "当对方坦露觉得你过于神秘、担心未来受伤而退缩时，适度坦诚自身真实态度与底线，降低对方的防御心理。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1201",
+  "text": "当双方尚未确立排他承诺时，避免承担全天候陪伴或过度管束的角色，更不要急于追问算不算在一起以免施压。",
+  "stages": [
+   "connect",
+   "longterm"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1202",
+  "text": "当发现对方还没建立足够共振就产生急切感时，立刻放慢推进节奏，不急于确认关系或贸然推进肢体接触。",
+  "stages": [
+   "connect",
+   "close"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1203",
+  "text": "当交流氛围轻松且对方时间较为充裕时，自然结合城市见闻或穿搭调侃推进互动，适时提出交换联系方式。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1204",
+  "text": "当互动处于持续推进阶段时，适时保持克制停顿与温和留白，以松弛节奏替代紧逼，自然维持互动主导感。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1205",
+  "text": "当发现一段关系主要靠物质馈赠或外部条件维系时，及时止损过度付出并回归真诚互动，防止后续失衡消耗。",
+  "stages": [
+   "connect",
+   "longterm"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1206",
+  "text": "当希望对方在交流中展现真实放松的一面时，保持平和倾听而不急于进行道德审视，有助于对方主动卸下拘谨。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1207",
+  "text": "当对方在交流中释放明确好感、好奇或寻求认同的信号时，保持大方自然与从容接话，不要因过度筛选或紧绷而冷场。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1208",
+  "text": "当交流中对方流露防备、紧张或后退信号时，立即放缓节奏并退一步减压，切忌继续向前逼迫施压。",
+  "stages": [
+   "connect",
+   "approach"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1209",
+  "text": "当互动中被人质疑或遭遇冷场试探时，保持坦荡平和且不卑不亢的态度，无需急切自证也不刻意讨好迎合。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1210",
+  "text": "当遇到对方带刺的玩笑或故意试探时，保持眼神与神态平稳从容，既不急于讨好迎合也不轻易炸毛。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1211",
+  "text": "当确认对方释放积极好感信号时，适度提出推荐地点或配合时间等轻量小请求，引导对方投入精力深化连接。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1212",
+  "text": "当对方态度转冷或给出推辞理由时，不必死抠表面借口纠结对错，应理解人常先有情绪感受再事后寻找逻辑来解释选择。",
+  "stages": [
+   "connect",
+   "recover"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1213",
+  "text": "当对方尚未建立深层吸引而自己想随叫随到或急于承诺时，应先收敛过度热情，按关系节奏逐步收放亲近度。",
+  "stages": [
+   "connect",
+   "close"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1214",
+  "text": "当对话涉及对方隐私或对方流露保留态度时，立刻停止追问并自然转回轻松话题，体现对界限的尊重。",
+  "stages": [
+   "connect"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1215",
+  "text": "当打算推进后续联系或发起正式邀约前，应先观察对方的实际回应与当下舒适度，顺势沟通且量力而行而不刻意逼迫。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1216",
+  "text": "当对方主动示好却伴有模糊试探时，保持清醒克制与自然留白，既真诚回应善意又留出观察双方契合度的空间。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1217",
+  "text": "当面对对方合理情绪与正当请求时，做到不卑不亢且有度有节，不因害怕变回讨好型而刻意压抑善意与尊重。",
+  "stages": [
+   "connect",
+   "longterm"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1218",
+  "text": "当捕捉到对方释放模糊试探好感时，切忌立刻亢奋全盘交出热情，先保持冷静筛选并观察后续真实投入。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K1219",
+  "text": "当团队业务扩张涉及客户档案与核心版权资料时，应建立严格权限管理与风险隔离，防止内部矛盾导致流失。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1220",
+  "text": "当资金以共同投入名义流向伴侣或关联方却缺乏监督时，极易陷入追责困境，必须在出资前落清权责边界与退出条款。",
+  "stages": [
+   "longterm",
+   "close"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K1221",
+  "text": "当在关系中承担起现实照顾与经济责任时，切忌同步交出个人主见与原则，须保持独立人格与清晰的自我底线。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ }
+]

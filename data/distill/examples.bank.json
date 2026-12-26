@@ -1,0 +1,6994 @@
+{
+ "version": 2,
+ "count": 1149,
+ "items": [
+  {
+   "text": "那你是想让我改天，还是想让我现在过去",
+   "stages": [
+    "online"
+   ],
+   "src": "rule:MC001",
+   "id": "EX0001"
+  },
+  {
+   "text": "就一两个小时，吃点清淡的",
+   "stages": [
+    "online"
+   ],
+   "src": "rule:MC003",
+   "id": "EX0002"
+  },
+  {
+   "text": "你酒量好吗，那家 bar 酒单不无聊",
+   "stages": [
+    "online"
+   ],
+   "src": "rule:MC004",
+   "id": "EX0003"
+  },
+  {
+   "text": "就今晚见吧，这里吃个饭早点结束",
+   "stages": [
+    "online"
+   ],
+   "src": "rule:MC006",
+   "id": "EX0004"
+  },
+  {
+   "text": "就这儿，七点",
+   "stages": [
+    "online"
+   ],
+   "src": "rule:MC007",
+   "id": "EX0005"
+  },
+  {
+   "text": "会有，见十个才一两个有感觉",
+   "stages": [
+    "offline"
+   ],
+   "src": "rule:MC011",
+   "id": "EX0006"
+  },
+  {
+   "text": "我不是对谁都这样",
+   "stages": [
+    "offline"
+   ],
+   "src": "rule:MC011",
+   "id": "EX0007"
+  },
+  {
+   "text": "这个角度你侧脸很好看，比较有线条感",
+   "stages": [
+    "offline"
+   ],
+   "src": "rule:MC015",
+   "id": "EX0008"
+  },
+  {
+   "text": "见我你穿高跟鞋没压力的",
+   "stages": [
+    "online"
+   ],
+   "src": "rule:MC016",
+   "id": "EX0009"
+  },
+  {
+   "text": "外人看我们是最萌身高差了吧",
+   "stages": [
+    "online"
+   ],
+   "src": "rule:MC017",
+   "id": "EX0010"
+  },
+  {
+   "text": "不干嘛，我只是不想穿着衣服聊天",
+   "stages": [
+    "td"
+   ],
+   "src": "rule:MC020",
+   "id": "EX0011"
+  },
+  {
+   "text": "懂，毕竟是女孩子，晚上记得反锁下",
+   "stages": [
+    "td"
+   ],
+   "src": "rule:MC021",
+   "id": "EX0012"
+  },
+  {
+   "text": "酒店确实没归属感",
+   "stages": [
+    "td"
+   ],
+   "src": "rule:MC021",
+   "id": "EX0013"
+  },
+  {
+   "text": "见面你捶一下解解气",
+   "stages": [
+    "online"
+   ],
+   "src": "rule:MC022",
+   "id": "EX0014"
+  },
+  {
+   "text": "顺路送你上去",
+   "stages": [
+    "td"
+   ],
+   "src": "rule:MC023",
+   "id": "EX0015"
+  },
+  {
+   "text": "最近加班熬夜做方案，开了个房间",
+   "stages": [
+    "td"
+   ],
+   "src": "rule:MC024",
+   "id": "EX0016"
+  },
+  {
+   "text": "我带你回家也一样",
+   "stages": [
+    "td"
+   ],
+   "src": "rule:MC025",
+   "id": "EX0017"
+  },
+  {
+   "text": "我们不是已经在一起了，你还在约别人吗",
+   "stages": [
+    "longterm"
+   ],
+   "src": "rule:MC027",
+   "id": "EX0018"
+  },
+  {
+   "text": "你不愿意什么都不会发生",
+   "stages": [
+    "longterm"
+   ],
+   "src": "rule:MC028",
+   "id": "EX0019"
+  },
+  {
+   "text": "任何时候我都尊重你",
+   "stages": [
+    "longterm"
+   ],
+   "src": "rule:MC028",
+   "id": "EX0020"
+  },
+  {
+   "text": "确定关系我怕照顾不好你，你会跟我吵",
+   "stages": [
+    "longterm"
+   ],
+   "src": "rule:MC031",
+   "id": "EX0021"
+  },
+  {
+   "text": "你说话时候的表情，我很喜欢",
+   "stages": [
+    "offline"
+   ],
+   "src": "rule:MC047",
+   "id": "EX0022"
+  },
+  {
+   "text": "哪怕不约，也可以去吃漂亮饭",
+   "stages": [
+    "base"
+   ],
+   "src": "rule:MC035",
+   "id": "EX0023"
+  },
+  {
+   "text": "那你是想让我改天，还是想让我现在过去？",
+   "stages": [
+    "online",
+    "offline",
+    "connect"
+   ],
+   "src": "doc-011",
+   "id": "EX0024"
+  },
+  {
+   "text": "为何要我定地点？",
+   "stages": [
+    "online",
+    "offline",
+    "connect"
+   ],
+   "src": "doc-011",
+   "id": "EX0025"
+  },
+  {
+   "text": "你最近怎么样",
+   "stages": [
+    "online",
+    "offline",
+    "connect"
+   ],
+   "src": "doc-011",
+   "id": "EX0026"
+  },
+  {
+   "text": "我不带你回家也一样",
+   "stages": [
+    "offline",
+    "close",
+    "td"
+   ],
+   "src": "doc-012",
+   "id": "EX0027"
+  },
+  {
+   "text": "你不愿意什么都不会发生。",
+   "stages": [
+    "td",
+    "longterm",
+    "base"
+   ],
+   "src": "doc-013",
+   "id": "EX0028"
+  },
+  {
+   "text": "我们是什么关系",
+   "stages": [
+    "td",
+    "longterm",
+    "base"
+   ],
+   "src": "doc-013",
+   "id": "EX0029"
+  },
+  {
+   "text": "我怕给不了你",
+   "stages": [
+    "td",
+    "longterm",
+    "base"
+   ],
+   "src": "doc-013",
+   "id": "EX0030"
+  },
+  {
+   "text": "我怕的不是拒绝，我怕的是我没有做自己。",
+   "stages": [
+    "td",
+    "longterm",
+    "base"
+   ],
+   "src": "doc-013",
+   "id": "EX0031"
+  },
+  {
+   "text": "你有没有因为怕而少做一件事",
+   "stages": [
+    "td",
+    "longterm",
+    "base"
+   ],
+   "src": "doc-013",
+   "id": "EX0032"
+  },
+  {
+   "text": "你找我就是要改变原本的你。",
+   "stages": [
+    "td",
+    "longterm",
+    "base"
+   ],
+   "src": "doc-013",
+   "id": "EX0033"
+  },
+  {
+   "text": "我怎么变成这样了",
+   "stages": [
+    "td",
+    "longterm",
+    "base"
+   ],
+   "src": "doc-013",
+   "id": "EX0034"
+  },
+  {
+   "text": "我怎么做得更好",
+   "stages": [
+    "td",
+    "longterm",
+    "base"
+   ],
+   "src": "doc-013",
+   "id": "EX0035"
+  },
+  {
+   "text": "我们怎么加的？",
+   "stages": [],
+   "src": "ocr",
+   "id": "EX0036"
+  },
+  {
+   "text": "我有女朋友可以有很多个？",
+   "stages": [],
+   "src": "ocr",
+   "id": "EX0037"
+  },
+  {
+   "text": "你现在没事了吗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0038"
+  },
+  {
+   "text": "我过几天也去上海",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0039"
+  },
+  {
+   "text": "你来玩吗还是出差",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0040"
+  },
+  {
+   "text": "那我等你回来",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0041"
+  },
+  {
+   "text": "等我去上海找你",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0042"
+  },
+  {
+   "text": "我俩找个清吧喝吗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0043"
+  },
+  {
+   "text": "你怎么到处跑啊",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0044"
+  },
+  {
+   "text": "骗我可以，注意次数",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0045"
+  },
+  {
+   "text": "找别的女的去了吗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0046"
+  },
+  {
+   "text": "我家里可乱可乱了啊",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0047"
+  },
+  {
+   "text": "睡你腹肌不行",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0048"
+  },
+  {
+   "text": "费力，你别不回我呀",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0049"
+  },
+  {
+   "text": "大概多久到呢，大概。",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0050"
+  },
+  {
+   "text": "我没有出去昨天",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0051"
+  },
+  {
+   "text": "我在太古汇附近",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0052"
+  },
+  {
+   "text": "一点多睡还早啊，不早了吧",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0053"
+  },
+  {
+   "text": "宝宝你记得吃",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0054"
+  },
+  {
+   "text": "你是直角肩哎",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0055"
+  },
+  {
+   "text": "你在哪里呀？",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0056"
+  },
+  {
+   "text": "你不是说你到了吗？你人呢？",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0057"
+  },
+  {
+   "text": "昨天睡觉了宝",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0058"
+  },
+  {
+   "text": "晚点看电影嘛",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0059"
+  },
+  {
+   "text": "明后天可以吗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0060"
+  },
+  {
+   "text": "还要等多久呀",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0061"
+  },
+  {
+   "text": "给我发个位置",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0062"
+  },
+  {
+   "text": "我任这门口等你",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0063"
+  },
+  {
+   "text": "你方便去哪个商场？",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0064"
+  },
+  {
+   "text": "你在收拾了吗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0065"
+  },
+  {
+   "text": "一起看电影嘛",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0066"
+  },
+  {
+   "text": "我明天下午去找你",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0067"
+  },
+  {
+   "text": "咱们去哪儿呀",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0068"
+  },
+  {
+   "text": "没事，你玩呗，我能等你",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0069"
+  },
+  {
+   "text": "安静的地方喝点酒聊聊天多好",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0070"
+  },
+  {
+   "text": "我一会儿去找你",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0071"
+  },
+  {
+   "text": "咱们去干嘛呀",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0072"
+  },
+  {
+   "text": "你戴隐形眼镜盒了吗宝宝",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0073"
+  },
+  {
+   "text": "就这么像坏人嘛",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0074"
+  },
+  {
+   "text": "感觉你不对劲",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0075"
+  },
+  {
+   "text": "你一直在杭州了吗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0076"
+  },
+  {
+   "text": "那你看重什么呀",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0077"
+  },
+  {
+   "text": "行，我洗个脸就过去了。",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0078"
+  },
+  {
+   "text": "我想出来吹吹风呢",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0079"
+  },
+  {
+   "text": "我又骗不到你",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0080"
+  },
+  {
+   "text": "你那附近的电影院叫啥，你看最晚",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0081"
+  },
+  {
+   "text": "或者你来找我呗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0082"
+  },
+  {
+   "text": "不是我在等你嘛",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0083"
+  },
+  {
+   "text": "找到朋友了吗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0084"
+  },
+  {
+   "text": "那我们约夜宵或者喝酒呗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0085"
+  },
+  {
+   "text": "我回家吃个饭",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0086"
+  },
+  {
+   "text": "我忙完差不多11:00",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0087"
+  },
+  {
+   "text": "睫毛为什么那么长告诉我",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0088"
+  },
+  {
+   "text": "回去跟你讲哦",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0089"
+  },
+  {
+   "text": "很开心被你喜欢",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0090"
+  },
+  {
+   "text": "还是你比较迫切的想见面",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0091"
+  },
+  {
+   "text": "就等你回杭州",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0092"
+  },
+  {
+   "text": "你是不是特别瘦",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0093"
+  },
+  {
+   "text": "这个点能起来吗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0094"
+  },
+  {
+   "text": "有我还需要点吗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0095"
+  },
+  {
+   "text": "来了我们见吧",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0096"
+  },
+  {
+   "text": "那你多久回来呀宝子",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0097"
+  },
+  {
+   "text": "哈哈，你待会不用再补觉了吧",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0098"
+  },
+  {
+   "text": "你平时都去哪",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0099"
+  },
+  {
+   "text": "因为我明天白天要拍的东西有点多",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0100"
+  },
+  {
+   "text": "抱一丝抱一丝啊",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0101"
+  },
+  {
+   "text": "临时改了时间",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0102"
+  },
+  {
+   "text": "都已经半个小时了，你还没到吗？",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0103"
+  },
+  {
+   "text": "你玩的还是相当不错",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0104"
+  },
+  {
+   "text": "你现在在哪嘛",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0105"
+  },
+  {
+   "text": "你是真不吹呀，打了双闪没有？",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0106"
+  },
+  {
+   "text": "到了给我开视频",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0107"
+  },
+  {
+   "text": "你在那上班呀",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0108"
+  },
+  {
+   "text": "你不是没吃嘛",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0109"
+  },
+  {
+   "text": "找不到人才想到我了？",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0110"
+  },
+  {
+   "text": "我俩单独喝吗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0111"
+  },
+  {
+   "text": "你要来找我吗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0112"
+  },
+  {
+   "text": "打车3分钟就到了宝宝",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0113"
+  },
+  {
+   "text": "你多久过来呀？",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0114"
+  },
+  {
+   "text": "你平时在重庆？",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0115"
+  },
+  {
+   "text": "为啥？为啥不去KTV呢?",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0116"
+  },
+  {
+   "text": "我把票改签了路上太堵车了赶不到",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0117"
+  },
+  {
+   "text": "我想跟你一起呀",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0118"
+  },
+  {
+   "text": "你应该有漂亮的小裙子",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0119"
+  },
+  {
+   "text": "没事，我们不去这些地方",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0120"
+  },
+  {
+   "text": "我也想去青岛玩呢",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0121"
+  },
+  {
+   "text": "商务抢不到，定的一等座，也挺舒",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0122"
+  },
+  {
+   "text": "宝宝你小红书先看看想去哪拍照",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0123"
+  },
+  {
+   "text": "收拾好给我说宝",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0124"
+  },
+  {
+   "text": "你坐着等我吧",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0125"
+  },
+  {
+   "text": "有很大差距，但我很坚定山东一定出美女！还",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0126"
+  },
+  {
+   "text": "你身身份证号发我，给你买吧",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0127"
+  },
+  {
+   "text": "行，你安顿好我去找你玩",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0128"
+  },
+  {
+   "text": "到时候去车站接你",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0129"
+  },
+  {
+   "text": "30号也买一张吧怕回头买不到票",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0130"
+  },
+  {
+   "text": "你跟朋友在哪呢",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0131"
+  },
+  {
+   "text": "我等下出发过去",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0132"
+  },
+  {
+   "text": "那你啥时候去",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0133"
+  },
+  {
+   "text": "我睡得晚哈哈",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0134"
+  },
+  {
+   "text": "你还不睡觉呀",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0135"
+  },
+  {
+   "text": "我们一起去吃饭",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0136"
+  },
+  {
+   "text": "就怕你没耐心",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0137"
+  },
+  {
+   "text": "那你觉得好不好听？",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0138"
+  },
+  {
+   "text": "你咋朝我撒气了呢",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0139"
+  },
+  {
+   "text": "这么晚喝咖啡嘛",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0140"
+  },
+  {
+   "text": "我是看那里挺美的还",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0141"
+  },
+  {
+   "text": "可以呀我这两天要在家里",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0142"
+  },
+  {
+   "text": "那你今天一定很美",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0143"
+  },
+  {
+   "text": "你啥时候回家呀",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0144"
+  },
+  {
+   "text": "你中午吃的啥",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0145"
+  },
+  {
+   "text": "你能跟我去看樱花吗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0146"
+  },
+  {
+   "text": "我们应该差不多大",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0147"
+  },
+  {
+   "text": "现在是你自己是吧",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0148"
+  },
+  {
+   "text": "你来找我，手",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0149"
+  },
+  {
+   "text": "我在电梯口等你",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0150"
+  },
+  {
+   "text": "你想直接来找我也可以",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0151"
+  },
+  {
+   "text": "我不能强迫你",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0152"
+  },
+  {
+   "text": "你下来接我吧",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0153"
+  },
+  {
+   "text": "你来找我这么晚？",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0154"
+  },
+  {
+   "text": "你们喝到几点呀",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0155"
+  },
+  {
+   "text": "冒味问一下你多高",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0156"
+  },
+  {
+   "text": "我离你那八公里",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0157"
+  },
+  {
+   "text": "你多久到啊？",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0158"
+  },
+  {
+   "text": "准备走了，要不我俩单独喝",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0159"
+  },
+  {
+   "text": "你们在勐海还是景洪",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0160"
+  },
+  {
+   "text": "没事，明天看嘛",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0161"
+  },
+  {
+   "text": "到了第一时间来找我？",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0162"
+  },
+  {
+   "text": "没有睡觉呢，改天嘛。",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0163"
+  },
+  {
+   "text": "不用来了，宝宝",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0164"
+  },
+  {
+   "text": "我去你那附近或者找个地方",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0165"
+  },
+  {
+   "text": "我等了你好久",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0166"
+  },
+  {
+   "text": "来不来找我呀宝贝",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0167"
+  },
+  {
+   "text": "不用去上班了？",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0168"
+  },
+  {
+   "text": "我等你结束吃夜宵行吗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0169"
+  },
+  {
+   "text": "我现在在新迎",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0170"
+  },
+  {
+   "text": "你不是给我发了这个位置吗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0171"
+  },
+  {
+   "text": "我明天要去舟山",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0172"
+  },
+  {
+   "text": "你还有多久到？",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0173"
+  },
+  {
+   "text": "不一定能等到你回来",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0174"
+  },
+  {
+   "text": "饿，我先吃了。",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0175"
+  },
+  {
+   "text": "你去过西双版纳吗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0176"
+  },
+  {
+   "text": "好的吧，我是本地的，有什么想去",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0177"
+  },
+  {
+   "text": "哦哦了解，我那有朋友",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0178"
+  },
+  {
+   "text": "你能来找我？",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0179"
+  },
+  {
+   "text": "我现在还在医院",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0180"
+  },
+  {
+   "text": "睡醒了找你玩呀",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0181"
+  },
+  {
+   "text": "你不是今天要去版纳吗？",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0182"
+  },
+  {
+   "text": "你到哪了？怎么还没到？",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0183"
+  },
+  {
+   "text": "Ad钙奶不喜欢吗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0184"
+  },
+  {
+   "text": "我喊你好几次",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0185"
+  },
+  {
+   "text": "我和我朋友喝一杯就回去",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0186"
+  },
+  {
+   "text": "但我真的好懒，我今天可不想出门",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0187"
+  },
+  {
+   "text": "或者我去江苏去找你",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0188"
+  },
+  {
+   "text": "你今天有约吗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0189"
+  },
+  {
+   "text": "哈哈，那你晚点想吃什么呀",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0190"
+  },
+  {
+   "text": "你明天还工作吗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0191"
+  },
+  {
+   "text": "哈哈你哪年的呀",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0192"
+  },
+  {
+   "text": "你叫啥都不告诉我",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0193"
+  },
+  {
+   "text": "不管几点，我都等你",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0194"
+  },
+  {
+   "text": "你大概几点到",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0195"
+  },
+  {
+   "text": "昨天看到你，我感觉就很好",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0196"
+  },
+  {
+   "text": "我脸比你大那么多",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0197"
+  },
+  {
+   "text": "你回消息的时间够谈场恋爱再分手",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0198"
+  },
+  {
+   "text": "待会想见一下你",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0199"
+  },
+  {
+   "text": "怎么还要排号呀",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0200"
+  },
+  {
+   "text": "你不是云南的?",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0201"
+  },
+  {
+   "text": "这张可以呢嘛",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0202"
+  },
+  {
+   "text": "你先来见到我再说吧",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0203"
+  },
+  {
+   "text": "那就南亚见吧",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0204"
+  },
+  {
+   "text": "好看的多得很嘛",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0205"
+  },
+  {
+   "text": "意思约不了喽",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0206"
+  },
+  {
+   "text": "是啊我去南亚半小时",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0207"
+  },
+  {
+   "text": "然后呢就回江苏啦？",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0208"
+  },
+  {
+   "text": "我今晚要去AKOMA",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0209"
+  },
+  {
+   "text": "你跟我做爱舒服吗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0210"
+  },
+  {
+   "text": "没仔细观察呀",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0211"
+  },
+  {
+   "text": "我过几分钟出发",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0212"
+  },
+  {
+   "text": "你给我发个位置",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0213"
+  },
+  {
+   "text": "我过去20分钟",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0214"
+  },
+  {
+   "text": "我不去高咯吗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0215"
+  },
+  {
+   "text": "昨晚反应没告诉你？",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0216"
+  },
+  {
+   "text": "跟你做爱好舒服",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0217"
+  },
+  {
+   "text": "我还在吃宵夜",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0218"
+  },
+  {
+   "text": "我没有，你有吗？",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0219"
+  },
+  {
+   "text": "我在吃宵夜，你要喝我就过去",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0220"
+  },
+  {
+   "text": "你咋不等睡醒再走",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0221"
+  },
+  {
+   "text": "还想见你咋办",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0222"
+  },
+  {
+   "text": "你不能等我哈哈",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0223"
+  },
+  {
+   "text": "你还没逛过吗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0224"
+  },
+  {
+   "text": "你要来吃饭吗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0225"
+  },
+  {
+   "text": "我不是啊，我不是重庆人。",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0226"
+  },
+  {
+   "text": "这个工作辛苦吗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0227"
+  },
+  {
+   "text": "你死等催撒子",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0228"
+  },
+  {
+   "text": "你是不是本地人",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0229"
+  },
+  {
+   "text": "你很勉强的话就不用",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0230"
+  },
+  {
+   "text": "吃就吃，不吃那你就玩喽。",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0231"
+  },
+  {
+   "text": "我看电影可能没有空",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0232"
+  },
+  {
+   "text": "只能吃饭是吧",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0233"
+  },
+  {
+   "text": "你今天不用来接我",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0234"
+  },
+  {
+   "text": "我肯定想跟你恋爱",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0235"
+  },
+  {
+   "text": "你喜欢什么类型",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0236"
+  },
+  {
+   "text": "我是那种暖味跟谈恋爱都会入心的那种",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0237"
+  },
+  {
+   "text": "那你现在来找我干嘛呢",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0238"
+  },
+  {
+   "text": "你对我好我就对你好",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0239"
+  },
+  {
+   "text": "那为啥不去你家？",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0240"
+  },
+  {
+   "text": "对喜欢的人才会",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0241"
+  },
+  {
+   "text": "或者珠江路的酒吧呢",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0242"
+  },
+  {
+   "text": "你喜欢放烟雾弹",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0243"
+  },
+  {
+   "text": "这个点再去也不晚呀",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0244"
+  },
+  {
+   "text": "你老是问我住哪",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0245"
+  },
+  {
+   "text": "想捏捏你的脸",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0246"
+  },
+  {
+   "text": "所以我有害羞",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0247"
+  },
+  {
+   "text": "对有些可爱的人会变坏",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0248"
+  },
+  {
+   "text": "怎么会不回你",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0249"
+  },
+  {
+   "text": "让我不知所措",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0250"
+  },
+  {
+   "text": "对你很热情呀",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0251"
+  },
+  {
+   "text": "我怕你会忍不住嘴巴吻上去",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0252"
+  },
+  {
+   "text": "我收拾一下就过去",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0253"
+  },
+  {
+   "text": "给你点了我昨天喝的，你快到了通",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0254"
+  },
+  {
+   "text": "不知道为什么，睡了这么久还是觉",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0255"
+  },
+  {
+   "text": "还不给我发消息",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0256"
+  },
+  {
+   "text": "宝，你多高啊？",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0257"
+  },
+  {
+   "text": "吃午饭了吗bb",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0258"
+  },
+  {
+   "text": "那我去你家找你吧",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0259"
+  },
+  {
+   "text": "我在酒吧呢宝",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0260"
+  },
+  {
+   "text": "你在干嘛这会",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0261"
+  },
+  {
+   "text": "你的声音挺好听的。",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0262"
+  },
+  {
+   "text": "你平时都在户外直播呀",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0263"
+  },
+  {
+   "text": "我吃的最好吃",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0264"
+  },
+  {
+   "text": "我给你这儿发信息你应该也不及时",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0265"
+  },
+  {
+   "text": "怎么样都行我的心",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0266"
+  },
+  {
+   "text": "久违了爷青回",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0267"
+  },
+  {
+   "text": "天下无不散的宴席",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0268"
+  },
+  {
+   "text": "不想跟你做姐弟",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0269"
+  },
+  {
+   "text": "我们可认哪大啦！",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0270"
+  },
+  {
+   "text": "也是你好像比我小",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0271"
+  },
+  {
+   "text": "hi，我们可以聊天啦！",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0272"
+  },
+  {
+   "text": "我基本都在江浙沪",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0273"
+  },
+  {
+   "text": "我这不是一会才去吗你也刚到，咱",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0274"
+  },
+  {
+   "text": "到了给你发消息吧",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0275"
+  },
+  {
+   "text": "我没有催你的意思宝贝",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0276"
+  },
+  {
+   "text": "现在就是想知道你大概多久",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0277"
+  },
+  {
+   "text": "到了发信息，出来接你",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0278"
+  },
+  {
+   "text": "大概几点呀宝宝",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0279"
+  },
+  {
+   "text": "晚点一起唱歌吗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0280"
+  },
+  {
+   "text": "要不过两天我去BP我叫你吧宝宝",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0281"
+  },
+  {
+   "text": "晚上一起唱歌吗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0282"
+  },
+  {
+   "text": "那我去陪陪你bb",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0283"
+  },
+  {
+   "text": "你在哪个位置",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0284"
+  },
+  {
+   "text": "那边有吃的吧",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0285"
+  },
+  {
+   "text": "好，来到你点呗",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0286"
+  },
+  {
+   "text": "来我家喝点不",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0287"
+  },
+  {
+   "text": "你自己还是和朋友",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0288"
+  },
+  {
+   "text": "不能耽误你一点时间",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0289"
+  },
+  {
+   "text": "认识我就好啦",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0290"
+  },
+  {
+   "text": "你几点回去啊",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0291"
+  },
+  {
+   "text": "我收拾一下过来吧",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0292"
+  },
+  {
+   "text": "那一会你要是还在我就过去",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0293"
+  },
+  {
+   "text": "这个点还不睡呀",
+   "stages": [],
+   "src": "chat",
+   "id": "EX0294"
+  },
+  {
+   "text": "记得忙完找我",
+   "stages": [],
+   "src": "more",
+   "id": "EX0295"
+  },
+  {
+   "text": "你在上海干嘛啊都",
+   "stages": [],
+   "src": "more",
+   "id": "EX0296"
+  },
+  {
+   "text": "姐姐是不是特别高呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0297"
+  },
+  {
+   "text": "出发了，出发了。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0298"
+  },
+  {
+   "text": "那你等我一会儿，我这边有点儿事",
+   "stages": [],
+   "src": "more",
+   "id": "EX0299"
+  },
+  {
+   "text": "进去就能看到你吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0300"
+  },
+  {
+   "text": "你还会打桌球呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0301"
+  },
+  {
+   "text": "你在上海还是杭州呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0302"
+  },
+  {
+   "text": "你等我一下我一点出发",
+   "stages": [],
+   "src": "more",
+   "id": "EX0303"
+  },
+  {
+   "text": "那你意思明天不上班喽",
+   "stages": [],
+   "src": "more",
+   "id": "EX0304"
+  },
+  {
+   "text": "你回上海了吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0305"
+  },
+  {
+   "text": "我只能打车去接你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0306"
+  },
+  {
+   "text": "我不是秒回嘛哈哈",
+   "stages": [],
+   "src": "more",
+   "id": "EX0307"
+  },
+  {
+   "text": "今天好好陪你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0308"
+  },
+  {
+   "text": "我就在上海呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0309"
+  },
+  {
+   "text": "没不理你宝宝",
+   "stages": [],
+   "src": "more",
+   "id": "EX0310"
+  },
+  {
+   "text": "今天就好好躺在家里休息呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0311"
+  },
+  {
+   "text": "我这就给你发信息了呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0312"
+  },
+  {
+   "text": "不能叫你老婆吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0313"
+  },
+  {
+   "text": "我是你的什么",
+   "stages": [],
+   "src": "more",
+   "id": "EX0314"
+  },
+  {
+   "text": "你发烧好点了嘛",
+   "stages": [],
+   "src": "more",
+   "id": "EX0315"
+  },
+  {
+   "text": "问问你在干嘛",
+   "stages": [],
+   "src": "more",
+   "id": "EX0316"
+  },
+  {
+   "text": "我现在刚洗完澡，收拾一下。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0317"
+  },
+  {
+   "text": "别出去玩了叭",
+   "stages": [],
+   "src": "more",
+   "id": "EX0318"
+  },
+  {
+   "text": "那你来接我吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0319"
+  },
+  {
+   "text": "你洗澡怎么还给我发信息",
+   "stages": [],
+   "src": "more",
+   "id": "EX0320"
+  },
+  {
+   "text": "我说的不是看这个消息呀，是看你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0321"
+  },
+  {
+   "text": "我现在是自己",
+   "stages": [],
+   "src": "more",
+   "id": "EX0322"
+  },
+  {
+   "text": "我快走到门口了，你等我一下。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0323"
+  },
+  {
+   "text": "我还没收拾呢",
+   "stages": [],
+   "src": "more",
+   "id": "EX0324"
+  },
+  {
+   "text": "睡醒了再找你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0325"
+  },
+  {
+   "text": "我喜欢熬夜了哈哈",
+   "stages": [],
+   "src": "more",
+   "id": "EX0326"
+  },
+  {
+   "text": "那我们约晚一点去看呗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0327"
+  },
+  {
+   "text": "今天我朋友生日",
+   "stages": [],
+   "src": "more",
+   "id": "EX0328"
+  },
+  {
+   "text": "我准备今天一个人去看呢",
+   "stages": [],
+   "src": "more",
+   "id": "EX0329"
+  },
+  {
+   "text": "这个我之前看过了姐",
+   "stages": [],
+   "src": "more",
+   "id": "EX0330"
+  },
+  {
+   "text": "朋友圈都是广告，就不给你看了。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0331"
+  },
+  {
+   "text": "你去哪比较方便",
+   "stages": [],
+   "src": "more",
+   "id": "EX0332"
+  },
+  {
+   "text": "明天我要去杭州一趟",
+   "stages": [],
+   "src": "more",
+   "id": "EX0333"
+  },
+  {
+   "text": "好的，我等你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0334"
+  },
+  {
+   "text": "但是得晚一点行吗宝宝",
+   "stages": [],
+   "src": "more",
+   "id": "EX0335"
+  },
+  {
+   "text": "因为昨天周六呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0336"
+  },
+  {
+   "text": "我以为你在外面玩",
+   "stages": [],
+   "src": "more",
+   "id": "EX0337"
+  },
+  {
+   "text": "怎么惹你不开心啦",
+   "stages": [],
+   "src": "more",
+   "id": "EX0338"
+  },
+  {
+   "text": "就今天呗bb，我可以等你结束",
+   "stages": [],
+   "src": "more",
+   "id": "EX0339"
+  },
+  {
+   "text": "我在公司呀，但是我差不多也没啥",
+   "stages": [],
+   "src": "more",
+   "id": "EX0340"
+  },
+  {
+   "text": "真的很想今天见你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0341"
+  },
+  {
+   "text": "还没，你确定好我就过去",
+   "stages": [],
+   "src": "more",
+   "id": "EX0342"
+  },
+  {
+   "text": "八九点可以吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0343"
+  },
+  {
+   "text": "好的，我等你宝宝",
+   "stages": [],
+   "src": "more",
+   "id": "EX0344"
+  },
+  {
+   "text": "你不是还有10分钟",
+   "stages": [],
+   "src": "more",
+   "id": "EX0345"
+  },
+  {
+   "text": "咱们晚点出来吃饭吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0346"
+  },
+  {
+   "text": "到了给我说哦",
+   "stages": [],
+   "src": "more",
+   "id": "EX0347"
+  },
+  {
+   "text": "明天下午去找你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0348"
+  },
+  {
+   "text": "我现在在上海",
+   "stages": [],
+   "src": "more",
+   "id": "EX0349"
+  },
+  {
+   "text": "这儿几点关门呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0350"
+  },
+  {
+   "text": "我想晚点去玩儿一会儿",
+   "stages": [],
+   "src": "more",
+   "id": "EX0351"
+  },
+  {
+   "text": "你在重庆待多久呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0352"
+  },
+  {
+   "text": "我主要现在太困了起不来床",
+   "stages": [],
+   "src": "more",
+   "id": "EX0353"
+  },
+  {
+   "text": "我就是江苏人呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0354"
+  },
+  {
+   "text": "你是自己吧宝宝",
+   "stages": [],
+   "src": "more",
+   "id": "EX0355"
+  },
+  {
+   "text": "我下周或者下下周回去也行",
+   "stages": [],
+   "src": "more",
+   "id": "EX0356"
+  },
+  {
+   "text": "真的嘛这么好",
+   "stages": [],
+   "src": "more",
+   "id": "EX0357"
+  },
+  {
+   "text": "你尽量下周来呗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0358"
+  },
+  {
+   "text": "你天天几点睡自己不知道嘛.",
+   "stages": [],
+   "src": "more",
+   "id": "EX0359"
+  },
+  {
+   "text": "我晚上才睡醒",
+   "stages": [],
+   "src": "more",
+   "id": "EX0360"
+  },
+  {
+   "text": "我先出发过去等你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0361"
+  },
+  {
+   "text": "你怎么回的不及时呢",
+   "stages": [],
+   "src": "more",
+   "id": "EX0362"
+  },
+  {
+   "text": "哈哈，你好水",
+   "stages": [],
+   "src": "more",
+   "id": "EX0363"
+  },
+  {
+   "text": "今天回杭州呢",
+   "stages": [],
+   "src": "more",
+   "id": "EX0364"
+  },
+  {
+   "text": "现在更漂亮了吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0365"
+  },
+  {
+   "text": "我中午才睡醒",
+   "stages": [],
+   "src": "more",
+   "id": "EX0366"
+  },
+  {
+   "text": "现在回来了吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0367"
+  },
+  {
+   "text": "你看起来也挺高的呀。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0368"
+  },
+  {
+   "text": "我在昆明上学呢",
+   "stages": [],
+   "src": "more",
+   "id": "EX0369"
+  },
+  {
+   "text": "我看离我远吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0370"
+  },
+  {
+   "text": "先去看电影，再去吃饭吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0371"
+  },
+  {
+   "text": "我明天早上回去",
+   "stages": [],
+   "src": "more",
+   "id": "EX0372"
+  },
+  {
+   "text": "那你几点出门呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0373"
+  },
+  {
+   "text": "这么佛系等待，你对我很重要，我",
+   "stages": [],
+   "src": "more",
+   "id": "EX0374"
+  },
+  {
+   "text": "呗，等明天再送你一起去机场。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0375"
+  },
+  {
+   "text": "傅梓卓：你喜欢我吗宝",
+   "stages": [],
+   "src": "more",
+   "id": "EX0376"
+  },
+  {
+   "text": "或者你说怎么能见呀宝宝",
+   "stages": [],
+   "src": "more",
+   "id": "EX0377"
+  },
+  {
+   "text": "就想跟你在一起呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0378"
+  },
+  {
+   "text": "我现在过去吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0379"
+  },
+  {
+   "text": "跟你在一起恋爱～",
+   "stages": [],
+   "src": "more",
+   "id": "EX0380"
+  },
+  {
+   "text": "我去你那铲铲",
+   "stages": [],
+   "src": "more",
+   "id": "EX0381"
+  },
+  {
+   "text": "外面还下雨吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0382"
+  },
+  {
+   "text": "真的呀，不回去啦",
+   "stages": [],
+   "src": "more",
+   "id": "EX0383"
+  },
+  {
+   "text": "你喜欢我吗宝",
+   "stages": [],
+   "src": "more",
+   "id": "EX0384"
+  },
+  {
+   "text": "那你绿我怎么办",
+   "stages": [],
+   "src": "more",
+   "id": "EX0385"
+  },
+  {
+   "text": "你这会醒困了没",
+   "stages": [],
+   "src": "more",
+   "id": "EX0386"
+  },
+  {
+   "text": "位置在哪儿啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX0387"
+  },
+  {
+   "text": "我中间醒了一次",
+   "stages": [],
+   "src": "more",
+   "id": "EX0388"
+  },
+  {
+   "text": "没有不见你饱饱",
+   "stages": [],
+   "src": "more",
+   "id": "EX0389"
+  },
+  {
+   "text": "我想跟你在一起",
+   "stages": [],
+   "src": "more",
+   "id": "EX0390"
+  },
+  {
+   "text": "宝宝还没睡醒呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0391"
+  },
+  {
+   "text": "不会骗你不会管你或者强迫你做你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0392"
+  },
+  {
+   "text": "你也经常睡吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0393"
+  },
+  {
+   "text": "收拾好告诉我",
+   "stages": [],
+   "src": "more",
+   "id": "EX0394"
+  },
+  {
+   "text": "没事呀，这几天都见不到了，我会",
+   "stages": [],
+   "src": "more",
+   "id": "EX0395"
+  },
+  {
+   "text": "你也不给我发信息",
+   "stages": [],
+   "src": "more",
+   "id": "EX0396"
+  },
+  {
+   "text": "你看几点可以",
+   "stages": [],
+   "src": "more",
+   "id": "EX0397"
+  },
+  {
+   "text": "你出门还洗澡嘛",
+   "stages": [],
+   "src": "more",
+   "id": "EX0398"
+  },
+  {
+   "text": "我刚忙完宝宝",
+   "stages": [],
+   "src": "more",
+   "id": "EX0399"
+  },
+  {
+   "text": "我也这么觉得",
+   "stages": [],
+   "src": "more",
+   "id": "EX0400"
+  },
+  {
+   "text": "学的什么专业呢",
+   "stages": [],
+   "src": "more",
+   "id": "EX0401"
+  },
+  {
+   "text": "哈哈，还想见你呢",
+   "stages": [],
+   "src": "more",
+   "id": "EX0402"
+  },
+  {
+   "text": "你五官有点好看",
+   "stages": [],
+   "src": "more",
+   "id": "EX0403"
+  },
+  {
+   "text": "我肯定想你立马出现呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0404"
+  },
+  {
+   "text": "不过你又不会瞬间移动",
+   "stages": [],
+   "src": "more",
+   "id": "EX0405"
+  },
+  {
+   "text": "等我见完你第一面",
+   "stages": [],
+   "src": "more",
+   "id": "EX0406"
+  },
+  {
+   "text": "看看是否是你喜欢的样子",
+   "stages": [],
+   "src": "more",
+   "id": "EX0407"
+  },
+  {
+   "text": "你还不在杭州呀.",
+   "stages": [],
+   "src": "more",
+   "id": "EX0408"
+  },
+  {
+   "text": "我们什么时候见呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0409"
+  },
+  {
+   "text": "贴贴你精致的脸",
+   "stages": [],
+   "src": "more",
+   "id": "EX0410"
+  },
+  {
+   "text": "你也挺白的呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0411"
+  },
+  {
+   "text": "你不是冷白皮嘛",
+   "stages": [],
+   "src": "more",
+   "id": "EX0412"
+  },
+  {
+   "text": "我想先见你一面呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0413"
+  },
+  {
+   "text": "也不能让你不陪家人明天过来",
+   "stages": [],
+   "src": "more",
+   "id": "EX0414"
+  },
+  {
+   "text": "有种似曾相识的感觉。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0415"
+  },
+  {
+   "text": "你在英国学的什么专业呢",
+   "stages": [],
+   "src": "more",
+   "id": "EX0416"
+  },
+  {
+   "text": "你有打算签公司吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0417"
+  },
+  {
+   "text": "要不然我不可能秒回",
+   "stages": [],
+   "src": "more",
+   "id": "EX0418"
+  },
+  {
+   "text": "那我也是你喜欢的类型喽",
+   "stages": [],
+   "src": "more",
+   "id": "EX0419"
+  },
+  {
+   "text": "我怕你临时有事",
+   "stages": [],
+   "src": "more",
+   "id": "EX0420"
+  },
+  {
+   "text": "然后你最近在忙什么呀。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0421"
+  },
+  {
+   "text": "你好温柔的感觉",
+   "stages": [],
+   "src": "more",
+   "id": "EX0422"
+  },
+  {
+   "text": "醒了我再去找你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0423"
+  },
+  {
+   "text": "没事，拍完给我原图看看",
+   "stages": [],
+   "src": "more",
+   "id": "EX0424"
+  },
+  {
+   "text": "那把你哄睡着我再走吧哈哈",
+   "stages": [],
+   "src": "more",
+   "id": "EX0425"
+  },
+  {
+   "text": "几点的飞机呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0426"
+  },
+  {
+   "text": "哎，太辛苦了宝宝",
+   "stages": [],
+   "src": "more",
+   "id": "EX0427"
+  },
+  {
+   "text": "我点了杯教父",
+   "stages": [],
+   "src": "more",
+   "id": "EX0428"
+  },
+  {
+   "text": "我们明天见吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0429"
+  },
+  {
+   "text": "我们约在哪里见",
+   "stages": [],
+   "src": "more",
+   "id": "EX0430"
+  },
+  {
+   "text": "我先睡会儿哈",
+   "stages": [],
+   "src": "more",
+   "id": "EX0431"
+  },
+  {
+   "text": "咱俩喝呀，可以呀。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0432"
+  },
+  {
+   "text": "问问你在干嘛，咋这么惊呢",
+   "stages": [],
+   "src": "more",
+   "id": "EX0433"
+  },
+  {
+   "text": "我们明天好吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0434"
+  },
+  {
+   "text": "你要过来喝两杯不",
+   "stages": [],
+   "src": "more",
+   "id": "EX0435"
+  },
+  {
+   "text": "你来门口接一下我叭",
+   "stages": [],
+   "src": "more",
+   "id": "EX0436"
+  },
+  {
+   "text": "你还在ph没嘛",
+   "stages": [],
+   "src": "more",
+   "id": "EX0437"
+  },
+  {
+   "text": "那我过去见你一面呗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0438"
+  },
+  {
+   "text": "你待会要吃夜宵的话可以一块",
+   "stages": [],
+   "src": "more",
+   "id": "EX0439"
+  },
+  {
+   "text": "我拍了拍“考拉爱睡觉”",
+   "stages": [],
+   "src": "more",
+   "id": "EX0440"
+  },
+  {
+   "text": "你玩到几点呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0441"
+  },
+  {
+   "text": "你到了给我发位置叭",
+   "stages": [],
+   "src": "more",
+   "id": "EX0442"
+  },
+  {
+   "text": "你不是在ph咯",
+   "stages": [],
+   "src": "more",
+   "id": "EX0443"
+  },
+  {
+   "text": "还是跟我一起",
+   "stages": [],
+   "src": "more",
+   "id": "EX0444"
+  },
+  {
+   "text": "你是本地人吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0445"
+  },
+  {
+   "text": "你真的要走啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX0446"
+  },
+  {
+   "text": "你今天要走了吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0447"
+  },
+  {
+   "text": "你待会去那呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0448"
+  },
+  {
+   "text": "那你晚上还回家吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0449"
+  },
+  {
+   "text": "你不来了我走了呢",
+   "stages": [],
+   "src": "more",
+   "id": "EX0450"
+  },
+  {
+   "text": "再不来我上包房去咯",
+   "stages": [],
+   "src": "more",
+   "id": "EX0451"
+  },
+  {
+   "text": "刚要去找你，你都不回",
+   "stages": [],
+   "src": "more",
+   "id": "EX0452"
+  },
+  {
+   "text": "我刚刚没看手机",
+   "stages": [],
+   "src": "more",
+   "id": "EX0453"
+  },
+  {
+   "text": "我要去ph玩",
+   "stages": [],
+   "src": "more",
+   "id": "EX0454"
+  },
+  {
+   "text": "我都没看手机",
+   "stages": [],
+   "src": "more",
+   "id": "EX0455"
+  },
+  {
+   "text": "两个人去太平路找个清吧呗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0456"
+  },
+  {
+   "text": "你要喝到几点呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0457"
+  },
+  {
+   "text": "你给我发个位置呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0458"
+  },
+  {
+   "text": "别去Ktv 呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0459"
+  },
+  {
+   "text": "下次人多再去那呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0460"
+  },
+  {
+   "text": "我不急，我就怕你急",
+   "stages": [],
+   "src": "more",
+   "id": "EX0461"
+  },
+  {
+   "text": "给我发个位置，我去接你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0462"
+  },
+  {
+   "text": "我只想跟你在一起呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0463"
+  },
+  {
+   "text": "我从来没两个人去Ktv",
+   "stages": [],
+   "src": "more",
+   "id": "EX0464"
+  },
+  {
+   "text": "我好像没有去过太平路。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0465"
+  },
+  {
+   "text": "你明知道我中意你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0466"
+  },
+  {
+   "text": "你现在收拾吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0467"
+  },
+  {
+   "text": "啊啊为什么明天下雨啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX0468"
+  },
+  {
+   "text": "哈哈，能去你可以申请几天呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0469"
+  },
+  {
+   "text": "那你得抓紧我的手",
+   "stages": [],
+   "src": "more",
+   "id": "EX0470"
+  },
+  {
+   "text": "看你表现哈哈",
+   "stages": [],
+   "src": "more",
+   "id": "EX0471"
+  },
+  {
+   "text": "你不会起不来叭",
+   "stages": [],
+   "src": "more",
+   "id": "EX0472"
+  },
+  {
+   "text": "宝宝我到车站了，你待会从西出站",
+   "stages": [],
+   "src": "more",
+   "id": "EX0473"
+  },
+  {
+   "text": "我要抱着你跟你说好多睡前悄悄话",
+   "stages": [],
+   "src": "more",
+   "id": "EX0474"
+  },
+  {
+   "text": "摊牌了我就是老婆奴",
+   "stages": [],
+   "src": "more",
+   "id": "EX0475"
+  },
+  {
+   "text": "你看看你想住哪",
+   "stages": [],
+   "src": "more",
+   "id": "EX0476"
+  },
+  {
+   "text": "你看起来很单纯但私底下玩很大",
+   "stages": [],
+   "src": "more",
+   "id": "EX0477"
+  },
+  {
+   "text": "行，那我晚到一会接你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0478"
+  },
+  {
+   "text": "你在候车厅了叭",
+   "stages": [],
+   "src": "more",
+   "id": "EX0479"
+  },
+  {
+   "text": "我一想我得早起",
+   "stages": [],
+   "src": "more",
+   "id": "EX0480"
+  },
+  {
+   "text": "徐州也下雨了吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0481"
+  },
+  {
+   "text": "那你今天早点睡",
+   "stages": [],
+   "src": "more",
+   "id": "EX0482"
+  },
+  {
+   "text": "我这几天都住朋友家..来青岛看海",
+   "stages": [],
+   "src": "more",
+   "id": "EX0483"
+  },
+  {
+   "text": "孤注一掷你没看过叭",
+   "stages": [],
+   "src": "more",
+   "id": "EX0484"
+  },
+  {
+   "text": "我还在外面呢。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0485"
+  },
+  {
+   "text": "见，推迟到今天了吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0486"
+  },
+  {
+   "text": "一个路口到了你坐哪",
+   "stages": [],
+   "src": "more",
+   "id": "EX0487"
+  },
+  {
+   "text": "你好精准的选到了我没看的啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX0488"
+  },
+  {
+   "text": "我们不是约好了吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0489"
+  },
+  {
+   "text": "我一般没咋去酒吧喉",
+   "stages": [],
+   "src": "more",
+   "id": "EX0490"
+  },
+  {
+   "text": "外面是不是下了很大的雨",
+   "stages": [],
+   "src": "more",
+   "id": "EX0491"
+  },
+  {
+   "text": "到地方了宝宝",
+   "stages": [],
+   "src": "more",
+   "id": "EX0492"
+  },
+  {
+   "text": "太晚了现在开始收拾",
+   "stages": [],
+   "src": "more",
+   "id": "EX0493"
+  },
+  {
+   "text": "一会找个静吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0494"
+  },
+  {
+   "text": "你聊聊天不行吗。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0495"
+  },
+  {
+   "text": "我们一会见呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0496"
+  },
+  {
+   "text": "我jio着可以",
+   "stages": [],
+   "src": "more",
+   "id": "EX0497"
+  },
+  {
+   "text": "你在收拾还是干啥",
+   "stages": [],
+   "src": "more",
+   "id": "EX0498"
+  },
+  {
+   "text": "我也得补个觉",
+   "stages": [],
+   "src": "more",
+   "id": "EX0499"
+  },
+  {
+   "text": "我待到月底喉",
+   "stages": [],
+   "src": "more",
+   "id": "EX0500"
+  },
+  {
+   "text": "在和我妈打视频",
+   "stages": [],
+   "src": "more",
+   "id": "EX0501"
+  },
+  {
+   "text": "不是，我今天跟朋友在黄岛",
+   "stages": [],
+   "src": "more",
+   "id": "EX0502"
+  },
+  {
+   "text": "你收拾好了给我说然后再出发",
+   "stages": [],
+   "src": "more",
+   "id": "EX0503"
+  },
+  {
+   "text": "我跟你说完那会儿，我直接就倒头",
+   "stages": [],
+   "src": "more",
+   "id": "EX0504"
+  },
+  {
+   "text": "你来青岛玩几天呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0505"
+  },
+  {
+   "text": "你这么快吗黄岛到市区",
+   "stages": [],
+   "src": "more",
+   "id": "EX0506"
+  },
+  {
+   "text": "#一会找个静吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0507"
+  },
+  {
+   "text": "我才和我朋友见到",
+   "stages": [],
+   "src": "more",
+   "id": "EX0508"
+  },
+  {
+   "text": "昨天说的今天见呢",
+   "stages": [],
+   "src": "more",
+   "id": "EX0509"
+  },
+  {
+   "text": "主要太晚了我没",
+   "stages": [],
+   "src": "more",
+   "id": "EX0510"
+  },
+  {
+   "text": "晚了现在开始收拾",
+   "stages": [],
+   "src": "more",
+   "id": "EX0511"
+  },
+  {
+   "text": "你不是说晚点吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0512"
+  },
+  {
+   "text": "我也回个表情",
+   "stages": [],
+   "src": "more",
+   "id": "EX0513"
+  },
+  {
+   "text": "你在外面玩吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0514"
+  },
+  {
+   "text": "你呢(00)",
+   "stages": [],
+   "src": "more",
+   "id": "EX0515"
+  },
+  {
+   "text": "是真的，所以我非常珍惜跟你的见",
+   "stages": [],
+   "src": "more",
+   "id": "EX0516"
+  },
+  {
+   "text": "你发个位置给我看看",
+   "stages": [],
+   "src": "more",
+   "id": "EX0517"
+  },
+  {
+   "text": "我好想带你去玩",
+   "stages": [],
+   "src": "more",
+   "id": "EX0518"
+  },
+  {
+   "text": "我只对喜欢的人",
+   "stages": [],
+   "src": "more",
+   "id": "EX0519"
+  },
+  {
+   "text": "你朋友比较多",
+   "stages": [],
+   "src": "more",
+   "id": "EX0520"
+  },
+  {
+   "text": "我朋友今天还说看樱花有点无聊",
+   "stages": [],
+   "src": "more",
+   "id": "EX0521"
+  },
+  {
+   "text": "还需要我下去接你吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0522"
+  },
+  {
+   "text": "还不知道谁送的哈哈",
+   "stages": [],
+   "src": "more",
+   "id": "EX0523"
+  },
+  {
+   "text": "你很喜欢喝酒吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0524"
+  },
+  {
+   "text": "然后准备现在去干嘛呢",
+   "stages": [],
+   "src": "more",
+   "id": "EX0525"
+  },
+  {
+   "text": "下次想吃什么给你送",
+   "stages": [],
+   "src": "more",
+   "id": "EX0526"
+  },
+  {
+   "text": "你还回我这么慢",
+   "stages": [],
+   "src": "more",
+   "id": "EX0527"
+  },
+  {
+   "text": "外卖吃多了会不会有一丢丢腻",
+   "stages": [],
+   "src": "more",
+   "id": "EX0528"
+  },
+  {
+   "text": "你躺床上了吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0529"
+  },
+  {
+   "text": "那你这次待多久呢",
+   "stages": [],
+   "src": "more",
+   "id": "EX0530"
+  },
+  {
+   "text": "就想找个适合生活的城市呆看",
+   "stages": [],
+   "src": "more",
+   "id": "EX0531"
+  },
+  {
+   "text": "我想待多久待多久呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0532"
+  },
+  {
+   "text": "吃完就去找你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0533"
+  },
+  {
+   "text": "都在一个城市还分这么细吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0534"
+  },
+  {
+   "text": "那倒不至于，我就是问一问。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0535"
+  },
+  {
+   "text": "到地方了说一声",
+   "stages": [],
+   "src": "more",
+   "id": "EX0536"
+  },
+  {
+   "text": "我想来找你呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0537"
+  },
+  {
+   "text": "那我去接你吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0538"
+  },
+  {
+   "text": "我晚上喝了咖啡",
+   "stages": [],
+   "src": "more",
+   "id": "EX0539"
+  },
+  {
+   "text": "那我啥时候去呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0540"
+  },
+  {
+   "text": "我跟朋友在一起，男的，我们一群",
+   "stages": [],
+   "src": "more",
+   "id": "EX0541"
+  },
+  {
+   "text": "人，等一会散了就去找你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0542"
+  },
+  {
+   "text": "我也才行没多久",
+   "stages": [],
+   "src": "more",
+   "id": "EX0543"
+  },
+  {
+   "text": "我不知道你在干嘛",
+   "stages": [],
+   "src": "more",
+   "id": "EX0544"
+  },
+  {
+   "text": "干啥都可以呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0545"
+  },
+  {
+   "text": "你可以来找我",
+   "stages": [],
+   "src": "more",
+   "id": "EX0546"
+  },
+  {
+   "text": "我找你去干啥",
+   "stages": [],
+   "src": "more",
+   "id": "EX0547"
+  },
+  {
+   "text": "你想见我我就去找你，或者给你打",
+   "stages": [],
+   "src": "more",
+   "id": "EX0548"
+  },
+  {
+   "text": "晚点我们可以单独出去玩",
+   "stages": [],
+   "src": "more",
+   "id": "EX0549"
+  },
+  {
+   "text": "我可以去找你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0550"
+  },
+  {
+   "text": "就说你会把我忘了吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0551"
+  },
+  {
+   "text": "你在哪发个位置",
+   "stages": [],
+   "src": "more",
+   "id": "EX0552"
+  },
+  {
+   "text": "我拍了拍\"Meg\"并喊了声美女",
+   "stages": [],
+   "src": "more",
+   "id": "EX0553"
+  },
+  {
+   "text": "明天下午你还陪朋友吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0554"
+  },
+  {
+   "text": "那你还来找我吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0555"
+  },
+  {
+   "text": "我等下吃口饭",
+   "stages": [],
+   "src": "more",
+   "id": "EX0556"
+  },
+  {
+   "text": "我都没起来呢",
+   "stages": [],
+   "src": "more",
+   "id": "EX0557"
+  },
+  {
+   "text": "我现在在这吃饭",
+   "stages": [],
+   "src": "more",
+   "id": "EX0558"
+  },
+  {
+   "text": "我在米西米西",
+   "stages": [],
+   "src": "more",
+   "id": "EX0559"
+  },
+  {
+   "text": "你收拾好了吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0560"
+  },
+  {
+   "text": "你没逛星光吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0561"
+  },
+  {
+   "text": "你还在饭店那边吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0562"
+  },
+  {
+   "text": "泼水节组队呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0563"
+  },
+  {
+   "text": "我俩住一起阿",
+   "stages": [],
+   "src": "more",
+   "id": "EX0564"
+  },
+  {
+   "text": "你们几个人阿",
+   "stages": [],
+   "src": "more",
+   "id": "EX0565"
+  },
+  {
+   "text": "现在不在了，准备跟朋友去喝酒",
+   "stages": [],
+   "src": "more",
+   "id": "EX0566"
+  },
+  {
+   "text": "你们买水枪了吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0567"
+  },
+  {
+   "text": "那你说跟我单独一起呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0568"
+  },
+  {
+   "text": "我在逛江边夜市",
+   "stages": [],
+   "src": "more",
+   "id": "EX0569"
+  },
+  {
+   "text": "我好怕我下车会被泼",
+   "stages": [],
+   "src": "more",
+   "id": "EX0570"
+  },
+  {
+   "text": "还是你结束了再见",
+   "stages": [],
+   "src": "more",
+   "id": "EX0571"
+  },
+  {
+   "text": "你估计比我白",
+   "stages": [],
+   "src": "more",
+   "id": "EX0572"
+  },
+  {
+   "text": "那你继续睡会",
+   "stages": [],
+   "src": "more",
+   "id": "EX0573"
+  },
+  {
+   "text": "等你睡醒了请你吃饭",
+   "stages": [],
+   "src": "more",
+   "id": "EX0574"
+  },
+  {
+   "text": "你是不是超级白呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0575"
+  },
+  {
+   "text": "好，那你等我一会",
+   "stages": [],
+   "src": "more",
+   "id": "EX0576"
+  },
+  {
+   "text": "我那天染了一个发型，还好你没看",
+   "stages": [],
+   "src": "more",
+   "id": "EX0577"
+  },
+  {
+   "text": "你起的好早。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0578"
+  },
+  {
+   "text": "我起来得猝死",
+   "stages": [],
+   "src": "more",
+   "id": "EX0579"
+  },
+  {
+   "text": "哎，你刚刚说叫我买票买几点的来",
+   "stages": [],
+   "src": "more",
+   "id": "EX0580"
+  },
+  {
+   "text": "我先过去你那，我俩一块过去",
+   "stages": [],
+   "src": "more",
+   "id": "EX0581"
+  },
+  {
+   "text": "待会跟我打视频",
+   "stages": [],
+   "src": "more",
+   "id": "EX0582"
+  },
+  {
+   "text": "改天我请你吃饭",
+   "stages": [],
+   "src": "more",
+   "id": "EX0583"
+  },
+  {
+   "text": "你想吃东西还是喝",
+   "stages": [],
+   "src": "more",
+   "id": "EX0584"
+  },
+  {
+   "text": "烦死了，我也好想去。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0585"
+  },
+  {
+   "text": "我在电梯里应该没信号。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0586"
+  },
+  {
+   "text": "还在生气呢呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0587"
+  },
+  {
+   "text": "快回家睡觉吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0588"
+  },
+  {
+   "text": "你想气死我吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0589"
+  },
+  {
+   "text": "你也在喝酒吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0590"
+  },
+  {
+   "text": "我在这个位置啊，发给你这个位置",
+   "stages": [],
+   "src": "more",
+   "id": "EX0591"
+  },
+  {
+   "text": "我去你那附近呗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0592"
+  },
+  {
+   "text": "因为我有点饿，然后我先找个吃饭",
+   "stages": [],
+   "src": "more",
+   "id": "EX0593"
+  },
+  {
+   "text": "再给你发位置",
+   "stages": [],
+   "src": "more",
+   "id": "EX0594"
+  },
+  {
+   "text": "过来的路上，马上到了。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0595"
+  },
+  {
+   "text": "看着你年纪好小",
+   "stages": [],
+   "src": "more",
+   "id": "EX0596"
+  },
+  {
+   "text": "这个不好吃，金鹰那个店的好吃。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0597"
+  },
+  {
+   "text": "还真待了四年",
+   "stages": [],
+   "src": "more",
+   "id": "EX0598"
+  },
+  {
+   "text": "你直接带我去不更好",
+   "stages": [],
+   "src": "more",
+   "id": "EX0599"
+  },
+  {
+   "text": "你大概待多久",
+   "stages": [],
+   "src": "more",
+   "id": "EX0600"
+  },
+  {
+   "text": "你朋友圈打开给我看看吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0601"
+  },
+  {
+   "text": "你到了，我出门接一下你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0602"
+  },
+  {
+   "text": "原来是这样啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX0603"
+  },
+  {
+   "text": "你开车还是打车",
+   "stages": [],
+   "src": "more",
+   "id": "EX0604"
+  },
+  {
+   "text": "那你不是还得半个小时到。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0605"
+  },
+  {
+   "text": "你是在杭州吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0606"
+  },
+  {
+   "text": "你先吃，然后我等下到了我跟你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0607"
+  },
+  {
+   "text": "我跟朋友在聊天，这一会结束",
+   "stages": [],
+   "src": "more",
+   "id": "EX0608"
+  },
+  {
+   "text": "你多大呀年纪",
+   "stages": [],
+   "src": "more",
+   "id": "EX0609"
+  },
+  {
+   "text": "再跟你去喝点酒，干嘛都可以。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0610"
+  },
+  {
+   "text": "不在掉了，不要介意。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0611"
+  },
+  {
+   "text": "我就见一下你，待一会",
+   "stages": [],
+   "src": "more",
+   "id": "EX0612"
+  },
+  {
+   "text": "我刚还在门口等你，我一直在门口",
+   "stages": [],
+   "src": "more",
+   "id": "EX0613"
+  },
+  {
+   "text": "那你等我一会",
+   "stages": [],
+   "src": "more",
+   "id": "EX0614"
+  },
+  {
+   "text": "我送一下我朋友",
+   "stages": [],
+   "src": "more",
+   "id": "EX0615"
+  },
+  {
+   "text": "这个点好像没啥喝的啦",
+   "stages": [],
+   "src": "more",
+   "id": "EX0616"
+  },
+  {
+   "text": "我说跟你吃东西",
+   "stages": [],
+   "src": "more",
+   "id": "EX0617"
+  },
+  {
+   "text": "我想看看昨天你拍的我俩的视频",
+   "stages": [],
+   "src": "more",
+   "id": "EX0618"
+  },
+  {
+   "text": "你来找我着急回去吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0619"
+  },
+  {
+   "text": "bb你喜欢喝什么呀我给你买",
+   "stages": [],
+   "src": "more",
+   "id": "EX0620"
+  },
+  {
+   "text": "去完我可以再来昆明找你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0621"
+  },
+  {
+   "text": "我明天去版纳",
+   "stages": [],
+   "src": "more",
+   "id": "EX0622"
+  },
+  {
+   "text": "难道你觉得你喜欢我吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0623"
+  },
+  {
+   "text": "我在门口接你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0624"
+  },
+  {
+   "text": "你不是睡醒了吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0625"
+  },
+  {
+   "text": "我先在大厅等你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0626"
+  },
+  {
+   "text": "没事，你慢慢喝",
+   "stages": [],
+   "src": "more",
+   "id": "EX0627"
+  },
+  {
+   "text": "你的是透明的吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0628"
+  },
+  {
+   "text": "但我想今天见你一面",
+   "stages": [],
+   "src": "more",
+   "id": "EX0629"
+  },
+  {
+   "text": "不然我见你干嘛",
+   "stages": [],
+   "src": "more",
+   "id": "EX0630"
+  },
+  {
+   "text": "等我睡醒小宝",
+   "stages": [],
+   "src": "more",
+   "id": "EX0631"
+  },
+  {
+   "text": "你醒了嘛bb",
+   "stages": [],
+   "src": "more",
+   "id": "EX0632"
+  },
+  {
+   "text": "见你一下你就好",
+   "stages": [],
+   "src": "more",
+   "id": "EX0633"
+  },
+  {
+   "text": "那几点结束呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0634"
+  },
+  {
+   "text": "好的，我还得十分钟才到",
+   "stages": [],
+   "src": "more",
+   "id": "EX0635"
+  },
+  {
+   "text": "你起的也蛮早",
+   "stages": [],
+   "src": "more",
+   "id": "EX0636"
+  },
+  {
+   "text": "你作息好规律",
+   "stages": [],
+   "src": "more",
+   "id": "EX0637"
+  },
+  {
+   "text": "哈哈，等你下班了一起去吃",
+   "stages": [],
+   "src": "more",
+   "id": "EX0638"
+  },
+  {
+   "text": "我在这星巴克等你吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0639"
+  },
+  {
+   "text": "我睡了，明天见",
+   "stages": [],
+   "src": "more",
+   "id": "EX0640"
+  },
+  {
+   "text": "那你几点下班呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0641"
+  },
+  {
+   "text": "你发给我看看",
+   "stages": [],
+   "src": "more",
+   "id": "EX0642"
+  },
+  {
+   "text": "真美呀原相机",
+   "stages": [],
+   "src": "more",
+   "id": "EX0643"
+  },
+  {
+   "text": "你回来在工作了吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0644"
+  },
+  {
+   "text": "只是规律的早起而已哈哈",
+   "stages": [],
+   "src": "more",
+   "id": "EX0645"
+  },
+  {
+   "text": "你6:00准时下班吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0646"
+  },
+  {
+   "text": "那我等你结束",
+   "stages": [],
+   "src": "more",
+   "id": "EX0647"
+  },
+  {
+   "text": "几点跟爸妈吃完呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0648"
+  },
+  {
+   "text": "你工作的地方在哪呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0649"
+  },
+  {
+   "text": "对，你多跟我讲讲话",
+   "stages": [],
+   "src": "more",
+   "id": "EX0650"
+  },
+  {
+   "text": "我知道啊所以才说不好",
+   "stages": [],
+   "src": "more",
+   "id": "EX0651"
+  },
+  {
+   "text": "我们就约那个顺城广场呗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0652"
+  },
+  {
+   "text": "我们一起吃呗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0653"
+  },
+  {
+   "text": "明天见不见我",
+   "stages": [],
+   "src": "more",
+   "id": "EX0654"
+  },
+  {
+   "text": "你很爱喝酒嘛",
+   "stages": [],
+   "src": "more",
+   "id": "EX0655"
+  },
+  {
+   "text": "你是昆明本地人吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0656"
+  },
+  {
+   "text": "我先去西双版纳待几天",
+   "stages": [],
+   "src": "more",
+   "id": "EX0657"
+  },
+  {
+   "text": "你是哪儿的人呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0658"
+  },
+  {
+   "text": "这个离我很近",
+   "stages": [],
+   "src": "more",
+   "id": "EX0659"
+  },
+  {
+   "text": "随便啊都可以",
+   "stages": [],
+   "src": "more",
+   "id": "EX0660"
+  },
+  {
+   "text": "你的照片我都喜欢",
+   "stages": [],
+   "src": "more",
+   "id": "EX0661"
+  },
+  {
+   "text": "我先过去等你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0662"
+  },
+  {
+   "text": "我现在准备过来",
+   "stages": [],
+   "src": "more",
+   "id": "EX0663"
+  },
+  {
+   "text": "看鸽子，我弄完才能回去，你先睡",
+   "stages": [],
+   "src": "more",
+   "id": "EX0664"
+  },
+  {
+   "text": "可以跟小姐姐认识一下吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0665"
+  },
+  {
+   "text": "你就在昆明一直待了是吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0666"
+  },
+  {
+   "text": "我还没吃东西呢",
+   "stages": [],
+   "src": "more",
+   "id": "EX0667"
+  },
+  {
+   "text": "还在观音桥，你要来，我们去贰麻",
+   "stages": [],
+   "src": "more",
+   "id": "EX0668"
+  },
+  {
+   "text": "我我今天才来重庆，第二天",
+   "stages": [],
+   "src": "more",
+   "id": "EX0669"
+  },
+  {
+   "text": "要不你来找我",
+   "stages": [],
+   "src": "more",
+   "id": "EX0670"
+  },
+  {
+   "text": "你先发个位置",
+   "stages": [],
+   "src": "more",
+   "id": "EX0671"
+  },
+  {
+   "text": "我过去要一会儿",
+   "stages": [],
+   "src": "more",
+   "id": "EX0672"
+  },
+  {
+   "text": "我不打呼噜呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0673"
+  },
+  {
+   "text": "不上班但是困啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX0674"
+  },
+  {
+   "text": "不就大两岁嘛哈哈",
+   "stages": [],
+   "src": "more",
+   "id": "EX0675"
+  },
+  {
+   "text": "你明天又不上班",
+   "stages": [],
+   "src": "more",
+   "id": "EX0676"
+  },
+  {
+   "text": "我见你带什么朋友呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0677"
+  },
+  {
+   "text": "别只顾着陪姐姐，想到我也给我发",
+   "stages": [],
+   "src": "more",
+   "id": "EX0678"
+  },
+  {
+   "text": "我平时待杭州成都比较多",
+   "stages": [],
+   "src": "more",
+   "id": "EX0679"
+  },
+  {
+   "text": "那不是很多呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0680"
+  },
+  {
+   "text": "你在4s店里工作是吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0681"
+  },
+  {
+   "text": "你们吃完饭干嘛呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0682"
+  },
+  {
+   "text": "到底什么时候见你呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0683"
+  },
+  {
+   "text": "那都是骗游客去的地方",
+   "stages": [],
+   "src": "more",
+   "id": "EX0684"
+  },
+  {
+   "text": "你跟你朋友吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0685"
+  },
+  {
+   "text": "你暂时又不会走",
+   "stages": [],
+   "src": "more",
+   "id": "EX0686"
+  },
+  {
+   "text": "等朋友来接我吃火锅",
+   "stages": [],
+   "src": "more",
+   "id": "EX0687"
+  },
+  {
+   "text": "你吃饭没有啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX0688"
+  },
+  {
+   "text": "我到那里还不是近",
+   "stages": [],
+   "src": "more",
+   "id": "EX0689"
+  },
+  {
+   "text": "你啥时候开车带我逛逛重庆吖",
+   "stages": [],
+   "src": "more",
+   "id": "EX0690"
+  },
+  {
+   "text": "你是做什么的啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX0691"
+  },
+  {
+   "text": "你今天还陪姐姐嘛",
+   "stages": [],
+   "src": "more",
+   "id": "EX0692"
+  },
+  {
+   "text": "姐姐跟我抢你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0693"
+  },
+  {
+   "text": "你到家了吗？你待会儿干什么去",
+   "stages": [],
+   "src": "more",
+   "id": "EX0694"
+  },
+  {
+   "text": "我以为你超级爱喝",
+   "stages": [],
+   "src": "more",
+   "id": "EX0695"
+  },
+  {
+   "text": "那你这几天都放假是吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0696"
+  },
+  {
+   "text": "你都几点休息吖",
+   "stages": [],
+   "src": "more",
+   "id": "EX0697"
+  },
+  {
+   "text": "等了你两个小时，你觉得呢",
+   "stages": [],
+   "src": "more",
+   "id": "EX0698"
+  },
+  {
+   "text": "还是换个地方吧！",
+   "stages": [],
+   "src": "more",
+   "id": "EX0699"
+  },
+  {
+   "text": "傅梓卓：喝多了又不叫我接你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0700"
+  },
+  {
+   "text": "你也太反复无常了吧宝贝",
+   "stages": [],
+   "src": "more",
+   "id": "EX0701"
+  },
+  {
+   "text": "而且我才刚认识就去你家不太好",
+   "stages": [],
+   "src": "more",
+   "id": "EX0702"
+  },
+  {
+   "text": "单纯酒局的钱啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX0703"
+  },
+  {
+   "text": "不是下了一整天吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0704"
+  },
+  {
+   "text": "是你喜欢的类型嘛",
+   "stages": [],
+   "src": "more",
+   "id": "EX0705"
+  },
+  {
+   "text": "你一般几点下班",
+   "stages": [],
+   "src": "more",
+   "id": "EX0706"
+  },
+  {
+   "text": "你只是看到我一面",
+   "stages": [],
+   "src": "more",
+   "id": "EX0707"
+  },
+  {
+   "text": "你平时什么活动",
+   "stages": [],
+   "src": "more",
+   "id": "EX0708"
+  },
+  {
+   "text": "喝多了才跟我说这些的呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0709"
+  },
+  {
+   "text": "比你艺名显得可爱",
+   "stages": [],
+   "src": "more",
+   "id": "EX0710"
+  },
+  {
+   "text": "下次再约，我晚点有事",
+   "stages": [],
+   "src": "more",
+   "id": "EX0711"
+  },
+  {
+   "text": "喝多了又不叫我接你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0712"
+  },
+  {
+   "text": "我觉得你长得也很可爱",
+   "stages": [],
+   "src": "more",
+   "id": "EX0713"
+  },
+  {
+   "text": "傅梓卓：你对我好我就对你好",
+   "stages": [],
+   "src": "more",
+   "id": "EX0714"
+  },
+  {
+   "text": "没，就感觉没机会见到你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0715"
+  },
+  {
+   "text": "我去接你也行",
+   "stages": [],
+   "src": "more",
+   "id": "EX0716"
+  },
+  {
+   "text": "对你是心动吖",
+   "stages": [],
+   "src": "more",
+   "id": "EX0717"
+  },
+  {
+   "text": "你不用上班吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0718"
+  },
+  {
+   "text": "你今天没上班呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0719"
+  },
+  {
+   "text": "哈哈，你这会在干嘛",
+   "stages": [],
+   "src": "more",
+   "id": "EX0720"
+  },
+  {
+   "text": "不好意思喝的有点多",
+   "stages": [],
+   "src": "more",
+   "id": "EX0721"
+  },
+  {
+   "text": "下午你也不一定能起床",
+   "stages": [],
+   "src": "more",
+   "id": "EX0722"
+  },
+  {
+   "text": "我在喝酒没下班",
+   "stages": [],
+   "src": "more",
+   "id": "EX0723"
+  },
+  {
+   "text": "你是什么星座啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX0724"
+  },
+  {
+   "text": "真的你在威胁我",
+   "stages": [],
+   "src": "more",
+   "id": "EX0725"
+  },
+  {
+   "text": "你咋这么说话",
+   "stages": [],
+   "src": "more",
+   "id": "EX0726"
+  },
+  {
+   "text": "你下班了给我说，我在你那酒吧门",
+   "stages": [],
+   "src": "more",
+   "id": "EX0727"
+  },
+  {
+   "text": "但是我对那边不熟",
+   "stages": [],
+   "src": "more",
+   "id": "EX0728"
+  },
+  {
+   "text": "你要去清吧吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0729"
+  },
+  {
+   "text": "是你自己把我想的很坏的好不",
+   "stages": [],
+   "src": "more",
+   "id": "EX0730"
+  },
+  {
+   "text": "珠江道很近我家",
+   "stages": [],
+   "src": "more",
+   "id": "EX0731"
+  },
+  {
+   "text": "直接珠江道见吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0732"
+  },
+  {
+   "text": "你真的约不到我",
+   "stages": [],
+   "src": "more",
+   "id": "EX0733"
+  },
+  {
+   "text": "我只是觉得我我最近不太好看",
+   "stages": [],
+   "src": "more",
+   "id": "EX0734"
+  },
+  {
+   "text": "你还会来找我吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0735"
+  },
+  {
+   "text": "到时你过来啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX0736"
+  },
+  {
+   "text": "我也不可以吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0737"
+  },
+  {
+   "text": "你是不是一个好女人",
+   "stages": [],
+   "src": "more",
+   "id": "EX0738"
+  },
+  {
+   "text": "只是很正经的逗逗你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0739"
+  },
+  {
+   "text": "给我发个位置宝宝",
+   "stages": [],
+   "src": "more",
+   "id": "EX0740"
+  },
+  {
+   "text": "你离哪比较近",
+   "stages": [],
+   "src": "more",
+   "id": "EX0741"
+  },
+  {
+   "text": "晚点看电影去吧bb",
+   "stages": [],
+   "src": "more",
+   "id": "EX0742"
+  },
+  {
+   "text": "那怎么不发呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0743"
+  },
+  {
+   "text": "不找我拉呱了呢",
+   "stages": [],
+   "src": "more",
+   "id": "EX0744"
+  },
+  {
+   "text": "我拍你没理我",
+   "stages": [],
+   "src": "more",
+   "id": "EX0745"
+  },
+  {
+   "text": "我加你绿色小泡泡叭",
+   "stages": [],
+   "src": "more",
+   "id": "EX0746"
+  },
+  {
+   "text": "鞋子这么高辛苦了～",
+   "stages": [],
+   "src": "more",
+   "id": "EX0747"
+  },
+  {
+   "text": "你吃月饼了嘛",
+   "stages": [],
+   "src": "more",
+   "id": "EX0748"
+  },
+  {
+   "text": "候了会场见！",
+   "stages": [],
+   "src": "more",
+   "id": "EX0749"
+  },
+  {
+   "text": "你在哪我来接你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0750"
+  },
+  {
+   "text": "祝我雯总80大寿快",
+   "stages": [],
+   "src": "more",
+   "id": "EX0751"
+  },
+  {
+   "text": "你长待上海还是南京呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0752"
+  },
+  {
+   "text": "想去你朋友圈逛逛",
+   "stages": [],
+   "src": "more",
+   "id": "EX0753"
+  },
+  {
+   "text": "想去你朋友圈hh",
+   "stages": [],
+   "src": "more",
+   "id": "EX0754"
+  },
+  {
+   "text": "那得多久约你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0755"
+  },
+  {
+   "text": "今天才认识我",
+   "stages": [],
+   "src": "more",
+   "id": "EX0756"
+  },
+  {
+   "text": "你周未休息呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0757"
+  },
+  {
+   "text": "为什么是可爱呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0758"
+  },
+  {
+   "text": "我一般下午睡醒hh",
+   "stages": [],
+   "src": "more",
+   "id": "EX0759"
+  },
+  {
+   "text": "你家猫猫好可爱",
+   "stages": [],
+   "src": "more",
+   "id": "EX0760"
+  },
+  {
+   "text": "不是应该是幽默吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0761"
+  },
+  {
+   "text": "那不然姐弟嘛",
+   "stages": [],
+   "src": "more",
+   "id": "EX0762"
+  },
+  {
+   "text": "喜欢可爱的女生",
+   "stages": [],
+   "src": "more",
+   "id": "EX0763"
+  },
+  {
+   "text": "你的牵手美照太少根本看不够",
+   "stages": [],
+   "src": "more",
+   "id": "EX0764"
+  },
+  {
+   "text": "不过我也挺矮只有176",
+   "stages": [],
+   "src": "more",
+   "id": "EX0765"
+  },
+  {
+   "text": "你平时在哪个区",
+   "stages": [],
+   "src": "more",
+   "id": "EX0766"
+  },
+  {
+   "text": "那果然我很可爱",
+   "stages": [],
+   "src": "more",
+   "id": "EX0767"
+  },
+  {
+   "text": "情侣不是手牵手逛街嘛",
+   "stages": [],
+   "src": "more",
+   "id": "EX0768"
+  },
+  {
+   "text": "但是我怕我等会喝多",
+   "stages": [],
+   "src": "more",
+   "id": "EX0769"
+  },
+  {
+   "text": "应该就是2:00多3:00吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0770"
+  },
+  {
+   "text": "你好了给我说我看看情侣",
+   "stages": [],
+   "src": "more",
+   "id": "EX0771"
+  },
+  {
+   "text": "我在拱墅区，你这边还有点远，我",
+   "stages": [],
+   "src": "more",
+   "id": "EX0772"
+  },
+  {
+   "text": "一会你结束了联系",
+   "stages": [],
+   "src": "more",
+   "id": "EX0773"
+  },
+  {
+   "text": "你2:30左右过来可以吗宝宝？刚碰",
+   "stages": [],
+   "src": "more",
+   "id": "EX0774"
+  },
+  {
+   "text": "我也差不多12:00左右过去",
+   "stages": [],
+   "src": "more",
+   "id": "EX0775"
+  },
+  {
+   "text": "一会，我估计一小时结束。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0776"
+  },
+  {
+   "text": "我大概11点多到",
+   "stages": [],
+   "src": "more",
+   "id": "EX0777"
+  },
+  {
+   "text": "我10分钟到",
+   "stages": [],
+   "src": "more",
+   "id": "EX0778"
+  },
+  {
+   "text": "不会唱歌呢我",
+   "stages": [],
+   "src": "more",
+   "id": "EX0779"
+  },
+  {
+   "text": "还带延迟的吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0780"
+  },
+  {
+   "text": "这个号我基本很少看，你加我",
+   "stages": [],
+   "src": "more",
+   "id": "EX0781"
+  },
+  {
+   "text": "我晚点来你能等吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0782"
+  },
+  {
+   "text": "你待仓来不了吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0783"
+  },
+  {
+   "text": "有帅哥吗哈哈",
+   "stages": [],
+   "src": "more",
+   "id": "EX0784"
+  },
+  {
+   "text": "我们打算早上去财神庙",
+   "stages": [],
+   "src": "more",
+   "id": "EX0785"
+  },
+  {
+   "text": "你发个位置我看看远不远",
+   "stages": [],
+   "src": "more",
+   "id": "EX0786"
+  },
+  {
+   "text": "帮我开个门吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0787"
+  },
+  {
+   "text": "晚点没事的话去玩会",
+   "stages": [],
+   "src": "more",
+   "id": "EX0788"
+  },
+  {
+   "text": "来我家斗地主吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0789"
+  },
+  {
+   "text": "我11点多过去",
+   "stages": [],
+   "src": "more",
+   "id": "EX0790"
+  },
+  {
+   "text": "你自己在家吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0791"
+  },
+  {
+   "text": "没有啊问问你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0792"
+  },
+  {
+   "text": "你开车的话就停地库",
+   "stages": [],
+   "src": "more",
+   "id": "EX0793"
+  },
+  {
+   "text": "没开的话到了我下来接你也行",
+   "stages": [],
+   "src": "more",
+   "id": "EX0794"
+  },
+  {
+   "text": "你那有地方睡觉吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0795"
+  },
+  {
+   "text": "要一起唱歌吗bb",
+   "stages": [],
+   "src": "more",
+   "id": "EX0796"
+  },
+  {
+   "text": "你最近都在杭州吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0797"
+  },
+  {
+   "text": "几楼几零几呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0798"
+  },
+  {
+   "text": "我这估计是回老家没网，思狍过度所致",
+   "stages": [],
+   "src": "more",
+   "id": "EX0799"
+  },
+  {
+   "text": "不要怕，你的名字就叫骄傲",
+   "stages": [],
+   "src": "more",
+   "id": "EX0800"
+  },
+  {
+   "text": "还行吧 ~ 不会太差 ~ 还没睡呢 ~",
+   "stages": [],
+   "src": "more",
+   "id": "EX0801"
+  },
+  {
+   "text": "矮油，偶知道错了嘛",
+   "stages": [],
+   "src": "more",
+   "id": "EX0802"
+  },
+  {
+   "text": "炫耀了还不帮人保鲜",
+   "stages": [],
+   "src": "more",
+   "id": "EX0803"
+  },
+  {
+   "text": "想和你说再见",
+   "stages": [],
+   "src": "more",
+   "id": "EX0804"
+  },
+  {
+   "text": "你害怕就不要瞎",
+   "stages": [],
+   "src": "more",
+   "id": "EX0805"
+  },
+  {
+   "text": "好吧！祝你好运",
+   "stages": [],
+   "src": "more",
+   "id": "EX0806"
+  },
+  {
+   "text": "你大概好久回去哇",
+   "stages": [],
+   "src": "more",
+   "id": "EX0807"
+  },
+  {
+   "text": "果然不能和你说话",
+   "stages": [],
+   "src": "more",
+   "id": "EX0808"
+  },
+  {
+   "text": "可以直接吃的，没事，放心吃吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0809"
+  },
+  {
+   "text": "看了就是看了才讨厌",
+   "stages": [],
+   "src": "more",
+   "id": "EX0810"
+  },
+  {
+   "text": "红薯淀粉可以嘛",
+   "stages": [],
+   "src": "more",
+   "id": "EX0811"
+  },
+  {
+   "text": "好的好的，等会就睡",
+   "stages": [],
+   "src": "more",
+   "id": "EX0812"
+  },
+  {
+   "text": "你现在有血么",
+   "stages": [],
+   "src": "more",
+   "id": "EX0813"
+  },
+  {
+   "text": "昂下次我吃哈",
+   "stages": [],
+   "src": "more",
+   "id": "EX0814"
+  },
+  {
+   "text": "我觉得很酷很有型",
+   "stages": [],
+   "src": "more",
+   "id": "EX0815"
+  },
+  {
+   "text": "我炒的才好吃",
+   "stages": [],
+   "src": "more",
+   "id": "EX0816"
+  },
+  {
+   "text": "哼哼，到时候也比你早放假！！",
+   "stages": [],
+   "src": "more",
+   "id": "EX0817"
+  },
+  {
+   "text": "你没停在我地方，哼哼！！",
+   "stages": [],
+   "src": "more",
+   "id": "EX0818"
+  },
+  {
+   "text": "而且口感比蛋糕店的好吃，因为自己家做真材实料 ~",
+   "stages": [],
+   "src": "more",
+   "id": "EX0819"
+  },
+  {
+   "text": "好的！就这么愉快地决定了！",
+   "stages": [],
+   "src": "more",
+   "id": "EX0820"
+  },
+  {
+   "text": "你要脸可没脸",
+   "stages": [],
+   "src": "more",
+   "id": "EX0821"
+  },
+  {
+   "text": "要查也该先查你吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0822"
+  },
+  {
+   "text": "哈哈，可爱的师兄",
+   "stages": [],
+   "src": "more",
+   "id": "EX0823"
+  },
+  {
+   "text": "你再和别人做图怎么办！",
+   "stages": [],
+   "src": "more",
+   "id": "EX0824"
+  },
+  {
+   "text": "哈哈，这个中听啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX0825"
+  },
+  {
+   "text": "还是你对我好",
+   "stages": [],
+   "src": "more",
+   "id": "EX0826"
+  },
+  {
+   "text": "今晚这么乖 ~ 好吧，那就不提醒你盖被子咯 ~",
+   "stages": [],
+   "src": "more",
+   "id": "EX0827"
+  },
+  {
+   "text": "如何让您翻牌啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX0828"
+  },
+  {
+   "text": "但是即使这么丑，我还是很喜欢。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0829"
+  },
+  {
+   "text": "哈哈 ~ 想象我就乐呵",
+   "stages": [],
+   "src": "more",
+   "id": "EX0830"
+  },
+  {
+   "text": "我开心的是你不开心我最开心",
+   "stages": [],
+   "src": "more",
+   "id": "EX0831"
+  },
+  {
+   "text": "你可以让这个梦不要醒来",
+   "stages": [],
+   "src": "more",
+   "id": "EX0832"
+  },
+  {
+   "text": "紧紧的握着你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0833"
+  },
+  {
+   "text": "啊！是吗？那加油",
+   "stages": [],
+   "src": "more",
+   "id": "EX0834"
+  },
+  {
+   "text": "谢谢你的理解",
+   "stages": [],
+   "src": "more",
+   "id": "EX0835"
+  },
+  {
+   "text": "可怜啊，好好静养",
+   "stages": [],
+   "src": "more",
+   "id": "EX0836"
+  },
+  {
+   "text": "反正跳起来能打你膝盖",
+   "stages": [],
+   "src": "more",
+   "id": "EX0837"
+  },
+  {
+   "text": "谢谢您的质疑与嘲讽。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0838"
+  },
+  {
+   "text": "没自宫前就怕你灭不了我",
+   "stages": [],
+   "src": "more",
+   "id": "EX0839"
+  },
+  {
+   "text": "妳给我卷 …",
+   "stages": [],
+   "src": "more",
+   "id": "EX0840"
+  },
+  {
+   "text": "这个你放心我绝对只杀敌人",
+   "stages": [],
+   "src": "more",
+   "id": "EX0841"
+  },
+  {
+   "text": "说的真的很好！所有的一切都是自己创造的，怪谁！",
+   "stages": [],
+   "src": "more",
+   "id": "EX0842"
+  },
+  {
+   "text": "最近易怒。完了。废了啊 …",
+   "stages": [],
+   "src": "more",
+   "id": "EX0843"
+  },
+  {
+   "text": "算了，就想吃哈苦，那你这两天陪我骑车嘛",
+   "stages": [],
+   "src": "more",
+   "id": "EX0844"
+  },
+  {
+   "text": "我要对你唱首歌 ~ ~ 旧爱还是最美",
+   "stages": [],
+   "src": "more",
+   "id": "EX0845"
+  },
+  {
+   "text": "你不是睡觉呢吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0846"
+  },
+  {
+   "text": "听说你即将很会生",
+   "stages": [],
+   "src": "more",
+   "id": "EX0847"
+  },
+  {
+   "text": "应该比我好吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0848"
+  },
+  {
+   "text": "睡醒又复原了。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0849"
+  },
+  {
+   "text": "好啊，对机会吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0850"
+  },
+  {
+   "text": "我也是第一次注意到小囧还有萌哒哒的小胡子",
+   "stages": [],
+   "src": "more",
+   "id": "EX0851"
+  },
+  {
+   "text": "太好了。开心",
+   "stages": [],
+   "src": "more",
+   "id": "EX0852"
+  },
+  {
+   "text": "对的呀身边太多你这种人了好气",
+   "stages": [],
+   "src": "more",
+   "id": "EX0853"
+  },
+  {
+   "text": "给你一次再传的机会",
+   "stages": [],
+   "src": "more",
+   "id": "EX0854"
+  },
+  {
+   "text": "我 23 了啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX0855"
+  },
+  {
+   "text": "你应该学你搭档，来得及",
+   "stages": [],
+   "src": "more",
+   "id": "EX0856"
+  },
+  {
+   "text": "不想跟你说话",
+   "stages": [],
+   "src": "more",
+   "id": "EX0857"
+  },
+  {
+   "text": "好吧，买点 … …",
+   "stages": [],
+   "src": "more",
+   "id": "EX0858"
+  },
+  {
+   "text": "你给我橘子我就闭嘴",
+   "stages": [],
+   "src": "more",
+   "id": "EX0859"
+  },
+  {
+   "text": "怎么知道你咧 ~",
+   "stages": [],
+   "src": "more",
+   "id": "EX0860"
+  },
+  {
+   "text": "你不要曲解我的意思 ～",
+   "stages": [],
+   "src": "more",
+   "id": "EX0861"
+  },
+  {
+   "text": "哈哈，会有这样的二货娶你的。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0862"
+  },
+  {
+   "text": "我发现你最近哎哟成瘾",
+   "stages": [],
+   "src": "more",
+   "id": "EX0863"
+  },
+  {
+   "text": "我真的好冤啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX0864"
+  },
+  {
+   "text": "哈哈 ～ 你认真工作吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0865"
+  },
+  {
+   "text": "这是第一次终于翻我牌了哈哈",
+   "stages": [],
+   "src": "more",
+   "id": "EX0866"
+  },
+  {
+   "text": "都要好好的才行",
+   "stages": [],
+   "src": "more",
+   "id": "EX0867"
+  },
+  {
+   "text": "还好你不是专家。。不然被吐槽",
+   "stages": [],
+   "src": "more",
+   "id": "EX0868"
+  },
+  {
+   "text": "你不觉得你和画很像吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0869"
+  },
+  {
+   "text": "我是好学的人",
+   "stages": [],
+   "src": "more",
+   "id": "EX0870"
+  },
+  {
+   "text": "很慢很痛苦啊。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0871"
+  },
+  {
+   "text": "你伙食太好了天天晒美食",
+   "stages": [],
+   "src": "more",
+   "id": "EX0872"
+  },
+  {
+   "text": "我吃醋了的 ! !",
+   "stages": [],
+   "src": "more",
+   "id": "EX0873"
+  },
+  {
+   "text": "下次不要这么为我，你多吃点就好",
+   "stages": [],
+   "src": "more",
+   "id": "EX0874"
+  },
+  {
+   "text": "下一秒就对你手里的吃的流哈喇子",
+   "stages": [],
+   "src": "more",
+   "id": "EX0875"
+  },
+  {
+   "text": "很有那种你戴着然后暴揍你一顿然后逃掉的冲动哈哈",
+   "stages": [],
+   "src": "more",
+   "id": "EX0876"
+  },
+  {
+   "text": "等双十二不知道你双手还健在否",
+   "stages": [],
+   "src": "more",
+   "id": "EX0877"
+  },
+  {
+   "text": "基本好了，谢谢关心呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX0878"
+  },
+  {
+   "text": "哎呦，为过年做准备吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0879"
+  },
+  {
+   "text": "内闷大个节日坑定要送个好的塞",
+   "stages": [],
+   "src": "more",
+   "id": "EX0880"
+  },
+  {
+   "text": "尤其是在你说讨厌的时候！",
+   "stages": [],
+   "src": "more",
+   "id": "EX0881"
+  },
+  {
+   "text": "算是吧，迟些再吃些水果",
+   "stages": [],
+   "src": "more",
+   "id": "EX0882"
+  },
+  {
+   "text": "厉害了我的妹",
+   "stages": [],
+   "src": "more",
+   "id": "EX0883"
+  },
+  {
+   "text": "走一步算一步吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0884"
+  },
+  {
+   "text": "你那么漂亮，怎么夸我我都信",
+   "stages": [],
+   "src": "more",
+   "id": "EX0885"
+  },
+  {
+   "text": "还好久哦，碰到你老公在朋友圈",
+   "stages": [],
+   "src": "more",
+   "id": "EX0886"
+  },
+  {
+   "text": "快继续去睡。别把我女婿吵醒了哈。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0887"
+  },
+  {
+   "text": "什么？快点给我听听",
+   "stages": [],
+   "src": "more",
+   "id": "EX0888"
+  },
+  {
+   "text": "好嘛，等我来邛崃了就帮你整它",
+   "stages": [],
+   "src": "more",
+   "id": "EX0889"
+  },
+  {
+   "text": "好啊好啊 ～ 等你通知时间",
+   "stages": [],
+   "src": "more",
+   "id": "EX0890"
+  },
+  {
+   "text": "886 因为你这问题我也没法接 … …",
+   "stages": [],
+   "src": "more",
+   "id": "EX0891"
+  },
+  {
+   "text": "我十号上夜班，不回去，不回去",
+   "stages": [],
+   "src": "more",
+   "id": "EX0892"
+  },
+  {
+   "text": "你不是胖的变形了么",
+   "stages": [],
+   "src": "more",
+   "id": "EX0893"
+  },
+  {
+   "text": "我这不是夸你吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0894"
+  },
+  {
+   "text": "那个时间睡得正香呢",
+   "stages": [],
+   "src": "more",
+   "id": "EX0895"
+  },
+  {
+   "text": "是了！女神！！",
+   "stages": [],
+   "src": "more",
+   "id": "EX0896"
+  },
+  {
+   "text": "对！为了加油我是要多赚点！",
+   "stages": [],
+   "src": "more",
+   "id": "EX0897"
+  },
+  {
+   "text": "这周应该不得行，要去的时候联系你嘛",
+   "stages": [],
+   "src": "more",
+   "id": "EX0898"
+  },
+  {
+   "text": "你要这么任性这么壕吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0899"
+  },
+  {
+   "text": "休息下先，精神开始恍惚了，药效真猛",
+   "stages": [],
+   "src": "more",
+   "id": "EX0900"
+  },
+  {
+   "text": "少年，你要对自己说的话负责",
+   "stages": [],
+   "src": "more",
+   "id": "EX0901"
+  },
+  {
+   "text": "真的吗只看了一遍没看清楚",
+   "stages": [],
+   "src": "more",
+   "id": "EX0902"
+  },
+  {
+   "text": "一般要疼几天啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX0903"
+  },
+  {
+   "text": "你现在在哪哈？我现在有点闲 …",
+   "stages": [],
+   "src": "more",
+   "id": "EX0904"
+  },
+  {
+   "text": "好的没问题啦 ～",
+   "stages": [],
+   "src": "more",
+   "id": "EX0905"
+  },
+  {
+   "text": "是的是的！非常感谢",
+   "stages": [],
+   "src": "more",
+   "id": "EX0906"
+  },
+  {
+   "text": "我晕，都想美白啥的，你还想黑",
+   "stages": [],
+   "src": "more",
+   "id": "EX0907"
+  },
+  {
+   "text": "不要爱上我，我怕你难受",
+   "stages": [],
+   "src": "more",
+   "id": "EX0908"
+  },
+  {
+   "text": "不过晚饭吃的好饱啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX0909"
+  },
+  {
+   "text": "春节期间还早呢",
+   "stages": [],
+   "src": "more",
+   "id": "EX0910"
+  },
+  {
+   "text": "你就忽悠我吧，不过我就当真吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0911"
+  },
+  {
+   "text": "你应该是第四次吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0912"
+  },
+  {
+   "text": "行！路人甲，你好",
+   "stages": [],
+   "src": "more",
+   "id": "EX0913"
+  },
+  {
+   "text": "听了瞬间恢复 78 成",
+   "stages": [],
+   "src": "more",
+   "id": "EX0914"
+  },
+  {
+   "text": "就等你通知咯",
+   "stages": [],
+   "src": "more",
+   "id": "EX0915"
+  },
+  {
+   "text": "昨天想了一圈吃啥，最后中午吃的水果",
+   "stages": [],
+   "src": "more",
+   "id": "EX0916"
+  },
+  {
+   "text": "看着感觉就是你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0917"
+  },
+  {
+   "text": "不！天生丽质再加上现在爱情的滋养",
+   "stages": [],
+   "src": "more",
+   "id": "EX0918"
+  },
+  {
+   "text": "您也这么称呼我呀！",
+   "stages": [],
+   "src": "more",
+   "id": "EX0919"
+  },
+  {
+   "text": "我也喜欢素颜的自己",
+   "stages": [],
+   "src": "more",
+   "id": "EX0920"
+  },
+  {
+   "text": "别急等我回来给你呼呼",
+   "stages": [],
+   "src": "more",
+   "id": "EX0921"
+  },
+  {
+   "text": "玩了游戏就知道",
+   "stages": [],
+   "src": "more",
+   "id": "EX0922"
+  },
+  {
+   "text": "命令你打包送我我",
+   "stages": [],
+   "src": "more",
+   "id": "EX0923"
+  },
+  {
+   "text": "我查查～感觉好有意思啊！",
+   "stages": [],
+   "src": "more",
+   "id": "EX0924"
+  },
+  {
+   "text": "明天告诉你～",
+   "stages": [],
+   "src": "more",
+   "id": "EX0925"
+  },
+  {
+   "text": "哎呀头发看的话好像真是你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0926"
+  },
+  {
+   "text": "是的，吃你的汉堡去。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0927"
+  },
+  {
+   "text": "主要是有你这个绝配",
+   "stages": [],
+   "src": "more",
+   "id": "EX0928"
+  },
+  {
+   "text": "聚会开始了~老叶请吃饭！",
+   "stages": [],
+   "src": "more",
+   "id": "EX0929"
+  },
+  {
+   "text": "什么时候带我飙一圈",
+   "stages": [],
+   "src": "more",
+   "id": "EX0930"
+  },
+  {
+   "text": "我有点菜其实！",
+   "stages": [],
+   "src": "more",
+   "id": "EX0931"
+  },
+  {
+   "text": "回来就不去了嘛",
+   "stages": [],
+   "src": "more",
+   "id": "EX0932"
+  },
+  {
+   "text": "嗯哼，怎么，我就是小萝莉你不知道啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX0933"
+  },
+  {
+   "text": "懂了，你很了解我",
+   "stages": [],
+   "src": "more",
+   "id": "EX0934"
+  },
+  {
+   "text": "我一眼就看出了真相",
+   "stages": [],
+   "src": "more",
+   "id": "EX0935"
+  },
+  {
+   "text": "哦哦，那好的等你回来",
+   "stages": [],
+   "src": "more",
+   "id": "EX0936"
+  },
+  {
+   "text": "那是呀还好没回家",
+   "stages": [],
+   "src": "more",
+   "id": "EX0937"
+  },
+  {
+   "text": "不是说退游了嘛",
+   "stages": [],
+   "src": "more",
+   "id": "EX0938"
+  },
+  {
+   "text": "谁让你包的好吃嘛",
+   "stages": [],
+   "src": "more",
+   "id": "EX0939"
+  },
+  {
+   "text": "啥牌子我也想买",
+   "stages": [],
+   "src": "more",
+   "id": "EX0940"
+  },
+  {
+   "text": "你过来我给你露",
+   "stages": [],
+   "src": "more",
+   "id": "EX0941"
+  },
+  {
+   "text": "是呢，真的挺感慨的~",
+   "stages": [],
+   "src": "more",
+   "id": "EX0942"
+  },
+  {
+   "text": "嗯希望我老了不会跟现在的个别老同志一样",
+   "stages": [],
+   "src": "more",
+   "id": "EX0943"
+  },
+  {
+   "text": "你是因为无聊得发霉还是没有因为不能出去耍发霉",
+   "stages": [],
+   "src": "more",
+   "id": "EX0944"
+  },
+  {
+   "text": "现在才回你，哈哈",
+   "stages": [],
+   "src": "more",
+   "id": "EX0945"
+  },
+  {
+   "text": "我后悔~我过错~",
+   "stages": [],
+   "src": "more",
+   "id": "EX0946"
+  },
+  {
+   "text": "日子真不好单身狗的暴击",
+   "stages": [],
+   "src": "more",
+   "id": "EX0947"
+  },
+  {
+   "text": "忽然有种哈士奇的既视感。。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0948"
+  },
+  {
+   "text": "这就是生活啊。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0949"
+  },
+  {
+   "text": "你可真是好朋友这么捧场",
+   "stages": [],
+   "src": "more",
+   "id": "EX0950"
+  },
+  {
+   "text": "嗯嗯，考虑好再弄吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0951"
+  },
+  {
+   "text": "我都是时不时的看再有事就私聊吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0952"
+  },
+  {
+   "text": "我倒还想读书呢",
+   "stages": [],
+   "src": "more",
+   "id": "EX0953"
+  },
+  {
+   "text": "实在是难为情的说我恐怕挡不住",
+   "stages": [],
+   "src": "more",
+   "id": "EX0954"
+  },
+  {
+   "text": "对啊，我也觉得跟你很像",
+   "stages": [],
+   "src": "more",
+   "id": "EX0955"
+  },
+  {
+   "text": "它怎么就丑了？！",
+   "stages": [],
+   "src": "more",
+   "id": "EX0956"
+  },
+  {
+   "text": "我是歌词达人啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX0957"
+  },
+  {
+   "text": "所以叫你小心挂",
+   "stages": [],
+   "src": "more",
+   "id": "EX0958"
+  },
+  {
+   "text": "好啊有机会可以",
+   "stages": [],
+   "src": "more",
+   "id": "EX0959"
+  },
+  {
+   "text": "我的个人言论你何必在意，呵呵",
+   "stages": [],
+   "src": "more",
+   "id": "EX0960"
+  },
+  {
+   "text": "先在昆明落脚，把行李收了，然后再回家",
+   "stages": [],
+   "src": "more",
+   "id": "EX0961"
+  },
+  {
+   "text": "好吧，先让你逃走～～",
+   "stages": [],
+   "src": "more",
+   "id": "EX0962"
+  },
+  {
+   "text": "发的很严重啊，惨不忍睹啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX0963"
+  },
+  {
+   "text": "你这还是说走就走的旅行列",
+   "stages": [],
+   "src": "more",
+   "id": "EX0964"
+  },
+  {
+   "text": "我明明在说你勤奋",
+   "stages": [],
+   "src": "more",
+   "id": "EX0965"
+  },
+  {
+   "text": "我说的是好好谈恋爱",
+   "stages": [],
+   "src": "more",
+   "id": "EX0966"
+  },
+  {
+   "text": "铁打的也会碎啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX0967"
+  },
+  {
+   "text": "那有点儿…少…不过现在活虾确实挺贵的！",
+   "stages": [],
+   "src": "more",
+   "id": "EX0968"
+  },
+  {
+   "text": "你又没见到真人咯~",
+   "stages": [],
+   "src": "more",
+   "id": "EX0969"
+  },
+  {
+   "text": "你们都一个德行",
+   "stages": [],
+   "src": "more",
+   "id": "EX0970"
+  },
+  {
+   "text": "去了不后悔的地方",
+   "stages": [],
+   "src": "more",
+   "id": "EX0971"
+  },
+  {
+   "text": "好的吧，你说的都对！都一样霸气！",
+   "stages": [],
+   "src": "more",
+   "id": "EX0972"
+  },
+  {
+   "text": "还是带两天口罩吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0973"
+  },
+  {
+   "text": "像我们连衣柜都没得",
+   "stages": [],
+   "src": "more",
+   "id": "EX0974"
+  },
+  {
+   "text": "怕是下个月才有机会见到我",
+   "stages": [],
+   "src": "more",
+   "id": "EX0975"
+  },
+  {
+   "text": "你们的春天很快就来啦，我们要到四月",
+   "stages": [],
+   "src": "more",
+   "id": "EX0976"
+  },
+  {
+   "text": "好的不要起来太早",
+   "stages": [],
+   "src": "more",
+   "id": "EX0977"
+  },
+  {
+   "text": "就喜欢这样静静的看你得瑟",
+   "stages": [],
+   "src": "more",
+   "id": "EX0978"
+  },
+  {
+   "text": "好的好的哈谢谢",
+   "stages": [],
+   "src": "more",
+   "id": "EX0979"
+  },
+  {
+   "text": "哪里都透着高调的气息！",
+   "stages": [],
+   "src": "more",
+   "id": "EX0980"
+  },
+  {
+   "text": "一月份有打算去哪里吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0981"
+  },
+  {
+   "text": "真有耐心改天来给我剪",
+   "stages": [],
+   "src": "more",
+   "id": "EX0982"
+  },
+  {
+   "text": "那你就好好吃饭呀！",
+   "stages": [],
+   "src": "more",
+   "id": "EX0983"
+  },
+  {
+   "text": "打错了，你随意理解吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX0984"
+  },
+  {
+   "text": "续点儿头发，别告诉我你长不出头发，还想嫁你来着",
+   "stages": [],
+   "src": "more",
+   "id": "EX0985"
+  },
+  {
+   "text": "困了就睡，保重身体",
+   "stages": [],
+   "src": "more",
+   "id": "EX0986"
+  },
+  {
+   "text": "我是重庆本地人有时候也会走错路",
+   "stages": [],
+   "src": "more",
+   "id": "EX0987"
+  },
+  {
+   "text": "那我就胖吧～",
+   "stages": [],
+   "src": "more",
+   "id": "EX0988"
+  },
+  {
+   "text": "我已经次好了哈哈",
+   "stages": [],
+   "src": "more",
+   "id": "EX0989"
+  },
+  {
+   "text": "那就好 要不我把你微信一加",
+   "stages": [],
+   "src": "more",
+   "id": "EX0990"
+  },
+  {
+   "text": "就是明天啊，自助玩五天",
+   "stages": [],
+   "src": "more",
+   "id": "EX0991"
+  },
+  {
+   "text": "差点忘了这个梗",
+   "stages": [],
+   "src": "more",
+   "id": "EX0992"
+  },
+  {
+   "text": "[呵呵]赶紧睡吧、不早了、晚安",
+   "stages": [],
+   "src": "more",
+   "id": "EX0993"
+  },
+  {
+   "text": "嗯。你懂了。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0994"
+  },
+  {
+   "text": "给个期望吧，我都迫不及待了。",
+   "stages": [],
+   "src": "more",
+   "id": "EX0995"
+  },
+  {
+   "text": "你又好奢侈咯",
+   "stages": [],
+   "src": "more",
+   "id": "EX0996"
+  },
+  {
+   "text": "我还没穿衣服等我",
+   "stages": [],
+   "src": "more",
+   "id": "EX0997"
+  },
+  {
+   "text": "我不奇怪你奇怪",
+   "stages": [],
+   "src": "more",
+   "id": "EX0998"
+  },
+  {
+   "text": "这么萌的猫不适合你",
+   "stages": [],
+   "src": "more",
+   "id": "EX0999"
+  },
+  {
+   "text": "好的，谢谢！",
+   "stages": [],
+   "src": "more",
+   "id": "EX1000"
+  },
+  {
+   "text": "少爷都不提福利的事",
+   "stages": [],
+   "src": "more",
+   "id": "EX1001"
+  },
+  {
+   "text": "应该没有固定的格式吧。其实希望不大，试试吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX1002"
+  },
+  {
+   "text": "多喝点多喝点我要把你脸转过来",
+   "stages": [],
+   "src": "more",
+   "id": "EX1003"
+  },
+  {
+   "text": "身边应该有很多泰迪在待命吧。",
+   "stages": [],
+   "src": "more",
+   "id": "EX1004"
+  },
+  {
+   "text": "谢谢对我的肯定。",
+   "stages": [],
+   "src": "more",
+   "id": "EX1005"
+  },
+  {
+   "text": "我关心一下同学可以吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX1006"
+  },
+  {
+   "text": "真的假的哦！！",
+   "stages": [],
+   "src": "more",
+   "id": "EX1007"
+  },
+  {
+   "text": "那不是我的事",
+   "stages": [],
+   "src": "more",
+   "id": "EX1008"
+  },
+  {
+   "text": "恩恩！下次我一定注意！",
+   "stages": [],
+   "src": "more",
+   "id": "EX1009"
+  },
+  {
+   "text": "保证不打湿你",
+   "stages": [],
+   "src": "more",
+   "id": "EX1010"
+  },
+  {
+   "text": "好吧注意身体",
+   "stages": [],
+   "src": "more",
+   "id": "EX1011"
+  },
+  {
+   "text": "我允许你点外卖。客户虐你千万遍，你待客户如初恋",
+   "stages": [],
+   "src": "more",
+   "id": "EX1012"
+  },
+  {
+   "text": "难不成是我提醒了你",
+   "stages": [],
+   "src": "more",
+   "id": "EX1013"
+  },
+  {
+   "text": "你要和谐还是友善",
+   "stages": [],
+   "src": "more",
+   "id": "EX1014"
+  },
+  {
+   "text": "是了呀所以我的心在滴血！",
+   "stages": [],
+   "src": "more",
+   "id": "EX1015"
+  },
+  {
+   "text": "好的，给你阜阳号信息。",
+   "stages": [],
+   "src": "more",
+   "id": "EX1016"
+  },
+  {
+   "text": "我是啥都会啥都不精的代名词",
+   "stages": [],
+   "src": "more",
+   "id": "EX1017"
+  },
+  {
+   "text": "可以啊。私信发给你.",
+   "stages": [],
+   "src": "more",
+   "id": "EX1018"
+  },
+  {
+   "text": "我冷静一会儿先",
+   "stages": [],
+   "src": "more",
+   "id": "EX1019"
+  },
+  {
+   "text": "应该是见过啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX1020"
+  },
+  {
+   "text": "这么厉害，给我我帮你消灭",
+   "stages": [],
+   "src": "more",
+   "id": "EX1021"
+  },
+  {
+   "text": "好的，村里一枝花",
+   "stages": [],
+   "src": "more",
+   "id": "EX1022"
+  },
+  {
+   "text": "不知道你在哪里。",
+   "stages": [],
+   "src": "more",
+   "id": "EX1023"
+  },
+  {
+   "text": "我证明你所述全部正确",
+   "stages": [],
+   "src": "more",
+   "id": "EX1024"
+  },
+  {
+   "text": "是真的漂亮小孩！眼睛超赞！",
+   "stages": [],
+   "src": "more",
+   "id": "EX1025"
+  },
+  {
+   "text": "真是个悲伤的故事",
+   "stages": [],
+   "src": "more",
+   "id": "EX1026"
+  },
+  {
+   "text": "开心送给你佛光普照早安",
+   "stages": [],
+   "src": "more",
+   "id": "EX1027"
+  },
+  {
+   "text": "回来我也想争取回来",
+   "stages": [],
+   "src": "more",
+   "id": "EX1028"
+  },
+  {
+   "text": "大忙人呀哈哈",
+   "stages": [],
+   "src": "more",
+   "id": "EX1029"
+  },
+  {
+   "text": "人的潜力是无限的，就看能不能被自己激发出来。",
+   "stages": [],
+   "src": "more",
+   "id": "EX1030"
+  },
+  {
+   "text": "应该还有没长出来的！再等等嘿嘿！",
+   "stages": [],
+   "src": "more",
+   "id": "EX1031"
+  },
+  {
+   "text": "然而我就是嘴巴太老实",
+   "stages": [],
+   "src": "more",
+   "id": "EX1032"
+  },
+  {
+   "text": "居然有人觉得我长得攻",
+   "stages": [],
+   "src": "more",
+   "id": "EX1033"
+  },
+  {
+   "text": "OK啊,我都可以的.",
+   "stages": [],
+   "src": "more",
+   "id": "EX1034"
+  },
+  {
+   "text": "谢谢么么哒我一定努力",
+   "stages": [],
+   "src": "more",
+   "id": "EX1035"
+  },
+  {
+   "text": "不好意思哦。我历史腊鸡。大腊鸡",
+   "stages": [],
+   "src": "more",
+   "id": "EX1036"
+  },
+  {
+   "text": "多穿点衣服啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX1037"
+  },
+  {
+   "text": "不是一般的尬。",
+   "stages": [],
+   "src": "more",
+   "id": "EX1038"
+  },
+  {
+   "text": "你可以申请加戏",
+   "stages": [],
+   "src": "more",
+   "id": "EX1039"
+  },
+  {
+   "text": "哈哈、别忘了繁忙时奖励一下自己享受生活",
+   "stages": [],
+   "src": "more",
+   "id": "EX1040"
+  },
+  {
+   "text": "不信。。明显是卖萌的节奏",
+   "stages": [],
+   "src": "more",
+   "id": "EX1041"
+  },
+  {
+   "text": "我冒好久汗了哈哈我也好饿在等人",
+   "stages": [],
+   "src": "more",
+   "id": "EX1042"
+  },
+  {
+   "text": "你出钱，我请客。",
+   "stages": [],
+   "src": "more",
+   "id": "EX1043"
+  },
+  {
+   "text": "你来我陪你睡大床",
+   "stages": [],
+   "src": "more",
+   "id": "EX1044"
+  },
+  {
+   "text": "但是你没成球啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX1045"
+  },
+  {
+   "text": "我是有生活品质的好吧。",
+   "stages": [],
+   "src": "more",
+   "id": "EX1046"
+  },
+  {
+   "text": "我要吃水果啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX1047"
+  },
+  {
+   "text": "但是我忍不住！",
+   "stages": [],
+   "src": "more",
+   "id": "EX1048"
+  },
+  {
+   "text": "那下次你进去点餐我在门口把风",
+   "stages": [],
+   "src": "more",
+   "id": "EX1049"
+  },
+  {
+   "text": "哈哈，我晕车哦，你可千万不能开快哦！",
+   "stages": [],
+   "src": "more",
+   "id": "EX1050"
+  },
+  {
+   "text": "那我更不能看了 还有叫兽呢",
+   "stages": [],
+   "src": "more",
+   "id": "EX1051"
+  },
+  {
+   "text": "你就是嫉妒我的美貌",
+   "stages": [],
+   "src": "more",
+   "id": "EX1052"
+  },
+  {
+   "text": "嗯嗯好的快乐幸福安康美美天",
+   "stages": [],
+   "src": "more",
+   "id": "EX1053"
+  },
+  {
+   "text": "请叫我鸡汤佳",
+   "stages": [],
+   "src": "more",
+   "id": "EX1054"
+  },
+  {
+   "text": "还是不越的好",
+   "stages": [],
+   "src": "more",
+   "id": "EX1055"
+  },
+  {
+   "text": "抓只肥光给我",
+   "stages": [],
+   "src": "more",
+   "id": "EX1056"
+  },
+  {
+   "text": "我来啦。啊啦",
+   "stages": [],
+   "src": "more",
+   "id": "EX1057"
+  },
+  {
+   "text": "我有一本半成品",
+   "stages": [],
+   "src": "more",
+   "id": "EX1058"
+  },
+  {
+   "text": "那就祝福你有美好的夜晚",
+   "stages": [],
+   "src": "more",
+   "id": "EX1059"
+  },
+  {
+   "text": "不行，太累了，体力要透支",
+   "stages": [],
+   "src": "more",
+   "id": "EX1060"
+  },
+  {
+   "text": "等你，不见不散",
+   "stages": [],
+   "src": "more",
+   "id": "EX1061"
+  },
+  {
+   "text": "今晚一起看球吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX1062"
+  },
+  {
+   "text": "营造浪漫的世界",
+   "stages": [],
+   "src": "more",
+   "id": "EX1063"
+  },
+  {
+   "text": "好的呀 我现在搬去市中心啦",
+   "stages": [],
+   "src": "more",
+   "id": "EX1064"
+  },
+  {
+   "text": "我想试试，还有吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX1065"
+  },
+  {
+   "text": "生气了，你俩陪着玩去了吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX1066"
+  },
+  {
+   "text": "哈哈 我就服你",
+   "stages": [],
+   "src": "more",
+   "id": "EX1067"
+  },
+  {
+   "text": "下次我们一起",
+   "stages": [],
+   "src": "more",
+   "id": "EX1068"
+  },
+  {
+   "text": "可了，明天联系，杂们早点走！",
+   "stages": [],
+   "src": "more",
+   "id": "EX1069"
+  },
+  {
+   "text": "会哒！爱你 ️",
+   "stages": [],
+   "src": "more",
+   "id": "EX1070"
+  },
+  {
+   "text": "哈哈 我是炫妻狂魔 ～",
+   "stages": [],
+   "src": "more",
+   "id": "EX1071"
+  },
+  {
+   "text": "原来我们常在一个地方等公交车呀",
+   "stages": [],
+   "src": "more",
+   "id": "EX1072"
+  },
+  {
+   "text": "好像我不上去你很高兴的样子",
+   "stages": [],
+   "src": "more",
+   "id": "EX1073"
+  },
+  {
+   "text": "我私发给你吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX1074"
+  },
+  {
+   "text": "你懂个屁，非主流",
+   "stages": [],
+   "src": "more",
+   "id": "EX1075"
+  },
+  {
+   "text": "好 就抽你 不许哭",
+   "stages": [],
+   "src": "more",
+   "id": "EX1076"
+  },
+  {
+   "text": "所以要给你比心啊！",
+   "stages": [],
+   "src": "more",
+   "id": "EX1077"
+  },
+  {
+   "text": "所以大家都恐惧你",
+   "stages": [],
+   "src": "more",
+   "id": "EX1078"
+  },
+  {
+   "text": "我忍不住冲动想要去。",
+   "stages": [],
+   "src": "more",
+   "id": "EX1079"
+  },
+  {
+   "text": "那等你练好了 晒出来",
+   "stages": [],
+   "src": "more",
+   "id": "EX1080"
+  },
+  {
+   "text": "对，搜了一圈没有发现有网址",
+   "stages": [],
+   "src": "more",
+   "id": "EX1081"
+  },
+  {
+   "text": "手机拍出来的光线也很好",
+   "stages": [],
+   "src": "more",
+   "id": "EX1082"
+  },
+  {
+   "text": "出门在外哪有胖的道理",
+   "stages": [],
+   "src": "more",
+   "id": "EX1083"
+  },
+  {
+   "text": "王子殿下，也是你的闺帐 ～",
+   "stages": [],
+   "src": "more",
+   "id": "EX1084"
+  },
+  {
+   "text": "咱能谦虚一点吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX1085"
+  },
+  {
+   "text": "腐国的水比较硬",
+   "stages": [],
+   "src": "more",
+   "id": "EX1086"
+  },
+  {
+   "text": "教幼儿园的学拼音我都吃力",
+   "stages": [],
+   "src": "more",
+   "id": "EX1087"
+  },
+  {
+   "text": "人生的大起大落，开心吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX1088"
+  },
+  {
+   "text": "你看的跟我是一部吗？我怎么没印象这块",
+   "stages": [],
+   "src": "more",
+   "id": "EX1089"
+  },
+  {
+   "text": "看不出来独特的地方。",
+   "stages": [],
+   "src": "more",
+   "id": "EX1090"
+  },
+  {
+   "text": "对啊，所以你快看孩子办",
+   "stages": [],
+   "src": "more",
+   "id": "EX1091"
+  },
+  {
+   "text": "哎呀，好害羞噢",
+   "stages": [],
+   "src": "more",
+   "id": "EX1092"
+  },
+  {
+   "text": "你不是一个人",
+   "stages": [],
+   "src": "more",
+   "id": "EX1093"
+  },
+  {
+   "text": "你这体格估计人家不接待",
+   "stages": [],
+   "src": "more",
+   "id": "EX1094"
+  },
+  {
+   "text": "我看到了，很多！大多都是男的评论的！",
+   "stages": [],
+   "src": "more",
+   "id": "EX1095"
+  },
+  {
+   "text": "可不嘛 看破了人生",
+   "stages": [],
+   "src": "more",
+   "id": "EX1096"
+  },
+  {
+   "text": "等下我让我秘书跟你谈",
+   "stages": [],
+   "src": "more",
+   "id": "EX1097"
+  },
+  {
+   "text": "那就是胖了，减减就好了 ~",
+   "stages": [],
+   "src": "more",
+   "id": "EX1098"
+  },
+  {
+   "text": "我就是晒娃狂魔",
+   "stages": [],
+   "src": "more",
+   "id": "EX1099"
+  },
+  {
+   "text": "没有一把鼻涕一把泪的喊你老公莫走啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX1100"
+  },
+  {
+   "text": "服了 我不该回复你",
+   "stages": [],
+   "src": "more",
+   "id": "EX1101"
+  },
+  {
+   "text": "还不错，适合一个人安静的看",
+   "stages": [],
+   "src": "more",
+   "id": "EX1102"
+  },
+  {
+   "text": "哈哈 我不玩王者啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX1103"
+  },
+  {
+   "text": "我也期待呢。",
+   "stages": [],
+   "src": "more",
+   "id": "EX1104"
+  },
+  {
+   "text": "摸摸您脑袋 替您也摸自己的 晚安",
+   "stages": [],
+   "src": "more",
+   "id": "EX1105"
+  },
+  {
+   "text": "说的你好像就有机会用一样！",
+   "stages": [],
+   "src": "more",
+   "id": "EX1106"
+  },
+  {
+   "text": "有你愉快 !",
+   "stages": [],
+   "src": "more",
+   "id": "EX1107"
+  },
+  {
+   "text": "你不是昨晚还嫌弃我吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX1108"
+  },
+  {
+   "text": "我的光芒谁挡得住",
+   "stages": [],
+   "src": "more",
+   "id": "EX1109"
+  },
+  {
+   "text": "等你给我买呢",
+   "stages": [],
+   "src": "more",
+   "id": "EX1110"
+  },
+  {
+   "text": "被我逮到偷懒的后果",
+   "stages": [],
+   "src": "more",
+   "id": "EX1111"
+  },
+  {
+   "text": "就算是秀，也比你没得秀在这里酸的好",
+   "stages": [],
+   "src": "more",
+   "id": "EX1112"
+  },
+  {
+   "text": "你猜我猜不猜",
+   "stages": [],
+   "src": "more",
+   "id": "EX1113"
+  },
+  {
+   "text": "乘坐 49 分钟大巴车来找我玩给你搞",
+   "stages": [],
+   "src": "more",
+   "id": "EX1114"
+  },
+  {
+   "text": "你也漂亮可爱",
+   "stages": [],
+   "src": "more",
+   "id": "EX1115"
+  },
+  {
+   "text": "一直都以为你是 170 大个的，额女神形象",
+   "stages": [],
+   "src": "more",
+   "id": "EX1116"
+  },
+  {
+   "text": "收，我收还不行吗",
+   "stages": [],
+   "src": "more",
+   "id": "EX1117"
+  },
+  {
+   "text": "关注了思密达",
+   "stages": [],
+   "src": "more",
+   "id": "EX1118"
+  },
+  {
+   "text": "我能！我能！你太烦了！",
+   "stages": [],
+   "src": "more",
+   "id": "EX1119"
+  },
+  {
+   "text": "打死你打死你打死你！",
+   "stages": [],
+   "src": "more",
+   "id": "EX1120"
+  },
+  {
+   "text": "艾玛，这么巧，也是我办公室附近",
+   "stages": [],
+   "src": "more",
+   "id": "EX1121"
+  },
+  {
+   "text": "你自己说是邻居的啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX1122"
+  },
+  {
+   "text": "你在夸你自己么",
+   "stages": [],
+   "src": "more",
+   "id": "EX1123"
+  },
+  {
+   "text": "我明明是红的！",
+   "stages": [],
+   "src": "more",
+   "id": "EX1124"
+  },
+  {
+   "text": "那赶紧起床啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX1125"
+  },
+  {
+   "text": "我顶中国人。",
+   "stages": [],
+   "src": "more",
+   "id": "EX1126"
+  },
+  {
+   "text": "有本事 你来吼个试试",
+   "stages": [],
+   "src": "more",
+   "id": "EX1127"
+  },
+  {
+   "text": "按倒在床上了，嘻嘻",
+   "stages": [],
+   "src": "more",
+   "id": "EX1128"
+  },
+  {
+   "text": "好 . 来食吧",
+   "stages": [],
+   "src": "more",
+   "id": "EX1129"
+  },
+  {
+   "text": "旭 ~ 我好想你",
+   "stages": [],
+   "src": "more",
+   "id": "EX1130"
+  },
+  {
+   "text": "除非我们三个一起睡",
+   "stages": [],
+   "src": "more",
+   "id": "EX1131"
+  },
+  {
+   "text": "你能不能闭嘴",
+   "stages": [],
+   "src": "more",
+   "id": "EX1132"
+  },
+  {
+   "text": "你这个比装得很好，而且，还加了细节在里面",
+   "stages": [],
+   "src": "more",
+   "id": "EX1133"
+  },
+  {
+   "text": "好的，我决定遵命",
+   "stages": [],
+   "src": "more",
+   "id": "EX1134"
+  },
+  {
+   "text": "你中午干啥去",
+   "stages": [],
+   "src": "more",
+   "id": "EX1135"
+  },
+  {
+   "text": "那是你没遇到我",
+   "stages": [],
+   "src": "more",
+   "id": "EX1136"
+  },
+  {
+   "text": "我去 你怎么秒回",
+   "stages": [],
+   "src": "more",
+   "id": "EX1137"
+  },
+  {
+   "text": "对呀 单曲循环",
+   "stages": [],
+   "src": "more",
+   "id": "EX1138"
+  },
+  {
+   "text": "我感觉一般般",
+   "stages": [],
+   "src": "more",
+   "id": "EX1139"
+  },
+  {
+   "text": "反正就是丑啊",
+   "stages": [],
+   "src": "more",
+   "id": "EX1140"
+  },
+  {
+   "text": "多么痛的领悟",
+   "stages": [],
+   "src": "more",
+   "id": "EX1141"
+  },
+  {
+   "text": "讨厌了啦 ～",
+   "stages": [],
+   "src": "more",
+   "id": "EX1142"
+  },
+  {
+   "text": "阵雨的天，笑不出来",
+   "stages": [],
+   "src": "more",
+   "id": "EX1143"
+  },
+  {
+   "text": "敢不敢抱着键盘出来走两步，打得你妈都不认识你",
+   "stages": [],
+   "src": "more",
+   "id": "EX1144"
+  },
+  {
+   "text": "不急，慢慢来",
+   "stages": [],
+   "src": "supp",
+   "id": "EX1145"
+  },
+  {
+   "text": "那就慢慢来",
+   "stages": [],
+   "src": "supp",
+   "id": "EX1146"
+  },
+  {
+   "text": "慢慢来吧",
+   "stages": [],
+   "src": "supp",
+   "id": "EX1147"
+  },
+  {
+   "text": "我睡不着",
+   "stages": [],
+   "src": "supp",
+   "id": "EX1148"
+  },
+  {
+   "text": "刚到酒店",
+   "stages": [],
+   "src": "supp",
+   "id": "EX1149"
+  }
+ ]
+}

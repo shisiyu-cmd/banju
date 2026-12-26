@@ -1,0 +1,493 @@
+[
+ {
+  "id": "K2822",
+  "text": "当处于不进入彼此生活的轻松亲密关系时，持续维护自身外在吸引力与相处体验，这是关系得以延续的核心基础。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2823",
+  "text": "当对方被朋友拉走或闺蜜出面阻拦时，稳住神态大方说明想单独认识，不被旁人节奏带偏。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K2824",
+  "text": "当自觉生活平淡没有跌宕起伏的精彩故事可讲时，用真诚可爱的自嘲与细节感同样能吸引人。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K2825",
+  "text": "当对方挑剔抽烟等细微生活习惯时，不必过度紧张迎合，整体气场与吸引到位时小瑕疵往往不会扣分。",
+  "stages": [
+   "offline",
+   "base"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K2826",
+  "text": "当介绍自身工作经历时，运用高级感与笼统化原则做适度拔高，点出所在产业链或核心环节而非具体杂活。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K2827",
+  "text": "当发现自己内心拧巴、想做一件事又犹豫另一件事时，立刻明确唯一意图并一次只专注做好眼前这一件事。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2828",
+  "text": "当使用各类亲密道具前后时，必须用专用清洁湿巾细致擦拭消毒并重视对方健康，细心防护才能维系长久的高质量亲密。",
+  "stages": [
+   "close",
+   "longterm"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K2829",
+  "text": "当推进关系后因需求感太强遭对方挑刺冷淡时，及时收敛热情稳住姿态，不再让对方感到稳操胜券。",
+  "stages": [
+   "conflict",
+   "recover"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2830",
+  "text": "当对方虽在口头表白确立名分却仍不肯实际投入时，说明其内心尚未真正认可你，切忌误将口头承诺当真心。",
+  "stages": [
+   "longterm",
+   "conflict"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2831",
+  "text": "当街搭截停或并肩对话时，始终把身体正面转向对方交流，忌背对或侧身说话显得心虚或不尊重。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K2832",
+  "text": "当释放完时间限制信号后，应保持沉稳并直接递出手机等待对方扫码，避免再说多余废话破坏干脆感。",
+  "stages": [
+   "connect",
+   "approach"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K2833",
+  "text": "当女生因微皱眉或细微不适沉默时，及时温和关切其饮食口味与体感状态，把体贴落在动作上。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K2834",
+  "text": "当对方在物质阅历上明显高于自己时，切忌用海岛旅游或豪宅话题邀功以免暴露功利心态。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K2835",
+  "text": "当面部出现泪沟法令纹与眼周细纹时，把抗衰显嫩置于单纯美白之前，靠作息健身减少疲惫老态。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2836",
+  "text": "当对方临门一脚因外貌细节表达不合心意时，应体面止损离开而非强行挽留产生冲突。",
+  "stages": [
+   "close",
+   "conflict"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K2837",
+  "text": "当发出私密空间邀约被对方反问确认时，直接描绘灯光音乐等舒适氛围化解尴尬顾虑，勿长篇辩解。",
+  "stages": [
+   "td",
+   "close"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K2838",
+  "text": "当对方在聊天中显得防备或指责邀约冒犯时，保持坦诚并陈述客观事实，不卑微道歉也不情绪化争辩。",
+  "stages": [
+   "conflict",
+   "online"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2839",
+  "text": "当物质条件与对方不对等而对方要求增多时，在关键节点多承担情绪与行动付出属合理平衡。",
+  "stages": [
+   "longterm",
+   "conflict"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2840",
+  "text": "当评估街头搭讪的真实质量与成果时，建立双方共同认可的客观评判标准并避免单方自夸。",
+  "stages": [
+   "approach",
+   "base"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K2841",
+  "text": "当提出后续邀约喝咖啡或小聚的提议时，保持语句尾音平稳下沉不往上飘，避免用试探乞求的语气拉低自身分量。",
+  "stages": [
+   "connect",
+   "approach"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K2842",
+  "text": "当约会对话中具备敢说敢做的钝感优势时，仍要警惕陷入只顾自己自说自话的盲区，保持对双方互动节奏的觉察。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K2843",
+  "text": "当对方试探你身边是否异性缘过多时，大方承认不乏认识机会但只看重内在契合，彰显自身的筛选标准。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K2844",
+  "text": "当犹豫该走成熟大气还是清纯甜美路线时，结合自身身形气质与年龄底色选定其一，切忌生硬混搭。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2845",
+  "text": "当推进前戏节奏从外围向核心区域过渡时，先顺着会阴缓慢向上轻抚试探再逐步深入贴合。",
+  "stages": [
+   "close",
+   "longterm"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K2846",
+  "text": "当面对受教育程度高且性格内敛的对象时，避免露骨挑逗，改由随身物品动作或眼神细节委婉引出暧昧。",
+  "stages": [
+   "td",
+   "close"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K2847",
+  "text": "当面对对方固执己见且话语带刺的僵局时，放弃强行说服对方的念头，明确表达自身态度后迅速抽身转回轻松话题。",
+  "stages": [
+   "conflict",
+   "online"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2848",
+  "text": "当对方愿意毫无计较地投资你的能力提升与视野拓展时，用真实可见的进步回应他，放大他心中的成就与骄傲。",
+  "stages": [
+   "longterm",
+   "close"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2849",
+  "text": "当习惯性脱口而出询问可否认识时，主动换成直接表达来意与欣赏的陈述句，绕开对方对推销的拒绝惯性。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K2850",
+  "text": "当察觉对方性格偏好与消费观存在明显差异时，应先观察反应并依其类型调整沟通方式，切忌千篇一律生搬硬套。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K2851",
+  "text": "当进入线下双人或多人场时，主动释放高能量外向气场带动气氛，避免内向沉默和温吞试探冷掉节奏。",
+  "stages": [
+   "offline",
+   "approach"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K2852",
+  "text": "当对方表示平时只喜欢宅家逛街或吃睡时，顺势从美食与日常消遣切入，不强行拔高小众兴趣门槛。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K2853",
+  "text": "当通过线上社交软件与图文平台结识新朋友时，须建立清晰的转化漏斗意识，把有限精力聚焦在高回应对象上。",
+  "stages": [
+   "base",
+   "approach"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K2854",
+  "text": "当对方因需要付出而产生隐性不满时，不必因过度顾及对方感受而退让，只要彼此需求对等博弈就能继续成立。",
+  "stages": [
+   "close",
+   "conflict"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K2855",
+  "text": "当进入独处约会却过分执着于亲密结果时，应先学会坦然接纳今晚未必有结果，卸下得失心才能保持松弛魅力。",
+  "stages": [
+   "td",
+   "offline"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K2856",
+  "text": "当对方临场爽约或态度突然冷掉时，先保持情绪稳定复盘其真实诉求，切忌怒骂攻击导致彻底拉黑。",
+  "stages": [
+   "conflict",
+   "recover"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2857",
+  "text": "当察觉对方内心深处藏着不愿示人的短板时，主动去理解并温柔接纳这份脆弱，能让你成为对方最信赖的港湾。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2858",
+  "text": "当发现对方全程回避眼神对视时，应判断其当下缺乏停步意愿，及时收手筛选而不再打扰。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K2859",
+  "text": "当语音通话前段需要破冰拉扯时，宜用反常规玩笑接正经论点制造反差，避免一问一答的呆板对话。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K2860",
+  "text": "当夜场前半段刚把女生吸引住时，切忌急着拉人离开，对方盛装出门往往是先想痛快玩乐释放情绪。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K2861",
+  "text": "当对方性格偏向理性或对安全感顾虑较重时，适度呈现居家收拾或安静阅读的日常能迅速打消防备。",
+  "stages": [
+   "online",
+   "td"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K2862",
+  "text": "当自身身高不占优势想优化身形比例时，选择带垫肩的挺括外套并把上衣塞进高腰修身黑裤里。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2863",
+  "text": "当双方进入暧昧或确定关系后，用甜蜜轻量肢体描写替代露骨性暗示。",
+  "stages": [
+   "close",
+   "longterm"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K2864",
+  "text": "当对方因一时情绪主动靠近并发生亲密时，清醒区分当下刺激与长久爱意，不误判关系深度。",
+  "stages": [
+   "td",
+   "longterm"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K2865",
+  "text": "当明白对方没有任何义务必须认同你的处事逻辑时，放下说服对方的执念，反而能打破剑拔弩张的对抗气氛。",
+  "stages": [
+   "conflict",
+   "online"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2866",
+  "text": "当对方完成正式仪式确立恋爱关系后，及时切换为甜蜜温暖的相处模式，用正向情绪反馈稳固双方粘性。",
+  "stages": [
+   "longterm",
+   "close"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2867",
+  "text": "当认识新对象想筛选对方诚意时，要在前期设立清晰门槛并表明务实标准，避免在吝啬者身上空耗精力。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K2868",
+  "text": "当面对面互动不知该聊什么词藻时，把重心放到语气神态与从容气场等潜沟通表达上。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K2869",
+  "text": "当女生临近见面忽然找借口说没化妆或没洗头时，这常是顾虑面子与安全感的表现，主动下楼接应能打消她的犹豫。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K2870",
+  "text": "当在各类交友软件遇到不同态度对象时，切忌给平台贴固定标签，对方如何回馈取决于你给人的整体感觉。",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K2871",
+  "text": "当布置桌面或挑选取景背景时，主动剔除杂乱线条与过多炫耀物件，极简统一的色调才能凸显人物主体。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ }
+]

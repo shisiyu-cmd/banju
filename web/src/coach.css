@@ -1,0 +1,260 @@
+/* 教练面板 / 训练场 —— 只用既有变量，深浅色自动跟随 */
+
+.coach-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  background: rgba(10, 12, 18, 0.42);
+  display: flex;
+  justify-content: flex-end;
+  padding: 0;
+}
+
+.coach-panel {
+  width: min(460px, 100%);
+  height: 100%;
+  overflow-y: auto;
+  background: var(--panel);
+  color: var(--fg);
+  border-left: 1px solid var(--line2);
+  box-shadow: -18px 0 48px rgba(0, 0, 0, 0.18);
+  padding: 20px 20px 28px;
+  animation: coach-in 0.18s ease-out;
+}
+
+@keyframes coach-in {
+  from { transform: translateX(16px); opacity: 0.6; }
+  to { transform: none; opacity: 1; }
+}
+
+.coach-head { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
+.coach-head h2 { font-size: 16px; margin: 0 0 4px; letter-spacing: -0.01em; }
+.coach-sub { margin: 0; color: var(--fg3); font-size: 12.5px; line-height: 1.65; }
+
+.coach-body { margin-top: 16px; display: flex; flex-direction: column; gap: 10px; }
+
+.coach-card {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px 13px;
+  background: var(--panel2, var(--panel));
+}
+
+.coach-row { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.coach-label { font-size: 11px; letter-spacing: 0.06em; color: var(--fg3); text-transform: uppercase; }
+.coach-phase { font-size: 15px; font-weight: 650; }
+.coach-chip {
+  margin-left: auto;
+  font-size: 11.5px;
+  padding: 2px 8px;
+  border-radius: 99px;
+  border: 1px solid var(--line2);
+  color: var(--fg2, var(--fg3));
+}
+.coach-chip.win-on { color: #0f7b55; border-color: rgba(15, 123, 85, 0.35); background: rgba(15, 123, 85, 0.08); }
+.coach-chip.win-half { color: #b45309; border-color: rgba(180, 83, 9, 0.32); background: rgba(180, 83, 9, 0.08); }
+.coach-chip.win-off { color: #b91c1c; border-color: rgba(185, 28, 28, 0.3); background: rgba(185, 28, 28, 0.07); }
+.coach-hint, .coach-num, .coach-ratio { font-size: 11.5px; color: var(--fg3); margin-left: auto; }
+.coach-ratio { color: var(--fg2, var(--fg3)); }
+
+.coach-why { margin: 8px 0 0; font-size: 12.5px; line-height: 1.7; color: var(--fg2, var(--fg)); }
+
+.coach-meter {
+  margin-top: 9px;
+  height: 6px;
+  border-radius: 99px;
+  background: var(--line);
+  overflow: hidden;
+}
+.coach-meter > span { display: block; height: 100%; background: var(--accent); border-radius: 99px; transition: width 0.25s ease; }
+.coach-meter.her > span { background: #0f7b55; }
+.coach-meter.mine > span { background: #8a6d3b; }
+.coach-meter.drill > span { background: linear-gradient(90deg, var(--accent), #7c5cff); }
+
+.coach-duo { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 4px; }
+.coach-mini { font-size: 11px; color: var(--fg3); }
+
+.coach-ev { margin: 9px 0 0; padding-left: 16px; color: var(--fg3); font-size: 12px; line-height: 1.75; }
+
+.coach-input {
+  margin-top: 10px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 7px 9px;
+  font: inherit;
+  font-size: 12.5px;
+  color: var(--fg);
+  background: var(--bg, transparent);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.coach-input::placeholder { color: var(--fg3); }
+.coach-input:focus { outline: none; border-color: var(--accent); }
+
+.coach-plans { margin-top: 10px; display: flex; flex-direction: column; gap: 8px; }
+.coach-plan { border: 1px dashed var(--line2); border-radius: 10px; padding: 9px 10px; }
+.coach-plan-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.coach-plan-head b { font-size: 12.5px; margin-right: auto; }
+.coach-line { margin: 6px 0 0; font-size: 13.5px; line-height: 1.75; }
+.coach-note { margin: 5px 0 0; font-size: 11.5px; line-height: 1.6; color: var(--fg3); }
+
+/* 三段循环：聊我 / 聊你 / 聊我们 */
+.coach-buckets { margin-top: 10px; display: flex; gap: 7px; flex-wrap: wrap; }
+.coach-bucket {
+  font-size: 11.5px;
+  line-height: 1;
+  padding: 6px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--line2);
+  color: var(--fg3);
+  background: transparent;
+}
+.coach-bucket.on {
+  color: var(--fg);
+  border-color: var(--accent);
+  background: rgba(96, 116, 255, 0.14);
+}
+.coach-tag {
+  font-size: 10.5px;
+  line-height: 1;
+  padding: 3px 6px;
+  border-radius: 6px;
+  border: 1px solid var(--line2);
+  color: var(--fg3);
+  white-space: nowrap;
+}
+
+/* 逗猫棒节奏：她最近几轮给了多少 */
+.coach-spark {
+  margin-top: 10px;
+  height: 42px;
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+}
+.coach-spark > span {
+  flex: 1;
+  min-height: 4px;
+  border-radius: 3px 3px 0 0;
+  background: linear-gradient(180deg, rgba(96, 116, 255, 0.85), rgba(96, 116, 255, 0.28));
+  transition: height 0.25s ease;
+}
+
+/* 展示面门槛 */
+.coach-area {
+  margin-top: 10px;
+  width: 100%;
+  box-sizing: border-box;
+  resize: vertical;
+  min-height: 62px;
+  padding: 8px 10px;
+  font: inherit;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--fg);
+  background: var(--panel2, var(--panel));
+  border: 1px solid var(--line2);
+  border-radius: 10px;
+}
+.coach-area::placeholder { color: var(--fg3); }
+.coach-area:focus { outline: none; border-color: var(--accent); }
+.coach-facets { margin-top: 8px; display: flex; gap: 6px; flex-wrap: wrap; }
+.coach-facet {
+  font-size: 10.5px;
+  line-height: 1;
+  padding: 4px 7px;
+  border-radius: 6px;
+  border: 1px solid rgba(96, 116, 255, 0.35);
+  color: var(--fg2, var(--fg));
+  background: rgba(96, 116, 255, 0.1);
+}
+.coach-chip.cad-on, .coach-chip.gate-on { color: #0f7b55; border-color: rgba(15, 123, 85, 0.35); background: rgba(15, 123, 85, 0.08); }
+.coach-chip.cad-half, .coach-chip.gate-half { color: #b45309; border-color: rgba(180, 83, 9, 0.32); background: rgba(180, 83, 9, 0.08); }
+.coach-chip.cad-off, .coach-chip.gate-off { color: #b91c1c; border-color: rgba(185, 28, 28, 0.3); background: rgba(185, 28, 28, 0.07); }
+
+.coach-flags { margin: 9px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 7px; }
+.coach-flags li { font-size: 12.5px; line-height: 1.65; }
+.coach-flags b { color: #b91c1c; font-weight: 600; margin-right: 6px; }
+
+.coach-drill { background: var(--panel); }
+.coach-drill .btn { margin-top: 10px; }
+
+.coach-headline {
+  margin: 4px 2px 0;
+  font-size: 12.5px;
+  color: var(--fg3);
+  text-align: center;
+  line-height: 1.7;
+}
+
+/* ---------------- 训练场 ---------------- */
+
+.drill-panel {
+  margin: auto;
+  width: min(620px, calc(100% - 32px));
+  max-height: 86vh;
+  overflow-y: auto;
+  background: var(--panel);
+  color: var(--fg);
+  border: 1px solid var(--line2);
+  border-radius: 16px;
+  padding: 20px 22px 22px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.24);
+  animation: drill-in 0.18s ease-out;
+}
+
+@keyframes drill-in {
+  from { transform: translateY(10px); opacity: 0.7; }
+  to { transform: none; opacity: 1; }
+}
+
+.drill-prog { margin-top: 14px; display: flex; align-items: center; gap: 12px; }
+.drill-prog .coach-meter { flex: 1; margin-top: 0; }
+.drill.prog .coach-num { margin-left: 0; white-space: nowrap; }
+
+.drill-weeks { margin-top: 14px; display: flex; flex-direction: column; gap: 8px; }
+
+.drill-week { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.drill-week.open { border-color: var(--line2); }
+
+.drill-week-head {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 12px;
+  background: transparent;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.drill-week-head:hover { background: var(--panel2, rgba(0, 0, 0, 0.02)); }
+.drill-wk { font-size: 11px; color: var(--fg3); letter-spacing: 0.04em; }
+.drill-week-head b { font-size: 13.5px; }
+.drill-count { margin-left: auto; font-size: 11.5px; color: var(--fg3); }
+
+.drill-week-body { padding: 0 12px 12px; }
+.drill-tasks { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 9px; }
+.drill-tasks label { display: flex; gap: 10px; align-items: flex-start; cursor: pointer; }
+.drill-tasks input { margin-top: 3px; accent-color: var(--accent); }
+.drill-tasks li.done .drill-text { color: var(--fg3); text-decoration: line-through; }
+.drill-text { display: block; font-size: 13px; line-height: 1.7; }
+.drill-why { display: block; margin-top: 2px; font-size: 11.5px; line-height: 1.6; color: var(--fg3); }
+.drill-fb { display: block; margin-top: 3px; font-size: 11.5px; color: #b45309; }
+.drill-foot { margin: 14px 2px 0; font-size: 11.5px; line-height: 1.75; color: var(--fg3); }
+
+@media (max-width: 640px) {
+  .coach-overlay { align-items: flex-end; }
+  .coach-panel {
+    width: 100%;
+    height: min(86vh, 100%);
+    border-left: 0;
+    border-top: 1px solid var(--line2);
+    border-radius: 16px 16px 0 0;
+    padding: 16px 16px 24px;
+  }
+  .drill-panel { width: 100%; max-height: 92vh; border-radius: 16px 16px 0 0; padding: 16px 16px 20px; }
+  .coach-duo { grid-template-columns: 1fr 1fr; }
+}

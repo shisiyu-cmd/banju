@@ -1,0 +1,3606 @@
+[
+  {
+    "id": "MD-D001-B",
+    "her": "下班刚走出写字楼，鞋跟卡地砖缝里了，社死",
+    "reply": "我上次卡玻璃门把手站了两小时，现在走路像企鹅",
+    "angle": "高框架平视",
+    "tactic": "自黑共情",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D001-B",
+    "her": "下班刚走出写字楼，鞋跟卡地砖缝里了，社死",
+    "reply": "原地转圈三秒把脚藏裙底 我替你把台阶补平",
+    "angle": "高框架平视",
+    "tactic": "画面解围",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D002-B",
+    "her": "点了个减脂餐，结果送来像一盆兔子饲料",
+    "ctx": [
+      "我：晚饭吃啥了"
+    ],
+    "reply": "下次给你点份热辣的 让兔子也跳跳舞",
+    "angle": "高框架平视",
+    "tactic": "画面延伸",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D002-B",
+    "her": "点了个减脂餐，结果送来像一盆兔子饲料",
+    "ctx": [
+      "我：晚饭吃啥了"
+    ],
+    "reply": "减脂餐的尽头是孤独，今晚我带你偷吃火锅",
+    "angle": "高框架平视",
+    "tactic": "共谋叛逆",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D003-A",
+    "her": "周末跟闺蜜去市集逛了一下午，腿都不是自己的了",
+    "reply": "腿都跑麻了 我替你保管半小时 你负责数落它",
+    "angle": "抓词推拉",
+    "tactic": "拟人化共情",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D003-C",
+    "her": "周末跟闺蜜去市集逛了一下午，腿都不是自己的了",
+    "reply": "市集那家提拉米苏不错 回来记得补杯喝的",
+    "angle": "顺势主导推进",
+    "tactic": "细节关怀",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D004-C",
+    "her": "完了，理发师又没听懂什么叫稍微修一点",
+    "ctx": [
+      "她：刚剪完头发"
+    ],
+    "reply": "修坏了就说是我的锅，我负责赔笑",
+    "angle": "顺势主导推进",
+    "tactic": "揽责宠溺",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D004-C",
+    "her": "完了，理发师又没听懂什么叫稍微修一点",
+    "ctx": [
+      "她：刚剪完头发"
+    ],
+    "reply": "这地方 连镜子都得先问你要什么发型",
+    "angle": "顺势主导推进",
+    "tactic": "荒诞共情",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D005-C",
+    "her": "楼下流浪橘猫今天居然主动蹭我裤脚，被拿捏了",
+    "reply": "别慌 它蹭你那是踩你的味道记号 你这招够狠",
+    "angle": "顺势主导推进",
+    "tactic": "曲解占便宜",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D005-A",
+    "her": "楼下流浪橘猫今天居然主动蹭我裤脚，被拿捏了",
+    "reply": "哈哈这猫有眼光 看来是你的磁场先吸它",
+    "angle": "抓词推拉",
+    "tactic": "侧面夸魅力",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D006-B",
+    "her": "准点溜了，走在路上感觉空气都是甜的",
+    "ctx": [
+      "我：今天不加班？"
+    ],
+    "reply": "空气甜 那应该踩点到音乐里了",
+    "angle": "高框架平视",
+    "tactic": "通感延伸",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D007-A",
+    "her": "刚买了一兜草莓，洗完尝了一颗酸到我灵魂出窍",
+    "reply": "酸到灵魂出窍 那得配瓶冰可乐镇一镇",
+    "angle": "抓词推拉",
+    "tactic": "画面补救",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D007-B",
+    "her": "刚买了一兜草莓，洗完尝了一颗酸到我灵魂出窍",
+    "reply": "下次我陪你挑甜的 酸的就归我当替罪羊",
+    "angle": "高框架平视",
+    "tactic": "宠溺分担",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D008-C",
+    "her": "跟闺蜜拍了一百张照片，能发朋友圈的就两张",
+    "reply": "那剩下的九十八张 我替你把朋友圈撑满",
+    "angle": "顺势主导推进",
+    "tactic": "夸张解构",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D008-A",
+    "her": "跟闺蜜拍了一百张照片，能发朋友圈的就两张",
+    "reply": "一百张里挑到能发的 只说明审美稳",
+    "angle": "抓词推拉",
+    "tactic": "侧面肯定",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D009-A",
+    "her": "看到一半被男主气笑了，这是什么离谱脑回路",
+    "ctx": [
+      "她：在看老电影"
+    ],
+    "reply": "那导演是不是拿我小时候的糗事当剧本了",
+    "angle": "抓词推拉",
+    "tactic": "自嘲式共情",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D009-B",
+    "her": "看到一半被男主气笑了，这是什么离谱脑回路",
+    "ctx": [
+      "她：在看老电影"
+    ],
+    "reply": "气笑能省多少纸巾钱 这成本算下来比哭还值",
+    "angle": "高框架平视",
+    "tactic": "荒诞逻辑解构",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D010-A",
+    "her": "早上出门太急，左右脚穿了不同颜色的袜子",
+    "reply": "这算不算穿搭行为艺术 我连鞋都懒得配色",
+    "angle": "抓词推拉",
+    "tactic": "自嘲降维",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D010-B",
+    "her": "早上出门太急，左右脚穿了不同颜色的袜子",
+    "reply": "下次直接穿成抽象派 省得你挑半天",
+    "angle": "高框架平视",
+    "tactic": "重构定义",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D012-A",
+    "her": "在家拼了一下午乐高，最后发现少了一块零件",
+    "ctx": [
+      "我：周末怎么过"
+    ],
+    "reply": "哈哈结局反转了 缺的那块像不像命运埋的彩蛋",
+    "angle": "抓词推拉",
+    "tactic": "重构叙事",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D013-B",
+    "her": "今天地铁上旁边大叔看短剧开最大音量，我都跟着入戏了",
+    "reply": "下次我坐你旁边，让你见识什么叫沉浸式噪音现场",
+    "angle": "高框架平视",
+    "tactic": "反向比烂幽默",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D013-C",
+    "her": "今天地铁上旁边大叔看短剧开最大音量，我都跟着入戏了",
+    "reply": "这剧情 够我写本都市情感实录 标题就叫《通勤惊魂》",
+    "angle": "顺势主导推进",
+    "tactic": "荒诞命名梗",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D014-A",
+    "her": "刚给自己煮了碗泡面，加了蛋和火腿，感觉像满汉全席",
+    "reply": "好家伙这配置我能半夜来串个门蹭口汤",
+    "angle": "抓词推拉",
+    "tactic": "夸张画面感",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D014-A",
+    "her": "刚给自己煮了碗泡面，加了蛋和火腿，感觉像满汉全席",
+    "reply": "这配置比外卖高级多了 我是不是该带瓶啤酒配",
+    "angle": "抓词推拉",
+    "tactic": "顺势邀约",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D015-A",
+    "her": "闺蜜拉着我报了节普拉提体验课，现在胳膊抬不起来",
+    "reply": "这课报得挺狠啊 今晚先别练了 下楼吃碗面压压惊",
+    "angle": "抓词推拉",
+    "tactic": "共情+投喂",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D017-B",
+    "her": "晚上风吹着挺舒服的，戴着耳机多走了两站地",
+    "reply": "耳机里放什么 我也好跟着听听",
+    "angle": "高框架平视",
+    "tactic": "共享感官",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D018-A",
+    "her": "我家那只狗今天把拖鞋叼到沙发上排成一排，不知道想干嘛",
+    "reply": "拖鞋排成阵？你家狗在办睡衣走秀",
+    "angle": "抓词推拉",
+    "tactic": "画面重构",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D018-C",
+    "her": "我家那只狗今天把拖鞋叼到沙发上排成一排，不知道想干嘛",
+    "reply": "下次让它排成二维码，我扫一下看能不能买同款",
+    "angle": "顺势主导推进",
+    "tactic": "荒诞延伸",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D019-B",
+    "her": "抢演唱会票手都抖了，结果一秒售罄",
+    "ctx": [
+      "我：刚才在干嘛"
+    ],
+    "reply": "秒没比中奖还刺激 下次留张门票请我一起等开场",
+    "angle": "高框架平视",
+    "tactic": "情绪转邀约",
+    "stage": "online",
+    "battleground": "DAILY_FLIRT",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D021-A",
+    "her": "明晚可能要陪加班改PPT，要不改天吧",
+    "ctx": [
+      "我：明晚去吃那家铜锅涮肉？"
+    ],
+    "reply": "改天啊 改完这稿儿请我吃顿好的补补",
+    "angle": "抓词推拉",
+    "tactic": "反客为主框架",
+    "stage": "close",
+    "battleground": "SOFT_EXCUSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D021-B",
+    "her": "明晚可能要陪加班改PPT，要不改天吧",
+    "ctx": [
+      "我：明晚去吃那家铜锅涮肉？"
+    ],
+    "reply": "改完先出来透口气 肉管够",
+    "angle": "高框架平视",
+    "tactic": "情绪价值锚定",
+    "stage": "close",
+    "battleground": "SOFT_EXCUSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D025-A",
+    "her": "周五不确定几点能走，别耽误你时间了",
+    "ctx": [
+      "我：周五下班顺路接你吃饭"
+    ],
+    "reply": "不耽误，正好顺路拐个弯",
+    "angle": "抓词推拉",
+    "tactic": "重构顺路逻辑",
+    "stage": "close",
+    "battleground": "SOFT_EXCUSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D025-C",
+    "her": "周五不确定几点能走，别耽误你时间了",
+    "ctx": [
+      "我：周五下班顺路接你吃饭"
+    ],
+    "reply": "行 那我先去别处 你定好再说",
+    "angle": "顺势主导推进",
+    "tactic": "高价值抽离",
+    "stage": "close",
+    "battleground": "SOFT_EXCUSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D026-A",
+    "her": "最近太阳太毒了，我怕晒黑先不去了吧",
+    "ctx": [
+      "我：周末去郊区露营吗"
+    ],
+    "reply": "那就先在江边吹晚风",
+    "angle": "抓词推拉",
+    "tactic": "场景置换降维",
+    "stage": "close",
+    "battleground": "SOFT_EXCUSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D026-B",
+    "her": "最近太阳太毒了，我怕晒黑先不去了吧",
+    "ctx": [
+      "我：周末去郊区露营吗"
+    ],
+    "reply": "懂了，那改约室内咖啡馆？",
+    "angle": "高框架平视",
+    "tactic": "顺势转场邀约",
+    "stage": "close",
+    "battleground": "SOFT_EXCUSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D027-A",
+    "her": "我最近看电影老犯困，怕坐里面睡着哈哈",
+    "ctx": [
+      "我：明晚去看那部新上映的片子？"
+    ],
+    "reply": "那我负责叫醒你",
+    "angle": "抓词推拉",
+    "tactic": "5字担当式幽默",
+    "stage": "close",
+    "battleground": "SOFT_EXCUSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D027-B",
+    "her": "我最近看电影老犯困，怕坐里面睡着哈哈",
+    "ctx": [
+      "我：明晚去看那部新上映的片子？"
+    ],
+    "reply": "电影里还有打斗场面 应该能救场",
+    "angle": "高框架平视",
+    "tactic": "具体画面解围",
+    "stage": "close",
+    "battleground": "SOFT_EXCUSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D032-A",
+    "her": "最近这周排得有点满，等下周看看吧",
+    "ctx": [
+      "我：这周找天一起吃饭呀"
+    ],
+    "reply": "行 那先留个名额",
+    "angle": "抓词推拉",
+    "tactic": "高位框架",
+    "stage": "close",
+    "battleground": "SOFT_EXCUSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D033-A",
+    "her": "刚连轴转三天，实在没精力去太吵的地方",
+    "ctx": [
+      "我：今晚一起去听Livehouse？"
+    ],
+    "reply": "懂了 那就去江边散散步看夜景",
+    "angle": "抓词推拉",
+    "tactic": "场景置换降压",
+    "stage": "close",
+    "battleground": "SOFT_EXCUSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D033-B",
+    "her": "刚连轴转三天，实在没精力去太吵的地方",
+    "ctx": [
+      "我：今晚一起去听Livehouse？"
+    ],
+    "reply": "那先歇着，我带杯热奶茶过去",
+    "angle": "高框架平视",
+    "tactic": "行动关怀闭环",
+    "stage": "close",
+    "battleground": "SOFT_EXCUSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D034-B",
+    "her": "我运动细胞基本为零，怕去了全程捡球",
+    "ctx": [
+      "我：周六一起去打羽毛球？"
+    ],
+    "reply": "那正好 我负责捡球 你负责赢",
+    "angle": "高框架平视",
+    "tactic": "角色重构",
+    "stage": "close",
+    "battleground": "SOFT_EXCUSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D034-B",
+    "her": "我运动细胞基本为零，怕去了全程捡球",
+    "ctx": [
+      "我：周六一起去打羽毛球？"
+    ],
+    "reply": "教练费我出 捡球算训练项目之一",
+    "angle": "高框架平视",
+    "tactic": "价值翻转",
+    "stage": "close",
+    "battleground": "SOFT_EXCUSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D037-C",
+    "her": "最近欠了一堆书单在家，打算宅两天补完",
+    "ctx": [
+      "我：周末一起去书店坐坐？"
+    ],
+    "reply": "那就先别动窝，等你翻到那页停不下来再喊我",
+    "angle": "顺势主导推进",
+    "tactic": "以退为进留钩",
+    "stage": "close",
+    "battleground": "SOFT_EXCUSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D037-A",
+    "her": "最近欠了一堆书单在家，打算宅两天补完",
+    "ctx": [
+      "我：周末一起去书店坐坐？"
+    ],
+    "reply": "那我先去探店，回来顺路给你投喂热咖啡",
+    "angle": "抓词推拉",
+    "tactic": "行动替代邀约",
+    "stage": "close",
+    "battleground": "SOFT_EXCUSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D040-B",
+    "her": "周末想一个人放空充会儿电，不太想社交",
+    "ctx": [
+      "我：这周末出来逛逛？"
+    ],
+    "reply": "一个人充电最香 我正好也去刷片",
+    "angle": "高框架平视",
+    "tactic": "镜像共情+去需求感",
+    "stage": "close",
+    "battleground": "SOFT_EXCUSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D040-A",
+    "her": "周末想一个人放空充会儿电，不太想社交",
+    "ctx": [
+      "我：这周末出来逛逛？"
+    ],
+    "reply": "懂了 那就各自充个电 回来再碰",
+    "angle": "抓词推拉",
+    "tactic": "平等框架+留白",
+    "stage": "close",
+    "battleground": "SOFT_EXCUSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D041-C",
+    "her": "嘴这么贫，平时没少拿这套哄小姑娘吧",
+    "ctx": [
+      "她：哈哈你说话真损",
+      "我：夸你呢，一般人我还懒得损"
+    ],
+    "reply": "小姑娘多了 就你这块料值得我费功夫",
+    "angle": "顺势主导推进",
+    "tactic": "傲娇筛选",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D042-B",
+    "her": "感觉你挺会提供情绪价值的，海王吧",
+    "reply": "被你发现了 下次给你打折版",
+    "angle": "高框架平视",
+    "tactic": "荒诞解构",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D043-A",
+    "her": "你这流程这么熟练，带过多少个女生去了",
+    "ctx": [
+      "我：周末带你去吃家隐藏小馆"
+    ],
+    "reply": "被你识破 算我输 那先改个路线",
+    "angle": "抓词推拉",
+    "tactic": "夸张认怂反杀",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D043-A",
+    "her": "你这流程这么熟练，带过多少个女生去了",
+    "ctx": [
+      "我：周末带你去吃家隐藏小馆"
+    ],
+    "reply": "这年头会安排的人太少了 你怕吃亏",
+    "angle": "抓词推拉",
+    "tactic": "框架反转",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D044-A",
+    "her": "你朋友圈看着挺丰富啊，身边不缺女生吧",
+    "reply": "朋友圈是橱窗 真人得私聊挑",
+    "angle": "抓词推拉",
+    "tactic": "重构框架反客为主",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D044-C",
+    "her": "你朋友圈看着挺丰富啊，身边不缺女生吧",
+    "reply": "你看我像凑合的类型吗",
+    "angle": "顺势主导推进",
+    "tactic": "反问破局高位筛选",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D045-A",
+    "her": "眼光不错，不过我可不吃彩虹屁这套",
+    "ctx": [
+      "我：你今天头像挺有氛围感"
+    ],
+    "reply": "那我这算踩雷还是精准打击",
+    "angle": "抓词推拉",
+    "tactic": "二选一推拉",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D045-C",
+    "her": "眼光不错，不过我可不吃彩虹屁这套",
+    "ctx": [
+      "我：你今天头像挺有氛围感"
+    ],
+    "reply": "放心，我擅长把彩虹屁讲成白开水",
+    "angle": "顺势主导推进",
+    "tactic": "降维解构",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D046-A",
+    "her": "咱们才聊几天你就约见面，进度拉太快了吧",
+    "reply": "这几天连喝杯水都省了 今天先喝杯咖啡",
+    "angle": "抓词推拉",
+    "tactic": "偷换概念降维",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D046-B",
+    "her": "咱们才聊几天你就约见面，进度拉太快了吧",
+    "reply": "怕你跑太慢 提前热个身 你负责点单我负责买单",
+    "angle": "高框架平视",
+    "tactic": "曲解框架反撩",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D047-A",
+    "her": "你平时也这么闲吗，老发这些",
+    "ctx": [
+      "我：刚才路过花店顺手拍了张"
+    ],
+    "reply": "刚好手机存满了 再不发就过期了",
+    "angle": "抓词推拉",
+    "tactic": "荒诞归因",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D047-B",
+    "her": "你平时也这么闲吗，老发这些",
+    "ctx": [
+      "我：刚才路过花店顺手拍了张"
+    ],
+    "reply": "周末无聊症晚期患者 专治各种没事找事",
+    "angle": "高框架平视",
+    "tactic": "自嘲标签",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D049-B",
+    "her": "你这人看着挺靠谱，就是不知道嘴里几句真几句假",
+    "reply": "真假掺着吃才香 今晚先给你免费验货",
+    "angle": "高框架平视",
+    "tactic": "感官隐喻+邀约",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D050-B",
+    "her": "该不会专门建了个备忘录记女生喜好吧",
+    "ctx": [
+      "她：你居然记得我爱喝乌龙",
+      "我：记性刚好够用"
+    ],
+    "reply": "备忘录只用来记怎么逗你笑 和今晚几点走",
+    "angle": "高框架平视",
+    "tactic": "重构定义+模糊邀约",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D052-A",
+    "her": "像你这么会聊的，聊天列表里排着队吧",
+    "reply": "你这一句把我从VIP席位挤到门口了 还收门票呢",
+    "angle": "抓词推拉",
+    "tactic": "夸张自嘲",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D053-A",
+    "her": "你是不是觉得自己挺幽默的",
+    "reply": "你刚夸我幽默 这算不算自证预言",
+    "angle": "抓词推拉",
+    "tactic": "曲解重构",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D053-B",
+    "her": "你是不是觉得自己挺幽默的",
+    "reply": "那我先撤一步 你观察三分钟再定论",
+    "angle": "高框架平视",
+    "tactic": "以退为进",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D054-C",
+    "her": "这话你今年跟几个人说过呀",
+    "ctx": [
+      "我：我觉得你挺有意思的"
+    ],
+    "reply": "问完这个 别人都沉默了",
+    "angle": "顺势主导推进",
+    "tactic": "侧写反杀",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D054-B",
+    "her": "这话你今年跟几个人说过呀",
+    "ctx": [
+      "我：我觉得你挺有意思的"
+    ],
+    "reply": "今天你算头一个 先看看表现再说",
+    "angle": "高框架平视",
+    "tactic": "框架反转",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D055-A",
+    "her": "你身高真的有180吗，照片看着不像啊",
+    "reply": "这身西装自带膨胀效果 脱了可能得穿拖鞋出门",
+    "angle": "抓词推拉",
+    "tactic": "自嘲解构+画面感",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D055-C",
+    "her": "你身高真的有180吗，照片看着不像啊",
+    "reply": "不信你量下 不过你问这个前 先夸句脸好看就行",
+    "angle": "顺势主导推进",
+    "tactic": "条件交换+反客为主",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D057-A",
+    "her": "你这么主动，我反而有点不敢信了",
+    "reply": "哈哈放心 我自己都先被自己吓过 慢慢来就行",
+    "angle": "抓词推拉",
+    "tactic": "自嘲降维卸压",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D057-C",
+    "her": "你这么主动，我反而有点不敢信了",
+    "reply": "我不卖保险 只管见面",
+    "angle": "顺势主导推进",
+    "tactic": "荒诞类比破局",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D058-A",
+    "her": "感觉你挺套路的，每句话都接得这么顺",
+    "reply": "哈哈被抓到了 其实我就是懒得编",
+    "angle": "抓词推拉",
+    "tactic": "自黑解构",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D058-B",
+    "her": "感觉你挺套路的，每句话都接得这么顺",
+    "reply": "套路是壳 看人下菜才是里子",
+    "angle": "高框架平视",
+    "tactic": "重构框架",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D059-C",
+    "her": "聊了半天还不知道你是认真想谈还是打发时间",
+    "reply": "这周末你有空吗 没有的话我先计划一个",
+    "angle": "顺势主导推进",
+    "tactic": "行动破局",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D060-B",
+    "her": "你就打算一直跟我线上耍嘴皮子呀",
+    "reply": "嘴皮子只是开胃菜 真正的菜得见面吃",
+    "angle": "高框架平视",
+    "tactic": "隐喻转场",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D060-C",
+    "her": "你就打算一直跟我线上耍嘴皮子呀",
+    "reply": "行 今晚九点楼下见 迟到算你违约",
+    "angle": "顺势主导推进",
+    "tactic": "霸道落地",
+    "stage": "online",
+    "battleground": "SHIT_TEST",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D063-B",
+    "her": "我平时出门基本只打专车，挤地铁受不了",
+    "reply": "那正好 下次换你坐专车 我负责拍照",
+    "angle": "高框架平视",
+    "tactic": "曲解角色",
+    "stage": "online",
+    "battleground": "VALUE_FLEX",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D064-C",
+    "her": "刚才去逛SKP，看中条项链三万多，好纠结买不买",
+    "reply": "买完回来请我喝杯奶茶算我的",
+    "angle": "顺势主导推进",
+    "tactic": "价值置换",
+    "stage": "online",
+    "battleground": "VALUE_FLEX",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D065-A",
+    "her": "追求我的男生里好几个自己开公司的，我都懒得回",
+    "reply": "懂了 你眼光直接省我筛选时间",
+    "angle": "抓词推拉",
+    "tactic": "高位框架重构",
+    "stage": "online",
+    "battleground": "VALUE_FLEX",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D065-C",
+    "her": "追求我的男生里好几个自己开公司的，我都懒得回",
+    "reply": "别当考官了，换个玩法",
+    "angle": "顺势主导推进",
+    "tactic": "打破测试框架",
+    "stage": "online",
+    "battleground": "VALUE_FLEX",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D066-C",
+    "her": "前任分手前还给我转了五万块说怕我委屈",
+    "reply": "下次见面得让你请杯奶茶 不然对不起这五万",
+    "angle": "顺势主导推进",
+    "tactic": "降维解构",
+    "stage": "online",
+    "battleground": "VALUE_FLEX",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D066-B",
+    "her": "前任分手前还给我转了五万块说怕我委屈",
+    "reply": "他这大方劲儿 我记小本上了",
+    "angle": "高框架平视",
+    "tactic": "戏谑接纳",
+    "stage": "online",
+    "battleground": "VALUE_FLEX",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D067-A",
+    "her": "我这人挺挑剔的，普通餐厅一般吃不惯",
+    "reply": "巧了 我也专挑贵的 不然对不起这挑嘴",
+    "angle": "抓词推拉",
+    "tactic": "同频共振+价值锚定",
+    "stage": "online",
+    "battleground": "VALUE_FLEX",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D067-B",
+    "her": "我这人挺挑剔的，普通餐厅一般吃不惯",
+    "reply": "正好最近开了家新店 我带你试试 就当帮我测试下眼光",
+    "angle": "高框架平视",
+    "tactic": "框架反转+赋予使命",
+    "stage": "online",
+    "battleground": "VALUE_FLEX",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D068-B",
+    "her": "闺蜜男朋友刚给她提了辆保时捷，真羡慕",
+    "reply": "那你下次带我一起去试驾 我负责踩刹车你负责装酷",
+    "angle": "高框架平视",
+    "tactic": "角色分工幽默",
+    "stage": "online",
+    "battleground": "VALUE_FLEX",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D069-A",
+    "her": "上次去三亚住的那家海景套房一晚六千，现在还想住",
+    "reply": "六千？我上次在岛上捡椰子免费",
+    "angle": "抓词推拉",
+    "tactic": "荒诞解构",
+    "stage": "online",
+    "battleground": "VALUE_FLEX",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D069-B",
+    "her": "上次去三亚住的那家海景套房一晚六千，现在还想住",
+    "reply": "那家是海，我家阳台能看见月亮",
+    "angle": "高框架平视",
+    "tactic": "降维浪漫",
+    "stage": "online",
+    "battleground": "VALUE_FLEX",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D071-C",
+    "her": "以前追我的人都是提前一周订好江景位接送的",
+    "reply": "先听你把故事说完 结束后带你去个让你尖叫的地方",
+    "angle": "顺势主导推进",
+    "tactic": "悬念钩子+主导权",
+    "stage": "online",
+    "battleground": "VALUE_FLEX",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D072-B",
+    "her": "这家私房菜没熟人根本订不到，人均快一千了",
+    "reply": "那正好 我认识老板 今晚带你去个更离谱的",
+    "angle": "高框架平视",
+    "tactic": "降维打击式邀约",
+    "stage": "online",
+    "battleground": "VALUE_FLEX",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D072-B",
+    "her": "这家私房菜没熟人根本订不到，人均快一千了",
+    "reply": "熟人多不是靠关系是靠敢点菜",
+    "angle": "高框架平视",
+    "tactic": "重构价值框架",
+    "stage": "online",
+    "battleground": "VALUE_FLEX",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D073-B",
+    "her": "我对另一半要求挺高的，年薪没百万基本不考虑",
+    "reply": "标准我记下了 但高门槛得配高运气",
+    "angle": "高框架平视",
+    "tactic": "曲解归因",
+    "stage": "online",
+    "battleground": "VALUE_FLEX",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D073-A",
+    "her": "我对另一半要求挺高的，年薪没百万基本不考虑",
+    "reply": "一百万？那我先去帮你搬个亿再谈",
+    "angle": "抓词推拉",
+    "tactic": "夸张荒诞",
+    "stage": "online",
+    "battleground": "VALUE_FLEX",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D074-A",
+    "her": "刚买完今年新款包包，钱包瘦了一圈哈哈",
+    "reply": "钱包瘦了脸还在 说明钱都用来养眼了",
+    "angle": "抓词推拉",
+    "tactic": "曲解赞美",
+    "stage": "online",
+    "battleground": "VALUE_FLEX",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D076-A",
+    "her": "我周末习惯去那家会员制SPA放松一下",
+    "reply": "会员制挺挑人 一般只给熟客留号",
+    "angle": "抓词推拉",
+    "tactic": "侧写身份",
+    "stage": "online",
+    "battleground": "VALUE_FLEX",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D077-A",
+    "her": "听说外滩新开了家顶楼酒吧，低消就得三千，好想去打卡",
+    "reply": "三千？我上次去厕所都扫码付款",
+    "angle": "抓词推拉",
+    "tactic": "荒诞解构",
+    "stage": "online",
+    "battleground": "VALUE_FLEX",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D078-B",
+    "her": "家里人一直催我找个门当户对条件好的",
+    "reply": "门当户对算盘打得响，不过先告诉我你算不算我的那个“对”",
+    "angle": "高框架平视",
+    "tactic": "曲解重构",
+    "stage": "online",
+    "battleground": "VALUE_FLEX",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D079-B",
+    "her": "朋友说我眼光太高了，一般男生我都看不上",
+    "reply": "巧了 我也觉得自己挺难搞的 正好能互相检验下",
+    "angle": "高框架平视",
+    "tactic": "同频共振+挑战框架",
+    "stage": "online",
+    "battleground": "VALUE_FLEX",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D079-A",
+    "her": "朋友说我眼光太高了，一般男生我都看不上",
+    "reply": "眼光高是好事 说明你够挑 我倒是想看看你能看上谁",
+    "angle": "抓词推拉",
+    "tactic": "反向筛选+高位好奇",
+    "stage": "online",
+    "battleground": "VALUE_FLEX",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D080-A",
+    "her": "要是有人能直接帮我清空购物车就好了哈哈",
+    "reply": "那我先帮你点一杯奶茶垫底",
+    "angle": "抓词推拉",
+    "tactic": "降维打击",
+    "stage": "online",
+    "battleground": "VALUE_FLEX",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D080-C",
+    "her": "要是有人能直接帮我清空购物车就好了哈哈",
+    "reply": "别急 先让我看看哪几样最让你上头",
+    "angle": "顺势主导推进",
+    "tactic": "好奇反抛",
+    "stage": "online",
+    "battleground": "VALUE_FLEX",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D082-C",
+    "her": "不行呀，我男朋友知道了会吃醋的",
+    "ctx": [
+      "她：今天加班气死了",
+      "我：出来吃顿宵夜消消气"
+    ],
+    "reply": "先吃口热乎的 吃饱了才有力气回家教他规矩",
+    "angle": "顺势主导推进",
+    "tactic": "反客为主",
+    "stage": "online",
+    "battleground": "PARTNER_MENTION",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D087-A",
+    "her": "你别老逗我了，我是有家室的人哈哈",
+    "reply": "家室挺稳的 但笑点得跟我同频才行",
+    "angle": "抓词推拉",
+    "tactic": "框架置换",
+    "stage": "online",
+    "battleground": "PARTNER_MENTION",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D092-C",
+    "her": "你跟我说话怎么总带点撩，不怕我对象看见啊",
+    "reply": "先撩你 你对象才更有安全感 这叫危机管理",
+    "angle": "顺势主导推进",
+    "tactic": "荒谬重构",
+    "stage": "online",
+    "battleground": "PARTNER_MENTION",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D093-B",
+    "her": "听着不错，改天拉我男朋友去",
+    "ctx": [
+      "我：刚看到家超适合拍照的咖啡馆"
+    ],
+    "reply": "也行 那先约你 下次再喊他",
+    "angle": "高框架平视",
+    "tactic": "曲解框架",
+    "stage": "online",
+    "battleground": "PARTNER_MENTION",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D094-C",
+    "her": "我有男朋友，不过他平时太忙了基本顾不上陪我",
+    "reply": "那正好 我这儿刚好缺个周末搭子",
+    "angle": "顺势主导推进",
+    "tactic": "曲解框架",
+    "stage": "online",
+    "battleground": "PARTNER_MENTION",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D094-B",
+    "her": "我有男朋友，不过他平时太忙了基本顾不上陪我",
+    "reply": "忙是借口 说明你俩都懒得经营",
+    "angle": "高框架平视",
+    "tactic": "冷读破局",
+    "stage": "online",
+    "battleground": "PARTNER_MENTION",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D097-C",
+    "her": "我男朋友要是有你一半会说话就好了",
+    "reply": "这夸法省事了 以后换你夸我 我负责带你吃宵夜",
+    "angle": "顺势主导推进",
+    "tactic": "曲解置换",
+    "stage": "online",
+    "battleground": "PARTNER_MENTION",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D098-A",
+    "her": "刚删了几个乱撩的男生，不过跟你聊天还挺轻松的",
+    "reply": "那正好 我负责让你想删都删不完",
+    "angle": "抓词推拉",
+    "tactic": "曲解挑衅",
+    "stage": "online",
+    "battleground": "PARTNER_MENTION",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D098-B",
+    "her": "刚删了几个乱撩的男生，不过跟你聊天还挺轻松的",
+    "reply": "轻松是基础 刺激才是我的活",
+    "angle": "高框架平视",
+    "tactic": "价值锚定",
+    "stage": "online",
+    "battleground": "PARTNER_MENTION",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D101-A",
+    "her": "去你那儿不太好吧，孤男寡女的哈哈",
+    "ctx": [
+      "我：外面风太大了，要不回我那喝杯热的？"
+    ],
+    "reply": "哈哈放心，我这儿连WiFi密码都写脸上了",
+    "angle": "抓词推拉",
+    "tactic": "荒诞自嘲破冰",
+    "stage": "td",
+    "battleground": "PRIVATE_ASD",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D101-B",
+    "her": "去你那儿不太好吧，孤男寡女的哈哈",
+    "ctx": [
+      "我：外面风太大了，要不回我那喝杯热的？"
+    ],
+    "reply": "那行 楼下那家便利店也出热咖啡 你选吧",
+    "angle": "高框架平视",
+    "tactic": "退阶给台阶",
+    "stage": "td",
+    "battleground": "PRIVATE_ASD",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D102-B",
+    "her": "你该不会是借着看电影哄我回家吧哈哈",
+    "ctx": [
+      "我：这片子影院下映了，我家投影效果挺好"
+    ],
+    "reply": "借是借了 但借的是我家沙发和零食",
+    "angle": "高框架平视",
+    "tactic": "偷换概念",
+    "stage": "td",
+    "battleground": "PRIVATE_ASD",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D105-B",
+    "her": "别了吧，咱俩发展太快我有点没准备好",
+    "ctx": [
+      "她：喝完这杯有点晕乎乎的",
+      "我：旁边酒店挺近的，先上去歇会儿？"
+    ],
+    "reply": "慢一点正好，我也没想一上来就赶进度",
+    "angle": "高框架平视",
+    "tactic": "共情降压",
+    "stage": "td",
+    "battleground": "PRIVATE_ASD",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D106-C",
+    "her": "你这邀请听着不太单纯啊哈哈",
+    "ctx": [
+      "我：今晚来我这边我下厨给你做夜宵"
+    ],
+    "reply": "单纯？你这种反应看来我得加辣",
+    "angle": "顺势主导推进",
+    "tactic": "曲解反撩",
+    "stage": "td",
+    "battleground": "PRIVATE_ASD",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D106-B",
+    "her": "你这邀请听着不太单纯啊哈哈",
+    "ctx": [
+      "我：今晚来我这边我下厨给你做夜宵"
+    ],
+    "reply": "那你先当评委 菜好了再打分",
+    "angle": "高框架平视",
+    "tactic": "角色赋予",
+    "stage": "td",
+    "battleground": "PRIVATE_ASD",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D107-C",
+    "her": "不太合适吧，传出去多不好听",
+    "ctx": [
+      "我：地铁快停运了，今晚先住我那客房？"
+    ],
+    "reply": "就当临时落脚 明天清早六点叫你起床",
+    "angle": "顺势主导推进",
+    "tactic": "去性化+具体承诺",
+    "stage": "td",
+    "battleground": "PRIVATE_ASD",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D107-B",
+    "her": "不太合适吧，传出去多不好听",
+    "ctx": [
+      "我：地铁快停运了，今晚先住我那客房？"
+    ],
+    "reply": "放心 客房门锁密码 你带杯喝的上来就行",
+    "angle": "高框架平视",
+    "tactic": "边界感+轻指令",
+    "stage": "td",
+    "battleground": "PRIVATE_ASD",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D108-A",
+    "her": "大晚上的去男生家里，感觉怪不好意思的",
+    "ctx": [
+      "我：顺路带你看看我新搭的露台"
+    ],
+    "reply": "你穿外套 我在客厅等你 连门都不开",
+    "angle": "抓词推拉",
+    "tactic": "荒诞反差消解",
+    "stage": "td",
+    "battleground": "PRIVATE_ASD",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D108-B",
+    "her": "大晚上的去男生家里，感觉怪不好意思的",
+    "ctx": [
+      "我：顺路带你看看我新搭的露台"
+    ],
+    "reply": "楼下奶茶店坐会儿也行 看你方便",
+    "angle": "高框架平视",
+    "tactic": "降级安全区",
+    "stage": "td",
+    "battleground": "PRIVATE_ASD",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D109-A",
+    "her": "真的只待十分钟呀？我怎么不太信呢",
+    "ctx": [
+      "我：你手这么冰，进屋暖和十分钟再走"
+    ],
+    "reply": "十分钟是热身，正片才刚开始",
+    "angle": "抓词推拉",
+    "tactic": "曲解重构",
+    "stage": "td",
+    "battleground": "PRIVATE_ASD",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D109-C",
+    "her": "真的只待十分钟呀？我怎么不太信呢",
+    "ctx": [
+      "我：你手这么冰，进屋暖和十分钟再走"
+    ],
+    "reply": "不信也行，等会儿你就知道温度差多少了",
+    "angle": "顺势主导推进",
+    "tactic": "感官留白",
+    "stage": "td",
+    "battleground": "PRIVATE_ASD",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D110-B",
+    "her": "太安静了我怕气氛突然变尴尬哈哈",
+    "ctx": [
+      "我：附近有家私密清吧，换个安静地儿继续聊？"
+    ],
+    "reply": "那就选那家，人多点正好当背景音",
+    "angle": "高框架平视",
+    "tactic": "重构定义",
+    "stage": "td",
+    "battleground": "PRIVATE_ASD",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D110-A",
+    "her": "太安静了我怕气氛突然变尴尬哈哈",
+    "ctx": [
+      "我：附近有家私密清吧，换个安静地儿继续聊？"
+    ],
+    "reply": "正好相反 音乐响着更放松",
+    "angle": "抓词推拉",
+    "tactic": "感官对冲",
+    "stage": "td",
+    "battleground": "PRIVATE_ASD",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D111-C",
+    "her": "第一次见就去你家，你会不会觉得我很随便呀",
+    "ctx": [
+      "我：吃完饭来我家听黑胶吧"
+    ],
+    "reply": "那先坐一会儿，喝杯咖啡再说",
+    "angle": "顺势主导推进",
+    "tactic": "降维缓冲",
+    "stage": "td",
+    "battleground": "PRIVATE_ASD",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D111-B",
+    "her": "第一次见就去你家，你会不会觉得我很随便呀",
+    "ctx": [
+      "我：吃完饭来我家听黑胶吧"
+    ],
+    "reply": "我家音响是进口的 专门挑时间给你放的",
+    "angle": "高框架平视",
+    "tactic": "价值锚定",
+    "stage": "td",
+    "battleground": "PRIVATE_ASD",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D112-A",
+    "her": "去家里还是算了，楼下坐会儿就行",
+    "ctx": [
+      "我：今天逛累了吧，去我那躺会儿歇歇脚"
+    ],
+    "reply": "楼下坐也好，换鞋进来也成 随便你挑个舒服的姿势",
+    "angle": "抓词推拉",
+    "tactic": "以退为进给选择权",
+    "stage": "td",
+    "battleground": "PRIVATE_ASD",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D112-C",
+    "her": "去家里还是算了，楼下坐会儿就行",
+    "ctx": [
+      "我：今天逛累了吧，去我那躺会儿歇歇脚"
+    ],
+    "reply": "不用赶时间 楼下吹吹风也舒服",
+    "angle": "顺势主导推进",
+    "tactic": "去目的性松弛感",
+    "stage": "td",
+    "battleground": "PRIVATE_ASD",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D114-A",
+    "her": "哎等等，你家里乱不乱啊，其实我有点社恐紧张",
+    "ctx": [
+      "她：吃完饭来我家坐会儿？",
+      "我：走呀"
+    ],
+    "reply": "放心 我这儿就是沙发加泡面 乱得可爱",
+    "angle": "抓词推拉",
+    "tactic": "具体意象降维",
+    "stage": "td",
+    "battleground": "PRIVATE_ASD",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D114-B",
+    "her": "哎等等，你家里乱不乱啊，其实我有点社恐紧张",
+    "ctx": [
+      "她：吃完饭来我家坐会儿？",
+      "我：走呀"
+    ],
+    "reply": "提前给你倒杯冰水，先歇五分钟，不着急",
+    "angle": "高框架平视",
+    "tactic": "行动安抚节奏",
+    "stage": "td",
+    "battleground": "PRIVATE_ASD",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D115-A",
+    "her": "咱俩还没到能半夜去你家的关系吧哈哈",
+    "ctx": [
+      "我：我车停地下了，带你兜完风回我那看球？"
+    ],
+    "reply": "哈哈 这算踩线吗 我负责开车和买啤酒",
+    "angle": "抓词推拉",
+    "tactic": "曲解降维",
+    "stage": "td",
+    "battleground": "PRIVATE_ASD",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D115-A",
+    "her": "咱俩还没到能半夜去你家的关系吧哈哈",
+    "ctx": [
+      "我：我车停地下了，带你兜完风回我那看球？"
+    ],
+    "reply": "那今晚先别回家，楼下老地方聊会儿",
+    "angle": "抓词推拉",
+    "tactic": "场景降级",
+    "stage": "td",
+    "battleground": "PRIVATE_ASD",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D117-A",
+    "her": "大晚上拼图？你这借口找得也太敷衍了吧哈哈",
+    "ctx": [
+      "我：来我这边一起拼那个千片拼图？"
+    ],
+    "reply": "哈哈这借口比千层饼还薄 不过今晚月色好",
+    "angle": "抓词推拉",
+    "tactic": "自嘲转场",
+    "stage": "td",
+    "battleground": "PRIVATE_ASD",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D118-A",
+    "her": "两个人在家喝酒，感觉很危险呀哈哈",
+    "ctx": [
+      "我：刚买了好喝的起泡酒，今晚过来尝尝？"
+    ],
+    "reply": "那得看谁先喝醉 我先定个规矩",
+    "angle": "抓词推拉",
+    "tactic": "反客为主框架",
+    "stage": "td",
+    "battleground": "PRIVATE_ASD",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D118-B",
+    "her": "两个人在家喝酒，感觉很危险呀哈哈",
+    "ctx": [
+      "我：刚买了好喝的起泡酒，今晚过来尝尝？"
+    ],
+    "reply": "危险的是你 不是我 放心",
+    "angle": "高框架平视",
+    "tactic": "自信反转推拉",
+    "stage": "td",
+    "battleground": "PRIVATE_ASD",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D119-B",
+    "her": "还是打车回我自己家吧，今天真的有点累了",
+    "ctx": [
+      "我：电影散场好晚了，回我那近一点"
+    ],
+    "reply": "那行 你路上注意安全 到家了吱一声",
+    "angle": "高框架平视",
+    "tactic": "体面后撤+低压关怀",
+    "stage": "td",
+    "battleground": "PRIVATE_ASD",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D122-A",
+    "her": "朋友圈那个穿白裙子的女生谁呀，笑得挺灿烂嘛",
+    "ctx": [
+      "她：刚刷到你朋友圈"
+    ],
+    "reply": "那是当年跟闺蜜去海边拍的",
+    "angle": "抓词推拉",
+    "tactic": "事实澄清+场景化",
+    "stage": "connect",
+    "battleground": "PLAYFUL_BLAME",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D122-B",
+    "her": "朋友圈那个穿白裙子的女生谁呀，笑得挺灿烂嘛",
+    "ctx": [
+      "她：刚刷到你朋友圈"
+    ],
+    "reply": "笑那么甜 你羡慕啥",
+    "angle": "高框架平视",
+    "tactic": "曲解意图+反撩",
+    "stage": "connect",
+    "battleground": "PLAYFUL_BLAME",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D123-A",
+    "her": "消息隔了四个小时才回，你是坐火箭出差去了吗",
+    "reply": "是 火箭发射延迟了 就怪你",
+    "angle": "抓词推拉",
+    "tactic": "顺杆爬+反甩锅",
+    "stage": "connect",
+    "battleground": "PLAYFUL_BLAME",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D123-A",
+    "her": "消息隔了四个小时才回，你是坐火箭出差去了吗",
+    "reply": "被地铁耽误了 四小时 刚好攒够你的耐心值",
+    "angle": "抓词推拉",
+    "tactic": "合理化+情绪价值",
+    "stage": "connect",
+    "battleground": "PLAYFUL_BLAME",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D126-B",
+    "her": "哦，看来睡得挺香，连句晚安都省了",
+    "ctx": [
+      "我：昨晚太困直接睡着了"
+    ],
+    "reply": "下次提前预约 不然你该来梦里叫醒我了",
+    "angle": "高框架平视",
+    "tactic": "反客为主邀约",
+    "stage": "connect",
+    "battleground": "PLAYFUL_BLAME",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D126-A",
+    "her": "哦，看来睡得挺香，连句晚安都省了",
+    "ctx": [
+      "我：昨晚太困直接睡着了"
+    ],
+    "reply": "是啊 省掉一句还显得我们挺默契",
+    "angle": "抓词推拉",
+    "tactic": "曲解重构框架",
+    "stage": "connect",
+    "battleground": "PLAYFUL_BLAME",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D127-B",
+    "her": "你今天是不是又跟别的女生聊得火热，都顾不上我了",
+    "reply": "你这醋劲儿上来了 我还得给你倒杯白开水",
+    "angle": "高框架平视",
+    "tactic": "曲解调侃",
+    "stage": "connect",
+    "battleground": "PLAYFUL_BLAME",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D127-A",
+    "her": "你今天是不是又跟别的女生聊得火热，都顾不上我了",
+    "reply": "有你在身边，哪还顾得上别人",
+    "angle": "抓词推拉",
+    "tactic": "反向归因",
+    "stage": "connect",
+    "battleground": "PLAYFUL_BLAME",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D129-A",
+    "her": "哼，昨天说好给我发那首歌，结果压根忘了",
+    "reply": "歌在路上了 正给你开专车",
+    "angle": "抓词推拉",
+    "tactic": "画面化补偿",
+    "stage": "connect",
+    "battleground": "PLAYFUL_BLAME",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D129-C",
+    "her": "哼，昨天说好给我发那首歌，结果压根忘了",
+    "reply": "今晚把歌单补上，再挑杯好喝的赔罪",
+    "angle": "顺势主导推进",
+    "tactic": "行动+升级",
+    "stage": "connect",
+    "battleground": "PLAYFUL_BLAME",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D130-A",
+    "her": "没事呀，你玩开心就好，我一个人也能逛",
+    "ctx": [
+      "我：这周末公司团建去不了了"
+    ],
+    "reply": "那正好 我这周新发现个小众展 要不要一起去看",
+    "angle": "抓词推拉",
+    "tactic": "即时补偿邀约",
+    "stage": "connect",
+    "battleground": "PLAYFUL_BLAME",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D131-B",
+    "her": "你回消息的速度越来越佛系了哈",
+    "reply": "被你盯上 我还能像以前那样狂吗",
+    "angle": "高框架平视",
+    "tactic": "夸张示弱接梗",
+    "stage": "connect",
+    "battleground": "PLAYFUL_BLAME",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D131-B",
+    "her": "你回消息的速度越来越佛系了哈",
+    "reply": "佛系是省流量，不是省电",
+    "angle": "高框架平视",
+    "tactic": "荒诞逻辑解构",
+    "stage": "connect",
+    "battleground": "PLAYFUL_BLAME",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D132-B",
+    "her": "肯定有漂亮小姐姐吧，难怪没看手机",
+    "ctx": [
+      "我：刚才和几个朋友聚餐"
+    ],
+    "reply": "有啊 但全在抢着付单",
+    "angle": "高框架平视",
+    "tactic": "荒诞消解",
+    "stage": "connect",
+    "battleground": "PLAYFUL_BLAME",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D132-A",
+    "her": "肯定有漂亮小姐姐吧，难怪没看手机",
+    "ctx": [
+      "我：刚才和几个朋友聚餐"
+    ],
+    "reply": "哪有 就一个美女陪酒 我负责买单你负责笑",
+    "angle": "抓词推拉",
+    "tactic": "角色扮演",
+    "stage": "connect",
+    "battleground": "PLAYFUL_BLAME",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D134-A",
+    "her": "每次都刚看到，你手机是摆设吗",
+    "ctx": [
+      "我：不好意思刚看到"
+    ],
+    "reply": "手机是摆设 人是活的 你刚才是不是也在忙",
+    "angle": "抓词推拉",
+    "tactic": "反客为主",
+    "stage": "connect",
+    "battleground": "PLAYFUL_BLAME",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D134-C",
+    "her": "每次都刚看到，你手机是摆设吗",
+    "ctx": [
+      "我：不好意思刚看到"
+    ],
+    "reply": "现在算不算迟到 罚你请杯奶茶还是先解释一下",
+    "angle": "顺势主导推进",
+    "tactic": "曲解惩罚",
+    "stage": "connect",
+    "battleground": "PLAYFUL_BLAME",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D135-B",
+    "her": "行吧，你永远都是大忙人，我就不凑热闹了",
+    "reply": "现在凑热闹我陪你 凑个冷场我也认了",
+    "angle": "高框架平视",
+    "tactic": "降维接纳",
+    "stage": "connect",
+    "battleground": "PLAYFUL_BLAME",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D136-A",
+    "her": "就一句挺好看的？连我剪短了都没看出来",
+    "ctx": [
+      "她：我今天换了个新发型",
+      "我：挺好看的"
+    ],
+    "reply": "眼神直勾勾盯着看 现在才敢承认",
+    "angle": "抓词推拉",
+    "tactic": "夸张认怂",
+    "stage": "connect",
+    "battleground": "PLAYFUL_BLAME",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D136-C",
+    "her": "就一句挺好看的？连我剪短了都没看出来",
+    "ctx": [
+      "她：我今天换了个新发型",
+      "我：挺好看的"
+    ],
+    "reply": "下次见面直接上手转一圈 让你自己照镜子",
+    "angle": "顺势主导推进",
+    "tactic": "画面邀约",
+    "stage": "connect",
+    "battleground": "PLAYFUL_BLAME",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D137-A",
+    "her": "昨晚十一点就说去洗澡，洗到现在才出来啊",
+    "reply": "难怪家里亮到十点还开着灯 原来是有人舍不得关",
+    "angle": "抓词推拉",
+    "tactic": "画面侧写调侃",
+    "stage": "connect",
+    "battleground": "PLAYFUL_BLAME",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D137-C",
+    "her": "昨晚十一点就说去洗澡，洗到现在才出来啊",
+    "reply": "放心 我这儿没开罚单 只开了杯冰可乐等你",
+    "angle": "顺势主导推进",
+    "tactic": "情绪价值置换",
+    "stage": "connect",
+    "battleground": "PLAYFUL_BLAME",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D138-B",
+    "her": "每次都说忙完这阵，画的大饼我都吃撑了",
+    "ctx": [
+      "我：等我忙完这阵再约"
+    ],
+    "reply": "这周周三晚上八点 我提前半小时给你发定位",
+    "angle": "高框架平视",
+    "tactic": "具体行动+前置服务",
+    "stage": "connect",
+    "battleground": "PLAYFUL_BLAME",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D138-B",
+    "her": "每次都说忙完这阵，画的大饼我都吃撑了",
+    "ctx": [
+      "我：等我忙完这阵再约"
+    ],
+    "reply": "行那我先把时间锁死 下周三晚上七点 过时作废",
+    "angle": "高框架平视",
+    "tactic": "强势锁定+稀缺感",
+    "stage": "connect",
+    "battleground": "PLAYFUL_BLAME",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D139-A",
+    "her": "你朋友圈给别人评论挺勤快，就是不回我微信",
+    "reply": "那是她们赶场 我就挑能接梗的留",
+    "angle": "抓词推拉",
+    "tactic": "降维打击",
+    "stage": "connect",
+    "battleground": "PLAYFUL_BLAME",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D142-A",
+    "her": "嗯嗯",
+    "ctx": [
+      "我：今天天气突然降温了，你多穿点"
+    ],
+    "reply": "嗯嗯 这俩字听着像空调出风口",
+    "angle": "抓词推拉",
+    "tactic": "通感幽默解构",
+    "stage": "recover",
+    "battleground": "COLD_DRY",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D142-B",
+    "her": "嗯嗯",
+    "ctx": [
+      "我：今天天气突然降温了，你多穿点"
+    ],
+    "reply": "行 那我远程给你裹个虚拟羽绒服",
+    "angle": "高框架平视",
+    "tactic": "画面感行动",
+    "stage": "recover",
+    "battleground": "COLD_DRY",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D143-A",
+    "her": "不知道",
+    "ctx": [
+      "我：你猜我刚才在地铁口碰到谁了"
+    ],
+    "reply": "隔壁桌那个穿白衬衫的 笑得像偷到糖的小孩",
+    "angle": "抓词推拉",
+    "tactic": "画面具象化",
+    "stage": "recover",
+    "battleground": "COLD_DRY",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D143-C",
+    "her": "不知道",
+    "ctx": [
+      "我：你猜我刚才在地铁口碰到谁了"
+    ],
+    "reply": "逗你呢 其实是我自己在那边转圈",
+    "angle": "顺势主导推进",
+    "tactic": "自嘲反转",
+    "stage": "recover",
+    "battleground": "COLD_DRY",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D146-C",
+    "her": "没干嘛",
+    "ctx": [
+      "我：在干嘛呢"
+    ],
+    "reply": "那我替你做主了 下楼买杯冰可乐",
+    "angle": "顺势主导推进",
+    "tactic": "具体指令破局",
+    "stage": "recover",
+    "battleground": "COLD_DRY",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D146-B",
+    "her": "没干嘛",
+    "ctx": [
+      "我：在干嘛呢"
+    ],
+    "reply": "那刚好 我这空着正缺个搭子",
+    "angle": "高框架平视",
+    "tactic": "顺水推舟邀约",
+    "stage": "recover",
+    "battleground": "COLD_DRY",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D155-A",
+    "her": "早",
+    "ctx": [
+      "我：早安，今天也要元气满满哦"
+    ],
+    "reply": "嗯 比昨天晚了两分钟",
+    "angle": "抓词推拉",
+    "tactic": "细节掌控",
+    "stage": "recover",
+    "battleground": "COLD_DRY",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D157-A",
+    "her": "好看",
+    "ctx": [
+      "我：刚拍了张晚霞给你看"
+    ],
+    "reply": "算你识货 今晚月亮也配合",
+    "angle": "抓词推拉",
+    "tactic": "傲娇曲解+延伸",
+    "stage": "recover",
+    "battleground": "COLD_DRY",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D157-B",
+    "her": "好看",
+    "ctx": [
+      "我：刚拍了张晚霞给你看"
+    ],
+    "reply": "光里藏了点小心思 留给你了",
+    "angle": "高框架平视",
+    "tactic": "暧昧留白",
+    "stage": "recover",
+    "battleground": "COLD_DRY",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D158-B",
+    "her": "还没",
+    "ctx": [
+      "我：那部电影你最后看了没"
+    ],
+    "reply": "没看 那我得省着点讲",
+    "angle": "高框架平视",
+    "tactic": "悬念钩子",
+    "stage": "recover",
+    "battleground": "COLD_DRY",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D160-C",
+    "her": "看情况吧",
+    "ctx": [
+      "我：后天有空不"
+    ],
+    "reply": "行 明晚我这儿空着 你方便就敲个时间",
+    "angle": "顺势主导推进",
+    "tactic": "高价值留白",
+    "stage": "recover",
+    "battleground": "COLD_DRY",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D161-A",
+    "her": "我周六下午没什么安排，刚好想出门透透气",
+    "reply": "那正好 六点半楼下见 我带杯冰美式",
+    "angle": "抓词推拉",
+    "tactic": "细节闭环主导",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D161-B",
+    "her": "我周六下午没什么安排，刚好想出门透透气",
+    "reply": "你那儿楼下有家小馆子不错，走起",
+    "angle": "高框架平视",
+    "tactic": "场景直接锚定",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D162-B",
+    "her": "对呀，我这周五晚上刚好有空",
+    "ctx": [
+      "我：上次提那家潮汕牛肉火锅一直没吃上"
+    ],
+    "reply": "那就定周五晚 我过去找你 省得你跑一趟",
+    "angle": "高框架平视",
+    "tactic": "行动主导+体贴",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D162-C",
+    "her": "对呀，我这周五晚上刚好有空",
+    "ctx": [
+      "我：上次提那家潮汕牛肉火锅一直没吃上"
+    ],
+    "reply": "太好了 那我订桌 六点过去等你",
+    "angle": "顺势主导推进",
+    "tactic": "闭环指令+期待",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D163-B",
+    "her": "明天晚上你有空吗，想请你吃顿饭感谢上次帮忙",
+    "reply": "谢啦 这顿我请算你欠我一杯",
+    "angle": "高框架平视",
+    "tactic": "反客为主推拉",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D164-B",
+    "her": "你周日下午有空一起去喝吗",
+    "ctx": [
+      "她：好想喝那家手打柠檬茶"
+    ],
+    "reply": "那家店不错，下午三点见",
+    "angle": "高框架平视",
+    "tactic": "直接定锚",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D165-A",
+    "her": "我下周三调休一天，终于不用上班了",
+    "reply": "那晚我这边也清闲 要不要提前占个位置",
+    "angle": "抓词推拉",
+    "tactic": "模糊邀约+主导权",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D165-C",
+    "her": "我下周三调休一天，终于不用上班了",
+    "reply": "周三我刚好空档 咱俩可以安排个小活动",
+    "angle": "顺势主导推进",
+    "tactic": "镜像同步+具体化",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D166-A",
+    "her": "那我周六刚好可以去看看",
+    "ctx": [
+      "我：那家展这周末就结束了"
+    ],
+    "reply": "那正好，我周六下午三点在美术馆门口见",
+    "angle": "抓词推拉",
+    "tactic": "零问句直接定",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D167-B",
+    "her": "今晚下班早，突然好想吃烤串喝啤酒",
+    "reply": "今晚就冲 我订个位先 你带胃来就行",
+    "angle": "高框架平视",
+    "tactic": "行动指令+减负",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D167-B",
+    "her": "今晚下班早，突然好想吃烤串喝啤酒",
+    "reply": "走起 我带你去 别带脑子 只管张嘴就行",
+    "angle": "高框架平视",
+    "tactic": "霸道宠溺",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D168-B",
+    "her": "我明晚七点后就没事啦",
+    "ctx": [
+      "我：等你有空带你去兜风"
+    ],
+    "reply": "那七点半我到你楼下 直接走起",
+    "angle": "高框架平视",
+    "tactic": "指令性闭环",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D168-C",
+    "her": "我明晚七点后就没事啦",
+    "ctx": [
+      "我：等你有空带你去兜风"
+    ],
+    "reply": "行 我把车热一下 见你后直奔江边",
+    "angle": "顺势主导推进",
+    "tactic": "画面感植入",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D170-B",
+    "her": "排片好像只剩这两天了，今晚八点有一场",
+    "ctx": [
+      "我：你上次说想看那部悬疑片"
+    ],
+    "reply": "那就定今晚八 我把位置订了",
+    "angle": "高框架平视",
+    "tactic": "行动闭环",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D171-C",
+    "her": "刚搬到你公司附近这边，以后出门方便多了",
+    "reply": "今晚路过那家烧烤，要不要一起试试新摊",
+    "angle": "顺势主导推进",
+    "tactic": "具体场景+低压邀约",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D171-B",
+    "her": "刚搬到你公司附近这边，以后出门方便多了",
+    "reply": "巧 那我正好顺路带路 顺便看看你",
+    "angle": "高框架平视",
+    "tactic": "借势顺路+模糊意图",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D172-B",
+    "her": "好呀，具体几点呢",
+    "ctx": [
+      "我：周末老地方见？"
+    ],
+    "reply": "六点半 正好赶上开场音乐",
+    "angle": "高框架平视",
+    "tactic": "场景化锚点",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D172-A",
+    "her": "好呀，具体几点呢",
+    "ctx": [
+      "我：周末老地方见？"
+    ],
+    "reply": "七点，那家新开的日料不错",
+    "angle": "抓词推拉",
+    "tactic": "价值前置",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D173-B",
+    "her": "我周四晚在国贸这边见完客户就结束了",
+    "reply": "我在东三环那边，离国贸很近，要不要顺道碰一杯？",
+    "angle": "高框架平视",
+    "tactic": "地理锚定+低压邀约",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D173-C",
+    "her": "我周四晚在国贸这边见完客户就结束了",
+    "reply": "那你先忙，我待会儿过去找你，我们喝杯东西",
+    "angle": "顺势主导推进",
+    "tactic": "行动主导+模糊边界",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D174-A",
+    "her": "那我周末来尝尝看是不是吹牛",
+    "ctx": [
+      "她：你手冲咖啡真的好喝吗",
+      "我：比楼下连锁强点"
+    ],
+    "reply": "好 那就周六下午三点 我店里见",
+    "angle": "抓词推拉",
+    "tactic": "直接敲定时间",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D174-B",
+    "her": "那我周末来尝尝看是不是吹牛",
+    "ctx": [
+      "她：你手冲咖啡真的好喝吗",
+      "我：比楼下连锁强点"
+    ],
+    "reply": "可以啊 先别点单 我亲自给你做一杯",
+    "angle": "高框架平视",
+    "tactic": "制造专属特权",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D175-A",
+    "her": "明天天气预报说放晴了，感觉适合去公园晒太阳",
+    "reply": "那正好 明天下午三点在江边见 阳光刚好",
+    "angle": "抓词推拉",
+    "tactic": "直接指令+场景锚定",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D175-B",
+    "her": "明天天气预报说放晴了，感觉适合去公园晒太阳",
+    "reply": "阳光正好 带你去江边看日落",
+    "angle": "高框架平视",
+    "tactic": "浪漫意象+主导行动",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D176-B",
+    "her": "听着不错呀，我也好久没听现场了",
+    "ctx": [
+      "我：那家爵士酒吧我这周五想去坐坐"
+    ],
+    "reply": "周五晚我刚好空着 一起去听歌？",
+    "angle": "高框架平视",
+    "tactic": "顺水推舟邀约",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D177-B",
+    "her": "下班路过你那一片，刚好堵车不想动",
+    "reply": "那正好省得再打车，直接过来我家楼下喝杯热的",
+    "angle": "高框架平视",
+    "tactic": "利益置换+低压指令",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D177-A",
+    "her": "下班路过你那一片，刚好堵车不想动",
+    "reply": "巧了我也在附近，先别堵着车坐我这儿歇会儿",
+    "angle": "抓词推拉",
+    "tactic": "共情安抚+就近邀约",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D180-A",
+    "her": "嗯嗯，那我提前点出门",
+    "ctx": [
+      "我：周六三点老地方咖啡见"
+    ],
+    "reply": "好 我这边正好三点到",
+    "angle": "抓词推拉",
+    "tactic": "镜像同步",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D180-B",
+    "her": "嗯嗯，那我提前点出门",
+    "ctx": [
+      "我：周六三点老地方咖啡见"
+    ],
+    "reply": "那我先去踩个点 你慢点走",
+    "angle": "高框架平视",
+    "tactic": "行动兜底",
+    "stage": "close",
+    "battleground": "DATE_CLOSE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D181-C",
+    "her": "连续加班两周的方案今天被老板一句话全否了，突然很想哭",
+    "reply": "想哭就哭出来 我陪你等情绪缓过去",
+    "angle": "顺势主导推进",
+    "tactic": "接纳陪伴",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D181-A",
+    "her": "连续加班两周的方案今天被老板一句话全否了，突然很想哭",
+    "reply": "方案被全否确实憋屈 先别憋着",
+    "angle": "抓词推拉",
+    "tactic": "共情命名",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D182-B",
+    "her": "一个人在外地租房发烧38度5，连口热水都懒得起来烧",
+    "reply": "药和水我让外卖半小时送到楼下 下楼拿",
+    "angle": "高框架平视",
+    "tactic": "行动替代询问",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D182-C",
+    "her": "一个人在外地租房发烧38度5，连口热水都懒得起来烧",
+    "reply": "手给我发个定位 我直接去你家门口",
+    "angle": "顺势主导推进",
+    "tactic": "霸道破局",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D183-C",
+    "her": "刚查完考公成绩差了两分进面，努力半年感觉全白费了",
+    "reply": "别把半年白干咽下去，今晚我先陪你喝杯热的",
+    "angle": "顺势主导推进",
+    "tactic": "行动托底",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D183-A",
+    "her": "刚查完考公成绩差了两分进面，努力半年感觉全白费了",
+    "reply": "这比挂科还狠 先歇口气",
+    "angle": "抓词推拉",
+    "tactic": "共情降维",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D184-A",
+    "her": "家里养了十年的小狗今天走了，屋里突然好安静",
+    "reply": "十年，这房子肯定缺个喘气的声音",
+    "angle": "抓词推拉",
+    "tactic": "具象共情",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D184-C",
+    "her": "家里养了十年的小狗今天走了，屋里突然好安静",
+    "reply": "今晚别一个人熬着，想说话随时找我",
+    "angle": "顺势主导推进",
+    "tactic": "低压陪伴",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D185-A",
+    "her": "晚上失眠到三点脑子停不下来，感觉自己什么都做不好",
+    "reply": "这种时候别硬扛 先把自己裹进毯子里暖一暖",
+    "angle": "抓词推拉",
+    "tactic": "感官安抚替代说教",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D186-B",
+    "her": "刚在地铁站莫名其妙就绷不住哭了，好讨厌这么脆弱的自己",
+    "reply": "哭出来比憋着强 我当年在便利店也干嚎过",
+    "angle": "高框架平视",
+    "tactic": "自曝糗事共情",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D186-C",
+    "her": "刚在地铁站莫名其妙就绷不住哭了，好讨厌这么脆弱的自己",
+    "reply": "不用硬撑 想歇会儿就歇会儿 我在呢",
+    "angle": "顺势主导推进",
+    "tactic": "去评判化陪伴",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D187-A",
+    "her": "今天被客户当众指着鼻子骂了二十分钟，明明不是我的错",
+    "reply": "隔着屏幕都想替你瞪回去 这锅谁背的",
+    "angle": "抓词推拉",
+    "tactic": "情绪同频+引导宣泄",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D187-C",
+    "her": "今天被客户当众指着鼻子骂了二十分钟，明明不是我的错",
+    "reply": "别扛着这口气睡 今晚我给你煮碗面的 边吃边骂他",
+    "angle": "顺势主导推进",
+    "tactic": "行动安抚+陪伴吐槽",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D188-B",
+    "her": "最近体重涨了五斤，照镜子越看越烦躁，衣服都穿不下了",
+    "reply": "涨的是快乐不是肉 周末约顿火锅补回来",
+    "angle": "高框架平视",
+    "tactic": "重构定义+邀约",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D188-C",
+    "her": "最近体重涨了五斤，照镜子越看越烦躁，衣服都穿不下了",
+    "reply": "我比你更怕夏天 明天带你去江边吹风散心",
+    "angle": "顺势主导推进",
+    "tactic": "共情转移+行动",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D189-A",
+    "her": "爸妈又在电话里催婚说我挑剔，挂完电话胸口闷得慌",
+    "reply": "听得我牙根都疼了 这种话一天听八遍真的会缺氧",
+    "angle": "抓词推拉",
+    "tactic": "生理共情",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D189-B",
+    "her": "爸妈又在电话里催婚说我挑剔，挂完电话胸口闷得慌",
+    "reply": "先别接话 把窗户开条缝透口气 今晚咱只聊你想聊的",
+    "angle": "高框架平视",
+    "tactic": "场景转移",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D189-C",
+    "her": "爸妈又在电话里催婚说我挑剔，挂完电话胸口闷得慌",
+    "reply": "不用硬撑 想骂就骂出来 这屋里就咱俩 没人能说你",
+    "angle": "顺势主导推进",
+    "tactic": "安全容器",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D190-A",
+    "her": "谈了两年的好朋友背后说我坏话，今天无意间听到了",
+    "reply": "被人背后戳一刀最疼 先不用急着解释",
+    "angle": "抓词推拉",
+    "tactic": "隐喻共情+降压",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D190-B",
+    "her": "谈了两年的好朋友背后说我坏话，今天无意间听到了",
+    "reply": "这种信任被撕开的感觉 确实比吵架更堵得慌",
+    "angle": "高框架平视",
+    "tactic": "精准命名情绪",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D191-B",
+    "her": "胃疼了一下午强撑着开完会，现在整个人都是虚的",
+    "reply": "胃痉挛最熬人了 现在手边有热水袋或者暖宝宝吗",
+    "angle": "高框架平视",
+    "tactic": "共情+轻行动",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D191-B",
+    "her": "胃疼了一下午强撑着开完会，现在整个人都是虚的",
+    "reply": "今天会议结束就彻底卸力 不用绷着那股劲儿",
+    "angle": "高框架平视",
+    "tactic": "情绪松绑",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D192-C",
+    "her": "今年体检报告出来一堆箭头，突然觉得好焦虑好害怕",
+    "reply": "别怕 先把报告放一边 今晚好好吃顿热乎饭",
+    "angle": "顺势主导推进",
+    "tactic": "转移焦点安抚",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D192-B",
+    "her": "今年体检报告出来一堆箭头，突然觉得好焦虑好害怕",
+    "reply": "我上次也一堆箭头 后来发现都是虚惊一场",
+    "angle": "高框架平视",
+    "tactic": "共情去敏化",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D193-C",
+    "her": "下雨天打不到车鞋子全湿了，手机还只剩百分之三的电",
+    "reply": "我顺路 过来接你上楼喝杯热的 路上慢慢走",
+    "angle": "顺势主导推进",
+    "tactic": "行动兜底+去压力",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D193-B",
+    "her": "下雨天打不到车鞋子全湿了，手机还只剩百分之三的电",
+    "reply": "这天气出门就是灾难片 我这边给你留条线兜底",
+    "angle": "高框架平视",
+    "tactic": "共情吐槽+安全感",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D194-B",
+    "her": "刚被通知部门裁员缩编，不知道下个月怎么办了",
+    "reply": "先把简历放一边 明天我带你去吃那家新开的火锅",
+    "angle": "高框架平视",
+    "tactic": "转移焦点+具体邀约",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D194-A",
+    "her": "刚被通知部门裁员缩编，不知道下个月怎么办了",
+    "reply": "不是你的错 这月先好好吃顿饭 晚上我陪你散散步",
+    "angle": "抓词推拉",
+    "tactic": "情绪免责+低压陪伴",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D195-B",
+    "her": "考研二战模拟考分数反而比去年低，手一直在抖",
+    "reply": "去年那会儿我也跪在自习室门口 咖啡都泼裤子上",
+    "angle": "高框架平视",
+    "tactic": "自曝糗事共情",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D195-B",
+    "her": "考研二战模拟考分数反而比去年低，手一直在抖",
+    "reply": "把笔放下喝口水 我陪你坐会儿",
+    "angle": "高框架平视",
+    "tactic": "行动陪伴降压",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D197-C",
+    "her": "搬家闪到腰了，坐在满地纸箱中间动都动不了",
+    "reply": "我带止痛药和暖宝宝 二十分钟后楼下见",
+    "angle": "顺势主导推进",
+    "tactic": "行动闭环",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D197-A",
+    "her": "搬家闪到腰了，坐在满地纸箱中间动都动不了",
+    "reply": "惨是惨了点 先躺平别硬撑",
+    "angle": "抓词推拉",
+    "tactic": "松弛共情",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D198-C",
+    "her": "刚和家里大吵一架，觉得他们从来就没真正懂过我",
+    "reply": "我在这儿 想说话就说 不想说就当有人陪着你",
+    "angle": "顺势主导推进",
+    "tactic": "零压陪伴",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D198-C",
+    "her": "刚和家里大吵一架，觉得他们从来就没真正懂过我",
+    "reply": "不用急着解释 我陪你坐着就好",
+    "angle": "顺势主导推进",
+    "tactic": "去任务化",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D199-B",
+    "her": "最近好像进入低谷期了，对什么都提不起劲，好累",
+    "reply": "我在这儿听着呢，想说随便说，不想说就这样待着也行",
+    "angle": "高框架平视",
+    "tactic": "去压式陪伴",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D199-C",
+    "her": "最近好像进入低谷期了，对什么都提不起劲，好累",
+    "reply": "那就躺着 我陪你聊会儿天 不用回工作",
+    "angle": "顺势主导推进",
+    "tactic": "具体化许可",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D200-C",
+    "her": "在医院陪护熬了两个通宵，整个人快撑不住了",
+    "reply": "到门口了 我陪你等半小时 随时都能走",
+    "angle": "顺势主导推进",
+    "tactic": "行动破局",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D200-C",
+    "her": "在医院陪护熬了两个通宵，整个人快撑不住了",
+    "reply": "别慌 想吐想哭都成 我守着你呢",
+    "angle": "顺势主导推进",
+    "tactic": "情绪兜底",
+    "stage": "connect",
+    "battleground": "VULNERABLE",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D206-B",
+    "her": "对了，我上次落你那的雨伞还在吗",
+    "ctx": [
+      "我：行，那你先忙",
+      "她：嗯"
+    ],
+    "reply": "在柜子上吃灰呢",
+    "angle": "高框架平视",
+    "tactic": "拟人化调侃",
+    "stage": "recover",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D206-A",
+    "her": "对了，我上次落你那的雨伞还在吗",
+    "ctx": [
+      "我：行，那你先忙",
+      "她：嗯"
+    ],
+    "reply": "放心 没扔",
+    "angle": "抓词推拉",
+    "tactic": "极简反预期",
+    "stage": "recover",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D207-B",
+    "her": "在干嘛呢，好几天没见你发动态了",
+    "ctx": [
+      "我：好，那先这样"
+    ],
+    "reply": "忙着跟生活打架 没空演朋友圈人设",
+    "angle": "高框架平视",
+    "tactic": "自嘲解构",
+    "stage": "recover",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D208-B",
+    "her": "路过上次咱俩吃面那家店，突然想起来了",
+    "ctx": [
+      "她：那天我态度不好",
+      "我：没事过去就过去了"
+    ],
+    "reply": "记得吗？你当时为了省钱 差点把筷子当勺子使",
+    "angle": "高框架平视",
+    "tactic": "画面重构",
+    "stage": "recover",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D209-B",
+    "her": "睡了吗，刚刷到个好笑的想发给你",
+    "ctx": [
+      "我：行，你先冷静两天"
+    ],
+    "reply": "好笑的发我听听 说不定把你笑醒",
+    "angle": "高框架平视",
+    "tactic": "借梗破冰",
+    "stage": "recover",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D210-B",
+    "her": "最近还忙吗，突然想起欠你一杯咖啡",
+    "ctx": [
+      "我：那你早点休息"
+    ],
+    "reply": "正缺个借口见你 你正好来了",
+    "angle": "高框架平视",
+    "tactic": "直球反撩",
+    "stage": "recover",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D210-A",
+    "her": "最近还忙吗，突然想起欠你一杯咖啡",
+    "ctx": [
+      "我：那你早点休息"
+    ],
+    "reply": "哈哈欠杯咖啡？那我得补两杯了",
+    "angle": "抓词推拉",
+    "tactic": "贪心加码",
+    "stage": "recover",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D211-B",
+    "her": "刚才翻相册翻到去年一起去海边那张，时间过真快",
+    "reply": "哪张？我印象里那天风挺大的",
+    "angle": "高框架平视",
+    "tactic": "细节锚定",
+    "stage": "recover",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D211-B",
+    "her": "刚才翻相册翻到去年一起去海边那张，时间过真快",
+    "reply": "现在看照片都觉得当时傻得可爱 你呢",
+    "angle": "高框架平视",
+    "tactic": "自嘲抛球",
+    "stage": "recover",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D212-B",
+    "her": "我今天居然在地铁上看到个背影特别像你的人",
+    "ctx": [
+      "我：周末愉快"
+    ],
+    "reply": "下次别光看背影 正面照得给你看",
+    "angle": "高框架平视",
+    "tactic": "推拉邀约",
+    "stage": "recover",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D212-B",
+    "her": "我今天居然在地铁上看到个背影特别像你的人",
+    "ctx": [
+      "我：周末愉快"
+    ],
+    "reply": "巧了 我也觉得你眼神挺像我的",
+    "angle": "高框架平视",
+    "tactic": "镜像曲解",
+    "stage": "recover",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D213-B",
+    "her": "你换头像了呀，这张比之前好看多了",
+    "reply": "被你夸得有点飘 下次直接发图给你挑",
+    "angle": "高框架平视",
+    "tactic": "顺杆爬+模糊邀约",
+    "stage": "recover",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D213-B",
+    "her": "你换头像了呀，这张比之前好看多了",
+    "reply": "嗯 换了个更顺眼的 你眼光挺毒啊",
+    "angle": "高框架平视",
+    "tactic": "肯定对方+情绪推拉",
+    "stage": "recover",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D214-B",
+    "her": "感觉咱俩现在像在打卡汇报日常一样，好平淡",
+    "ctx": [
+      "她：我们最近好像聊得越来越少了"
+    ],
+    "reply": "打卡模式随时可切换 今晚走夜路去江边吹吹风",
+    "angle": "高框架平视",
+    "tactic": "场景置换破局",
+    "stage": "recover",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D214-A",
+    "her": "感觉咱俩现在像在打卡汇报日常一样，好平淡",
+    "ctx": [
+      "她：我们最近好像聊得越来越少了"
+    ],
+    "reply": "这多没劲 咱改玩通关模式 先接一单算你赢",
+    "angle": "抓词推拉",
+    "tactic": "游戏化重构",
+    "stage": "recover",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D215-B",
+    "her": "你现在是不是都没刚认识那会儿对我上心了",
+    "ctx": [
+      "她：在一起快一年了"
+    ],
+    "reply": "我确实没那么紧绷 但每次见你还是会走神",
+    "angle": "高框架平视",
+    "tactic": "反差示弱",
+    "stage": "recover",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D215-C",
+    "her": "你现在是不是都没刚认识那会儿对我上心了",
+    "ctx": [
+      "她：在一起快一年了"
+    ],
+    "reply": "那从今天起 我改回刚认识你的状态",
+    "angle": "顺势主导推进",
+    "tactic": "行动承诺",
+    "stage": "recover",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D216-B",
+    "her": "周末老待在家刷手机，咱俩好久没正经约会了",
+    "reply": "我这儿有张新店券，这周六或者周日都行",
+    "angle": "高框架平视",
+    "tactic": "利益钩子+二选一",
+    "stage": "recover",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D216-C",
+    "her": "周末老待在家刷手机，咱俩好久没正经约会了",
+    "reply": "先别宅着了，周五晚上出来转转吧",
+    "angle": "顺势主导推进",
+    "tactic": "轻推行动指令",
+    "stage": "recover",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D217-A",
+    "her": "（发来一个小心翼翼探头的表情包）",
+    "ctx": [
+      "她：冷战三天后发了个猫猫探头表情"
+    ],
+    "reply": "探头先出来 我这儿还有热乎的猫条",
+    "angle": "抓词推拉",
+    "tactic": "顺梗投喂",
+    "stage": "recover",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D217-B",
+    "her": "（发来一个小心翼翼探头的表情包）",
+    "ctx": [
+      "她：冷战三天后发了个猫猫探头表情"
+    ],
+    "reply": "这探头角度 是想进屋还是想隔窗观察",
+    "angle": "高框架平视",
+    "tactic": "场景解构",
+    "stage": "recover",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D218-C",
+    "her": "刚出差回来给你带了点当地特产，什么时候顺路给你",
+    "reply": "明天下午三点 我在楼下等你",
+    "angle": "顺势主导推进",
+    "tactic": "直接定锚",
+    "stage": "recover",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D219-A",
+    "her": "听说你最近跳槽去新公司了？恭喜呀",
+    "reply": "混口饭吃 顺便把生活过顺点",
+    "angle": "抓词推拉",
+    "tactic": "自嘲降维",
+    "stage": "recover",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D219-B",
+    "her": "听说你最近跳槽去新公司了？恭喜呀",
+    "reply": "怎么 你也准备换赛道了？",
+    "angle": "高框架平视",
+    "tactic": "反客为主",
+    "stage": "recover",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D220-C",
+    "her": "刚才整理东西看到你送我的那个小摆件了",
+    "reply": "眼力不错 下次见面给你看个更大的",
+    "angle": "顺势主导推进",
+    "tactic": "推拉+悬念",
+    "stage": "recover",
+    "battleground": "FIRST_OPEN_RECOVER",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D222-B",
+    "her": "你管的也太宽了吧，咱俩什么关系啊",
+    "ctx": [
+      "我：昨晚怎么没回我"
+    ],
+    "reply": "那我先把手松一半 你今晚愿意聊几句吗",
+    "angle": "高框架平视",
+    "tactic": "以退为进邀约",
+    "stage": "conflict",
+    "battleground": "CONFLICT_BOUNDARY",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D222-C",
+    "her": "你管的也太宽了吧，咱俩什么关系啊",
+    "ctx": [
+      "我：昨晚怎么没回我"
+    ],
+    "reply": "行 那我撤 不过半夜想找人说话还能戳我",
+    "angle": "顺势主导推进",
+    "tactic": "高位后撤留门",
+    "stage": "conflict",
+    "battleground": "CONFLICT_BOUNDARY",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D223-B",
+    "her": "行，全是我的错行了吧，永远都是你有理",
+    "ctx": [
+      "我：我觉得这事你也有问题"
+    ],
+    "reply": "行 我改 先喝杯热的压压火",
+    "angle": "高框架平视",
+    "tactic": "行动降温",
+    "stage": "conflict",
+    "battleground": "CONFLICT_BOUNDARY",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D223-A",
+    "her": "行，全是我的错行了吧，永远都是你有理",
+    "ctx": [
+      "我：我觉得这事你也有问题"
+    ],
+    "reply": "对 这阵子确实是我火大",
+    "angle": "抓词推拉",
+    "tactic": "情绪认领",
+    "stage": "conflict",
+    "battleground": "CONFLICT_BOUNDARY",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D232-A",
+    "her": "我们到此为止吧，别再联系我了",
+    "reply": "好 尊重你的决定",
+    "angle": "抓词推拉",
+    "tactic": "干脆接纳不纠缠",
+    "stage": "conflict",
+    "battleground": "CONFLICT_BOUNDARY",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D232-C",
+    "her": "我们到此为止吧，别再联系我了",
+    "reply": "明白 祝好",
+    "angle": "顺势主导推进",
+    "tactic": "极简冷处理",
+    "stage": "conflict",
+    "battleground": "CONFLICT_BOUNDARY",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D233-C",
+    "her": "把你删了，别再通过共同好友找我",
+    "reply": "明白 这局到此为止",
+    "angle": "顺势主导推进",
+    "tactic": "冷峻收束",
+    "stage": "conflict",
+    "battleground": "CONFLICT_BOUNDARY",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  },
+  {
+    "id": "MD-D235-C",
+    "her": "请你离我远一点，再发消息我就拉黑了",
+    "reply": "好 就此别过",
+    "angle": "顺势主导推进",
+    "tactic": "冷感断联",
+    "stage": "conflict",
+    "battleground": "CONFLICT_BOUNDARY",
+    "score": 86,
+    "src": "mikey",
+    "origin": "qwen35-9b-v2-distill"
+  }
+]

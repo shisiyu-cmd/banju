@@ -1,0 +1,462 @@
+[
+ {
+  "id": "K0306",
+  "text": "当同行伙伴拖累整体进展导致失败时，事后复盘自己在互动中的具体失误点。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0307",
+  "text": "当被场合中他人的财富与外表震慑时，先观察实际结果再判断自己是否处于劣势。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0308",
+  "text": "当对方迟迟不表态时，先保持距离等待其浏览完其他选项，再在后期出现。",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0309",
+  "text": "当现场对方不排斥肢体接触时，直接推进关系，不再反复试探确认。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0310",
+  "text": "当对方态度敷衍、不愿配合时，直接表明喜欢与否，让对方明确选择。",
+  "stages": [
+   "close"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K0311",
+  "text": "当想结识新对象时，在热度适中内容的评论区发布自己的照片进行曝光。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0313",
+  "text": "当同时与多人保持关系时，提前明确各方是否知情并接受，避免隐瞒。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0314",
+  "text": "当设置展示资料时，首张放获得正面反馈最多的照片，并避免场景和服装重复。",
+  "stages": [
+   "connect"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0315",
+  "text": "当对方在互动中主动释放身体信号时，顺势推进到私密空间，不再拖延。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0316",
+  "text": "当计划当晚推进关系时，同时约见少量目标即可，不必约太多人。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0317",
+  "text": "当想表达好感时，先确认当晚有把握推进，再决定是否说露骨的话。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0318",
+  "text": "当互动进入中后期时，主动靠近对方，逐层加深话题的私密程度。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0319",
+  "text": "当语言层面已充分升温时，顺势推进肢体接触，不再停留在聊天。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0320",
+  "text": "当亲密接触已完成却仍未转场时，立即顺势带走，不拆成两步。",
+  "stages": [
+   "td",
+   "offline"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0321",
+  "text": "当对方不愿跟你走时，先检查氛围与投入度，再换个场合重新铺垫。",
+  "stages": [
+   "offline",
+   "base"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0322",
+  "text": "当对方说自己看重综合条件时，回应你也是同类人，拉近立场。",
+  "stages": [
+   "connect"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0323",
+  "text": "当对方起初对你抱有偏见时，坚持持续接触，用后续表现扭转印象。",
+  "stages": [
+   "connect"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0324",
+  "text": "当聊天进行到情绪高点时，主动结束对话去休息，留出意犹未尽的空间。",
+  "stages": [
+   "close"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K0325",
+  "text": "当对方正在做自己的事、聊天氛围不佳时，直接结束本次对话不再纠缠。",
+  "stages": [
+   "close"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K0326",
+  "text": "当对方主动发来问候等兴趣信号时，简短回应后顺势聊起当下生活话题。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0327",
+  "text": "当对方在互动中主动做出身体接触时，顺势推进关系而非停留在原地试探。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0328",
+  "text": "当对方对亲密动作出现细微抗拒时，停止推进并判断当前时机尚未成熟。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0329",
+  "text": "当对方回应亲密动作不够投入时，暂缓下一步行动，先确认对方是否心甘情愿。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0330",
+  "text": "当对方用夸张言辞讨好你时，不把这些话当作关系进展的真实依据。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0331",
+  "text": "当想反驳对方观点时，用身边同类人的普遍行为举例让对方自行对照。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0332",
+  "text": "当选择投入方向时，先确认对象是否匹配，再决定投入多少努力。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0333",
+  "text": "当发布内容时，配乐选节奏强烈且贴合画面的热门曲目并卡准节拍点。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0334",
+  "text": "当文案互动性不足时，改用蹭当下热点且能引发共鸣的表达方式。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0335",
+  "text": "当准备发图文时，优先保证整体色调有氛围感而非单纯追求好看。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0336",
+  "text": "当撰写文案时，参照同场景下优秀内容的表达结构再改写为自己的话。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0337",
+  "text": "当主动私信陌生目标时，先以对方当下场景中的具体细节开启话题。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0338",
+  "text": "当氛围愉快且互动到位时，直接推进肢体接触，不再零散试探。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0339",
+  "text": "当双方已进入亲密接触阶段时，连贯完成后续推进，不停留在中间环节。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0340",
+  "text": "当对方表现出矜持或不好意思时，不据此判断其真实意愿，继续正常推进。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0341",
+  "text": "当现场气氛沉闷或话题枯竭时，主动提出更换场景的邀约。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0342",
+  "text": "当氛围、火花与关系深度未同时到位时，暂不提出带对方离开。",
+  "stages": [
+   "offline",
+   "base"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0343",
+  "text": "当对方口头拒绝但身体不排斥时，停止强推，改为陪伴休息。",
+  "stages": [
+   "close",
+   "td"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K0344",
+  "text": "当对方质疑你的社交圈时，用具体生活细节说明自己的实际状态。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0345",
+  "text": "当想拉近距离时，用调侃式标签描述对方性格，让对方自我澄清。",
+  "stages": [
+   "connect"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0346",
+  "text": "当对方条件明显高于自己时，先判断自己是否敢开口，再决定是否行动。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0347",
+  "text": "当想展现自身吸引力时，用隐约含蓄的方式呈现，不完全暴露细节。",
+  "stages": [
+   "base",
+   "online"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0348",
+  "text": "当想展示某特质时，用具体经历故事让对方自行感受，而非直接声明。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0349",
+  "text": "当对方在当下场合反应热烈却不愿离开时，先换场再推进关系。",
+  "stages": [
+   "offline",
+   "close"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0350",
+  "text": "当对方口头表示困倦或想结束互动时，用语音通话重新调动其状态。",
+  "stages": [
+   "close"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K0351",
+  "text": "当想塑造外在形象时，兼顾高级质感与适度魅惑，避免走向低俗或保守。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0352",
+  "text": "当外在气质偏硬朗时，在近距离交流中主动展现柔和的一面。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0353",
+  "text": "当想拉长脖子线条时，选择低领内搭而非高领或普通圆领。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0354",
+  "text": "当塑造外在形象时，优先把肩膀练宽练直以改善头肩比例。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0355",
+  "text": "当对方身份地位提升后，及时调整自己的形象与消费方式以匹配其层次。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0356",
+  "text": "当与对方独处一室时，播放音乐营造氛围，避免干聊冷场。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ }
+]

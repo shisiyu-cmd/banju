@@ -1,0 +1,17 @@
+{"her": "是的", "ctx": ["我：你是南湖的？"], "expect_type": "A", "expect_should": true}
+{"her": "对啊", "ctx": ["我：你是本地人吧"], "expect_type": "A", "expect_should": true}
+{"her": "没错", "ctx": ["我：你也是刚下班"], "expect_type": "A", "expect_should": true}
+{"her": "哈哈哈", "ctx": ["我：我今天差点把咖啡倒在键盘上"], "expect_should": true}
+{"her": "你干嘛呢", "ctx": ["我：刚吃完饭"], "expect_should": true}
+{"her": "我想买一只来着 但是没有相中的", "ctx": ["我：抓回去当室友", "她：我想买一只来着"], "expect_type": "B", "expect_should": true}
+{"her": "我不上班", "ctx": ["我：我猜你是在宠物店上班"], "expect_should": true}
+{"her": "老板今天又骂我了 烦死", "ctx": [], "expect_should": true}
+{"her": "我有点累了想早点回去", "ctx": ["我：今天玩得开心吗"], "expect_should": true}
+{"her": "在吗", "ctx": [], "expect_should": true}
+{"her": "改天吧", "ctx": ["我：周六下午有空吗"], "expect_should": true}
+{"her": "你说呢", "ctx": ["我：你觉得我该不该去"], "expect_should": true}
+{"her": "嗯", "ctx": [], "expect_type": "E", "expect_should": false}
+{"her": "好的", "ctx": ["我：那我先睡了 明天聊"], "expect_type": "E", "expect_should": false}
+{"her": "谢谢", "ctx": ["我：这个给你"], "expect_type": "E", "expect_should": false}
+{"her": "晚安", "ctx": [], "expect_type": "E", "expect_should": false}
+{"her": "[表情]", "ctx": [], "expect_should": true}

@@ -1,0 +1,145 @@
+name: Desktop Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag name (optional on manual run, defaults to v<version.json>)"
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  build-desktop:
+    name: Build (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            cmd: npm run dist:win
+          - os: macos-15-intel
+            cmd: npm run dist:mac
+    runs-on: ${{ matrix.os }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install web dependencies
+        working-directory: web
+        run: npm ci
+
+      - name: Install desktop dependencies
+        working-directory: desktop
+        run: npm ci --no-audit --no-fund
+
+      - name: Test the Windows update flow
+        if: runner.os == 'Windows'
+        run: node --test desktop/test-windows-updates.cjs
+
+      - name: Build desktop installers
+        working-directory: desktop
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: "false"
+        run: ${{ matrix.cmd }}
+
+      - name: Check real NSIS upgrade and automatic relaunch
+        if: runner.os == 'Windows'
+        timeout-minutes: 8
+        run: node desktop/test-fixtures/update-e2e.cjs
+
+      - name: Verify both DMGs
+        if: runner.os == 'macOS'
+        shell: bash
+        working-directory: desktop/dist
+        run: |
+          set -euo pipefail
+          version=$(node -p "require('../package.json').version")
+          for architecture in arm64 x64; do
+            image="Banju-${version}-macOS-${architecture}.dmg"
+            test -s "$image"
+            hdiutil verify "$image"
+            mount_dir=$(mktemp -d)
+            hdiutil attach -nobrowse -readonly -mountpoint "$mount_dir" "$image"
+            trap 'hdiutil detach "$mount_dir" >/dev/null' EXIT
+            bundle=$(find "$mount_dir" -maxdepth 1 -type d -name '*.app' -print -quit)
+            test -n "$bundle"
+            plist="$bundle/Contents/Info.plist"
+            app_version=$(plutil -extract CFBundleShortVersionString raw "$plist")
+            binary=$(plutil -extract CFBundleExecutable raw "$plist")
+            expected_arch=$architecture
+            if [ "$architecture" = x64 ]; then expected_arch=x86_64; fi
+            test "$app_version" = "$version"
+            test "$(lipo -archs "$bundle/Contents/MacOS/$binary")" = "$expected_arch"
+            hdiutil detach "$mount_dir"
+            trap - EXIT
+            rmdir "$mount_dir"
+          done
+
+      - name: Verify artifact existence
+        shell: bash
+        run: ls -la desktop/dist
+
+      - name: Verify Windows update metadata
+        if: runner.os == 'Windows'
+        shell: bash
+        run: |
+          version=$(node -p "require('./desktop/package.json').version")
+          test -s "desktop/dist/latest.yml"
+          test -s "desktop/dist/Banju-${version}-Windows-nsis.exe.blockmap"
+          grep -F "Banju-${version}-Windows-nsis.exe" desktop/dist/latest.yml
+
+      - name: Resolve release tag
+        id: tag
+        shell: bash
+        env:
+          REQUESTED_TAG: ${{ inputs.tag }}
+        run: |
+          if [ -n "$REQUESTED_TAG" ]; then
+            echo "name=$REQUESTED_TAG" >> "$GITHUB_OUTPUT"
+          elif [[ "${GITHUB_REF}" == refs/tags/* ]]; then
+            echo "name=${GITHUB_REF#refs/tags/}" >> "$GITHUB_OUTPUT"
+          else
+            VER=$(node -p "JSON.parse(require('fs').readFileSync('version.json','utf8')).version")
+            echo "name=v${VER}" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Verify desktop release version
+        shell: bash
+        env:
+          RELEASE_TAG: ${{ steps.tag.outputs.name }}
+        run: test "$RELEASE_TAG" = "v$(node -p "require('./desktop/package.json').version")"
+
+      - name: Upload installers to GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.tag.outputs.name }}
+          files: |
+            desktop/dist/*.exe
+            desktop/dist/*.dmg
+            desktop/dist/latest.yml
+            desktop/dist/*-Windows-nsis.exe.blockmap
+
+      - name: Mirror installers and update metadata to the public release
+        env:
+          BANJU_RELEASES_TOKEN: ${{ secrets.BANJU_RELEASES_TOKEN }}
+        if: env.BANJU_RELEASES_TOKEN != ''
+        uses: softprops/action-gh-release@v2
+        with:
+          repository: shisiyu-cmd/banju-releases
+          token: ${{ env.BANJU_RELEASES_TOKEN }}
+          tag_name: ${{ steps.tag.outputs.name }}
+          files: |
+            desktop/dist/*.exe
+            desktop/dist/*.dmg
+            desktop/dist/latest.yml
+            desktop/dist/*-Windows-nsis.exe.blockmap

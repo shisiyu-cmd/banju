@@ -1,0 +1,496 @@
+[
+ {
+  "id": "K1622",
+  "text": "当某段线上沟通或见面约定处于悬而未决的等待期时，接纳不确定性并照常工作学习，不在空等中内耗精力。",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1623",
+  "text": "当刚加上联系对方就发来调侃式质疑时，可先简短合理化自身当时状态，再抓客观异常细节反问以扭转被动。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1624",
+  "text": "当发出消息尚未收到回复而冲动想补发反问或情绪化试探时，应克制指尖动作，避免弱势施压打断原有交流节奏。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1625",
+  "text": "当聊到饮品或日常口味偏好等话题时，先表达自身喜好再对比对方偏好，顺势自然引出两人一起体验的邀约画面。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1626",
+  "text": "当因急切或害怕失去而在聊天中频繁追问、过度迎合时，立刻克制急躁冲动，给彼此留出自然呼吸空间。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1627",
+  "text": "当对方在线上频繁唱反调或故意斗嘴拉扯时，应识别其掩饰紧张的心理，在未交换基础信息前及时收束拉回正轨。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1628",
+  "text": "当处于多轮对话的平稳期准备建立长期舒适感时，把每次交流当成自然体验与节奏练习，每次只优化一项表达习惯。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1629",
+  "text": "当线上聊天试图一次性把话说满或过度解释以求回应时，保持真诚坦荡与适度留白，给彼此留出呼吸节奏。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1630",
+  "text": "线上沟通与线下交谈中保持不卑不亢的语气，遇到试探或质疑时避免急切自证或把承诺说满，给彼此留下回旋余地。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1631",
+  "text": "当双方文字与语音消息已有轻松惯性时，借日常自然情境顺势发起实时通话，避免突兀要求造成心理压迫。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1632",
+  "text": "当线上沟通陷入冷场或回复变慢时，依据真实反馈顺势调整频次，不发连环追问也不一次性倾泻隐私。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1633",
+  "text": "当对方给出好感赞美或拒绝理由时，不把带有社交修饰的口头解释当成全部真相，结合实际行为来判断。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1634",
+  "text": "当为了吸引注意而想夸大自身条件或编造人设时，守住真实底线适度调侃即可，防止见面后前后反差导致信任崩塌。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1635",
+  "text": "当对方口头答应见面时，切忌停留在改天再看的模糊口吻，应立即发送具体场所定位与时间以固化日程。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1636",
+  "text": "当确定见面细节不敢表达自身时间安排而一味迁就时，要提前体面沟通守时边界，避免因缺乏原则而增加爽约概率。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1637",
+  "text": "当刻意保持距离却冷漠到毫无回应时，易让对方误以为毫无机会而放弃，应依阶段给予适度温暖回馈。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1638",
+  "text": "当聊天或相处中恨不得把想法顾虑一次摊开时，应有意识控制迫切感并保留适度留白，留出彼此轻松呼吸的空间。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1639",
+  "text": "当线上互动氛围轻松且对方回复积极时，把重心放在促成自然见面上，适时发出次日线下见面的具体邀约而不无限拖延。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1640",
+  "text": "当察觉对方在吸引建立后通过社交动态暗自催促见面时，应保持情绪平稳不纠结细节，直接顺势发出低压力线下邀约。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1641",
+  "text": "当因为对方偶尔的冷淡反馈而开始全面否定自我时，及时切断错误归因，明白单次波动往往受对方当天状态影响。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1642",
+  "text": "当对方只给出客套敷衍而无明确见面窗口时，停止单向追赶与过度耗神，把主要精力收回自身日常与有效线索。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1643",
+  "text": "当对方提及准备耗时较长时不要立刻误判为彻底拒绝而退缩，而应顺势降低见面门槛成本，引导对方轻松赴约。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1644",
+  "text": "当基础连接尚未稳固却急切追问或脑补时，立刻收住过高期待，以平常心观察对方真实反馈再衔接。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1645",
+  "text": "当等待回复或进展波动而内心失衡时，应停止揣测并企图掌控对方想法，把重心拉回可控的日常节奏。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1646",
+  "text": "当推进互动遇到卡点或气氛停滞时，用适度留白替代追问施压，留出双方都舒适的调整空间。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1647",
+  "text": "当聊天中发现自己把必须得到对方回应放在首位时，主动收回多余期待，避免因患得患失而给对方制造压力。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1648",
+  "text": "当发现自己刷屏频率、迎合度或情绪起伏明显高于对方时，主动放缓交流节奏，恢复对等沟通与适度空间感。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1649",
+  "text": "当主动发出邀约却遭对方礼貌婉拒时，应干脆利落收尾不追问原因也不发脾气，保持体面与从容的退场姿态。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1650",
+  "text": "当文字沟通陷入话题转折或出现短暂冷场时，允许话题自然留白与流转，避免患得患失地硬撑聊天节奏。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1651",
+  "text": "当遇到需要充分沟通铺垫才愿见面的谨慎对象时，切勿生硬套用快节奏直接约见，应顺应其安全感节奏逐步建立熟悉。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1652",
+  "text": "若对方一再含糊推脱具体时间或话题，说明当前兴趣度或优先级尚未到位，此时应停止追赶迎合以免陷入被动消耗。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1653",
+  "text": "当对方在开场后简单回应自己刚回家或刚吃完饭时，顺势分享自己当下的状态或照片，形成平等的信息交换。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1654",
+  "text": "当对方尚未回复或只简短回应时，切忌因急切连发多条消息自说自话，应立刻停手等待真实反馈再做对等回应。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1655",
+  "text": "当把单次对方的回复快慢当作自身魅力评判标准时，及时抽离情绪波动，维持低需求感并专注手头正常生活。",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1656",
+  "text": "当对方持续以清淡或减肥等借口敷衍拿捏时，切忌加倍讨好硬约，应果断礼貌收起邀约并后撤，守住平等筛选底线。",
+  "stages": [
+   "online",
+   "conflict"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1657",
+  "text": "当两三轮互动氛围轻松愉悦时，应借情绪高点顺势提出明确见面邀约，避免在无休止闲聊中耗尽新鲜感。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1658",
+  "text": "当抛出的话题对方没有接招时，切勿反复追问或生硬解释，直接略过并按既定节奏自然开启下一轮交流。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1659",
+  "text": "当线上交流因缺乏明确约会窗口而导致热度衰减时，在氛围轻松自然时果断提出具体见面邀约，减少无谓文字消耗。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1660",
+  "text": "当等待期忍受不了不确定性而想反复追问结果时，先停止向对方索取即时答案，把注意力拉回手头该做的事。",
+  "stages": [
+   "online",
+   "conflict"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1661",
+  "text": "当对方给出简短敷衍或转移话题的回应时，不要连续输出新话题或急着解释，用轻松反问把球交还给对方。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1662",
+  "text": "当察觉对方推进意愿放缓或话题变冷时，尊重对方社交边界并停止单方面施压推进，在自然抽离中稳住自身体面。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1663",
+  "text": "当对方在邀约或交流中给出明确婉拒或表示时间不合时，坦荡道别并自然留白，绝不连续追问或反复施压。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1664",
+  "text": "当刚加上好友准备破冰时，无需绞尽脑汁编写长段子，发送简单无压力的问候即可激活对话并降低对方回复门槛。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1665",
+  "text": "当推进邀约与初期沟通时，保持自身日常事务节奏，不把全部时间与注意力都倾注在单一对象身上。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1666",
+  "text": "当对方对关系犹豫或立场摇摆时，停止用严密逻辑和长篇道理硬性说服，转而营造轻松的情绪体验让其自然合理化。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1667",
+  "text": "当对方仅在口头上给出暧昧试探却迟迟不配合实际邀约时，以现实行动配合度为准，不把空头言语误判为实质推进。",
+  "stages": [
+   "online",
+   "td"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1668",
+  "text": "当沟通尚未出现明确窗口而想贸然推进见面时，及时踩下刹车保持适度留白，避免一次性暴露过高需求感。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1669",
+  "text": "当收到对方发来的简短问号或冷淡单字回应时，要强制暂停长篇辩解的冲动，以简短幽默或适度留白稳住节奏。",
+  "stages": [
+   "online",
+   "conflict"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1670",
+  "text": "当沟通衔接出现短暂时间差而被对方轻微调侃时，应以轻松自嘲或幽默方式回应，既化解小尴尬又维持平等氛围。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K1671",
+  "text": "当心仪对象延迟回复或态度平淡未给明确好感时，切忌陷入自我否定与慌乱讨好，应维持原本正常的生活节奏。",
+  "stages": [
+   "online",
+   "recover"
+  ],
+  "primary": "online",
+  "scene": "online"
+ }
+]

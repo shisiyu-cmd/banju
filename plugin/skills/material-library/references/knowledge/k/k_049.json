@@ -1,0 +1,495 @@
+[
+ {
+  "id": "K2422",
+  "text": "当线上互动进入拉扯或遇冷时，禁止发送自我贬低的小丑类表情包，也不要频繁用表情包水聊。",
+  "stages": [
+   "online",
+   "conflict"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K2423",
+  "text": "当历史动态中出现高低落差大的照片时，及时清理低分画面，防止对方按最弱印象否定全部形象。",
+  "stages": [
+   "base",
+   "online"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2424",
+  "text": "当对方提出不采取安全防护措施直接亲密时，坚守必须双方体检合格且互信过关的底线。",
+  "stages": [
+   "close",
+   "longterm"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K2425",
+  "text": "当对方深夜主动邀约去家中独处小酌时，应保持平和心态接纳极少数因眼缘不合导致的变数。",
+  "stages": [
+   "td",
+   "close"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K2426",
+  "text": "当伴侣出现敷衍或冷漠导致关系陷入困境时，回溯初识初期的规矩与互动铺垫找根源，而非只盯着近期表现抱怨。",
+  "stages": [
+   "conflict",
+   "longterm"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2427",
+  "text": "当聊天因急躁冷场而需要缓和气氛时，分享轻松有趣的生活日常可重燃话题，但前提是别再贸然施压。",
+  "stages": [
+   "recover",
+   "online"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K2428",
+  "text": "当打算经营健康稳定的长期恋爱关系时，应提前具备独立居住空间与基本节日仪式预算。",
+  "stages": [
+   "longterm",
+   "base"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2429",
+  "text": "当看到对方在特定聚会、酒吧或海边穿着清凉时，切勿仅凭衣着判断其开放度而忽视场合与审美趋势。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K2430",
+  "text": "当对方生活富足却缺乏陪伴与理解时，提供精准的情绪共鸣与松弛体验，以稀缺价值形成双向吸引。",
+  "stages": [
+   "connect",
+   "longterm"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K2431",
+  "text": "当与女生并肩同行或上下台阶时，自觉护在靠车外侧并顺势轻挽指引，体现绅士照料而非卑微迎合。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K2432",
+  "text": "当向对方分享烹饪或日常才艺时，应通过带有生活烟火气的小失误来包装成果，让优点显得真实又谦逊。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K2433",
+  "text": "当判断自身颜值改进上限时，认清轮廓骨相决定上限、五官决定下限，优先解决最拖后腿的短板。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2434",
+  "text": "当亲密互动中对方呈现眼神迷离、似醉非醉的沉浸神态时，表明其情绪高度投入，应保持稳定节奏。",
+  "stages": [
+   "close"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K2435",
+  "text": "当对方出发并快抵达楼下时，需提前沟通让其抵达前告知一声，由自己下楼迎接体现分寸感。",
+  "stages": [
+   "td",
+   "offline"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K2436",
+  "text": "当坦白现状后反而主动收回热情时，能制造适度张力拉扯让对方权衡沉没成本，绝不卑微祈求。",
+  "stages": [
+   "conflict",
+   "close"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2437",
+  "text": "当社交过程中遭遇高难度环境或结果失利时，保持坦然面对的心态，及时复盘后继续轻装前行。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K2438",
+  "text": "当判断他人关系是否真挚有含金量时，看清彼此是否建立在真实吸引上，不被表面物质往来表象迷惑。",
+  "stages": [
+   "longterm",
+   "base"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2439",
+  "text": "当在商业街或推销人员密集的场所搭话时，应第一时间表明自己并非推销人员，消除戒心后对方才愿停下倾听。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K2440",
+  "text": "当对方在聊天中使用带有地域习惯的礼貌称呼时，保持平常心看待即可，不必过度解读为好感或疏离。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K2441",
+  "text": "当组织多人聚会或歌房互动破冰时，先一对一玩小游戏熟悉，再切入群体游戏热场，最后回归单独升温。",
+  "stages": [
+   "offline",
+   "close"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K2442",
+  "text": "当解释自己为何作息偏晚或联络较晚时，顺带提及健身与忙碌工作，把晚间互动合理化",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K2443",
+  "text": "当处理夜景或海边人像修图时，保留环境原有光影色调与生图质感，避免过度磨皮或强行提亮失真。",
+  "stages": [
+   "base",
+   "online"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2444",
+  "text": "当亲密互动即将开始与结束时，养成事先共浴清洁与事后及时排尿冲洗的习惯，降低感染风险。",
+  "stages": [
+   "close",
+   "longterm"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K2445",
+  "text": "当准备从公共场所转入私密空间时，必须顺着刚才的聊天话题给出合理理由再顺势带领。",
+  "stages": [
+   "td",
+   "close"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K2446",
+  "text": "当亲密或合作中发现只让对方舒适而自己憋屈时，及时叫停单方面迎合并重设边界，追求彼此舒服的共赢。",
+  "stages": [
+   "conflict",
+   "longterm"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2447",
+  "text": "当街头搭讪遭遇连续拒绝导致心态下滑时，及时停下复盘场景与外形短板而非仅靠一腔热血硬冲。",
+  "stages": [
+   "recover",
+   "approach"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K2448",
+  "text": "当与同小区对象发展亲密关系且无意长期专一时，守住关系边界不许虚假承诺，避免日常碰面引发严重冲突。",
+  "stages": [
+   "longterm",
+   "conflict"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2449",
+  "text": "当在同行伙伴协助照看女生闺蜜的局面下，专心与自己心仪的女生延续互动而不冷场退缩。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K2450",
+  "text": "当把小额红包或普通恋爱开销当作高阶回馈时，及时校准认知门槛，避免在低产出对象身上空耗时间。",
+  "stages": [
+   "connect",
+   "longterm"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K2451",
+  "text": "当送别上车前气氛略微平淡时，借合影比对或明星撞脸等轻松话题收尾，把愉悦的情侣氛围延至离别。",
+  "stages": [
+   "offline",
+   "close"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K2452",
+  "text": "当丰富多图动态里的其余配图内容时，多采用遛狗拼积木或小酌等第一人称视角，增强代入与生活感。",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K2453",
+  "text": "当撰写图文标题与配文时，优先结合当下热点与实用干货或反差标签，激发好奇心切忌平淡流水账。",
+  "stages": [
+   "base",
+   "online"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2454",
+  "text": "当需要对方为亲密互动提前保持清淡饮食时，切忌直白提醒造成尴尬，可主动下厨或挑选果蔬甜点自然照顾对方状态。",
+  "stages": [
+   "close"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K2455",
+  "text": "当玩互动小游戏调动情绪时，可用假动作制造预期差顺势亲密推进，同时留意对方接纳度把握分寸。",
+  "stages": [
+   "td",
+   "offline"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K2456",
+  "text": "当你诚恳沟通却被对方反呛语气让人不舒服时，既不慌忙赔礼道歉也不回怼指责，用一句可以理解稳住格局。",
+  "stages": [
+   "conflict",
+   "online"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2457",
+  "text": "当对方事后因进度过快产生顾虑而提出止步时，应坦然接纳她的情绪边界并给足缓冲空间，切忌反复辩解恳求见面。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K2458",
+  "text": "当对方虽有体面高薪却仍算计生活开支时，看清他适合稳妥成家而非大手笔投入，按需切换关系定位。",
+  "stages": [
+   "longterm",
+   "connect"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2459",
+  "text": "当在写字楼或地铁通勤场景搭讪职场女生时，用得体的谈吐和明确分寸感来化解对方的保守戒备。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K2460",
+  "text": "当对方对外高调宣称毫不看重现实条件时，应保持清醒留白，留意其实际行动中隐含的真实挑选标准。",
+  "stages": [
+   "connect",
+   "base"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K2461",
+  "text": "当在酒馆用小游戏打破冷场阶段时，不能只顾着闷头比输赢，每局结束都要点评调侃对方来制造暧昧拉扯。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K2462",
+  "text": "当对方拿你的旧照做互动又撤回时，借续期体验卡的玩笑顺势再抛新照片，维持轻松暧昧的互动热度。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K2463",
+  "text": "当平时独居打理个人生活环境时，提前整理好房间并拍摄留存优质居家画面，保持独立整洁的生活基准。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K2464",
+  "text": "当深夜互道喝酒邀约但对方强调只是小酌时，顺应微醺助眠或舒缓情绪的说辞，降低心理防备",
+  "stages": [
+   "close",
+   "td"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K2465",
+  "text": "当因同住家人不方便而难以在结束约会后转场时，提前找一个去酒店拿东西或吃药等自然理由，平滑过渡空间。",
+  "stages": [
+   "td",
+   "close"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K2466",
+  "text": "当明确表达自己不靠金钱迎合的关系观时，只需坦然亮出这就是真实的自己，并允许对方选择不接受。",
+  "stages": [
+   "conflict",
+   "base"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2467",
+  "text": "当约见并化解对方顾虑以挽回好感时，要以退为进引导对方倾诉真心，用情绪共鸣促成对方自我合理化。",
+  "stages": [
+   "recover",
+   "td"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K2468",
+  "text": "当遇到看重你的才华并愿意提供资源助你进阶的对象时，抓住契机踏实提升自身实力，让共同成长成为纽带。",
+  "stages": [
+   "longterm",
+   "offline"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K2469",
+  "text": "当街头破冰后忍不住站在原地没话找话时，越聊越容易暴露讨好感，最终往往只换来冷淡死号。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K2470",
+  "text": "当刚交换联系发现对方主页设为三天可见时，不急着索要照片而应先用互动让其主动放开权限。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K2471",
+  "text": "当对方质疑关系推进太快时，把漫长追逐重新定义为消耗热情，并强调双方当下合拍的节奏优势。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ }
+]

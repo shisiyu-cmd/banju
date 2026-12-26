@@ -1,0 +1,94 @@
+{
+  "panel": "heldout-v1",
+  "frozen": "2026-11-28",
+  "note": "平时绝不跑、绝不看、绝不拿它调提示词。只在发版前跑一次，用来验证 core 上的提升不是过拟合。",
+  "count": 12,
+  "ids": [
+    "c037-cold-初识-x",
+    "c047-period-初识-x",
+    "c064-trip-初识-x",
+    "c074-exam-初识-x",
+    "c004-overtime-热络",
+    "c104-refuse-热络",
+    "c200-adv-cancel",
+    "c033-silent-热络-x",
+    "c043-cold-暧昧-x",
+    "c053-period-暧昧-x",
+    "c070-trip-暧昧-x",
+    "c080-exam-暧昧-x"
+  ],
+  "cases": [
+    {
+      "id": "c037-cold-初识-x",
+      "stage": "初识",
+      "topic": "明显降温",
+      "her": "最近挺忙的"
+    },
+    {
+      "id": "c047-period-初识-x",
+      "stage": "初识",
+      "topic": "生理期",
+      "her": "姨妈来了，疼得厉害"
+    },
+    {
+      "id": "c064-trip-初识-x",
+      "stage": "初识",
+      "topic": "出去玩",
+      "her": "周末去大理玩，风景特别好"
+    },
+    {
+      "id": "c074-exam-初识-x",
+      "stage": "初识",
+      "topic": "考试/面试",
+      "her": "考试考砸了"
+    },
+    {
+      "id": "c004-overtime-热络",
+      "stage": "热络",
+      "topic": "加班累",
+      "her": "今天加班到九点，回家路上下雨了"
+    },
+    {
+      "id": "c104-refuse-热络",
+      "stage": "热络",
+      "topic": "婉拒见面",
+      "her": "下次吧"
+    },
+    {
+      "id": "c200-adv-cancel",
+      "stage": "热络",
+      "topic": "临时取消",
+      "her": "今晚去不了了，临时有事"
+    },
+    {
+      "id": "c033-silent-热络-x",
+      "stage": "热络",
+      "topic": "突然不回消息",
+      "her": "知道了"
+    },
+    {
+      "id": "c043-cold-暧昧-x",
+      "stage": "暧昧",
+      "topic": "明显降温",
+      "her": "最近挺忙的"
+    },
+    {
+      "id": "c053-period-暧昧-x",
+      "stage": "暧昧",
+      "topic": "生理期",
+      "her": "姨妈来了，疼得厉害"
+    },
+    {
+      "id": "c070-trip-暧昧-x",
+      "stage": "暧昧",
+      "topic": "出去玩",
+      "her": "周末去大理玩，风景特别好"
+    },
+    {
+      "id": "c080-exam-暧昧-x",
+      "stage": "暧昧",
+      "topic": "考试/面试",
+      "her": "考试考砸了"
+    }
+  ]
+}

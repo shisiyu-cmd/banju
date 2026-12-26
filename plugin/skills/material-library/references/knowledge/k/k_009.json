@@ -1,0 +1,461 @@
+[
+ {
+  "id": "K0407",
+  "text": "当带对方进入私密空间前，先到洗手间照镜子整理面部妆容。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0408",
+  "text": "当亲密互动到一定程度时，不把肢体接触当作关系已确认的信号。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0409",
+  "text": "当对方在私密空间回避肢体接触时，判断其为短期关系意图。",
+  "stages": [
+   "td",
+   "base"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0410",
+  "text": "当对方表现出防备时，主动后撤并承诺不越界以降低其戒备。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0411",
+  "text": "当想判断对方会因何种理由付出时，先确认其属于哪一类人再选择对应方式。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0412",
+  "text": "当对方曾被感情欺骗过时，改用长期认识积累的信任而非名分去争取其付出。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0413",
+  "text": "当对方对住址等隐私避而不答时，不追问，改换轻松话题继续试探。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0414",
+  "text": "当对方未正面拒绝你的邀约话题时，视为默许并顺势推进下一步提议。",
+  "stages": [
+   "offline",
+   "base"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0415",
+  "text": "当两人落座后气氛尴尬时，挑对方最感兴趣的话题让其持续分享来破冰。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0416",
+  "text": "当自身条件有限只能通过相亲认识对象时，接受对方缺点并降低对质量的预期。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0417",
+  "text": "当与对方互动中已投入情绪和精力时，主动承担相应消费以示付出意识。",
+  "stages": [
+   "base",
+   "offline"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0418",
+  "text": "当与对方相处时，停止同时与其他异性保持暧昧联系，专注当前对象。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0419",
+  "text": "当自己饮酒后状态不清醒时，停止推进亲密举动，先恢复清醒再互动。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0420",
+  "text": "当需要带对方转移到新地点时，提前编好合理去处并边走边自然说明。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0421",
+  "text": "当对方对去向提出质疑时，用已安排好的理由坚定回应并继续带领前行。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0422",
+  "text": "当评估推进难度时，先按对方特征归类判断投入产出，再决定是否推进。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0423",
+  "text": "当自身外形条件不足时，先集中改善形象与穿搭，再开始主动接触。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0424",
+  "text": "当选择穿衣风格时，优先选高克重面料与宽松版型，避免贴身暴露体型。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0425",
+  "text": "当体重超出对应身高的合理区间时，先减到标准线以下再开展社交。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0426",
+  "text": "当面部出现显老的纹路或黑眼圈时，优先处理这些细节再出席社交场合。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0427",
+  "text": "当日常作息影响外貌状态时，减少熬夜并坚持健身与健康饮食以保持年轻。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0428",
+  "text": "当展示自身形象时，让外貌与身材形成反差，制造视觉冲突感。",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0429",
+  "text": "当拍摄或选择展示照片时，设计带有柔美或挑逗意味的姿态表情，而非呆板站立。",
+  "stages": [
+   "offline",
+   "base"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0430",
+  "text": "当选择上衣领口时，选微露锁骨的深领款式，避免圆领遮住颈部线条。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0431",
+  "text": "当身材有训练痕迹时，穿修身衣物把肌肉线条勒出来展示。",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0432",
+  "text": "当身材偏瘦时，选能显出骨感线条的穿法，走清瘦帅气路线。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0433",
+  "text": "当穿针织衫时，选领口开在锁骨位置并内搭衬衫或T恤，提升整体质感。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0434",
+  "text": "当与对方交换基本信息时，用简短一段话讲清自己的来历、现状与经历。",
+  "stages": [
+   "connect"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0435",
+  "text": "当聊到感情话题时，主动表达自己重感情、专一且不轻易动心的态度。",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0436",
+  "text": "当想认识潜在对象时，优先选择熟人深度链接介绍而非远亲媒婆。",
+  "stages": [
+   "connect"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0437",
+  "text": "当选择认识渠道时，优先选物质付出与诚意度更高的严肃相亲渠道。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0438",
+  "text": "当在线上平台接触对象时，先核实其工作收入房产等关键信息再投入。",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0439",
+  "text": "当对方口头描述自身条件时，通过侧面渠道核实而非直接采信。",
+  "stages": [
+   "connect"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0440",
+  "text": "当对方缺乏情绪价值时，客观看待其短板并关注其在别处的补偿。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0441",
+  "text": "当因对方无趣而情绪波动时，先稳定自身情绪再与其互动。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0442",
+  "text": "当对方持续付出感情与物质时，按其投入程度给予对等回报。",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0443",
+  "text": "当感情不顺时，把原因归于自身条件之前先排查客观差距。",
+  "stages": [
+   "conflict"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0444",
+  "text": "当想接触优质对象时，主动有目的性地布局渠道而非等身边自然出现。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0445",
+  "text": "当同时接触多个潜在对象时，分散投入不把全部精力押在一个人身上。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0446",
+  "text": "当对方以培养者姿态要求你学习提升时，顺势接受并持续精进自身能力。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0447",
+  "text": "当对方表现出乐于付出且不计较回报时，坦然接受并在其擅长的领域请教。",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0448",
+  "text": "当对方主动展示私密物品或暗示性信号时，顺着其节奏推进而不急于表态。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0449",
+  "text": "当对方用模糊暗示试探你的意图时，用具体提议回应而非追问其真实想法。",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0450",
+  "text": "当对方提及过往情感经历时，判断其接受度后直接推进关系而不纠结细节。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0451",
+  "text": "当对方以玩笑方式提及性话题时，用同样轻松的方式接住并自然延伸。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0452",
+  "text": "当聊天氛围轻松时，借身边物品或对方表情动作顺势引向暧昧话题。",
+  "stages": [
+   "offline",
+   "base"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0453",
+  "text": "当互动进入暧昧阶段时，用浪漫场景描述引导对方说出自己的幻想。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0454",
+  "text": "当父母或长辈给出婚恋建议时，结合当下环境判断是否适用再决定采纳。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0455",
+  "text": "当自身外在形象尚未打磨到位时，先集中精力完成形象建设再推进关系。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0456",
+  "text": "当准备进入对方身体敏感区域时，先说服对方做清洁准备再开始。",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ }
+]

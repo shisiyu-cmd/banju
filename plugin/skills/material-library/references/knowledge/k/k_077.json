@@ -1,0 +1,500 @@
+[
+ {
+  "id": "K3822",
+  "text": "当刚认识或逢年过节关系尚浅时，切忌用发钱送贵重礼物的方式讨好以免陷入卑微被动。",
+  "stages": [
+   "base",
+   "online"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K3823",
+  "text": "当对方透露自己独自闲逛且还有空闲时间时，应敏锐识别即时约会窗口，顺势询问当日行程与停留天数做好筛选。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K3824",
+  "text": "当有女生主动私信表达好感或邀约时，及时礼貌回应并顺势引导至日常聊天软件，承接住主动释放的窗口。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K3825",
+  "text": "当面对喜欢装高冷、向你索取补偿的女生时，不卑不亢轻松接招反调侃，避免顺着对方节奏低头赔不是。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K3826",
+  "text": "当线上试探女生赴约意愿时，可轻描淡写表达有点累，借她的回应温度判断是真想见你还是另有备选。",
+  "stages": [
+   "online",
+   "td"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K3827",
+  "text": "当前往陌生城市拓展社交并安排约会时，住宿应优先选在核心商圈附近，减少往返奔波对精力与状态的消耗。",
+  "stages": [
+   "base",
+   "offline"
+  ],
+  "primary": "base",
+  "scene": "date"
+ },
+ {
+  "id": "K3828",
+  "text": "当刚与女生互动开口时，应以俏皮造梗与敏锐观察展现独特阅历，切忌盲目吹捧外貌声音以免显得廉价迎合。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K3829",
+  "text": "当推进关系途中遇到尴尬或冷场问题时，敢于直面当下状况并主动调整应对，不逃避也不甩锅对方。",
+  "stages": [
+   "connect",
+   "base"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K3830",
+  "text": "当对方处于空闲放松且渴望恋爱陪伴的阶段时，保持轻松愉快的约会体验，能显著提高亲密意愿。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K3831",
+  "text": "当与多人线上并行互动维持联系时，把同时深聊的人数控制在三四人以内，避免精力分散敷衍失误。",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K3832",
+  "text": "当着手进行外在形象改造时，同步优化发型穿搭皮肤细节与站坐走姿，消除土气与局促感。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K3833",
+  "text": "当搭讪刚认识的女生却被对方要求发红包才给联系时，立刻礼貌拒绝并果断转身离开，绝不低姿态讨好纠缠。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K3834",
+  "text": "当刚加上联系方式且对方在线活跃时，应趁热打铁立刻展开破冰沟通，避免长时间搁置导致初始热度迅速流失。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K3835",
+  "text": "当线下聚会对方试图挑拨你与同伴关系时，坦然承认交情并顺势邀请她带闺蜜同行，把一对一变成双人局。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K3836",
+  "text": "当拒绝不合理物质要求又不想聊僵时，反问对方岂能把自己当成毫无魅力的讨好者去比拼花销，稳住自身底线。",
+  "stages": [
+   "online",
+   "conflict"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K3837",
+  "text": "当长期投入精力却感觉气色疲惫状态下滑时，适度节制并调整作息，以饱满精力面对约会。",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K3838",
+  "text": "当对方街头嘴上推辞却仍驻足接话时，说明仍有交流意愿，应从容顺势邀约短坐但不强行拦路。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K3839",
+  "text": "当刚交换联系且交流不多时，需及时延续话题建立熟悉感，避免久拖冷场后再约。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K3840",
+  "text": "当约会开场前十分钟需要定调关系属性时，应避免客套成普通朋友寒暄，果断传递明确的男女暧昧意图。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K3841",
+  "text": "当高颜值对象初聊态度高冷警惕时，应理解这是正常礼貌边界，保持淡定不迎合也不情绪破防。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K3842",
+  "text": "当误以为靠身份或条件就能稳赢时，须清醒认识到核心仍是人格魅力，持续打磨真实互动能力。",
+  "stages": [
+   "base",
+   "connect"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K3843",
+  "text": "当开场破冰只是为了急切拿走联系方式就逃跑时，这种目的性会暴露不自信，应享受当下自然的社交互动。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K3844",
+  "text": "当发现自己在对方不满时下意识讨好或想靠花钱换好感时，立刻叫停卑微行为，避免用短暂认可替代长久吸引。",
+  "stages": [
+   "connect",
+   "longterm"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K3845",
+  "text": "当对方抱怨赴约迟到等候太久时，平实说明客观耽搁原委并顺势聊起插曲，避免卑微赔罪或情绪对抗。",
+  "stages": [
+   "offline",
+   "conflict"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K3846",
+  "text": "当对方身处朋友扎堆的歌厅或酒局时，可用略带俏皮的直接问句打破常规，单独约她开启第二场。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K3847",
+  "text": "当进入氛围热烈的夜场互动前，先通过自身行动让自己开心起来，保持饱满状态再去靠近心仪女生。",
+  "stages": [
+   "base",
+   "approach"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K3848",
+  "text": "当主动搭讪遭对方迟疑或旁人围观时，专注于当下从容表达的动作本身，不过度计较能否立刻成功。",
+  "stages": [
+   "approach",
+   "base"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K3849",
+  "text": "当判断彼此究竟处于哪种关系定位时，以对方主观认知的互动性质为准，不要自说自话一厢情愿。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K3850",
+  "text": "当对方提到朋友过一会儿才来且当下有空档时，要看清可用时间窗口合理安排节奏，避免在临近散场时才仓促推进。",
+  "stages": [
+   "offline",
+   "close"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K3851",
+  "text": "当对方打听行程与停留时间时，展现随性洒脱、跟着心情走的生活节奏，比死板汇报计划更具自由吸引力。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K3852",
+  "text": "当经营线上个人主页吸引女生停留回复时，保持干净有格调的日常记录充当名片，避免发低俗杂乱内容劝退对方。",
+  "stages": [
+   "base",
+   "online"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K3853",
+  "text": "当线下互动条件具备时，重视真实场景中的当面交流与随机契机，其感染力远胜线上闲聊。",
+  "stages": [
+   "approach",
+   "offline"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K3854",
+  "text": "当以实力为底气采取低姿态相处时，应先消除对方防备赢得信任再凭真实能力树立威信。",
+  "stages": [
+   "connect",
+   "longterm"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K3855",
+  "text": "当彼此聊起前任感情与分手间隔的话题时，顺着对方对尊重的在意表达认同，快速建立深层价值共鸣。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K3856",
+  "text": "当准备敲定线下见面却不确定对方年龄阶段时，必须核实对方已满十八周岁，不符底线立刻止步。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K3857",
+  "text": "当日常养成社交习惯时，刻意训练自己在任何场合都与人直视沟通，消除面对喜欢对象时的畏缩。",
+  "stages": [
+   "base",
+   "approach"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K3858",
+  "text": "当话术听起来大胆却仍被冷淡敷衍时，优先调整眼神定力、站距与语音语调，用真实的潜沟通支撑自身边界。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K3859",
+  "text": "当现场对话过于平顺导致对方敷衍时，通过眼神、距离或轻度调侃适度施压再减压，在张力拉扯中升温。",
+  "stages": [
+   "connect",
+   "offline"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K3860",
+  "text": "当约会前期需要快速拉近心理距离时，结合外貌气质猜测地域或生活习惯，自然引出家乡与过往话题。",
+  "stages": [
+   "offline",
+   "connect"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K3861",
+  "text": "当刚加好友对方只发简短冷淡问候时，应借对方动态细节自然开启共同话题，避免发呆萌表情包显局促。",
+  "stages": [
+   "online",
+   "connect"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K3862",
+  "text": "当准备通过语音或线下搭话拉近距离时，先把普通话吐字练清晰流畅，减少方言带来的违和感。",
+  "stages": [
+   "base",
+   "approach"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K3863",
+  "text": "当开口瞬间对方露出戒备或误以为是推销时，保持放松微笑后退半步，用坦荡态度消解防御。",
+  "stages": [
+   "approach",
+   "connect"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K3864",
+  "text": "当内心极度渴望立刻拿下对方时，应先压下急切需求感避免被对方吊着消耗，越执着于结果往往越容易失衡。",
+  "stages": [
+   "connect",
+   "online"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K3865",
+  "text": "当对方在亲密话题上表示没遇到喜欢的人就不想时，看懂这是保留退路的矜持信号，转用委婉优雅的方式调情。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K3866",
+  "text": "当对方借前任或身高标准来隐晦挑剔筛选时，既不破防回怼也不低声下气迎合，用轻松反问与自身标准完成反筛选。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K3867",
+  "text": "当开启一段明确带目标的关系博弈前，先修炼稳固的内在定力，警惕自身重感情恋爱脑导致节奏失控。",
+  "stages": [
+   "base",
+   "connect"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K3868",
+  "text": "当浅层沟通中对方一致且明确地表明已有伴侣时，应守住边界果断止损，避免无意义的纠缠消耗。",
+  "stages": [
+   "approach",
+   "online"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K3869",
+  "text": "当觉察对方过分看重物质索取或频繁试探钱财边界时，即便能推进关系也应果断筛选放弃，避免无谓内耗。",
+  "stages": [
+   "connect",
+   "close"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K3870",
+  "text": "当心里只想着今晚必须推进亲密否则不甘心时，应立刻强行降下过盛需求感，避免急色失控毁掉整体节奏。",
+  "stages": [
+   "offline",
+   "td"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K3871",
+  "text": "当对方口头描绘丰厚家境或宏大事业时，保持理性不轻信口头演技，对照客观证据核验基础信息后再投入。",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ }
+]

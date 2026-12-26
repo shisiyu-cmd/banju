@@ -1,0 +1,454 @@
+[
+ {
+  "id": "K0051",
+  "text": "先建立足够吸引，再推进关系或提出要求，顺序颠倒会适得其反",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0052",
+  "text": "塑造与自身定位一致的形象，对方才会合理化并接受后续行为",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K0053",
+  "text": "表达观点前先判断对方能否理解，对无法共鸣的人不必强行输出",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K0054",
+  "text": "面对不理解自己的人，不争论不解释，保持距离比说服更有效",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K0055",
+  "text": "追求关系时以自我尊重为前提，放弃讨好姿态才能形成真正的吸引力",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K0056",
+  "text": "建立自己的行为体系比套用他人方法更有效，照搬模式会削弱个人魅力",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K0057",
+  "text": "让对方感到关系即将达成但尚差一步，可维持其投入意愿",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0058",
+  "text": "关系升级的关键节点应主动把控节奏，而非被动顺从对方推进",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0059",
+  "text": "面对对方过快推进关系时，委婉拒绝比直接顺从更有利于长期吸引",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "close"
+ },
+ {
+  "id": "K0060",
+  "text": "表面认同某种理念但行为不匹配，学习效果会大打折扣",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K0061",
+  "text": "自称有自我不等于真正有自我，需通过实际行为检验自我是否成立",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K0062",
+  "text": "约会前先明确具体安排，模糊的邀约会让对方感到不真诚而失去兴趣",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0063",
+  "text": "表达兴趣后要主动降调，对方确认后不再施压，需求感要能收放自如",
+  "stages": [
+   "td",
+   "base"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0064",
+  "text": "带领约会节奏是主导方的责任，等待对方提议只会让关系停滞",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0065",
+  "text": "控制约会时长和节奏，拖沓会消耗双方耐心并暴露犹豫",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0066",
+  "text": "升级关系要用试探性施压观察反应，而非等待对方主动许可",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0067",
+  "text": "关系升级必须双向自然发生，单方面的语言拉抻只会引起反感",
+  "stages": [
+   "td",
+   "base"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0068",
+  "text": "对方愿意停留互动本身就是窗口，要主动抓住而非等明确信号",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0069",
+  "text": "关系推进需要主动试探对方反应，等待对方主动给机会往往不会发生",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0070",
+  "text": "对方愿意停下来互动本身就是信号，应在此基础上主动升级而非被动等待",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0071",
+  "text": "直接索取联系方式容易被误解为有推销意图，应先建立吸引再推进",
+  "stages": [
+   "connect"
+  ],
+  "primary": "connect",
+  "scene": "opening"
+ },
+ {
+  "id": "K0072",
+  "text": "互动中若对方未拒绝试探，说明可以加快节奏推进关系",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0073",
+  "text": "前期吸引不足时急于推进后续步骤必然失败，应先确认吸引已建立",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0074",
+  "text": "推进关系前需确认对方已产生足够兴趣，否则直接提出会让对方清醒退缩",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0075",
+  "text": "提出推进时先适度推开再表达意图，可平衡需求感让对方更愿意接受",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0076",
+  "text": "对方对邀约提出替代方案或追问细节，说明吸引不足需先补足",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0077",
+  "text": "展示自身独特见解比刻意表现更能引发对方欣赏和专注",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0078",
+  "text": "提出关系升级前需同时确认氛围愉悦、情感火花和关系深度，缺一不可",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0079",
+  "text": "对方口头拒绝但身体不抗拒时，不要强行推进，应尊重其状态并调整节奏",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0080",
+  "text": "提前留出充足时间完成关系推进，节奏过慢会导致机会窗口关闭",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "date"
+ },
+ {
+  "id": "K0081",
+  "text": "双方互动未达到足够亲密程度时，不要急于提出进一步要求",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0082",
+  "text": "单方面热情而缺乏双向情感连接时，推进关系成功率极低",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0083",
+  "text": "对方明确表达疲惫或需要休息时，应停止推进并优先照顾其感受",
+  "stages": [
+   "close"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K0084",
+  "text": "暴露自身弱点会被对方视为可拿捏的信号，真实短板不宜主动坦白，玩笑式自嘲也需谨慎",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "test"
+ },
+ {
+  "id": "K0085",
+  "text": "面对拒绝先判断其性质，若对方未给出明确否定理由，可适度坚持而非立即退缩",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0086",
+  "text": "遇到服务或环境不达预期时明确表达不满，过度隐忍会削弱自身吸引力",
+  "stages": [
+   "offline"
+  ],
+  "primary": "offline",
+  "scene": "date"
+ },
+ {
+  "id": "K0087",
+  "text": "对方不尊重你时先归因于其素质问题，接纳自身不足但避免自我贬低陷入恶性循环",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "test"
+ },
+ {
+  "id": "K0088",
+  "text": "优先照顾自己的情绪和需求，再考虑对方感受，讨好姿态会让自己失去立场",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "test"
+ },
+ {
+  "id": "K0089",
+  "text": "面对挑衅或麻烦保持淡定，不退让也不激化，用棱角回应让对方知难而退",
+  "stages": [
+   "conflict"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0090",
+  "text": "肢体接触被拒时先判断整体互动氛围，若氛围积极则不必因单次拒绝就全盘退缩",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0091",
+  "text": "面对试探性提问不做解释和情绪反应，不回应本身就是最有效的通过方式",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0092",
+  "text": "对方对你进行试探说明其对你有兴趣，应视为积极信号而非威胁",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0093",
+  "text": "先判断问题的主要矛盾，再处理表面回应，否则会反复陷入同类困境",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "test"
+ },
+ {
+  "id": "K0094",
+  "text": "对方的反应比话语本身更能说明态度，回避或一带而过往往意味着心虚",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0095",
+  "text": "展示的内容必须与真实状态一致，任何穿帮都会抵消全部可信度",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0096",
+  "text": "呈现自己时优先避免暴露短板，而非追求突出优点",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "test"
+ },
+ {
+  "id": "K0097",
+  "text": "关系推进需要主动试探对方反应，等待对方给许可往往等不到",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "close"
+ },
+ {
+  "id": "K0098",
+  "text": "适时降低对方的心理预期，能防止其不断提出更高要求",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0099",
+  "text": "升级关系应通过细微的肢体和情绪信号试探，而非直接言语索取",
+  "stages": [
+   "td"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0100",
+  "text": "互动中要主动带领节奏，而非让对方掌控对话方向",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ }
+]

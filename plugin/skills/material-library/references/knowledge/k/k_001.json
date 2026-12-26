@@ -1,0 +1,463 @@
+[
+ {
+  "id": "K0001",
+  "text": "提前准备开场话术能减少临场焦虑，有准备比临场发挥更有底气",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0002",
+  "text": "给出合理的离场理由能传递安全信号，降低对方对纠缠的担忧",
+  "stages": [
+   "close"
+  ],
+  "primary": "close",
+  "scene": "close"
+ },
+ {
+  "id": "K0003",
+  "text": "直接表明意图前先用中性话题让对方停下，能降低被下意识拒绝的概率",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0004",
+  "text": "发现目标后拖延越久焦虑越强、判断力越差，应尽早行动",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0005",
+  "text": "开场阶段目标要明确，径直接近比假装路过再搭话更容易被接受",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0006",
+  "text": "接近时保持适中距离和侧向角度，太近有压迫感、太远显得不重视且听不清",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0007",
+  "text": "破冰可以从对方最感兴趣的话题切入，让对方进入主动分享的状态",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0008",
+  "text": "尴尬时选对方熟悉的话题能成为双方的救命稻草，使对话自然深入",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0009",
+  "text": "聊天中把话题转化为可调侃的梗，让对方感到你有趣而不无聊",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0010",
+  "text": "开场话题应从对方公开信息中提取兴趣点，而非从自身关注领域出发",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0011",
+  "text": "邀约式表达可用于试探对方回应意愿，但对方表面答应不构成真实兴趣信号",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0012",
+  "text": "身体距离未进入舒适范围前不要贸然开口，接近方式影响对方接受度",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0013",
+  "text": "初次尝试可用间接方式开场再表明真实意图，经验增加后逐步形成自己的方式",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ },
+ {
+  "id": "K0014",
+  "text": "承认自身紧张比对抗紧张更有效，抗拒情绪反而会加剧焦虑表现",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0015",
+  "text": "不要将自己置于被审视的位置去询问对方感受，这会引导对方挑毛病",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0016",
+  "text": "对方给出负面评价时用简短反问回应，避免暴露情绪波动或过度解释",
+  "stages": [
+   "conflict"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0017",
+  "text": "关系推进可按阶段划分，但每个阶段的具体节奏取决于对方的回应窗口",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0018",
+  "text": "当对方用模糊表达回应时，不要自行解读为同意，应确认对方真实意图再做推进",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0019",
+  "text": "推进关系时若对方表现出犹豫，应承认了解不足并给出渐进方案，而非强行要求承诺",
+  "stages": [
+   "td",
+   "base"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0020",
+  "text": "自身可用的说服依据有限时，只陈述真实存在的理由，不要编造或夸大筹码",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "opening"
+ },
+ {
+  "id": "K0021",
+  "text": "对方要求更多回应或仪式感时，说明其在意的不是内容而是态度，应调整回应方式",
+  "stages": [
+   "longterm"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0022",
+  "text": "关系确认应建立在双方明确表达之上，单方面宣布在一起不构成真实共识",
+  "stages": [
+   "longterm",
+   "base"
+  ],
+  "primary": "longterm",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0023",
+  "text": "对方回避话题或转移注意力时，不要追问施压，先判断其是否尚未准备好",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0024",
+  "text": "对方未回复时保持稳定心态，不连续追问或表达情绪，留出回应空间",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0025",
+  "text": "将关系推进的试探以玩笑方式表达，避免一本正经造成对方压力",
+  "stages": [
+   "td",
+   "offline"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0026",
+  "text": "对方延迟回复时，隔一段时间再轻量跟进，不因焦虑而频繁施压",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0027",
+  "text": "承认自身需求感是正常且必要的，刻意隐藏反而显得不自然",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0028",
+  "text": "把精力集中在有回应的大多数上，不为少数无回应者耗费时间",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0029",
+  "text": "对方用借口推脱时，不拆穿也不纠缠，顺势推进或自然转移话题",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0030",
+  "text": "对方释放善意或主动时，及时给出明确回应，避免让互动失去节奏",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0031",
+  "text": "对方不回应往往不是讨厌你，而是你的话让她难以接话或她身边有不便回复的人",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0032",
+  "text": "对方已答应邀约后不再回应，直接给出具体时间地点并主动安排接送，比反复试探更有效",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0033",
+  "text": "线上聊天能否奏效取决于前期是否已传递出足够的个人特质，基础缺失时再努力也难见效",
+  "stages": [
+   "online",
+   "base"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0034",
+  "text": "文字聊天缺少语气和节奏，情绪化表达应留到通话或见面时进行",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0035",
+  "text": "聊天初期应围绕情绪互动展开，不必急于推进流程，话题有共鸣就深入聊",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0036",
+  "text": "关系递进应按话题、观点、特质、好感的顺序由浅入深，不可跳跃",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0037",
+  "text": "与对方交流时应主动掌控节奏，做主导者而非被动等待对方反应",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0038",
+  "text": "围绕邀约和传递人设两条主线组织聊天内容，避免话题散乱无目的",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0039",
+  "text": "刻意展示自身价值会显得做作，真正有实力的人不屑于主动证明自己",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K0040",
+  "text": "引导对方为你投入时间精力，比单向展示更能让对方产生情感联结",
+  "stages": [
+   "online",
+   "offline"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0041",
+  "text": "价值应让对方主动发掘，直接摆出来证明自己反而降低吸引力",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "attract"
+ },
+ {
+  "id": "K0042",
+  "text": "朋友圈内容应呈现高品质生活与经济实力，提高对方愿意付出的门槛",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0043",
+  "text": "朋友圈照片应展示最好的自己，删除无意义的纯文字和转发内容",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0044",
+  "text": "根据目标对象的特点调整展示内容，让对方看到她想看到的形象",
+  "stages": [
+   "base"
+  ],
+  "primary": "base",
+  "scene": "online"
+ },
+ {
+  "id": "K0045",
+  "text": "对方不尊重你时应减少投入或拉开距离，惯着对方只会让对方更不尊重你",
+  "stages": [
+   "conflict",
+   "base"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0046",
+  "text": "自身价值体系不扎实，即便进入私密空间也无法维持关系",
+  "stages": [
+   "td",
+   "base"
+  ],
+  "primary": "td",
+  "scene": "close"
+ },
+ {
+  "id": "K0047",
+  "text": "展示内容应保持第一人称视角，避免刻意堆砌细节而显得不真实",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0048",
+  "text": "信息已明确传递时无需重复标注，否则会暴露刻意感",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0049",
+  "text": "头像若不够出众，用中性形象替代本人照片可避免自恋观感",
+  "stages": [
+   "online"
+  ],
+  "primary": "online",
+  "scene": "online"
+ },
+ {
+  "id": "K0050",
+  "text": "在群体中成为焦点才有吸引力，处于边缘位置难以被注意",
+  "stages": [
+   "approach"
+  ],
+  "primary": "approach",
+  "scene": "opening"
+ }
+]

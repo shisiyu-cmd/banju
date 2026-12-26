@@ -1,0 +1,493 @@
+[
+ {
+  "id": "K0822",
+  "text": "当推进暂时冷却而内心焦虑想逼对方拉黑止损时，应区分暂时缓冲与彻底拒绝，勿用自毁换取确定感。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0823",
+  "text": "当重新调整互动节奏时，把单向汇报与说教转为轻松流动的对话，邀请对方共同商议行程以提升双向参与感。",
+  "stages": [
+   "recover",
+   "offline"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0824",
+  "text": "当对方态度缓和或主动增加联系时，切忌立刻恢复过度热情与全盘妥协，应维持原有生活节奏观察其对等持续性。",
+  "stages": [
+   "recover",
+   "connect"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0825",
+  "text": "当认为自己已经表现得足够从容却仍遭拒绝时，戒掉动作换结果的交易心态，别用挫败否定自身状态。",
+  "stages": [
+   "recover",
+   "connect"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0826",
+  "text": "当对方突然冷淡并给出看似合理的表面借口时，认清感性先行而事后找理由的心理机制，不必把表面说辞当全部真相。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0827",
+  "text": "当对方明确说明已有伴侣或无意继续交谈时，微笑致意后干脆离开，不将正常婉拒误读为对自身能力的否定。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0828",
+  "text": "当经历阶段性受挫或关系降温时，允许自己先有情绪波动，再冷静排查卡点出在哪个沟通环节。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0829",
+  "text": "当主动后撤进入冷却留白期时，专注自身工作与日常安排，不频繁试探刷存在感，静待对方主动回流。",
+  "stages": [
+   "recover",
+   "online"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0830",
+  "text": "当被拒绝或遭遇批评而感到自卑甚至想愤怒对抗时，应主动平复情绪并排查客观原因，不被单一反馈牵着鼻子走。",
+  "stages": [
+   "recover",
+   "approach"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0831",
+  "text": "当遭遇单次婉拒而感到低落时，把它看作自然的社交练习而非个人否定，及时抽离情绪保持平常心。",
+  "stages": [
+   "recover",
+   "approach"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0832",
+  "text": "当线下见面或沟通刚刚出现回暖迹象时，切忌在单次接触中急着追问名分或索要承诺，应保持松弛慢慢推进。",
+  "stages": [
+   "recover",
+   "offline"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0833",
+  "text": "当经历短暂冷静期后准备重新联系时，应发简短自然的客观事实性消息，不发长篇剖白也不要求对方必须接话。",
+  "stages": [
+   "recover",
+   "online"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0834",
+  "text": "当面对拒绝、推脱或对方观点分歧时，先接纳人与人之间的立场差异，绝不把单次反馈放大为自我否定。",
+  "stages": [
+   "recover",
+   "conflict"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0835",
+  "text": "当复盘近期交流中的失衡片段时，重点检查自身是否做到不反应与及时回调，逐步提升情绪稳健度。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0836",
+  "text": "当遭遇对方婉拒、推辞或冷处理时，保持礼貌冷静与分寸感，既不反复纠缠追问也不委曲求全。",
+  "stages": [
+   "recover",
+   "connect"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0837",
+  "text": "如果前期沟通节奏过快或暴露了过高需求感，后续应转为自然轻松的日常分享与适度抽离，逐步修复互动的平衡感。",
+  "stages": [
+   "recover",
+   "online"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0838",
+  "text": "当遇到对方冷淡或拒绝时，把它视为普通的互动反馈，别把单次结果放大成对自身人格的否定。",
+  "stages": [
+   "recover",
+   "connect"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0839",
+  "text": "当因一次沟通受阻便怨怪对方态度冷漠时，应先反观自身当时的表达方式与现场环境是否契合，找到可改的客观切入点。",
+  "stages": [
+   "recover",
+   "approach"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0840",
+  "text": "当复盘发现自己因对方冷淡而发消息质问时，承认心理承受力出现波动，后续遇延迟回复先暂缓数小时再回应。",
+  "stages": [
+   "recover",
+   "online"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0841",
+  "text": "当互动中遭遇对方冷淡、推辞或现实落差时，先客观排查沟通卡点，不把单次外部反馈直接等同于自我否定。",
+  "stages": [
+   "recover",
+   "online"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0842",
+  "text": "当对方对打招呼反应平淡或回复简短时，不将单次反馈与自我认同强行绑定，保持微笑致意并维持心态平和。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0843",
+  "text": "当沟通陷入僵持且对方态度模糊时，果断减少无效解释与连续追问，适度抽离留出空间观察对方真实主动性。",
+  "stages": [
+   "recover",
+   "online"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0844",
+  "text": "当对方流露婉拒或无意继续互动的信号时，保持平常心微笑离场，不追问原因也不把单次拒绝对等为自我否定。",
+  "stages": [
+   "recover",
+   "base"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0845",
+  "text": "当对方态度转冷并给出表面借口时，避免紧盯只言片语反复追问，结合互动动态冷静观察并保持平稳平常心。",
+  "stages": [
+   "recover",
+   "online"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0846",
+  "text": "当身体疲惫或精力透支导致互动状态明显下滑时，应坦然停下脚步优先保证睡眠与休整，待状态平稳后再图推进。",
+  "stages": [
+   "recover"
+  ],
+  "primary": "recover",
+  "scene": "boundary"
+ },
+ {
+  "id": "K0847",
+  "text": "当处理涉法纠纷或对方声称已报警时，明确区分接警登记与正式立案的法律界限，避免误判局势而慌乱让步。",
+  "stages": [
+   "conflict"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0848",
+  "text": "当面对涉及多方冲突的复杂风波时，同时考察个体承受边界、沟通失当与传播放大效应，进行客观的责任分层。",
+  "stages": [
+   "conflict",
+   "recover"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0849",
+  "text": "当团队内部因利益分配或权力认知产生分歧时，应依据事前约定与客观规则协商，避免因管理松散激化裂痕。",
+  "stages": [
+   "conflict",
+   "longterm"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0850",
+  "text": "当关系出现裂痕或对方态度疏离时，切忌试图通过继续加码送礼或垫付开销来挽回，以免推高沉没与纠纷风险。",
+  "stages": [
+   "conflict",
+   "recover"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0851",
+  "text": "当外界或对方用身份标签把单向让渡包装成理所当然时，须看清其忽视个人意愿的本质，坚守自身承受底线。",
+  "stages": [
+   "conflict",
+   "base"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0852",
+  "text": "当面对突发状况与原则分歧时，展现临危不乱的定力、果断决策魄力与敢于承担冲突的勇气，奠定主导底气。",
+  "stages": [
+   "conflict"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0853",
+  "text": "当不同视角被迅速贴上立场背叛标签时，识别其中的站队惯性与极化倾向，坚持就事论事而不被阵营绑架。",
+  "stages": [
+   "conflict",
+   "online"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0854",
+  "text": "当涉及金钱往来、重大承诺或潜在纠纷风险时，务必保持清醒理性与必要留存，不因恐惧或冲动退让底线。",
+  "stages": [
+   "conflict",
+   "longterm"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0855",
+  "text": "当复杂事件引发激烈争议时，同时审视个体动机、沟通细节与外部推手，不用非黑即白的简单对立粗暴定性。",
+  "stages": [
+   "conflict",
+   "online"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0856",
+  "text": "当口头情感期待与现实财产权责发生纠纷时，切忌陷入无休止情绪对抗，应依据清晰边界与合规路径务实解决。",
+  "stages": [
+   "conflict"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0857",
+  "text": "当身处容易引发纠纷或误解的敏感情境时，保持清醒判断与必要的记录留存意识，防止陷入被动局面。",
+  "stages": [
+   "conflict",
+   "offline"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0858",
+  "text": "当情绪处于剧烈失衡与不甘的波动期时，应暂停做出任何重大承诺或决断，防止冲动留下不可逆的现实代价。",
+  "stages": [
+   "conflict",
+   "recover"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0859",
+  "text": "当处理复杂的感情财务纠纷时，须将个人情感意愿、财产权责归属与社会公共规则拆开审视，避免混为一谈。",
+  "stages": [
+   "conflict"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0860",
+  "text": "当在专业领域或事业上成绩突出却在亲密互动中频繁心软退缩时，应正视两个场域的差异，在感情里同样立起清晰准则。",
+  "stages": [
+   "conflict",
+   "base"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0861",
+  "text": "当因前期物质与精力投入巨大而对伴侣越界行为选择隐忍时，应剥离沉没成本执念，及时守住尊严与应有话语权。",
+  "stages": [
+   "conflict",
+   "longterm"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0862",
+  "text": "当关系恶化可能演变为公开争议时，只靠情绪辩解或退让难扭转局面，须在日常保留客观事实依据以自证。",
+  "stages": [
+   "conflict",
+   "recover"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0863",
+  "text": "当把每次沟通拆解为话术输入与反应测试并沉迷掌控快感时，应立刻警觉共情退化，将对方视为平等独立的完整的人。",
+  "stages": [
+   "conflict",
+   "base"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0864",
+  "text": "当推进受阻急于求成或情绪出现剧烈起伏时，依然守住自身原则底线，避免因焦躁而委曲求全或失态。",
+  "stages": [
+   "conflict",
+   "recover"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0865",
+  "text": "当对方以闹事或指控相威胁索取钱财时，绝不无原则花钱消灾，避免强化其索取预期而使自己陷入被动。",
+  "stages": [
+   "conflict"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0866",
+  "text": "当关系中遭遇不断试探索取时，唯有保持清醒主体性与果断止损能力，才能防止被动陷入长期不对等消耗。",
+  "stages": [
+   "conflict",
+   "longterm"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0867",
+  "text": "当突发变故引发强烈慌乱或羞愧导致判断失真时，及时向可信同伴或专业人士同步情况以校准决策。",
+  "stages": [
+   "conflict",
+   "recover"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0868",
+  "text": "当在职场或社交中面临不合理的临时换班与杂务转嫁时，须克服冲突恐惧，用温和笃定的态度直接说出我不方便。",
+  "stages": [
+   "conflict"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0869",
+  "text": "当习惯在风波中过度退让以求顾全大局时，警惕弱势位势引发的矛盾转移，及时亮明原则边界以免承受不对称压力。",
+  "stages": [
+   "conflict",
+   "longterm"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0870",
+  "text": "当面对强势方委屈退让却对服务人员发泄怒火时，应警觉这是无能伪自我，转而建立柔中带威的课题分离边界。",
+  "stages": [
+   "conflict",
+   "base"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0871",
+  "text": "当面对失实指控或复杂纠纷时，按时间顺序梳理起因、沟通节点与客观事实，避免碎片化情绪争辩。",
+  "stages": [
+   "conflict"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ }
+]

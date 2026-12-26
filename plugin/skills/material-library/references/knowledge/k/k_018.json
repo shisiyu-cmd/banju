@@ -1,0 +1,496 @@
+[
+ {
+  "id": "K0872",
+  "text": "当处于冷战、结果未明或争议未定等悬而未决的处境时，不把生活停摆在等待中，照常推进日常工作与事务。",
+  "stages": [
+   "conflict",
+   "recover"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0873",
+  "text": "当发现局部言论引发不成比例的围攻时，辨别旁观者的比较焦虑与投射心理，不把他人当成宣泄积压情绪的靶子。",
+  "stages": [
+   "conflict",
+   "online"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0874",
+  "text": "当外界突然出现舆论非议或合作危机时，克制发长文自证或情绪失控的冲动，把全部精力聚焦于协调化解当前难题。",
+  "stages": [
+   "conflict",
+   "recover"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0875",
+  "text": "当习惯用非黑即白的简短标签给他人定性时，应提醒自己承认人性与情境的复杂性，避免情绪化贴标签制造对立。",
+  "stages": [
+   "conflict"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0876",
+  "text": "当日常沟通出现角色分工或位置预设冲突时，保持换位视角与理性对话，不将正常的温和调整视为刻意冒犯。",
+  "stages": [
+   "conflict",
+   "connect"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0877",
+  "text": "当在亲密关系或社交中反复踩同一个坑时，跳出单一视角去对照不同人群的解法，拓宽问题处理思路。",
+  "stages": [
+   "conflict",
+   "recover"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0878",
+  "text": "当在关系中坚持个人原则与底线时，切忌将其表现成无礼对抗或情绪发泄，应平和清晰地界定可为与不可为之事。",
+  "stages": [
+   "conflict",
+   "base"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0879",
+  "text": "当因为受挫而产生挫败感或情绪波动时，守住风度并允许自己暂时停顿，切忌情绪失控破坏印象。",
+  "stages": [
+   "conflict",
+   "recover"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0880",
+  "text": "当身边或圈层出现因外貌或关注度引发的隐性排斥时，看清背后的比较焦虑，不参与借题发挥式的集体贬损。",
+  "stages": [
+   "conflict",
+   "connect"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0881",
+  "text": "当用重感情或太真诚来合理化无底线迁就时，需清醒识别这实为情绪依赖，重塑平等互惠而非单向消耗的相处。",
+  "stages": [
+   "conflict",
+   "recover"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0882",
+  "text": "当日常相处遇到超出自身承受或消耗精力的请求时，每天至少礼貌拒绝一次，且拒绝时简短平静不编造借口讨好。",
+  "stages": [
+   "conflict",
+   "base"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0883",
+  "text": "当分歧逐渐公开或对方改写过往付出叙事时，切忌沉默妥协或情绪爆发，应冷静留存事实并守住行动主动权。",
+  "stages": [
+   "conflict",
+   "recover"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0884",
+  "text": "当对方已经释放软化示好信号时，切忌得理不饶人继续追责翻旧账，以免破坏刚缓和的沟通安全感。",
+  "stages": [
+   "conflict",
+   "connect"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0885",
+  "text": "当处于可能产生误解或争议的敏感社交情境时，提前做好边界确认与必要记录留存，避免日后陷入无据可依的被动。",
+  "stages": [
+   "conflict",
+   "close"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0886",
+  "text": "当双方陷入观点分歧或处于高敏感度的亲密情境时，保持清醒理性的分寸判断，不因一时情绪上头而忽略潜在风险。",
+  "stages": [
+   "conflict",
+   "td"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0887",
+  "text": "当反复沟通后关系仍长期无法回到健康对等轨道时，切忌因心软拖延而越陷越深，应果断启动理性止损并有序退出。",
+  "stages": [
+   "conflict",
+   "recover"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0888",
+  "text": "当周围将群体围攻包装成主持公道时，清醒区分情绪冲动与理性诉求，坚持以事实与尊重底线替代情绪发泄。",
+  "stages": [
+   "conflict",
+   "online"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0889",
+  "text": "当人际互动中出现利益或态度摩擦时，不可习惯性隐忍退让独自内耗，应清晰温和地表达自身立场与合理诉求。",
+  "stages": [
+   "conflict"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0890",
+  "text": "当明显感受到关系持续消耗且沉没成本不断累加时，不可因害怕重头再来而继续忍耐，应启动理性止损评估及时调整。",
+  "stages": [
+   "conflict",
+   "recover"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0891",
+  "text": "当坚持以自我感受与节奏为主体拒绝他人请求时，务必保留基本礼貌与尊重分寸，不把主体意识误用成粗鲁无礼。",
+  "stages": [
+   "conflict",
+   "connect"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0892",
+  "text": "当关系出现裂痕或被冷落而想通过送礼、加倍顺从换取和平时，应立即停止讨好止损，以免进一步丧失自身地位。",
+  "stages": [
+   "conflict",
+   "recover"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0893",
+  "text": "当在关系中感到失去从容与尊严时，及时停下过度顺从的惯性，用笃定平和的态度守住个人边界。",
+  "stages": [
+   "conflict",
+   "longterm"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0894",
+  "text": "当陷入与对方争辩道理的拉锯战时，停止单纯靠逻辑说服对方，转而通过沉稳状态展现可信度。",
+  "stages": [
+   "conflict",
+   "connect"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0895",
+  "text": "当亲密关系或团队合作走向破裂且怒火涌动时，应先强制降温止损，严禁做出报复性或越界损害对方的举动。",
+  "stages": [
+   "conflict",
+   "recover"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0896",
+  "text": "当面对关系冷战或结果悬而未决的等待期时，接纳暂时的不确定感并照常做好工作与生活事务，不在焦虑中停摆内耗。",
+  "stages": [
+   "conflict",
+   "recover"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0897",
+  "text": "当在冲突中想靠情绪宣泄或人身攻击证明立场时，立刻克制冲动，真正的主见在于清醒判断与克制表达。",
+  "stages": [
+   "conflict"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0898",
+  "text": "当试图用职场谈判的强硬施压推进亲密关系时，立即停止单向施压，把注意力拉回当下的情绪流动与舒适度。",
+  "stages": [
+   "conflict",
+   "offline"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0899",
+  "text": "当沟通中出现轻微误解或理解偏差引发小摩擦时，应避免抓着细节反复争辩求证，保持从容留白以维系轻松的聊天氛围。",
+  "stages": [
+   "conflict",
+   "online"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0900",
+  "text": "当伴侣或他人跨越个人原则提出无理要求时，应冷静守住边界与尊严，不用讨好妥协来换取表面和谐。",
+  "stages": [
+   "conflict",
+   "longterm"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0901",
+  "text": "当面对轻微误解或观点分歧时，应避免陷入慌乱辩解或用过度解释来证明自己，简短表达真实立场即可显露底气。",
+  "stages": [
+   "conflict",
+   "offline"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0902",
+  "text": "当在公共交流或群组互动中情绪上头想反驳时，应恪守基本的礼貌分寸与言行边界，做到不卑不亢且有度有节。",
+  "stages": [
+   "conflict"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0903",
+  "text": "当未确立排他承诺却因信息暴露引发质问时，切忌慌乱撒谎，在吸引基础上坦诚仍处单身自由选择期由对方自主决定。",
+  "stages": [
+   "conflict",
+   "close"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0904",
+  "text": "当遇到不同观点碰撞或伴侣质疑时，守住理性逻辑与核心原则不跟风动摇，稳健化解不必要的冲突。",
+  "stages": [
+   "conflict",
+   "longterm"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0905",
+  "text": "当面对心仪对象提出违背自身底线的要求时，坚持宁可错过也不妥协的原则立场，绝不为了维系关系而委曲求全。",
+  "stages": [
+   "conflict",
+   "td"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0906",
+  "text": "当处于高烈度分歧或风波中时，克制盲目跟风与情绪攻击，保留审慎质疑与适度修正空间以阻断次生伤害链条。",
+  "stages": [
+   "conflict",
+   "recover"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0907",
+  "text": "当遭遇突发指控、舆论施压或人际冲突时，先暂停即时妥协与反击，待情绪降温并评估风险后再做决策。",
+  "stages": [
+   "conflict",
+   "recover"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0908",
+  "text": "当对方将先给钱与是否尊重或大方绑定时，把道德评价与经济规则分开，守住自身财务与原则底线。",
+  "stages": [
+   "conflict",
+   "td"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0909",
+  "text": "当面对关系态度波动或分歧产生疑虑时，既要关注当下的情绪舒适度，更要核对实际行动而非沉溺主观猜测内耗。",
+  "stages": [
+   "conflict",
+   "recover"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0910",
+  "text": "当发现一段关系长期处于单向付出与内耗之中时，切忌因舍不得过往投入而委曲求全，应果断抽身保持体面。",
+  "stages": [
+   "conflict",
+   "recover"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0911",
+  "text": "当遭遇恶意诬告、名誉损害或违规侵害时，果断通过合法程序与专业法律途径回应，不在非理性对骂中消耗精力。",
+  "stages": [
+   "conflict"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0912",
+  "text": "当听到对方的比较暗示或观点质疑而感到慌乱时，切勿急着争辩自证，应先稳住情绪再用平稳语气清晰表态。",
+  "stages": [
+   "conflict",
+   "offline"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0913",
+  "text": "当对方用没良心或不负责任等词扣帽子时，冷静拆解背后的索取意图，不因怕被贴标签而让步。",
+  "stages": [
+   "conflict",
+   "online"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0914",
+  "text": "当突发误解或冲突来袭而容易慌乱阵脚或情绪化对骂时，应克制冲动，转为冷静留证并依规理性处置。",
+  "stages": [
+   "conflict"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0915",
+  "text": "当伴侣情绪起伏或双方出现阶段性摩擦时，应稳住自身日常作息与处事节奏，不让局部情绪波动摧毁内在判断秩序。",
+  "stages": [
+   "conflict",
+   "longterm"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0916",
+  "text": "当面临外界评价、网络议论或片面猜测时，保持独立思考与判断，明确区分客观事实与他人的情绪宣泄。",
+  "stages": [
+   "conflict",
+   "base"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0917",
+  "text": "当面临无端指责、夸张传言或激烈争议时，守住法律边界并冷静以事实说明，不参与煽动或越界报复。",
+  "stages": [
+   "conflict",
+   "recover"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0918",
+  "text": "当遭遇对方无理抬杠或单方面摆架子时，要克制再解释两句的讨好惯性，以平和笃定的态度直接收束当前话题。",
+  "stages": [
+   "conflict",
+   "online"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0919",
+  "text": "当遭遇负面评价或形象质疑时，务必稳住情绪且不急于辩解自证，越慌张辩白越易坐实心虚并失掉气场。",
+  "stages": [
+   "conflict",
+   "base"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0920",
+  "text": "当对方对关系走向一时拿不定主意时，切忌下最后通牒逼迫对方立刻二选一，应给予合理缓冲并观察真实行动。",
+  "stages": [
+   "conflict",
+   "close"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ },
+ {
+  "id": "K0921",
+  "text": "当温和的换位类比意外触发对方防备反应时，先识别其背后的惯性认知习惯，用平和语气降温而非正面硬顶。",
+  "stages": [
+   "conflict",
+   "connect"
+  ],
+  "primary": "conflict",
+  "scene": "emotion"
+ }
+]
