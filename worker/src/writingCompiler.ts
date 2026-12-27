@@ -738,11 +738,14 @@ export function resolveWritingBattleground(
   if (scId === "COLD_DRY") return "COLD_RECOVER";
   if (scId === "DATE_CLOSE") return "DATE_CLOSE";
   if (scId === "FIRST_OPEN") return "FIRST_OPEN";
-  if (/(睡不着|失眠|微醺|喝了点|夜宵|凌晨|半夜|想你|耳机|爵士|黑胶|哄睡|酒)/.test(t)) {
+  if (/(?:微醺|小酌|清吧|酒吧|红酒|啤酒|威士忌|鸡尾酒|调酒|喝(?:点|了|两杯|杯)?酒|夜宵|凌晨|半夜|想你|耳机|爵士|黑胶|哄睡)/.test(t)) {
     return "LATE_NIGHT";
   }
   const recent = (ctx ?? []).slice(-3).join(" ");
-  if (/(深夜|凌晨|微醺|喝酒|失眠)/.test(recent) && /(睡|晚|陪|聊|酒|夜)/.test(t)) {
+  if (/(睡不着|失眠)/.test(t) && /(深夜|凌晨|半夜|微醺|喝酒|想你|陪|哄睡|语音|孤单)/.test(`${recent} ${t}`)) {
+    return "LATE_NIGHT";
+  }
+  if (/(深夜|凌晨|微醺|喝酒|失眠)/.test(recent) && /(睡|晚|陪|聊|喝酒|夜宵)/.test(t)) {
     return "LATE_NIGHT";
   }
   return "DAILY_FLIRT";
@@ -772,6 +775,7 @@ export function buildCompiledWritingBlock(args: {
   ctx: string[];
   scId: PromptScenarioId;
   maxDerivs?: number;
+  pullBack?: boolean;
 }): { battleground: WritingBattlegroundId; name: string; block: string } | null {
   const bgId = resolveWritingBattleground(args.text, args.ctx, args.scId);
   if (!bgId) return null;
@@ -812,9 +816,16 @@ export function buildCompiledWritingBlock(args: {
       `- [${d.t}|] 别人「${d.h}」｜✗毙掉直男反应:${d.bad}｜→抓词「${d.w}」拐弯:${d.tw}｜✓成品:${d.r}`,
   );
 
+  const guideText = args.pullBack
+    ? bg.guide.replace(
+        /【C\|[^】]*】[^\n]*/,
+        "【C|稳住留白公式】本轮节奏宜收不宜追，绝不强行推进、索取承诺或补给高需求关系，压成 6 到 14 字松弛短接或体面留白且句尾无句号。",
+      )
+    : bg.guide;
+
   const block = [
-    `【Prompt OS v6.0 可执行造句引擎（${bg.name}）——按步骤拐弯造句，绝不照抄例词】`,
-    bg.guide,
+    `【Prompt OS v6.1 可执行造句引擎（${bg.name}）——按步骤拐弯造句，绝不照抄例词】`,
+    guideText,
     derivLines.length ? `【思维推导示范（仅学拐弯路径，内容紧扣当前她的话）】\n${derivLines.join("\n")}` : "",
   ]
     .filter(Boolean)

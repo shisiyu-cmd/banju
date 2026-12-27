@@ -1,7 +1,7 @@
 {
   "name": "banju-desktop",
   "productName": "半句",
-  "version": "6.0.0",
+  "version": "6.1.0",
   "private": true,
   "description": "半句桌面客户端 — 临场回复工作台（Electron 壳 + 本机向量记忆）",
   "main": "main.cjs",

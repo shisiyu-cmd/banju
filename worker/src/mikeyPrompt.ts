@@ -13,13 +13,14 @@ import {
   CROSS_TOPIC_RHYTHM_WARMUP,
   MIKEY_CRITIC_CORE,
   MIKEY_EXEC_CORE,
+  MIKEY_LIGHT_CORE,
   MIKEY_VOICE_LAW,
   SCENARIO_SOP_BLUEPRINTS,
   SHIT_TEST_CALLBACK_WARMUP,
   type PromptScenarioBlueprint,
   type PromptScenarioId,
 } from "./promptOS";
-import { buildCompiledWritingBlock } from "./writingCompiler";
+import { buildCompiledWritingBlock, resolveWritingBattleground } from "./writingCompiler";
 
 export type ToneMode = "default" | "playful" | "steady" | "direct" | "aggressive";
 
@@ -91,6 +92,16 @@ const EXEC_CORE = MIKEY_EXEC_CORE;
 export type ScenarioBlueprint = PromptScenarioBlueprint;
 const SCENARIO_BLUEPRINTS: Record<ScenarioId, ScenarioBlueprint> = SCENARIO_SOP_BLUEPRINTS;
 
+const WARM_GOODNIGHT_RE = /(晚安|先睡啦|一会就睡|去睡啦|睡吧睡吧|明早聊|明天聊|明早再聊|睡醒再聊)/;
+const COLD_DISMISS_RE = /(别烦|懒得|算了吧|不聊了|别联系|拉黑|删了|滚)/;
+
+/** 识别「带情绪或暖意的自然晚安收尾」，避免被 L1 的 E 型硬归成「冷淡敷衍 / 断联破冰」。 */
+export function isWarmGoodnight(text: string): boolean {
+  const t = String(text || "").trim();
+  const coreLen = t.replace(/[\s\p{P}\p{S}]/gu, "").length;
+  return coreLen >= 4 && WARM_GOODNIGHT_RE.test(t) && !COLD_DISMISS_RE.test(t);
+}
+
 /** 优先级瀑布路由：把任意真实对话精准归到 11 套正交场景蓝图之一。 */
 export function selectScenarioCard(
   text: string,
@@ -99,6 +110,7 @@ export function selectScenarioCard(
 ): ScenarioBlueprint {
   const t = String(text || "").trim();
   const coreLen = t.replace(/[\s\p{P}\p{S}]/gu, "").length;
+  const recentCtx = (ctx ?? []).slice(-3).join(" ");
 
   if (
     analysis?.stop_contact ||
@@ -113,35 +125,45 @@ export function selectScenarioCard(
   ) {
     return SCENARIO_BLUEPRINTS.PRIVATE_ASD;
   }
-  if (distressed.test(t)) return SCENARIO_BLUEPRINTS.VULNERABLE;
+  const casualScheduleRant =
+    /(早八|排课|上课|满课|早读|晚自习|体测|走方阵)/.test(t) &&
+    !/(想哭|哭了|委屈|难受|焦虑|生病|发烧|被.{0,4}骂|落选|没通过|撑不住|抑郁|绝望)/.test(t);
+  if (distressed.test(t) && !casualScheduleRant) return SCENARIO_BLUEPRINTS.VULNERABLE;
   if (lateQuip.test(t)) return SCENARIO_BLUEPRINTS.PLAYFUL_BLAME;
   if (/(很贵|米其林|黑珍珠|前男友|前任|条件一般|比我小|有钱|送我|买包|转账|几万)/.test(t)) {
     return SCENARIO_BLUEPRINTS.VALUE_FLEX;
   }
   if (
     analysis?.shit_test?.label ||
-    /(有男朋友|有对象|有老公|每个女生|这么会聊|海王|套路|很会撩|花心|是不是对所有|嘴这么甜|没结果|浪费时间|什么关系|给个说法|你图我什么)/.test(t)
+    /(有男朋友|有对象|有老公|每个女生|这么会聊|海王|套路|很会撩|花心|是不是对所有|嘴这么甜|没结果|浪费时间|什么关系|给个说法|你图我什么)/.test(t) ||
+    (/(我还是喜欢|我更喜欢|不够高|细腰|腹肌|不如.{0,4}帅|配不上)/.test(t) && (ctx?.length ?? 0) > 0)
   ) {
     return SCENARIO_BLUEPRINTS.SHIT_TEST;
   }
-  if (/(害怕|不安|孤独|孤单|崩溃|委屈|难受|想哭|失眠|睡不着|好丧|压力大|想辞职|没人懂)/.test(t)) {
+  if (/(害怕|不安|孤独|孤单|崩溃|委屈|难受|想哭|好丧|压力大|想辞职|没人懂)/.test(t) && !casualScheduleRant) {
+    return SCENARIO_BLUEPRINTS.VULNERABLE;
+  }
+  // 「睡不着 / 失眠」只有伴随真实低落焦虑线索时才进 VULNERABLE；若刚轻松聊完书/剧/日常则留给日常轻轨紧扣上文
+  if (/(失眠|睡不着)/.test(t) && /(难受|烦|焦虑|痛苦|累|哭|孤单|压力|崩溃|头疼|想太多|一直想|烦躁|撑不住)/.test(`${recentCtx} ${t}`)) {
     return SCENARIO_BLUEPRINTS.VULNERABLE;
   }
   if (/(不回我|不回消息|晚回|回得?这么慢|这么晚才?回|半天才回|才回我|你都不|又不理|把我忘了|陪别的女生|哼|讨厌你)/.test(t)) {
     return SCENARIO_BLUEPRINTS.PLAYFUL_BLAME;
   }
-  if (/(感冒|传染|太晚了|有点累|好累|不想出门|不想动|懒得出门|改天|下次吧|晚点再说|最近有点忙|卸妆了)/.test(t)) {
+  if (/(感冒|传染|太晚了|有点累|好累|不想出门|不想动|懒得出门|改天|下次吧|晚点再说|最近有点忙|卸妆了|自己先回|先回去了|回家洗头|回家洗澡|今晚要回家|下次再约|改天再约)/.test(t)) {
     return SCENARIO_BLUEPRINTS.SOFT_EXCUSE;
+  }
+  if (isWarmGoodnight(t)) {
+    return SCENARIO_BLUEPRINTS.DAILY_FLIRT;
   }
   const cleanShort = t.replace(/[\s\p{P}]/gu, "");
   const isShortAck =
     analysis?.type === "E" ||
     (coreLen > 0 && coreLen <= 3 && /^(嗯+|哦+|噢+|好的|好哒|好呀|好吧|行吧|可以|哈哈|呵呵|忙去了|刚看到|收到|睡了)$/.test(cleanShort));
   if (isShortAck) {
-    const recentCtx = (ctx ?? []).slice(-3).join(" ");
     // 结合上文区分「嗯嗯」：上文刚在约见面 -> 顺势定局；上文开心热络 -> 日常拉扯；否则才按冷场/短回处理
     if (/^(嗯嗯+|好的|好哒|好呀|好|行|可以)$/.test(cleanShort)) {
-      if (/(?:周末|周[一二三四五六日天]|今晚|明晚|明天|几点|[一二三四五六七八九十两\d]+点|出来|见面|一起|吃|喝|约好|接你|发位置)/.test(recentCtx)) {
+      if (/(?:周末|周[一二三四五六日天]|今晚|明晚|明天|明早|早上|中午|下午|几点|[一二三四五六七八九十两\d]+点|出来|见面|一起|吃|喝|约好|接你|发位置|见[？?]?$)/.test(recentCtx)) {
         return SCENARIO_BLUEPRINTS.DATE_CLOSE;
       }
       if (/(?:挺开心|开心|哈哈|喜欢|期待|想你|好玩|太好了)/.test(recentCtx)) {
@@ -153,7 +175,12 @@ export function selectScenarioCard(
   if (otherPlans.test(t) && !/你.{0,4}(来|去|一起)|要不要一起/.test(t)) {
     return SCENARIO_BLUEPRINTS.DAILY_FLIRT;
   }
-  if (confirmedTime(t, ctx) || /(出来玩|有空吗|见面|见一面|一起去|一起吃|喝一杯|看电影|约饭|周末.{0,5}(?:有空|想出去玩))/.test(t)) {
+  if (
+    confirmedTime(t, ctx) ||
+    /(出来玩|有空吗|见面|见一面|一起去|一起吃|一起多呆|多呆呆|一起待|一块吃|一块去|喝一杯|看电影|约饭|下次请我|请我喝|请我吃|带我去吃|带我去喝|周末.{0,5}(?:有空|想出去玩))/.test(t) ||
+    (/(?:明天|明晚|明早|今晚|后天|周[末六日])(?:中午|晚上|下午)?.{0,6}[？?]$/.test(t) && /(见|吃|喝|自习|伴手礼|逛|约|位置|一起)/.test(recentCtx)) ||
+    (/(?:去不去|来不来|要不要去|几点见|几点碰头)/.test(t) && /(今晚|明[天晚早]|周末|周[一二三四五六日天]|一起|几点|约|吃|喝|逛|电影|见面|三里屯|碰头)/.test(recentCtx))
+  ) {
     return SCENARIO_BLUEPRINTS.DATE_CLOSE;
   }
   if (
@@ -163,6 +190,26 @@ export function selectScenarioCard(
     return SCENARIO_BLUEPRINTS.FIRST_OPEN;
   }
   return SCENARIO_BLUEPRINTS.DAILY_FLIRT;
+}
+
+/**
+ * 双轨分流判定（Prompt OS v6.1）：
+ * - 日常碎聊、短笑、暖心晚安、普通闲聊 -> 日常活人轻轨（~380–800 字高信噪比，去网课表演欲、省 70% token）；
+ * - 废测、抬价、有对象、私密矜持、撤约拉扯、约会定局、真难受、冷场破冰、深夜升温或显式强势/直约/更坏调档 -> 重装 v6.1 高框架引擎。
+ */
+export function isLightHumanTrack(args: {
+  text: string;
+  ctx: string[];
+  analysis?: MikeyVerdictLike | null;
+  tone?: ToneMode;
+}): boolean {
+  if (args.tone === "aggressive" || args.tone === "direct" || args.tone === "playful") return false;
+  const sc = selectScenarioCard(args.text, args.ctx, args.analysis);
+  if (sc.id !== "DAILY_FLIRT") return false;
+  const bg = resolveWritingBattleground(args.text, args.ctx, sc.id);
+  if (bg !== "DAILY_FLIRT") return false;
+  if (args.analysis?.reply?.should === false && !isWarmGoodnight(args.text)) return false;
+  return true;
 }
 
 /* ============================================================================
@@ -474,6 +521,13 @@ export function buildMikeySystemPrompt(args: {
 }): string {
   const sc = selectScenarioCard(args.text, args.ctx, args.analysis);
   const ps = selectHerPersonaCard(args.rel, args.analysis, args.ctx, args.text);
+  if (isLightHumanTrack(args)) {
+    const warmNight = isWarmGoodnight(args.text);
+    const modeNote = warmNight
+      ? "【本轮场景】她在自然道晚安收尾（可能带一点深夜吐槽或微脆弱）：先轻柔接住她的话，再自然暖心道晚安，绝不追问、不拖长聊、也不把她当冷淡敷衍。"
+      : `【语气参考】${ps.directive}`;
+    return [MIKEY_LIGHT_CORE, modeNote].join("\n\n");
+  }
   const isAggressive = args.tone === "aggressive" && sc.id !== "BOUNDARY_STOP" && sc.id !== "VULNERABLE";
   const trackBlock = sc.id === "VULNERABLE"
     ? `【本轮局面（纯温暖共情三轨）】${sc.reads}\n- A（温暖共情）：先接住她此刻的难受或委屈，用熟人暖心短句，零调侃零说教。\n- B（稳稳陪伴）：表达站在她这边、愿意听她说或安静陪着的踏实感，低能量不施压。\n- C（轻柔松绑）：帮她卸下眼前压力先缓一缓，自然走心，不给建议不命令。`
@@ -577,7 +631,12 @@ export function analyzeConversationFlow(ctx: string[], currentHer: string, analy
 export function buildMikeyUserPrompt(args: MikeyPromptArgs): string {
   const parts: string[] = [];
 
-  // 1. 显式「可用事实白名单」（从源头堵死模型替用户编职业/有车/健身/喝酒）
+  const scene = selectScenarioCard(args.text, args.ctx, args.analysis).id;
+  const lightMode = isLightHumanTrack({ text: args.text, ctx: args.ctx, analysis: args.analysis, tone: args.tone });
+  const warmNight = isWarmGoodnight(args.text);
+  const hardStop = !warmNight && (args.analysis?.reply?.should === false || scene === "BOUNDARY_STOP");
+
+  // 1. 显式「可用事实白名单」（轻轨空档案时省去冗长废话，只在有真实信息或重轨时保留完整提示）
   const nowDoing = String((args.me as Record<string, unknown> | null)?.nowDoing ?? "").trim();
   const meStr = (meBlock((args.me ?? null) as MeProfile | null) ?? "").trim();
   let relStr = "";
@@ -590,14 +649,21 @@ export function buildMikeyUserPrompt(args: MikeyPromptArgs): string {
   if (meStr) myFacts.push(meStr.replace(/\n+/g, "｜"));
   if (nowDoing) myFacts.push(`此刻正在：${nowDoing}`);
 
-  const whitelistLines = ["【双方背景参考（有档案时优先贴合真实信息；允许适度生活化小细节和幽默发挥，不与已知档案矛盾即可）】"];
-  whitelistLines.push(
-    myFacts.length
-      ? `- 关于我：${myFacts.join("｜")}`
-      : "- 关于我：未填固定档案，可结合当下语境自然使用贴近生活的日常口语和轻松画面。",
-  );
+  const whitelistLines: string[] = [];
+  if (!lightMode) {
+    whitelistLines.push("【双方背景参考（有档案时优先贴合真实信息；允许适度生活化小细节和幽默发挥，不与已知档案矛盾即可）】");
+    whitelistLines.push(
+      myFacts.length
+        ? `- 关于我：${myFacts.join("｜")}`
+        : "- 关于我：未填固定档案，可结合当下语境自然使用贴近生活的日常口语和轻松画面。",
+    );
+  } else if (myFacts.length) {
+    whitelistLines.push("【背景参考】");
+    whitelistLines.push(`- 关于我：${myFacts.join("｜")}`);
+  }
   if (relStr) {
-    whitelistLines.push(`- 关于她（可自然呼应，绝不代她编造我的职业）：${relStr.replace(/\n+/g, "｜")}`);
+    if (!whitelistLines.length) whitelistLines.push("【背景参考】");
+    whitelistLines.push(`- 关于她：${relStr.replace(/\n+/g, "｜")}`);
   }
   const relObj = (args.rel && typeof args.rel === "object" ? args.rel : null) as Record<string, unknown> | null;
   if (relObj) {
@@ -611,21 +677,23 @@ export function buildMikeyUserPrompt(args: MikeyPromptArgs): string {
       typeof relObj.lessons === "string" && relObj.lessons.trim() ? `避坑教训：${relObj.lessons.trim().slice(0, 64)}` : "",
     ].filter(Boolean);
     if (dynBits.length) {
-      whitelistLines.push(`- 动态人物卡（越聊越懂她的长期沉淀）：${dynBits.join("｜")}`);
+      if (!whitelistLines.length) whitelistLines.push("【背景参考】");
+      whitelistLines.push(`- 动态人物卡：${dynBits.join("｜")}`);
     }
   }
   if (args.userMem?.length) {
     const memFacts = args.userMem.filter((m) => m.kind === "her_said" || m.kind === "fact").slice(0, 8);
     if (memFacts.length) {
+      if (!whitelistLines.length) whitelistLines.push("【背景参考】");
       whitelistLines.push(`- 她过往提过的细节（可自然回调）：${memFacts.map((m) => m.text).join("；")}`);
     }
   }
-  parts.push(whitelistLines.join("\n"));
+  if (whitelistLines.length) parts.push(whitelistLines.join("\n"));
 
-  // 2. 长程态势脉络 + 近期 24 句对话原文（信噪比减肥：更早 25-120 句已浓缩在远期摘要、未闭合伏笔与动态人物卡里，释放写手造句灵气）
+  // 2. 长程态势脉络 + 近期对话原文（轻轨跳过噪声量化雷达，专注近期真实上下文与真伏笔）
   const digest = buildConversationDigest(args.ctx, args.text, { recentLimit: 24, maxOpenLoops: 4 });
   const arcLines: string[] = [];
-  if (digest.radarLine) arcLines.push(`长程量化雷达：${digest.radarLine}`);
+  if (!lightMode && digest.radarLine) arcLines.push(`长程量化雷达：${digest.radarLine}`);
   if (digest.farSummary) arcLines.push(digest.farSummary);
   if (digest.openLoops.length) arcLines.push(`前文未闭合伏笔（优先自然回调）：${digest.openLoops.join("；")}`);
   if (arcLines.length) parts.push(`【长程语境脉络】\n${arcLines.join("\n")}`);
@@ -645,24 +713,26 @@ export function buildMikeyUserPrompt(args: MikeyPromptArgs): string {
 
   const focus = replyFocus(args.text, args.ctx);
   if (args.verdict) parts.push(args.verdict);
-  if (focus && args.analysis?.reply?.should !== false) parts.push("【当前动作，优先于推测，三档都遵守】" + focus);
+  if (focus && !hardStop) parts.push("【当前动作，优先于推测，三档都遵守】" + focus);
 
-  // 2.5 Prompt OS v6.0 Gemini 4 Neon 编译型可执行造句引擎（步骤化动作公式 + 动态匹配 2 条 4 步思维推导链）
-  const scene = selectScenarioCard(args.text, args.ctx, args.analysis).id;
-  const hardStop = args.analysis?.reply?.should === false || scene === "BOUNDARY_STOP";
-  if (!hardStop) {
+  // 2.5 双轨分流：仅在真正高张力战局注入 12 战局编译造句引擎；日常碎聊走轻轨（不灌 1,100 字恋爱情景公式，避免小模型油腻过载）
+  const flowNote = analyzeConversationFlow(args.ctx, args.text, args.analysis);
+  const pullBack =
+    digest.telemetry.flags.overInvesting ||
+    /收一拍|暂时不补给/.test(flowNote);
+  if (!hardStop && !lightMode) {
     const compiled = buildCompiledWritingBlock({
       text: args.text,
       ctx: args.ctx,
       scId: scene,
       maxDerivs: 2,
+      pullBack,
     });
     if (compiled?.block) parts.push(compiled.block);
   }
 
   // 3. 精简执行校准
   const cal: string[] = [];
-  const flowNote = analyzeConversationFlow(args.ctx, args.text, args.analysis);
   if (flowNote) cal.push(flowNote);
   const dna = extractUserSpeechDna(args.ctx, args.userMem);
   if (dna) cal.push(dna);

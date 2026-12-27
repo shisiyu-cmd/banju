@@ -24,6 +24,8 @@ import {
   buildMikeyFewShotMessages,
   buildMikeySystemPrompt,
   buildMikeyUserPrompt,
+  isLightHumanTrack,
+  isWarmGoodnight,
   selectScenarioCard,
   type L2VerdictHint,
   type ToneMode,
@@ -196,7 +198,7 @@ async function sha(text: string): Promise<string> {
  * 不用 embedding：这一步要的是「同一账号同一输入别重复花钱」，不是语义近似。
  */
 /** 提示词改了必须跟着改这里，否则 14 天缓存会把旧话术继续发出去。 */
-const CACHE_VER = "6.0.0";
+const CACHE_VER = "6.1.0";
 
 async function cacheKeyOf(a: TurnIn): Promise<string> {
   // D1 的 turn_cache 是所有账号共用的一张表。先把账号码做单向哈希，再把
@@ -307,11 +309,15 @@ const TRACK_META: Record<string, { angle: string; move: string }> = {
   C: { angle: "顺势推进", move: "小动作推进" },
 };
 
-/** 场景感知轨道展示标签：避免在真难受/硬止损场景还把温暖安慰或体面收尾标成「推拉调侃」。 */
+/** 场景感知轨道展示标签：避免在真难受/硬止损/日常轻轨/暖心晚安场景贴错「推拉调侃」标签。 */
 function displayMetaFor(base: ScriptMeta | undefined, a: TurnIn): ScriptMeta {
   if (!base) return {};
   const sc = selectScenarioCard(a.text, a.ctx, a.analysis as never).id;
-  if (sc === "VULNERABLE") {
+  if (isWarmGoodnight(a.text)) {
+    if (base.angle === TRACK_META.A.angle) return { ...base, angle: "暖心晚安", move: "轻柔接住" };
+    if (base.angle === TRACK_META.B.angle) return { ...base, angle: "轻松收尾", move: "不追问" };
+    if (base.angle === TRACK_META.C.angle) return { ...base, angle: "明早再聊", move: "舒服留白" };
+  } else if (sc === "VULNERABLE") {
     if (base.angle === TRACK_META.A.angle) return { ...base, angle: "温暖共情", move: "接住情绪" };
     if (base.angle === TRACK_META.B.angle) return { ...base, angle: "稳稳陪伴", move: "情绪依靠" };
     if (base.angle === TRACK_META.C.angle) return { ...base, angle: "轻柔松绑", move: "卸下压力" };
@@ -323,6 +329,10 @@ function displayMetaFor(base: ScriptMeta | undefined, a: TurnIn): ScriptMeta {
     if (base.angle === TRACK_META.A.angle) return { ...base, angle: "锋芒反咬", move: "强势拉扯" };
     if (base.angle === TRACK_META.B.angle) return { ...base, angle: "暧昧升温", move: "拉近距离" };
     if (base.angle === TRACK_META.C.angle) return { ...base, angle: "果断定局", move: "主导推进" };
+  } else if (isLightHumanTrack({ text: a.text, ctx: a.ctx, analysis: a.analysis as never, tone: a.tone })) {
+    if (base.angle === TRACK_META.A.angle) return { ...base, angle: "轻幽默接梗", move: "抓细节逗" };
+    if (base.angle === TRACK_META.B.angle) return { ...base, angle: "活人自然接", move: "顺口共鸣" };
+    if (base.angle === TRACK_META.C.angle) return { ...base, angle: "顺势留钩子", move: "轻互动" };
   }
   return base;
 }
@@ -752,9 +762,9 @@ const NANNY_CLICHE =
   /(给你点个?外卖|给你带吃的|在家瘫着|瘫着吧|在家躺着|在家歇着|在家待着挺舒服|早点休息|多喝热水|饿就去吃|我在听.{0,3}接着说|累坏了吧|好好休息.{0,4}早点睡)/;
 /** 生硬技术/术语出戏词：不允许直接出现在发给女生的消息里。 */
 const STIFF_JARGON = /(字面量|逻辑闭环|情绪价值|需求感|安全感|框架感|废物测试|展示面)/;
-/** 反油腻/反霸总/反压迫/反备胎土味硬闸（Round-1/2 TextGrad 实测清洗）。 */
+/** 反油腻/反霸总/反压迫/反备胎土味硬闸（Round-1/2 TextGrad + 野生微信盲测实测清洗）。 */
 const CRINGE_BOSS =
-  /(验[验个]?货|门不锁|挡箭牌|记账上|高兴才刚开始|让你一直高兴|盯出花|猜不到吧|战利品汇报|不抢.{0,2}饭碗|记得还有个我|脑子里有你|剥开才有料|位子得挨我坐|留点力气.{0,4}陪我|拍张给我|我拎包|独享自由时光|偷偷想我|敢开门不|咱这位大小姐|大小姐这么|抓你过来|过来交代|小笨蛋|乖乖听话|做我的女人)/;
+  /(验[验个]?货|门不锁|挡箭牌|记账上|高兴才刚开始|让你一直高兴|盯出花|猜不到吧|战利品汇报|不抢.{0,2}饭碗|记得还有个我|脑子里有你|剥开才有料|位子得挨我坐|留点力气.{0,4}陪我|拍张给我|我拎包|独享自由时光|偷偷想我|敢开门不|咱这位大小姐|大小姐这么|抓你过来|过来交代|小笨蛋|乖乖听话|做我的女人|先排个号|批预算|看你.{0,3}表现再|准假|找我报到|借花献佛|看心情再安排)/;
 /** 反「装酷 AI 味 / 审题点评腔 / 端着赌气 / 中文 Slop 模板词」硬闸：真人微信几乎不会这么说。 */
 export const AI_ALOOF_CLICHE =
   /(缓过来再(?:吱声|找我|聊)|忙完再吱声|想聊再吱声|再吱声|吱我一声|没下文就没下文|不是非要个下文|我也不是非要|行\s*我先忙会|后劲挺大|品了半天|此题怎么解|挺省流量|附赠淋浴|算命说这次|听着像被.{0,6}拖住|听着像(?:在|勉强|有点)|(?:两个字|三个字|这词|这声嗯)\s*(?:听着|明显)|这声嗯|情绪价值拉满|这波不亏|狠狠共情|值得被好好对待|允许自己脆弱|先照顾好自己的感受|隔着屏幕都能?感受)/;
@@ -787,8 +797,16 @@ export function verdictBlock(a: TurnIn): string {
   const an = a.analysis;
   if (!an) return "";
   const out: string[] = ["本轮判断只用来把握节奏，不能充当事实。只写这一步，忽略不符合原文的细节："];
+  const warmNight = isWarmGoodnight(a.text);
+  const casualEcho = /^(确实|是这样的|对对对|没毛病|哈哈+|hhhh+)[。！!~～\s]*$/i.test(String(a.text || "").trim());
   const t = String(an.type ?? "").trim();
-  if (t && TYPE_LABEL[t]) out.push(`- 她这句是${TYPE_LABEL[t]}（${t} 型）。`);
+  if (warmNight) {
+    out.push("- 她是在自然道晚安收尾，温暖简短回一句晚安即可，不追问、不连发、也不当作冷淡敷衍。");
+  } else if (casualEcho) {
+    out.push("- 她在顺口附和或笑场接话，轻松顺着上文自然延展一句即可。");
+  } else if (t && TYPE_LABEL[t]) {
+    out.push(`- 她这句是${TYPE_LABEL[t]}（${t} 型）。`);
+  }
   const temp = String(an.temp ?? "").trim();
   if (temp && temp !== "—") out.push(`- 温度：${temp}。`);
   const att = String(an.attract ?? "").trim();
@@ -811,7 +829,7 @@ export function verdictBlock(a: TurnIn): string {
   if (a.l2?.avoid?.length) out.push(`- 本句最易踩死的雷区（绝对避开）：${a.l2.avoid.join("；")}`);
   // 顺接、淡回都还没发生。预案留给判断卡，避免示范话术提前走到下一轮。
   const r = an.reply;
-  if (r && typeof r.should === "boolean") {
+  if (r && typeof r.should === "boolean" && !warmNight) {
     const label = String(r.label || (r.should ? "可以回" : "先别回"));
     const why = r.reason ? `：${r.reason}` : "";
     if (r.should) out.push(`- 判断是「${label}」${why}`);
@@ -2104,6 +2122,7 @@ export async function streamScripts(
 
 export interface CompiledTurnPacket {
   version: string;
+  track_mode: "light_human" | "high_stakes_v6";
   battleground: string;
   battleground_name: string;
   system: string;
@@ -2114,8 +2133,9 @@ export interface CompiledTurnPacket {
 }
 
 /**
- * 桌面端通用 Agent 桥接 · 阶段 1（只编译 Prompt OS v6.0 作战包，不调云端 LLM、不扣额度）：
- * 把 L2 研判 + 60 句记忆/伏笔 + 四库 RAG + Gemini 4 Neon 可执行造句公式编译成可直接喂给旗舰 Agent 的完整指令包。
+ * 桌面端通用 Agent 桥接 · 阶段 1（只编译 Prompt OS v6.1 双轨作战包，不调云端 LLM、不扣额度）：
+ * - 日常碎聊走轻轨（高信噪比活人感、零过载）；
+ * - 高张力局走重轨（L2 研判 + 四库 RAG + Gemini 4 Neon 可执行造句公式）。
  */
 export async function compileTurnPacket(
   a: TurnIn,
@@ -2127,6 +2147,12 @@ export async function compileTurnPacket(
   const sc = selectScenarioCard(turnIn.text, turnIn.ctx, turnIn.analysis);
   const bgId = resolveWritingBattleground(turnIn.text, turnIn.ctx, sc.id);
   const bgMeta = bgId ? COMPILED_BATTLEGROUNDS[bgId] : null;
+  const lightMode = !turnIn.purpose && isLightHumanTrack({
+    text: turnIn.text,
+    ctx: turnIn.ctx,
+    analysis: turnIn.analysis,
+    tone: turnIn.tone,
+  });
   const system = turnIn.purpose
     ? `你是半句 Prompt OS v${BANJU_PROMPT_OS_VERSION} 的微信沟通改写与破冰教练。${MIKEY_VOICE_LAW} 尊重对方边界、忠于提供的事实、杜绝客服说教与讨好腔。`
     : buildMikeySystemPrompt({
@@ -2156,8 +2182,9 @@ export async function compileTurnPacket(
     .join("\n\n---\n\n");
   return {
     version: BANJU_PROMPT_OS_VERSION,
-    battleground: bgId || sc.id,
-    battleground_name: bgMeta?.name || sc.name,
+    track_mode: lightMode ? "light_human" : "high_stakes_v6",
+    battleground: lightMode ? "LIGHT_HUMAN" : (bgId || sc.id),
+    battleground_name: lightMode ? "日常活人轻轨" : (bgMeta?.name || sc.name),
     system,
     few_shot: fewShot,
     user,

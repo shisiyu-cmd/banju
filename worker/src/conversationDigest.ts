@@ -80,10 +80,17 @@ export interface ConversationDigest {
 }
 
 const DRY_LINE_RE = /^(嗯+|哦+|噢+|啊+|好+|行+|吧+|哈哈|呵呵|额+|ok|OK|好的|行吧|好吧|随便|都行|没事|还好|还行|一般|知道|知道了|收到|拜拜|晚安)[。！!？?~～….\s]*$/i;
-const INVITE_LOOP_RE = /(周末|周[一二三四五六日天]|今晚|明晚|明天|后天|下周|见面|约|吃饭|火锅|日料|烧烤|咖啡|清吧|酒吧|看电影|看展|逛街|散步|一起去|带你去|来我家|去你家|请我吃|请你吃|欠你一顿)/;
+const INVITE_STRONG_RE = /(一起去|一起吃|一起看|一起逛|一起玩|一起呆|一起待|一块吃|一块去|带你去|请你吃|请我吃|请我喝|请你喝|欠你一顿|来我家|去你家|见面|见一面|碰头|约饭|约个|约会|有空吗|出来玩|出来喝|出来吃|去吃.{0,4}[吗么呀？?]|去逛.{0,4}[吗么呀？?]|明[天晚早].{0,5}(?:见|吃|逛|约|去|老地方)|周[末六日].{0,5}(?:见|吃|逛|约|出去))/;
+const INVITE_ACTIVITY_RE = /(吃饭|火锅|日料|烧烤|咖啡|清吧|酒吧|看电影|看展|逛街|散步|奶茶|喝一杯)/;
+const INVITE_JOINT_RE = /(一起|一块|约|请你|请我|带你|咱俩|咱们|有空|顺路|陪你|碰头|几点|去不|走起|改天|下次|明[天晚早]|今晚|周末)/;
+const INVITE_SOLO_NOISE_RE = /(自热火锅|火锅味|不想去食堂|点外卖|外卖|买了|囤货|吃过|刚吃完)/;
+function isInviteLoop(body: string): boolean {
+  if (INVITE_STRONG_RE.test(body)) return true;
+  return INVITE_ACTIVITY_RE.test(body) && INVITE_JOINT_RE.test(body) && !INVITE_SOLO_NOISE_RE.test(body);
+}
 const PERSONAL_LOOP_RE = /(猫|狗|宠物|加班|晋升|面试|考试|考公|方案|老板|领导|闺蜜|朋友|旅行|出差|搬家|感冒|发烧|胃疼|失眠|大姨妈|痛经|健身|跑步|减肥|焦虑|分手|前任|相亲|催婚|生日|演唱会)/;
 const CONFLICT_RE = /(生气|吵架|冷战|不理|委屈|误会|烦死|别联系|拉黑|删了|分手|失望|敷衍|吃醋|谁呀|那个女生|忙你的吧)/;
-const INTIMACY_RE = /(想你|喜欢你|抱抱|牵手|亲|过夜|留宿|来我家|去你家|酒店|暧昧|心动|想见你|陪我|睡不着|语音)/;
+const INTIMACY_RE = /(想你|喜欢你|抱抱|牵手|亲|过夜|留宿|来我家|去你家|去酒店|开房|暧昧|心动|想见你|陪我|语音)/;
 const VULNERABLE_RE = /(难受|崩溃|想哭|大哭|焦虑|想吐|压力大|委屈|疼|发烧|胃疼|失眠|孤单|没用|好累|撑不住|被骂|落选)/;
 const PIVOT_RE = /(周末|约|见面|来我家|去你家|男朋友|对象|分手|生气|冷战|难受|焦虑|崩溃|喜欢|想你|吃醋|闺蜜|日料|火锅|电影|拉黑|别联系|不合适|加班|晋升|医院|生病)/;
 
@@ -212,7 +219,7 @@ export function buildConversationDigest(
     recentHer4Avg >= 11;
 
   const allText = `${cleanCtx.join(" ")} ${curClean}`;
-  const hasOpenInvite = INVITE_LOOP_RE.test(cleanCtx.join(" "));
+  const hasOpenInvite = parsed.some((p) => p.side !== "注" && p.body && isInviteLoop(stripTs(p.body)));
   const hasConflictHistory = CONFLICT_RE.test(cleanCtx.join(" "));
   const hasIntimacyHistory = INTIMACY_RE.test(allText);
   const hasVulnerableHistory = VULNERABLE_RE.test(allText);
@@ -240,7 +247,7 @@ export function buildConversationDigest(
     if (p.side === "注" || !p.body) continue;
     const body = stripTs(p.body);
     if (cleanLen(body) < 4) continue;
-    if (INVITE_LOOP_RE.test(body)) {
+    if (isInviteLoop(body)) {
       addLoop("约定/邀约", `${p.side}：${body}`);
     } else if (p.side === "她" && PERSONAL_LOOP_RE.test(body)) {
       addLoop("她提过", body);

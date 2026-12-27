@@ -29,9 +29,13 @@ const {
   analyzeConversationFlow,
   buildMikeySystemPrompt,
   buildMikeyUserPrompt,
+  isLightHumanTrack,
+  isWarmGoodnight,
 } = await loadTs("worker/src/mikeyPrompt.ts");
 
 const { inventedFact, AI_ALOOF_CLICHE, buildUser, gateCandidates } = await loadTs("worker/src/turn.ts");
+const { buildConversationDigest } = await loadTs("worker/src/conversationDigest.ts");
+const { resolveWritingBattleground, buildCompiledWritingBlock } = await loadTs("worker/src/writingCompiler.ts");
 const { decideReply } = await loadTs("web/src/core/decide.ts");
 const { CADENCE, voiceRank, voiceDirection } = await loadTs("worker/src/mikeyVoice.ts");
 
@@ -284,6 +288,68 @@ test("无上下文单发「嗯嗯」不硬锁不回，允许生成并提示选�
   const [should, label] = decideReply({ type: "E", text: "嗯嗯" }, []);
   assert.equal(should, true);
   assert.ok(label.includes("看上文"));
+});
+
+console.log("=== 6. 野生微信盲测回归：双轨分流、零假伏笔、零误路由、反霸总门禁 ===");
+test("「晚上都在酒店看文章」不因「酒」字误判 LATE_NIGHT，归入日常活人轻轨", () => {
+  const txt = "我这几天都不想出去玩了，晚上都在酒店看文章";
+  const sc = selectScenarioCard(txt, ["我：你现在不是去国外了吗"], null);
+  assert.equal(sc.id, "DAILY_FLIRT");
+  assert.equal(resolveWritingBattleground(txt, ["我：你现在不是去国外了吗"], sc.id), "DAILY_FLIRT");
+  assert.equal(isLightHumanTrack({ text: txt, ctx: ["我：你现在不是去国外了吗"] }), true);
+});
+test("刚聊完书发「睡不着觉」不误判 VULNERABLE/LATE_NIGHT；真正焦虑失眠仍进 VULNERABLE", () => {
+  const ctxBook = ["她：哈哈哈我在看你推荐这边书", "我：你看得比我快", "她：可能今晚看完"];
+  assert.equal(selectScenarioCard("睡不着觉", ctxBook, null).id, "DAILY_FLIRT");
+  assert.equal(resolveWritingBattleground("睡不着觉", ctxBook, "DAILY_FLIRT"), "DAILY_FLIRT");
+  assert.equal(isLightHumanTrack({ text: "睡不着觉", ctx: ctxBook }), true);
+  assert.equal(selectScenarioCard("躺了半天还是睡不着，好焦虑一直想今天的事", [], null).id, "VULNERABLE");
+});
+test("暖心晚安不误判成 COLD_DRY 冷场敷衍", () => {
+  const gn = "间歇性想鼠之前经常这样一会就睡啦晚安晚安";
+  assert.equal(isWarmGoodnight(gn), true);
+  assert.equal(selectScenarioCard(gn, ["她：睡不着觉"], { type: "E", reply: { should: false } }).id, "DAILY_FLIRT");
+  assert.equal(isLightHumanTrack({ text: gn, ctx: ["她：睡不着觉"], analysis: { type: "E", reply: { should: false } } }), true);
+});
+test("自热火锅/火锅味不产生虚假「约定/邀约」伏笔，真实双人约饭才保留", () => {
+  const d1 = buildConversationDigest(["她：下午四点没课吃自热火锅", "她：一身火锅味"], "还没喝");
+  assert.equal(d1.openLoops.some((l) => l.includes("约定/邀约")), false);
+  const d2 = buildConversationDigest(["她：周末一起去吃火锅吧"], "行呀");
+  assert.equal(d2.openLoops.some((l) => l.includes("约定/邀约")), true);
+});
+test("野生高频真实表达正确召回 SHIT_TEST / SOFT_EXCUSE / DATE_CLOSE 且走重轨", () => {
+  assert.equal(selectScenarioCard("我还是喜欢细腰", ["我：我确实腰围也挺粗的"]).id, "SHIT_TEST");
+  assert.equal(isLightHumanTrack({ text: "我还是喜欢细腰", ctx: ["我：我确实腰围也挺粗的"] }), false);
+  assert.equal(selectScenarioCard("好宝宝我今晚要回家洗澡洗头，我还是自己先回去了哦", ["她：今晚早点下班不"]).id, "SOFT_EXCUSE");
+  assert.equal(selectScenarioCard("好好喝的话，下次请我[旺柴]", ["我：不知道别人买的"]).id, "DATE_CLOSE");
+  assert.equal(selectScenarioCard("今天五一最后一天了哦不一起多呆呆吗", ["她：中午吃杨国福"]).id, "DATE_CLOSE");
+  assert.equal(selectScenarioCard("哈哈哈哈那明天中午清芬？", ["她：明天去建华自习吗给你伴手礼"]).id, "DATE_CLOSE");
+});
+test("双轨分流显著压缩日常碎聊提示词体积，且重轨收拍时无推拉自相矛盾", () => {
+  const lightSys = buildMikeySystemPrompt({ text: "我是那种喜欢囤但是不吃的", ctx: ["我：我也搞自热系列"] });
+  const lightUser = buildMikeyUserPrompt({ text: "我是那种喜欢囤但是不吃的", ctx: ["我：我也搞自热系列"], want: 6, guardrails: [] });
+  assert.ok(lightSys.length < 700, `Light system too long: ${lightSys.length}`);
+  assert.doesNotMatch(lightUser, /可执行造句引擎/);
+  const heavyPull = buildCompiledWritingBlock({ text: "我还是喜欢细腰", ctx: ["我：我腰粗"], scId: "SHIT_TEST", pullBack: true });
+  assert.match(heavyPull.block, /稳住留白公式/);
+  assert.doesNotMatch(heavyPull.block, /顺势推进公式/);
+});
+test("反霸总/爹味网课门禁拦截野生实测踩雷词", () => {
+  const kept = gateCandidates(
+    ["准假，洗完香喷喷记得来找我报到", "先排个号，看你表现再批预算", "别人买的东西，借花献佛倒是不心疼", "行吧，放你先回去搞洗头这大工程"],
+    { text: "我今晚要回家洗头先回去了", ctx: [], analysis: null },
+  );
+  assert.deepEqual(kept, ["行吧，放你先回去搞洗头这大工程"]);
+});
+test("Batch-2 野生边界：明早见+嗯嗯、约局追问去不去进 DATE_CLOSE；早八崩溃吐槽进轻轨不进重度疗愈", () => {
+  assert.equal(selectScenarioCard("嗯嗯", ["我：那我们直接明早见？"], { type: "E" }).id, "DATE_CLOSE");
+  assert.equal(
+    selectScenarioCard("哪个可你去不去哈哈哈", ["她：今晚7点半在三里屯你有没有空一起去", "我：🉑"]).id,
+    "DATE_CLOSE",
+  );
+  assert.equal(selectScenarioCard("真的\n从早八开始崩溃\n我们下午都是两点上课[心碎]", ["我：会让人直接去世"]).id, "DAILY_FLIRT");
+  assert.equal(isLightHumanTrack({ text: "真的\n从早八开始崩溃\n我们下午都是两点上课[心碎]", ctx: ["我：会让人直接去世"] }), true);
+  assert.equal(selectScenarioCard("今天真的好委屈好崩溃想哭", []).id, "VULNERABLE");
 });
 
 console.log(`\nALL ${passed} MIKEY 3D ROUTER & ANTI-HALLUCINATION TESTS PASSED!`);

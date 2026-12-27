@@ -1,7 +1,7 @@
 {
   "name": "banju-web",
   "private": true,
-  "version": "6.0.0",
+  "version": "6.1.0",
   "type": "module",
   "description": "关系工作台前端：React 19 + TypeScript + Vite。构建产物在 dist/，Python 服务直接托管它。",
   "scripts": {
