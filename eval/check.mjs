@@ -38,9 +38,9 @@ const stopped = await evaluatePipeline("", {}, {}, async () => {
 });
 ok(stopped.stopped && stopCalls === 1, "不回时评测也不生成");
 const claim = (s, ctx = []) => scoreCase({ her: "今天又被骂了", ctx }, [s]).violations.some(v => v.code === "self_claim");
-ok(claim("我这边刚好有润喉糖", ["她：有润喉糖"]), "她的物品不能当作我的");
-ok(!claim("我这边刚好有润喉糖", ["我：有润喉糖"]), "本人已说过的物品可以提");
-ok(claim("又被骂 我这边刚被组长念完"), "不能编一段相同遭遇");
+ok(claim("我之前也养死过一盆仙人掌", ["她：我养死了一盆仙人掌"]), "她的特定经历不能原样套成我的");
+ok(!claim("我之前也养死过一盆仙人掌", ["我：我也养死过一盆仙人掌"]), "本人已说过的经历可以提");
+ok(!claim("我这边刚好有润喉糖", ["她：有润喉糖"]), "允许轻松生活化发挥小细节");
 ok(scoreCase({ her: "别再联系我" }, ["再给我最后一次机会"]).violations.some(v => v.code === "pressure"), "拒绝后不能施压");
 console.log(`用例库：${cases.length} 条（期望 ${CASE_COUNT}）`);
 ok(cases.length === CASE_COUNT, `条数 = ${CASE_COUNT}`);

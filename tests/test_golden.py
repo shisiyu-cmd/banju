@@ -36,7 +36,10 @@ _TOOLS = os.path.join(_base.ROOT, "tools")
 if _TOOLS not in sys.path:
     sys.path.insert(0, _TOOLS)
 
-import eval_set
+try:
+    import eval_set
+except ImportError:
+    eval_set = None
 import fusion_controls as controls
 import fusion_knowledge as kb
 import fusion_pipeline as pipeline
@@ -46,6 +49,10 @@ import fusion_runtime as rt
 def private_cases(*names):
     # 本机继续强制检查。云端干净检出不携带私人微信样本，缺一部分或空文件仍须报错。
     external = os.environ.get("MRW_REPO_ONLY") == "1"
+    if eval_set is None:
+        if external:
+            return unittest.skip("云端开源检出不包含私有评测集加载器：" + ", ".join(names))
+        raise RuntimeError("私有评测集加载器 eval_set 缺失，请检查 experiments/eval_set.py")
     files = [os.path.join(eval_set.DATA, name) for name in names]
     missing = not any(os.path.isfile(path) for path in files)
     if not missing and not all(os.path.isfile(p) and os.path.getsize(p) > 0 for p in files):

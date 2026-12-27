@@ -1,7 +1,7 @@
 {
   "name": "banju-desktop",
   "productName": "半句",
-  "version": "3.47.0",
+  "version": "6.0.0",
   "private": true,
   "description": "半句桌面客户端 — 临场回复工作台（Electron 壳 + 本机向量记忆）",
   "main": "main.cjs",
@@ -24,6 +24,7 @@
     "files": [
       "main.cjs",
       "preload.cjs",
+      "agent-bridge.cjs",
       "windows-updates.cjs",
       "wechat-dock.cjs",
       "wechat-filter.cjs",
